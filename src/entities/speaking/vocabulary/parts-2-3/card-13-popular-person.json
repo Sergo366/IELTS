@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a good listener",
+      "translation": "уважний слухач",
+      "meaning": "someone who gives others their full attention",
+      "example": "She's a good listener even when she's tired."
+    },
+    {
+      "expression": "a shared interest",
+      "translation": "спільний інтерес",
+      "meaning": "something two people both enjoy",
+      "example": "We bonded over a shared interest in music."
+    },
+    {
+      "expression": "in a good mood",
+      "translation": "у гарному настрої",
+      "meaning": "feeling happy at the time",
+      "example": "I was in a good mood all morning."
+    },
+    {
+      "expression": "a friendly chat",
+      "translation": "дружня розмова",
+      "meaning": "a relaxed informal conversation",
+      "example": "We had a friendly chat over coffee."
+    },
+    {
+      "expression": "a famous face",
+      "translation": "відоме обличчя",
+      "meaning": "a person many people recognise",
+      "example": "I spotted a famous face in the crowd."
+    },
+    {
+      "expression": "to stay close",
+      "translation": "залишатися близькими",
+      "meaning": "to maintain a strong personal connection",
+      "example": "We managed to stay close despite living abroad."
+    },
+    {
+      "expression": "to listen carefully",
+      "translation": "слухати уважно",
+      "meaning": "to pay close attention to what is said",
+      "example": "I tried to listen carefully despite the noise."
+    },
+    {
+      "expression": "a pleasant surprise",
+      "translation": "приємна несподіванка",
+      "meaning": "something unexpected that brings joy",
+      "example": "The invitation was a pleasant surprise."
+    },
+    {
+      "expression": "a warm smile",
+      "translation": "привітна усмішка",
+      "meaning": "a friendly expression that puts others at ease",
+      "example": "He greeted me with a warm smile."
+    },
+    {
+      "expression": "a fan base",
+      "translation": "коло шанувальників",
+      "meaning": "a group of loyal followers",
+      "example": "She built a fan base through local concerts."
+    },
+    {
+      "expression": "to talk through a falling-out",
+      "meaning": "to resolve a disagreement through discussion",
+      "translation": "розв’язувати суперечку",
+      "example": "I prefer to talk through a falling-out in person."
+    },
+    {
+      "expression": "to pick subjects for my final years",
+      "meaning": "to select the subjects you will study near the end of school",
+      "translation": "вибирати предмети на останні роки школи",
+      "example": "I asked my teacher for advice before I had to pick subjects for my final years."
+    },
+    {
+      "expression": "to be in uniform",
+      "meaning": "to wear the clothes required by a school",
+      "translation": "бути у шкільній формі",
+      "example": "We had to be in uniform even on exam days."
+    },
+    {
+      "expression": "to meet up after work",
+      "meaning": "to get together when the working day ends",
+      "translation": "зустрічатися після роботи",
+      "example": "We meet up after work on Friday evenings."
+    },
+    {
+      "expression": "to stay calm",
+      "translation": "зберігати спокій",
+      "meaning": "to avoid becoming upset under pressure",
+      "example": "She manages to stay calm when everyone else panics."
+    },
+    {
+      "expression": "to make time for close friends",
+      "meaning": "to ensure you give time to important friendships",
+      "translation": "знаходити час для близьких друзів",
+      "example": "I make time for close friends even during exam week."
+    },
+    {
+      "expression": "to get together",
+      "translation": "збиратися разом",
+      "meaning": "to meet socially",
+      "example": "We try to get together at least once a month."
+    },
+    {
+      "expression": "to help a friend move",
+      "meaning": "to assist a friend who is changing homes",
+      "translation": "допомагати другові з переїздом",
+      "example": "I'll help a friend move in exchange for pizza and a lift home."
+    },
+    {
+      "expression": "to take part in a school assembly",
+      "meaning": "to attend a large formal gathering of pupils",
+      "translation": "брати участь у шкільних зборах",
+      "example": "We used to take part in a school assembly on Monday mornings."
+    },
+    {
+      "expression": "to change the subject",
+      "translation": "змінити тему",
+      "meaning": "to start talking about something different",
+      "example": "I decided to change the subject when he looked uncomfortable."
+    },
+    {
+      "expression": "public attention",
+      "translation": "увага громадськості",
+      "meaning": "interest from many people",
+      "example": "He finds public attention uncomfortable."
+    },
+    {
+      "expression": "a bit nervous",
+      "translation": "трохи схвильований",
+      "meaning": "slightly anxious",
+      "example": "I felt a bit nervous at first."
+    },
+    {
+      "expression": "to give an honest opinion kindly",
+      "meaning": "to tell the truth in a considerate way",
+      "translation": "тактовно висловлювати чесну думку",
+      "example": "I try to give an honest opinion kindly when a friend wants advice."
+    },
+    {
+      "expression": "a circle of friends",
+      "translation": "коло друзів",
+      "meaning": "a group of people who know each other socially",
+      "example": "It took time to build a circle of friends in a new town."
+    },
+    {
+      "expression": "to take turns",
+      "translation": "говорити по черзі",
+      "meaning": "to let each person speak in order",
+      "example": "We agreed to take turns during the discussion."
+    },
+    {
+      "expression": "good company",
+      "translation": "приємний співрозмовник",
+      "meaning": "someone enjoyable to spend time with",
+      "example": "He's good company on long journeys."
+    },
+    {
+      "expression": "to stay on track across several subjects",
+      "meaning": "to maintain your progress in several classes",
+      "translation": "встигати з кількох предметів",
+      "example": "A weekly planner helped me stay on track across several subjects."
+    },
+    {
+      "expression": "to discover a shared interest",
+      "meaning": "to find something you have in common with a new person",
+      "translation": "знаходити спільну мову з новою людиною",
+      "example": "I often discover a shared interest by asking how someone spends their weekends."
+    },
+    {
+      "expression": "after-school clubs",
+      "meaning": "organised activities once lessons finish",
+      "translation": "позашкільні гуртки",
+      "example": "I learnt a lot about after-school clubs when choosing a new activity."
+    },
+    {
+      "expression": "down-to-earth",
+      "translation": "простий у спілкуванні",
+      "meaning": "practical and unpretentious",
+      "example": "Despite her success she's remarkably down-to-earth."
+    },
+    {
+      "expression": "a huge relief",
+      "translation": "величезне полегшення",
+      "meaning": "a strong feeling that worry has ended",
+      "example": "Hearing the news was a huge relief."
+    },
+    {
+      "expression": "a public figure",
+      "translation": "публічна особа",
+      "meaning": "someone widely known in society",
+      "example": "Life as a public figure can be stressful."
+    },
+    {
+      "expression": "to keep someone company",
+      "translation": "скласти комусь компанію",
+      "meaning": "to spend time with someone so they are not alone",
+      "example": "You don't need a special reason to keep someone company."
+    },
+    {
+      "expression": "to share the day's news",
+      "meaning": "to tell someone what happened during your day",
+      "translation": "розповідати про свій день",
+      "example": "We share the day’s news on our walk home."
+    },
+    {
+      "expression": "to drop a friend a line",
+      "meaning": "to contact a friend in writing",
+      "translation": "писати другові повідомлення",
+      "example": "I drop a friend a line when I haven't heard from them for a while."
+    },
+    {
+      "expression": "to spend a night out together",
+      "meaning": "to go somewhere socially with another person",
+      "translation": "ходити кудись разом",
+      "example": "We spend a night out together once a month."
+    },
+    {
+      "expression": "to lift my spirits",
+      "translation": "підняти мені настрій",
+      "meaning": "to make me feel more cheerful",
+      "example": "A quiet walk is enough to lift my spirits."
+    },
+    {
+      "expression": "a household name",
+      "translation": "ім’я, відоме кожному",
+      "meaning": "a person known by almost everyone",
+      "example": "The show made her a household name."
+    },
+    {
+      "expression": "an awkward pause",
+      "translation": "незручна пауза",
+      "meaning": "an uncomfortable silence in conversation",
+      "example": "There was an awkward pause after my question."
+    },
+    {
+      "expression": "considerate",
+      "translation": "уважний до інших",
+      "meaning": "careful about other people's needs",
+      "example": "He's considerate enough to ask before giving advice."
+    },
+    {
+      "expression": "to get to know pupils in my year",
+      "meaning": "to form friendships with students in the same school year",
+      "translation": "дружити з ровесниками зі школи",
+      "example": "Group work helped me get to know pupils in my year."
+    },
+    {
+      "expression": "to have a lot in common",
+      "translation": "мати багато спільного",
+      "meaning": "to share many interests or experiences",
+      "example": "We turned out to have a lot in common despite our age difference."
+    },
+    {
+      "expression": "to turn to a friend for guidance",
+      "meaning": "to ask a friend what they think you should do",
+      "translation": "просити друга про пораду",
+      "example": "I turn to a friend for guidance when a decision feels difficult."
+    },
+    {
+      "expression": "to find common ground",
+      "translation": "знайти щось спільне",
+      "meaning": "to discover shared interests or views",
+      "example": "Sport helped us to find common ground."
+    },
+    {
+      "expression": "in the spotlight",
+      "translation": "у центрі уваги",
+      "meaning": "receiving a lot of public attention",
+      "example": "He grew up in the spotlight."
+    },
+    {
+      "expression": "to bring out the best in people",
+      "translation": "допомагати людям розкритися",
+      "meaning": "to help others show their strongest qualities",
+      "example": "She seems to bring out the best in people without even trying."
+    },
+    {
+      "expression": "a sense of anticipation",
+      "translation": "відчуття передчуття",
+      "meaning": "excitement about something approaching",
+      "example": "There was a sense of anticipation in the room."
+    },
+    {
+      "expression": "quiet confidence",
+      "translation": "спокійна впевненість",
+      "meaning": "self-belief without showing off",
+      "example": "I admire his quiet confidence in unfamiliar situations."
+    },
+    {
+      "expression": "a form tutor",
+      "meaning": "a teacher responsible for a particular group of pupils",
+      "translation": "класний керівник",
+      "example": "Our form tutor helped me settle in."
+    },
+    {
+      "expression": "to get a word in",
+      "translation": "вставити слово",
+      "meaning": "to find a chance to speak",
+      "example": "It was hard to get a word in because he talked so quickly."
+    },
+    {
+      "expression": "easy-going manner",
+      "translation": "невимушена манера спілкування",
+      "meaning": "a relaxed way of interacting with people",
+      "example": "His easy-going manner makes new students feel welcome."
+    },
+    {
+      "expression": "to make time for each other",
+      "translation": "знаходити час одне для одного",
+      "meaning": "to prioritise spending time together",
+      "example": "Busy families have to make time for each other."
+    },
+    {
+      "expression": "a confidant",
+      "meaning": "someone you trust with private matters",
+      "translation": "довірена особа",
+      "example": "My closest friend has been my confidant for years."
+    },
+    {
+      "expression": "mutual trust",
+      "translation": "взаємна довіра",
+      "meaning": "confidence that each person can rely on the other",
+      "example": "Our friendship rests on mutual trust."
+    },
+    {
+      "expression": "to keep a low profile",
+      "translation": "не привертати до себе уваги",
+      "meaning": "to avoid publicity",
+      "example": "She prefers to keep a low profile outside work."
+    },
+    {
+      "expression": "to hear someone out",
+      "translation": "вислухати когось до кінця",
+      "meaning": "to listen until someone has finished",
+      "example": "It's polite to hear someone out before disagreeing."
+    },
+    {
+      "expression": "to put people at ease",
+      "translation": "допомагати людям почуватися невимушено",
+      "meaning": "to help others relax",
+      "example": "He uses gentle humour to put people at ease."
+    },
+    {
+      "expression": "to bunk off school",
+      "meaning": "to miss school without permission",
+      "translation": "прогуляти школу",
+      "example": "I never dared to bunk off school."
+    },
+    {
+      "expression": "to learn by rote",
+      "meaning": "to memorise through repetition without necessarily understanding",
+      "translation": "заучувати механічно",
+      "example": "At school we learnt poems by rote before we discussed them."
+    },
+    {
+      "expression": "to feel overwhelmed",
+      "translation": "почуватися перевантаженим",
+      "meaning": "to feel unable to handle everything at once",
+      "example": "I began to feel overwhelmed by all the attention."
+    },
+    {
+      "expression": "easier said than done",
+      "meaning": "more difficult in practice than it sounds",
+      "translation": "легше сказати, ніж зробити",
+      "example": "It turns out that staying close across time zones is easier said than done."
+    },
+    {
+      "expression": "a welcome distraction",
+      "translation": "приємна нагода відволіктися",
+      "meaning": "something pleasant that takes your mind off a worry",
+      "example": "The conversation was a welcome distraction."
+    },
+    {
+      "expression": "to be on the same wavelength",
+      "translation": "бути на одній хвилі",
+      "meaning": "to understand one another easily",
+      "example": "We seem to be on the same wavelength whenever we plan a trip."
+    },
+    {
+      "expression": "to drift apart",
+      "meaning": "to become less close over time",
+      "translation": "поступово віддалятися одне від одного",
+      "example": "We drifted apart after university, though we still message each other on birthdays."
+    },
+    {
+      "expression": "to read between the lines",
+      "translation": "читати між рядками",
+      "meaning": "to understand what is implied indirectly",
+      "example": "Sometimes you need to read between the lines to understand a reply."
+    },
+    {
+      "expression": "overnight fame",
+      "translation": "раптова популярність",
+      "meaning": "recognition gained very quickly",
+      "example": "One performance brought him overnight fame."
+    },
+    {
+      "expression": "unassuming",
+      "translation": "скромний",
+      "meaning": "not drawing attention to your achievements",
+      "example": "She's so unassuming that few people know what she's achieved."
+    },
+    {
+      "expression": "to have a way with people",
+      "translation": "уміти знаходити підхід до людей",
+      "meaning": "to connect with others naturally",
+      "example": "He seems to have a way with people even in awkward situations."
+    },
+    {
+      "expression": "a bittersweet moment",
+      "translation": "момент радості й смутку водночас",
+      "meaning": "a time of mixed happiness and sadness",
+      "example": "Saying goodbye was a bittersweet moment."
+    },
+    {
+      "expression": "to weather a rough patch",
+      "translation": "пережити важкий період",
+      "meaning": "to get through a difficult period together",
+      "example": "Being honest helped us to weather a rough patch."
+    },
+    {
+      "expression": "to strike a chord",
+      "translation": "знайти відгук",
+      "meaning": "to connect with someone's own experience",
+      "example": "Her story seemed to strike a chord with the audience."
+    },
+    {
+      "expression": "public scrutiny",
+      "translation": "пильна увага громадськості",
+      "meaning": "close examination of someone's actions by the public",
+      "example": "Constant public scrutiny can affect family life."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      12,
+      16,
+      7,
+      8,
+      18,
+      13,
+      0,
+      9,
+      6,
+      11,
+      19,
+      17,
+      2,
+      22,
+      5,
+      3,
+      1,
+      21,
+      4,
+      14
+    ],
+    "5.5": [
+      5,
+      17,
+      33,
+      16,
+      25,
+      32,
+      31,
+      23,
+      39,
+      28,
+      15,
+      2,
+      4,
+      10,
+      20,
+      26,
+      3,
+      29,
+      38,
+      30
+    ],
+    "6.0": [
+      35,
+      43,
+      30,
+      18,
+      27,
+      6,
+      15,
+      40,
+      34,
+      23,
+      41,
+      31,
+      28,
+      9,
+      42,
+      7,
+      19,
+      24,
+      29,
+      8
+    ],
+    "6.5": [
+      14,
+      22,
+      38,
+      42,
+      24,
+      39,
+      32,
+      37,
+      11,
+      21,
+      12,
+      40,
+      20,
+      26,
+      13,
+      27,
+      36,
+      43,
+      33,
+      41
+    ],
+    "7.0": [
+      50,
+      52,
+      53,
+      54,
+      55,
+      25,
+      19,
+      26,
+      23,
+      21,
+      45,
+      17,
+      16,
+      47,
+      49,
+      27,
+      22,
+      48,
+      44,
+      18
+    ],
+    "7.5": [
+      57,
+      49,
+      44,
+      59,
+      29,
+      51,
+      45,
+      37,
+      30,
+      36,
+      48,
+      46,
+      31,
+      33,
+      32,
+      40,
+      58,
+      56,
+      28,
+      41
+    ],
+    "8.0": [
+      50,
+      61,
+      33,
+      35,
+      63,
+      53,
+      46,
+      34,
+      52,
+      29,
+      44,
+      32,
+      42,
+      39,
+      62,
+      43,
+      28,
+      64,
+      60,
+      38
+    ],
+    "8.5": [
+      50,
+      60,
+      41,
+      54,
+      39,
+      31,
+      51,
+      43,
+      69,
+      45,
+      66,
+      38,
+      47,
+      68,
+      65,
+      40,
+      67,
+      30,
+      55,
+      42
+    ],
+    "9.0": [
+      52,
+      66,
+      64,
+      62,
+      58,
+      54,
+      49,
+      56,
+      67,
+      53,
+      70,
+      55,
+      63,
+      71,
+      59,
+      48,
+      69,
+      68,
+      61,
+      57
+    ]
+  }
+}

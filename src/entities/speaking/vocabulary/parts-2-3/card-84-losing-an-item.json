@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "in a good mood",
+      "translation": "у гарному настрої",
+      "meaning": "feeling happy at the time",
+      "example": "I was in a good mood all morning."
+    },
+    {
+      "expression": "a personal belonging",
+      "translation": "особиста річ",
+      "meaning": "an object someone owns",
+      "example": "It's upsetting to lose a personal belonging abroad."
+    },
+    {
+      "expression": "a childhood memory",
+      "translation": "дитячий спогад",
+      "meaning": "something remembered from early life",
+      "example": "The smell brought back a childhood memory."
+    },
+    {
+      "expression": "to match a face with a name",
+      "meaning": "to recall the name of a person you recognise",
+      "translation": "пригадувати ім’я за обличчям",
+      "example": "It can take me a minute to match a face with a name."
+    },
+    {
+      "expression": "to report a missing item",
+      "meaning": "to tell someone officially that a possession has gone missing",
+      "translation": "заявляти про зникнення речі",
+      "example": "I report a missing item as soon as I notice a loss."
+    },
+    {
+      "expression": "a useful item",
+      "translation": "корисна річ",
+      "meaning": "an object that serves a purpose",
+      "example": "It's a useful item to keep nearby."
+    },
+    {
+      "expression": "tracking devices",
+      "meaning": "gadgets that show where an item is",
+      "translation": "пристрої відстеження",
+      "example": "I brought up tracking devices after misplacing my suitcase."
+    },
+    {
+      "expression": "a pleasant surprise",
+      "translation": "приємна несподіванка",
+      "meaning": "something unexpected that brings joy",
+      "example": "The invitation was a pleasant surprise."
+    },
+    {
+      "expression": "to save a name in my phone",
+      "meaning": "to store someone's name in your phone contacts",
+      "translation": "зберігати ім’я в телефоні",
+      "example": "I save a name in my phone straight after a meeting."
+    },
+    {
+      "expression": "to keep valuables in one place",
+      "meaning": "to use a consistent storage place for important belongings",
+      "translation": "тримати цінності в одному місці",
+      "example": "I keep valuables in one place so I remember where they are."
+    },
+    {
+      "expression": "to leave contact details",
+      "meaning": "to provide a way for someone to reach you later",
+      "translation": "залишати контактні дані",
+      "example": "I leave contact details so staff can reach me."
+    },
+    {
+      "expression": "to remember clearly",
+      "translation": "чітко пам’ятати",
+      "meaning": "to recall something in detail",
+      "example": "I still seem to remember clearly what she said."
+    },
+    {
+      "expression": "to go back over my route",
+      "meaning": "to return along the route you took earlier",
+      "translation": "повторювати свій маршрут",
+      "example": "I go back over my route from the station to the café."
+    },
+    {
+      "expression": "to lose my keys",
+      "meaning": "to be unable to find the keys you had",
+      "translation": "губити ключі",
+      "example": "I sometimes lose my keys when I'm carrying groceries."
+    },
+    {
+      "expression": "to ask at the front desk",
+      "meaning": "to ask staff at a reception counter",
+      "translation": "питати на рецепції",
+      "example": "I ask at the front desk when I notice something is missing."
+    },
+    {
+      "expression": "to pinpoint where I last used it",
+      "meaning": "to identify the last place you remember having something",
+      "translation": "з’ясовувати, де востаннє була річ",
+      "example": "I try to pinpoint where I last used it before searching every room."
+    },
+    {
+      "expression": "to recognise a face from last time",
+      "meaning": "to recognise a person from an earlier meeting",
+      "translation": "впізнавати обличчя з попередньої зустрічі",
+      "example": "I can usually recognise a face from last time before remembering the name."
+    },
+    {
+      "expression": "to ask for someone's name",
+      "meaning": "to ask what a person is called",
+      "translation": "питати, як когось звати",
+      "example": "I ask for someone's name before introducing them to others."
+    },
+    {
+      "expression": "to write my name on a label",
+      "meaning": "to mark a label with your name",
+      "translation": "підписувати етикетку своїм ім’ям",
+      "example": "I write my name on a label before checking in a suitcase."
+    },
+    {
+      "expression": "a familiar scene",
+      "translation": "знайома картина",
+      "meaning": "a sight you recognise",
+      "example": "The photo showed a familiar scene from my school days."
+    },
+    {
+      "expression": "a bit nervous",
+      "translation": "трохи схвильований",
+      "meaning": "slightly anxious",
+      "example": "I felt a bit nervous at first."
+    },
+    {
+      "expression": "to write a name down",
+      "meaning": "to make a written record of someone's name",
+      "translation": "записувати ім’я",
+      "example": "I write a name down after meeting a client."
+    },
+    {
+      "expression": "to check my bag again",
+      "meaning": "to search your bag one more time",
+      "translation": "перевіряти сумку ще раз",
+      "example": "I check my bag again before reporting anything missing."
+    },
+    {
+      "expression": "contact details",
+      "meaning": "information such as a phone number or address",
+      "translation": "контактні дані",
+      "example": "I finally gave some thought to contact details when I found a wallet."
+    },
+    {
+      "expression": "to put up a notice without sharing private details",
+      "meaning": "to display a message about a missing item without revealing personal details",
+      "translation": "розміщувати оголошення без розкриття особистих даних",
+      "example": "I put up a notice without sharing private details, asking the owner to describe the missing bag."
+    },
+    {
+      "expression": "to make a mental link",
+      "meaning": "to connect two ideas to help remember something",
+      "translation": "створювати асоціацію в пам’яті",
+      "example": "I make a mental link between a new name and a familiar word."
+    },
+    {
+      "expression": "to keep something safe",
+      "translation": "берегти річ",
+      "meaning": "to protect an object from loss or damage",
+      "example": "A zipped pocket helps to keep something safe on a trip."
+    },
+    {
+      "expression": "lost keys",
+      "meaning": "keys you cannot find",
+      "translation": "загублені ключі",
+      "example": "I started thinking about lost keys after getting locked out."
+    },
+    {
+      "expression": "to avoid assuming an item was stolen",
+      "meaning": "to avoid making assumptions before you know what happened",
+      "translation": "не поспішати з висновками, коли щось зникає",
+      "example": "I avoid assuming an item was stolen until I've checked the obvious places."
+    },
+    {
+      "expression": "to reunite an owner with a lost possession",
+      "meaning": "to give a lost item back to the person it belongs to",
+      "translation": "повертати річ законному власнику",
+      "example": "A name tag can help me reunite an owner with a lost possession."
+    },
+    {
+      "expression": "a huge relief",
+      "translation": "величезне полегшення",
+      "meaning": "a strong feeling that worry has ended",
+      "example": "Hearing the news was a huge relief."
+    },
+    {
+      "expression": "a vivid memory",
+      "translation": "яскравий спогад",
+      "meaning": "a very clear recollection",
+      "example": "I have a vivid memory of that afternoon."
+    },
+    {
+      "expression": "a prized item",
+      "translation": "цінна для власника річ",
+      "meaning": "an object valued highly by its owner",
+      "example": "That watch is a prized item in our family."
+    },
+    {
+      "expression": "to let a name slip my mind",
+      "meaning": "to fail to remember a name shortly after hearing it",
+      "translation": "одразу забувати ім’я",
+      "example": "I sometimes let a name slip my mind during a hurried introduction."
+    },
+    {
+      "expression": "to jog my memory",
+      "translation": "освіжити мою пам’ять",
+      "meaning": "to help me recall something",
+      "example": "I looked through photos to jog my memory."
+    },
+    {
+      "expression": "to turn in a wallet I have found",
+      "meaning": "to give a found wallet to someone responsible for lost items",
+      "translation": "здавати знайдений гаманець",
+      "example": "I turn in a wallet I have found at the nearest information desk."
+    },
+    {
+      "expression": "to come across a lost item outside",
+      "meaning": "to discover something outdoors that someone has dropped",
+      "translation": "знаходити щось на вулиці",
+      "example": "If I come across a lost item outside, I ask nearby shopkeepers about it."
+    },
+    {
+      "expression": "to make the first introduction",
+      "meaning": "to tell others your name before they introduce themselves",
+      "translation": "представлятися першим",
+      "example": "I make the first introduction when nobody else knows each other."
+    },
+    {
+      "expression": "lost property",
+      "meaning": "belongings left behind by their owners",
+      "translation": "загублені речі",
+      "example": "I realised how little I knew about lost property when my scarf disappeared on a bus."
+    },
+    {
+      "expression": "to repeat a name aloud",
+      "meaning": "to repeat a person's name to remember it",
+      "translation": "двічі повторювати ім’я",
+      "example": "I repeat a name aloud so I remember it."
+    },
+    {
+      "expression": "to check beneath the seat",
+      "meaning": "to search beneath a chair or seat",
+      "translation": "шукати під сидінням",
+      "example": "I check beneath the seat before getting off a bus."
+    },
+    {
+      "expression": "to confuse two people's names",
+      "meaning": "to use one person's name when you mean another's",
+      "translation": "плутати два імені",
+      "example": "I occasionally confuse two people's names if they sound alike."
+    },
+    {
+      "expression": "to lift my spirits",
+      "translation": "підняти мені настрій",
+      "meaning": "to make me feel more cheerful",
+      "example": "A quiet walk is enough to lift my spirits."
+    },
+    {
+      "expression": "in good condition",
+      "translation": "у гарному стані",
+      "meaning": "still working or looking well",
+      "example": "My old bag is still in good condition."
+    },
+    {
+      "expression": "lost-property offices",
+      "meaning": "places where people can claim missing belongings",
+      "translation": "бюро знахідок",
+      "example": "I learnt a lot about lost-property offices at the railway station."
+    },
+    {
+      "expression": "to recognise something that belongs to me",
+      "meaning": "to notice something you recognise",
+      "translation": "помічати знайомий предмет",
+      "example": "I can usually recognise something that belongs to me by its marks."
+    },
+    {
+      "expression": "a lasting impression",
+      "translation": "незабутнє враження",
+      "meaning": "an effect that remains in your mind",
+      "example": "That first meeting made a lasting impression on me."
+    },
+    {
+      "expression": "to put a name to a face",
+      "meaning": "to remember the name of someone you recognise",
+      "translation": "пригадати ім’я знайомої на вигляд людини",
+      "example": "I recognised her from school, but I couldn't put a name to the face."
+    },
+    {
+      "expression": "a practical use",
+      "translation": "практичне застосування",
+      "meaning": "a useful everyday purpose",
+      "example": "I keep things that have a practical use."
+    },
+    {
+      "expression": "a sense of anticipation",
+      "translation": "відчуття передчуття",
+      "meaning": "excitement about something approaching",
+      "example": "There was a sense of anticipation in the room."
+    },
+    {
+      "expression": "a namesake",
+      "meaning": "someone who shares your name",
+      "translation": "тезка",
+      "example": "I met my namesake on my first day at work."
+    },
+    {
+      "expression": "a missing item",
+      "meaning": "an object that cannot be found",
+      "translation": "загублена річ",
+      "example": "I described the missing item to the receptionist."
+    },
+    {
+      "expression": "to feel overwhelmed",
+      "translation": "почуватися перевантаженим",
+      "meaning": "to feel unable to handle everything at once",
+      "example": "I began to feel overwhelmed by all the attention."
+    },
+    {
+      "expression": "a stroke of luck",
+      "meaning": "an unexpected piece of good fortune",
+      "translation": "щасливий збіг",
+      "example": "Finding my keys in the snow was a stroke of luck."
+    },
+    {
+      "expression": "a wave of panic",
+      "translation": "хвиля паніки",
+      "meaning": "a sudden rise in fear",
+      "example": "I felt a wave of panic when I noticed my bag was gone."
+    },
+    {
+      "expression": "to hand something in",
+      "meaning": "to give a found item to someone in charge",
+      "translation": "здати знайдену річ",
+      "example": "Someone handed my wallet in at reception."
+    },
+    {
+      "expression": "to take good care of something",
+      "translation": "дбайливо ставитися до речі",
+      "meaning": "to look after an object carefully",
+      "example": "It's easier to take good care of something if you bought it yourself."
+    },
+    {
+      "expression": "to take me back",
+      "translation": "навіяти мені спогади",
+      "meaning": "to remind me strongly of the past",
+      "example": "It only takes one song to take me back to that summer."
+    },
+    {
+      "expression": "to take the guesswork out of retracing my route",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of retracing my route."
+    },
+    {
+      "expression": "to turn the house upside down",
+      "meaning": "to search everywhere in the house",
+      "translation": "перевернути весь дім догори дриґом",
+      "example": "I turned the house upside down looking for my passport."
+    },
+    {
+      "expression": "to mix up names",
+      "meaning": "to use one person's name for another",
+      "translation": "плутати імена",
+      "example": "I still mix up the twins' names."
+    },
+    {
+      "expression": "a blur",
+      "translation": "щось нечітке в пам’яті",
+      "meaning": "a period you can barely remember clearly",
+      "example": "The rest of the day is a blur."
+    },
+    {
+      "expression": "to dawn on me",
+      "meaning": "to become clear to me gradually",
+      "translation": "поступово дійти до мене",
+      "example": "It slowly dawned on me that I met twelve new colleagues in one morning."
+    },
+    {
+      "expression": "a welcome distraction",
+      "translation": "приємна нагода відволіктися",
+      "meaning": "something pleasant that takes your mind off a worry",
+      "example": "The conversation was a welcome distraction."
+    },
+    {
+      "expression": "to be second nature",
+      "meaning": "to feel automatic after lots of practice",
+      "translation": "бути чимось цілком природним",
+      "example": "By now, retracing my route is second nature to me."
+    },
+    {
+      "expression": "to get attached to something",
+      "translation": "прив’язатися до речі",
+      "meaning": "to develop affection for an object",
+      "example": "It's easy to get attached to something that reminds you of home."
+    },
+    {
+      "expression": "to slip through the cracks",
+      "meaning": "to get overlooked in a system or process",
+      "translation": "залишитися непоміченим",
+      "example": "My missing luggage report slipped through the cracks until I called again."
+    },
+    {
+      "expression": "to draw a blank on a name",
+      "meaning": "to be temporarily unable to recall someone's name",
+      "translation": "ніяк не могти пригадати чиєсь ім’я",
+      "example": "I recognised our former neighbour immediately but drew a blank on his name."
+    },
+    {
+      "expression": "to turn up out of the blue",
+      "meaning": "to be found unexpectedly after seeming to be lost",
+      "translation": "несподівано знаходитися після зникнення",
+      "example": "My lost bus pass turned up out of the blue in a coat I hadn't worn for weeks."
+    },
+    {
+      "expression": "irreplaceable",
+      "translation": "незамінний",
+      "meaning": "impossible to replace because of special value",
+      "example": "Those handwritten notes are irreplaceable."
+    },
+    {
+      "expression": "a bittersweet moment",
+      "translation": "момент радості й смутку водночас",
+      "meaning": "a time of mixed happiness and sadness",
+      "example": "Saying goodbye was a bittersweet moment."
+    },
+    {
+      "expression": "etched in my memory",
+      "translation": "закарбований у моїй пам’яті",
+      "meaning": "remembered very clearly for a long time",
+      "example": "That scene is still etched in my memory."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      7,
+      19,
+      4,
+      2,
+      11,
+      3,
+      14,
+      5,
+      8,
+      6,
+      12,
+      16,
+      21,
+      0,
+      13,
+      18,
+      1,
+      9,
+      22,
+      17
+    ],
+    "5.5": [
+      26,
+      38,
+      39,
+      5,
+      4,
+      16,
+      31,
+      20,
+      3,
+      2,
+      30,
+      23,
+      15,
+      10,
+      32,
+      25,
+      28,
+      17,
+      33,
+      29
+    ],
+    "6.0": [
+      34,
+      40,
+      43,
+      42,
+      19,
+      24,
+      18,
+      31,
+      29,
+      8,
+      27,
+      7,
+      15,
+      41,
+      23,
+      6,
+      9,
+      30,
+      28,
+      35
+    ],
+    "6.5": [
+      13,
+      12,
+      37,
+      39,
+      22,
+      33,
+      43,
+      36,
+      11,
+      41,
+      24,
+      14,
+      40,
+      26,
+      42,
+      38,
+      27,
+      20,
+      32,
+      21
+    ],
+    "7.0": [
+      54,
+      27,
+      22,
+      26,
+      44,
+      16,
+      18,
+      47,
+      17,
+      25,
+      53,
+      52,
+      55,
+      23,
+      21,
+      50,
+      49,
+      19,
+      45,
+      48
+    ],
+    "7.5": [
+      46,
+      33,
+      45,
+      56,
+      29,
+      59,
+      31,
+      51,
+      48,
+      28,
+      41,
+      57,
+      58,
+      37,
+      40,
+      44,
+      30,
+      32,
+      49,
+      36
+    ],
+    "8.0": [
+      33,
+      38,
+      60,
+      29,
+      34,
+      53,
+      28,
+      50,
+      43,
+      42,
+      35,
+      64,
+      61,
+      62,
+      44,
+      39,
+      52,
+      32,
+      46,
+      63
+    ],
+    "8.5": [
+      54,
+      69,
+      65,
+      68,
+      47,
+      39,
+      31,
+      60,
+      55,
+      66,
+      43,
+      45,
+      50,
+      51,
+      30,
+      38,
+      41,
+      40,
+      42,
+      67
+    ],
+    "9.0": [
+      54,
+      63,
+      71,
+      70,
+      53,
+      52,
+      64,
+      68,
+      55,
+      49,
+      48,
+      57,
+      58,
+      62,
+      59,
+      56,
+      67,
+      66,
+      61,
+      69
+    ]
+  }
+}

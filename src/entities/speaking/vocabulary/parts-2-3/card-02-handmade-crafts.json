@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a good listener",
+      "translation": "уважний слухач",
+      "meaning": "someone who gives others their full attention",
+      "example": "She's a good listener even when she's tired."
+    },
+    {
+      "expression": "by hand",
+      "translation": "вручну",
+      "meaning": "without using a machine",
+      "example": "She makes every piece by hand."
+    },
+    {
+      "expression": "a simple solution",
+      "translation": "просте рішення",
+      "meaning": "an easy way to resolve a problem",
+      "example": "She found a simple solution within minutes."
+    },
+    {
+      "expression": "a practice session",
+      "translation": "практичне заняття",
+      "meaning": "time spent training a skill",
+      "example": "We have a practice session every Tuesday."
+    },
+    {
+      "expression": "to learn by doing",
+      "translation": "навчатися на практиці",
+      "meaning": "to gain skills through direct experience",
+      "example": "I prefer to learn by doing rather than watching."
+    },
+    {
+      "expression": "to get into a hobby through a friend",
+      "meaning": "to discover a leisure interest because of a friend's involvement",
+      "translation": "захоплюватися хобі завдяки другові",
+      "example": "I often get into a hobby through a friend by coming along to one session."
+    },
+    {
+      "expression": "a new approach",
+      "translation": "новий підхід",
+      "meaning": "a different method of handling something",
+      "example": "Our team tried a new approach after lunch."
+    },
+    {
+      "expression": "to notice the composition of a picture",
+      "meaning": "to notice how elements are placed within a picture",
+      "translation": "помічати композицію картини",
+      "example": "I notice the composition of a picture before focusing on the details."
+    },
+    {
+      "expression": "a warm smile",
+      "translation": "привітна усмішка",
+      "meaning": "a friendly expression that puts others at ease",
+      "example": "He greeted me with a warm smile."
+    },
+    {
+      "expression": "to see a sculpture in a park",
+      "meaning": "to look at a three-dimensional artwork outdoors",
+      "translation": "бачити скульптуру в парку",
+      "example": "Every morning I see a sculpture in a park near my office."
+    },
+    {
+      "expression": "a set of tools",
+      "translation": "набір інструментів",
+      "meaning": "equipment used for making or fixing things",
+      "example": "He keeps a set of tools by his desk."
+    },
+    {
+      "expression": "to copy a technique",
+      "translation": "повторити прийом",
+      "meaning": "to imitate a way of doing something",
+      "example": "It's easier to copy a technique when someone shows you slowly."
+    },
+    {
+      "expression": "to stay calm",
+      "translation": "зберігати спокій",
+      "meaning": "to avoid becoming upset under pressure",
+      "example": "She manages to stay calm when everyone else panics."
+    },
+    {
+      "expression": "to watch someone sketch",
+      "meaning": "to observe an artist making a quick drawing",
+      "translation": "дивитися, як хтось робить ескіз",
+      "example": "I like to watch someone sketch, especially the first few strokes."
+    },
+    {
+      "expression": "raw materials",
+      "translation": "сировина",
+      "meaning": "basic substances used to make something",
+      "example": "She buys raw materials locally."
+    },
+    {
+      "expression": "to draw a picture",
+      "meaning": "to make an image using lines or marks",
+      "translation": "малювати картину",
+      "example": "I draw a picture when a view catches my eye."
+    },
+    {
+      "expression": "to experiment with a different medium",
+      "meaning": "to try using a different material or technique to create art",
+      "translation": "експериментувати з іншим художнім матеріалом",
+      "example": "I experiment with a different medium when my drawings start feeling repetitive."
+    },
+    {
+      "expression": "to test an idea",
+      "translation": "перевірити ідею",
+      "meaning": "to find out whether a suggestion works",
+      "example": "I built a small model to test an idea."
+    },
+    {
+      "expression": "to use bright colours",
+      "meaning": "to choose strong vivid colours for a picture",
+      "translation": "користуватися яскравими кольорами",
+      "example": "I use bright colours when painting a summer scene."
+    },
+    {
+      "expression": "to find my own meaning in a piece",
+      "meaning": "to decide what an artwork means to you personally",
+      "translation": "тлумачити твір по-своєму",
+      "example": "I find my own meaning in a piece before asking what others see."
+    },
+    {
+      "expression": "traditional techniques",
+      "meaning": "methods passed down over generations",
+      "translation": "традиційні техніки",
+      "example": "I finally gave some thought to traditional techniques while watching a potter at work."
+    },
+    {
+      "expression": "art exhibitions",
+      "meaning": "public displays of artwork",
+      "translation": "художні виставки",
+      "example": "I brought up art exhibitions on a gallery visit."
+    },
+    {
+      "expression": "to notice how an artist uses light",
+      "meaning": "to notice how light and shadow are represented",
+      "translation": "помічати, як художник використовує світло",
+      "example": "I notice how an artist uses light in portraits especially."
+    },
+    {
+      "expression": "good company",
+      "translation": "приємний співрозмовник",
+      "meaning": "someone enjoyable to spend time with",
+      "example": "He's good company on long journeys."
+    },
+    {
+      "expression": "at my own pace",
+      "translation": "у власному темпі",
+      "meaning": "as fast or slowly as suits me",
+      "example": "Recorded lessons let me work at my own pace."
+    },
+    {
+      "expression": "to make steady progress",
+      "translation": "стабільно просуватися",
+      "meaning": "to improve gradually and consistently",
+      "example": "Short lessons helped me to make steady progress."
+    },
+    {
+      "expression": "a finishing touch",
+      "translation": "завершальний штрих",
+      "meaning": "a final detail that completes something",
+      "example": "The signature adds a finishing touch."
+    },
+    {
+      "expression": "to spot a pattern",
+      "translation": "помітити закономірність",
+      "meaning": "to notice how events or details repeat",
+      "example": "Looking at the dates helped me to spot a pattern."
+    },
+    {
+      "expression": "down-to-earth",
+      "translation": "простий у спілкуванні",
+      "meaning": "practical and unpretentious",
+      "example": "Despite her success she's remarkably down-to-earth."
+    },
+    {
+      "expression": "to go to a gallery",
+      "meaning": "to go somewhere that displays works of art",
+      "translation": "відвідувати художню галерею",
+      "example": "I go to a gallery when a new exhibition opens."
+    },
+    {
+      "expression": "to work in watercolour",
+      "meaning": "to make pictures with paint that mixes with water",
+      "translation": "малювати аквареллю",
+      "example": "I work in watercolour because the paint is easy to carry."
+    },
+    {
+      "expression": "to pick out artwork for my wall",
+      "meaning": "to select a picture to put on a wall at home",
+      "translation": "вибирати картину для своєї кімнати",
+      "example": "I pick out artwork for my wall when decorating my room."
+    },
+    {
+      "expression": "considerate",
+      "translation": "уважний до інших",
+      "meaning": "careful about other people's needs",
+      "example": "He's considerate enough to ask before giving advice."
+    },
+    {
+      "expression": "a practical demonstration",
+      "translation": "показ на практиці",
+      "meaning": "an example performed in front of learners",
+      "example": "We started with a practical demonstration before trying it ourselves."
+    },
+    {
+      "expression": "to study a photograph",
+      "meaning": "to examine a photographic image",
+      "translation": "розглядати фотографію",
+      "example": "I study a photograph before reading the caption."
+    },
+    {
+      "expression": "a steady hand",
+      "translation": "тверда рука",
+      "meaning": "the ability to control precise hand movements",
+      "example": "Fine work requires a steady hand."
+    },
+    {
+      "expression": "to build on the basics",
+      "translation": "спиратися на базові знання",
+      "meaning": "to develop skills using what you already know",
+      "example": "You need to build on the basics before trying advanced techniques."
+    },
+    {
+      "expression": "to create things by hand",
+      "meaning": "to make objects yourself rather than buying them ready-made",
+      "translation": "виготовляти речі вручну",
+      "example": "I create things by hand instead of buying every birthday gift."
+    },
+    {
+      "expression": "to think on my feet",
+      "translation": "швидко знаходити рішення",
+      "meaning": "to respond quickly without preparation",
+      "example": "The unexpected question forced me to think on my feet."
+    },
+    {
+      "expression": "public art",
+      "meaning": "artworks displayed in shared spaces",
+      "translation": "публічне мистецтво",
+      "example": "I realised how little I knew about public art while walking through the town square."
+    },
+    {
+      "expression": "skill-building",
+      "meaning": "the process of developing abilities",
+      "translation": "розвиток навичок",
+      "example": "I learnt a lot about skill-building while learning to play guitar."
+    },
+    {
+      "expression": "watercolours",
+      "meaning": "paints mixed with water to give transparent colours",
+      "translation": "акварелі",
+      "example": "I started thinking about watercolours at a weekend painting class."
+    },
+    {
+      "expression": "to bring out the best in people",
+      "translation": "допомагати людям розкритися",
+      "meaning": "to help others show their strongest qualities",
+      "example": "She seems to bring out the best in people without even trying."
+    },
+    {
+      "expression": "a practical alternative",
+      "translation": "практична альтернатива",
+      "meaning": "another option that works in real life",
+      "example": "My colleague suggested a practical alternative."
+    },
+    {
+      "expression": "to work from a pattern",
+      "translation": "працювати за зразком",
+      "meaning": "to use a design as a guide",
+      "example": "Beginners often prefer to work from a pattern."
+    },
+    {
+      "expression": "to break it down",
+      "translation": "розкласти це на частини",
+      "meaning": "to divide a difficult task into simpler steps",
+      "example": "My tutor knew how to break it down for beginners."
+    },
+    {
+      "expression": "a rough sketch",
+      "meaning": "a simple unfinished drawing",
+      "translation": "швидкий начерк",
+      "example": "I start with a rough sketch in pencil."
+    },
+    {
+      "expression": "to learn from scratch",
+      "translation": "навчитися з нуля",
+      "meaning": "to begin with no previous knowledge",
+      "example": "I had to learn from scratch because nobody at home could teach me."
+    },
+    {
+      "expression": "an exhibition opening",
+      "meaning": "an event marking the start of an art show",
+      "translation": "відкриття виставки",
+      "example": "I met the painter at the exhibition opening."
+    },
+    {
+      "expression": "to pick it up again",
+      "meaning": "to return to an activity after a break",
+      "translation": "знову взятися за заняття",
+      "example": "I stopped knitting at school and picked it up again last year."
+    },
+    {
+      "expression": "quiet confidence",
+      "translation": "спокійна впевненість",
+      "meaning": "self-belief without showing off",
+      "example": "I admire his quiet confidence in unfamiliar situations."
+    },
+    {
+      "expression": "to get the hang of mixing the right shade",
+      "meaning": "to learn how to do something through practice",
+      "translation": "навчитися змішати фарби до потрібного відтінку",
+      "example": "It took me a while to get the hang of mixing the right shade."
+    },
+    {
+      "expression": "attention to detail",
+      "translation": "уважність до деталей",
+      "meaning": "care over even the smallest features",
+      "example": "His attention to detail shows in every tiny stitch."
+    },
+    {
+      "expression": "to take a while to sink in",
+      "meaning": "to take time to be fully understood",
+      "translation": "потребувати часу для усвідомлення",
+      "example": "It took a while to sink in that the colours looked different once the paint dried."
+    },
+    {
+      "expression": "to get to the root of a problem",
+      "translation": "дістатися суті проблеми",
+      "meaning": "to identify the underlying cause of a difficulty",
+      "example": "It takes patience to get to the root of a problem."
+    },
+    {
+      "expression": "craftsmanship",
+      "translation": "майстерність виготовлення",
+      "meaning": "skill shown in making things well",
+      "example": "I admire the craftsmanship behind each piece."
+    },
+    {
+      "expression": "to do a subject justice",
+      "meaning": "to capture the qualities of what you are depicting",
+      "translation": "гідно передати натуру",
+      "example": "My sketch didn't do the mountains justice."
+    },
+    {
+      "expression": "to put people at ease",
+      "translation": "допомагати людям почуватися невимушено",
+      "meaning": "to help others relax",
+      "example": "He uses gentle humour to put people at ease."
+    },
+    {
+      "expression": "to get hooked on something",
+      "meaning": "to become deeply interested in an activity",
+      "translation": "дуже захопитися чимось",
+      "example": "I got hooked on pottery after making my first mug."
+    },
+    {
+      "expression": "an eye for detail",
+      "meaning": "the ability to notice small but important visual features",
+      "translation": "уважність до деталей",
+      "example": "My art teacher had an eye for detail and spotted every change in the shadows."
+    },
+    {
+      "expression": "a gap in my knowledge",
+      "translation": "прогалина в моїх знаннях",
+      "meaning": "something relevant I have yet to learn",
+      "example": "The first exercise revealed a gap in my knowledge."
+    },
+    {
+      "expression": "to be a sticking point",
+      "meaning": "to be the difficulty that prevents progress",
+      "translation": "бути каменем спотикання",
+      "example": "For me, mixing the right shade was always the sticking point."
+    },
+    {
+      "expression": "one of a kind",
+      "translation": "єдиний у своєму роді",
+      "meaning": "unlike anything else",
+      "example": "Every handmade bowl is one of a kind."
+    },
+    {
+      "expression": "to draw the eye",
+      "meaning": "to attract attention to a particular part of a picture",
+      "translation": "привертати погляд",
+      "example": "The tiny red umbrella draws the eye straight to the centre of the painting."
+    },
+    {
+      "expression": "unassuming",
+      "translation": "скромний",
+      "meaning": "not drawing attention to your achievements",
+      "example": "She's so unassuming that few people know what she's achieved."
+    },
+    {
+      "expression": "to sink in",
+      "translation": "вкластися в голові",
+      "meaning": "to become fully understood",
+      "example": "I needed a day for the lesson to sink in."
+    },
+    {
+      "expression": "a stroke of genius",
+      "translation": "блискуча ідея",
+      "meaning": "a remarkably clever idea",
+      "example": "Using the empty classroom was a stroke of genius."
+    },
+    {
+      "expression": "to take up a hobby",
+      "meaning": "to begin a new leisure activity",
+      "translation": "почати займатися новим хобі",
+      "example": "I took up pottery last winter and now spend most Saturdays at the studio."
+    },
+    {
+      "expression": "painstaking work",
+      "translation": "копітка праця",
+      "meaning": "work requiring great patience and precision",
+      "example": "Carving those tiny leaves was painstaking work."
+    },
+    {
+      "expression": "to challenge assumptions",
+      "translation": "ставити під сумнів припущення",
+      "meaning": "to question beliefs people take for granted",
+      "example": "Students should be encouraged to challenge assumptions."
+    },
+    {
+      "expression": "to unlearn a habit",
+      "translation": "позбутися засвоєної звички",
+      "meaning": "to stop doing something previously learnt",
+      "example": "It's hard to unlearn a habit you've had for years."
+    },
+    {
+      "expression": "to have a way with people",
+      "translation": "уміти знаходити підхід до людей",
+      "meaning": "to connect with others naturally",
+      "example": "He seems to have a way with people even in awkward situations."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      11,
+      8,
+      6,
+      9,
+      22,
+      5,
+      16,
+      3,
+      7,
+      17,
+      12,
+      13,
+      2,
+      21,
+      18,
+      1,
+      4,
+      19,
+      0,
+      14
+    ],
+    "5.5": [
+      31,
+      15,
+      29,
+      32,
+      3,
+      28,
+      5,
+      23,
+      33,
+      2,
+      38,
+      30,
+      16,
+      25,
+      10,
+      26,
+      17,
+      39,
+      20,
+      4
+    ],
+    "6.0": [
+      35,
+      28,
+      19,
+      34,
+      29,
+      15,
+      8,
+      27,
+      43,
+      24,
+      40,
+      31,
+      7,
+      41,
+      30,
+      18,
+      6,
+      42,
+      9,
+      23
+    ],
+    "6.5": [
+      36,
+      14,
+      33,
+      32,
+      42,
+      20,
+      41,
+      21,
+      24,
+      39,
+      13,
+      27,
+      26,
+      22,
+      38,
+      12,
+      11,
+      40,
+      43,
+      37
+    ],
+    "7.0": [
+      52,
+      49,
+      26,
+      18,
+      17,
+      55,
+      53,
+      22,
+      23,
+      45,
+      25,
+      54,
+      44,
+      47,
+      50,
+      21,
+      19,
+      48,
+      16,
+      27
+    ],
+    "7.5": [
+      57,
+      30,
+      32,
+      40,
+      36,
+      44,
+      51,
+      33,
+      46,
+      48,
+      37,
+      31,
+      29,
+      56,
+      49,
+      58,
+      45,
+      59,
+      41,
+      28
+    ],
+    "8.0": [
+      52,
+      46,
+      63,
+      60,
+      39,
+      53,
+      50,
+      34,
+      28,
+      29,
+      61,
+      38,
+      44,
+      35,
+      43,
+      32,
+      62,
+      64,
+      42,
+      33
+    ],
+    "8.5": [
+      30,
+      41,
+      54,
+      38,
+      39,
+      69,
+      31,
+      50,
+      67,
+      65,
+      42,
+      55,
+      45,
+      43,
+      66,
+      68,
+      40,
+      60,
+      51,
+      47
+    ],
+    "9.0": [
+      52,
+      55,
+      64,
+      54,
+      67,
+      59,
+      69,
+      57,
+      63,
+      48,
+      61,
+      49,
+      56,
+      66,
+      58,
+      68,
+      62,
+      71,
+      53,
+      70
+    ]
+  }
+}

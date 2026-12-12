@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a birthday present",
+      "translation": "подарунок на день народження",
+      "meaning": "something given to celebrate a birthday",
+      "example": "I got it as a birthday present."
+    },
+    {
+      "expression": "a shared interest",
+      "translation": "спільний інтерес",
+      "meaning": "something two people both enjoy",
+      "example": "We bonded over a shared interest in music."
+    },
+    {
+      "expression": "a guest list",
+      "translation": "список гостей",
+      "meaning": "the names of people invited",
+      "example": "We drew up a guest list over lunch."
+    },
+    {
+      "expression": "a small amount",
+      "translation": "невелика сума",
+      "meaning": "a little money",
+      "example": "I put aside a small amount each week."
+    },
+    {
+      "expression": "to compare prices",
+      "translation": "порівнювати ціни",
+      "meaning": "to check which option costs less",
+      "example": "I use my phone to compare prices."
+    },
+    {
+      "expression": "seasonal sales",
+      "meaning": "discount events at certain times of year",
+      "translation": "сезонні розпродажі",
+      "example": "I realised how little I knew about seasonal sales while looking for a winter coat."
+    },
+    {
+      "expression": "to check prices across retailers",
+      "meaning": "to look at several prices before committing to a purchase",
+      "translation": "порівнювати ціни перед покупкою",
+      "example": "I check prices across retailers before buying electronics."
+    },
+    {
+      "expression": "to keep a long-distance friendship going",
+      "meaning": "to maintain a friendship while living far apart",
+      "translation": "підтримувати зв’язок на відстані",
+      "example": "Weekly calls help me keep a long-distance friendship going."
+    },
+    {
+      "expression": "to stay close",
+      "translation": "залишатися близькими",
+      "meaning": "to maintain a strong personal connection",
+      "example": "We managed to stay close despite living abroad."
+    },
+    {
+      "expression": "to buy a gift for a friend",
+      "meaning": "to choose and buy a present for a friend",
+      "translation": "купувати подарунок другові",
+      "example": "I buy a gift for a friend by thinking about their hobbies."
+    },
+    {
+      "expression": "a special occasion",
+      "translation": "особлива подія",
+      "meaning": "an important event worth celebrating",
+      "example": "We saved the cake for a special occasion."
+    },
+    {
+      "expression": "to ask where an item is",
+      "meaning": "to ask someone to help locate a product",
+      "translation": "питати, де лежить потрібний товар",
+      "example": "I ask where an item is when I can't find a particular aisle."
+    },
+    {
+      "expression": "to buy food once a week",
+      "meaning": "to purchase groceries on a weekly basis",
+      "translation": "купувати продукти раз на тиждень",
+      "example": "I buy food once a week on Sunday mornings."
+    },
+    {
+      "expression": "to reconnect after time apart",
+      "meaning": "to exchange news after a long time without contact",
+      "translation": "обмінюватися новинами після довгої перерви",
+      "example": "We reconnect after time apart when I'm back in town."
+    },
+    {
+      "expression": "to get together",
+      "translation": "збиратися разом",
+      "meaning": "to meet socially",
+      "example": "We try to get together at least once a month."
+    },
+    {
+      "expression": "to read the returns policy",
+      "meaning": "to find out how a shop handles unwanted purchases",
+      "translation": "перевіряти правила повернення",
+      "example": "I read the returns policy when buying shoes online."
+    },
+    {
+      "expression": "a gift box",
+      "translation": "подарункова коробка",
+      "meaning": "a decorative container for a present",
+      "example": "It arrived in a gift box."
+    },
+    {
+      "expression": "a monthly budget",
+      "translation": "місячний бюджет",
+      "meaning": "a spending plan for one month",
+      "example": "I stick to a monthly budget for clothes."
+    },
+    {
+      "expression": "to look out for discounts",
+      "meaning": "to watch for times when shops reduce their prices",
+      "translation": "стежити за розпродажами",
+      "example": "I look out for discounts on things I already need."
+    },
+    {
+      "expression": "to look for a cheaper option",
+      "meaning": "to try to find something that costs less",
+      "translation": "шукати дешевший варіант",
+      "example": "I look for a cheaper option when I'm near my spending limit."
+    },
+    {
+      "expression": "a family gathering",
+      "translation": "родинна зустріч",
+      "meaning": "an occasion when relatives meet",
+      "example": "It started as a family gathering at home."
+    },
+    {
+      "expression": "to return a shirt that does not fit",
+      "meaning": "to give an unsuitable shirt back to the seller",
+      "translation": "повертати сорочку, яка не підійшла",
+      "example": "I return a shirt that does not fit while I still have the receipt."
+    },
+    {
+      "expression": "shopping lists",
+      "meaning": "notes of things you need to buy",
+      "translation": "списки покупок",
+      "example": "I started thinking about shopping lists before my weekly supermarket trip."
+    },
+    {
+      "expression": "to stay within my spending limit",
+      "meaning": "to avoid spending more than you planned",
+      "translation": "дотримуватися бюджету",
+      "example": "I stay within my spending limit by taking a list."
+    },
+    {
+      "expression": "to discover a shared interest",
+      "meaning": "to find something you have in common with a new person",
+      "translation": "знаходити спільну мову з новою людиною",
+      "example": "I often discover a shared interest by asking how someone spends their weekends."
+    },
+    {
+      "expression": "to wrap a present",
+      "translation": "загорнути подарунок",
+      "meaning": "to cover a gift in decorative paper",
+      "example": "I learnt how to wrap a present neatly."
+    },
+    {
+      "expression": "to decide whether a discount is worthwhile",
+      "meaning": "to judge whether a price reduction gives genuine value",
+      "translation": "вирішувати, чи вигідна знижка",
+      "example": "I decide whether a discount is worthwhile by checking last month's price."
+    },
+    {
+      "expression": "a lively atmosphere",
+      "translation": "жвава атмосфера",
+      "meaning": "an energetic and cheerful mood",
+      "example": "The band created a lively atmosphere."
+    },
+    {
+      "expression": "to turn to a trusted friend",
+      "meaning": "to rely on someone you believe will support you",
+      "translation": "покладатися на людину, якій довіряю",
+      "example": "I turn to a trusted friend when I need a second opinion."
+    },
+    {
+      "expression": "a circle of friends",
+      "translation": "коло друзів",
+      "meaning": "a group of people who know each other socially",
+      "example": "It took time to build a circle of friends in a new town."
+    },
+    {
+      "expression": "to choose an independent shop for better advice",
+      "meaning": "to buy from a small retailer for the guidance it offers",
+      "translation": "обирати незалежну крамницю заради кращої поради",
+      "example": "I choose an independent shop for better advice when buying unfamiliar equipment."
+    },
+    {
+      "expression": "to save up",
+      "translation": "накопичувати гроші",
+      "meaning": "to gradually collect money for something",
+      "example": "It took months to save up for a bicycle."
+    },
+    {
+      "expression": "to pay more for something I expect to use for years",
+      "meaning": "to spend more on an item you expect to keep a long time",
+      "translation": "платити більше за річ, якою планую користуватися роками",
+      "example": "I'm willing to pay more for something I expect to use for years, like a decent winter coat."
+    },
+    {
+      "expression": "return policies",
+      "meaning": "rules for taking purchases back",
+      "translation": "правила повернення товарів",
+      "example": "I learnt a lot about return policies after ordering the wrong size."
+    },
+    {
+      "expression": "a thoughtful gesture",
+      "translation": "уважний вчинок",
+      "meaning": "an action showing that you care",
+      "example": "Remembering my favourite colour was a thoughtful gesture."
+    },
+    {
+      "expression": "within my budget",
+      "translation": "у межах мого бюджету",
+      "meaning": "affordable with the money available",
+      "example": "The smaller model was within my budget."
+    },
+    {
+      "expression": "to book a venue",
+      "translation": "забронювати місце проведення",
+      "meaning": "to reserve a space for an event",
+      "example": "We had to book a venue months ahead."
+    },
+    {
+      "expression": "to keep someone company",
+      "translation": "скласти комусь компанію",
+      "meaning": "to spend time with someone so they are not alone",
+      "example": "You don't need a special reason to keep someone company."
+    },
+    {
+      "expression": "to write out what I need",
+      "meaning": "to note down the things you plan to buy",
+      "translation": "складати список покупок",
+      "example": "I write out what I need before going to the supermarket."
+    },
+    {
+      "expression": "to try an item on for size",
+      "meaning": "to put on clothing briefly to see how it fits",
+      "translation": "щось приміряти",
+      "example": "I try an item on for size if the shape looks unusual."
+    },
+    {
+      "expression": "to order things online after my shift",
+      "meaning": "to buy goods online after finishing work",
+      "translation": "купувати онлайн після роботи",
+      "example": "I order things online after my shift when the local shops are closed."
+    },
+    {
+      "expression": "to check the price tag",
+      "meaning": "to check what an item costs",
+      "translation": "дивитися на ціну",
+      "example": "I check the price tag before taking anything to the till."
+    },
+    {
+      "expression": "to resist impulse purchases",
+      "meaning": "to resist buying things without thinking first",
+      "translation": "уникати імпульсивних покупок",
+      "example": "I resist impulse purchases by leaving items in my basket overnight."
+    },
+    {
+      "expression": "a keepsake",
+      "translation": "річ на згадку",
+      "meaning": "an object kept to remember someone or something",
+      "example": "I kept the card as a keepsake."
+    },
+    {
+      "expression": "impulse buying",
+      "meaning": "buying things without planning to",
+      "translation": "імпульсивні покупки",
+      "example": "I brought up impulse buying after checking my bank statement."
+    },
+    {
+      "expression": "an unexpected expense",
+      "translation": "непередбачена витрата",
+      "meaning": "a cost you had not planned for",
+      "example": "A broken laptop was an unexpected expense."
+    },
+    {
+      "expression": "to use my bank card at the till",
+      "meaning": "to use a bank card to make a payment",
+      "translation": "платити карткою",
+      "example": "I use my bank card at the till so I can track my spending."
+    },
+    {
+      "expression": "to run smoothly",
+      "translation": "проходити без проблем",
+      "meaning": "to happen without disruption",
+      "example": "I wanted everything to run smoothly."
+    },
+    {
+      "expression": "to have a lot in common",
+      "translation": "мати багато спільного",
+      "meaning": "to share many interests or experiences",
+      "example": "We turned out to have a lot in common despite our age difference."
+    },
+    {
+      "expression": "to cut back on spending",
+      "translation": "скоротити витрати",
+      "meaning": "to spend less than before",
+      "example": "I started cooking at home to cut back on spending."
+    },
+    {
+      "expression": "a memorable occasion",
+      "translation": "незабутня подія",
+      "meaning": "an event worth remembering",
+      "example": "The speeches made it a memorable occasion."
+    },
+    {
+      "expression": "to make ends meet",
+      "translation": "зводити кінці з кінцями",
+      "meaning": "to cover basic living costs",
+      "example": "Some students work weekends to make ends meet."
+    },
+    {
+      "expression": "a refund",
+      "meaning": "money returned after a purchase",
+      "translation": "повернення коштів",
+      "example": "I asked for a refund when the zip broke."
+    },
+    {
+      "expression": "a personal touch",
+      "translation": "індивідуальний штрих",
+      "meaning": "a detail chosen especially for someone",
+      "example": "A handwritten note adds a personal touch."
+    },
+    {
+      "expression": "to make time for each other",
+      "translation": "знаходити час одне для одного",
+      "meaning": "to prioritise spending time together",
+      "example": "Busy families have to make time for each other."
+    },
+    {
+      "expression": "a confidant",
+      "meaning": "someone you trust with private matters",
+      "translation": "довірена особа",
+      "example": "My closest friend has been my confidant for years."
+    },
+    {
+      "expression": "a personalised gift",
+      "translation": "іменний подарунок",
+      "meaning": "a present made specifically for one person",
+      "example": "I'd choose a personalised gift with her initials on it."
+    },
+    {
+      "expression": "mutual trust",
+      "translation": "взаємна довіра",
+      "meaning": "confidence that each person can rely on the other",
+      "example": "Our friendship rests on mutual trust."
+    },
+    {
+      "expression": "to get my money's worth",
+      "meaning": "to get enough use or satisfaction to justify the price",
+      "translation": "отримати сповна за свої гроші",
+      "example": "I got my money's worth out of those boots in a single winter."
+    },
+    {
+      "expression": "to mark the occasion",
+      "translation": "відзначити подію",
+      "meaning": "to celebrate a significant event",
+      "example": "We took a group photo to mark the occasion."
+    },
+    {
+      "expression": "to put money aside",
+      "translation": "відкладати гроші",
+      "meaning": "to reserve money for later",
+      "example": "I try to put money aside as soon as I get paid."
+    },
+    {
+      "expression": "a token of appreciation",
+      "translation": "знак вдячності",
+      "meaning": "a small gift expressing thanks",
+      "example": "We gave her flowers as a token of appreciation."
+    },
+    {
+      "expression": "to sleep on a purchase",
+      "meaning": "to wait until the next day before deciding whether to buy something",
+      "translation": "відкладати рішення про покупку до наступного дня",
+      "example": "If a jacket is expensive, I sleep on the purchase before going back for it."
+    },
+    {
+      "expression": "to be on the same wavelength",
+      "translation": "бути на одній хвилі",
+      "meaning": "to understand one another easily",
+      "example": "We seem to be on the same wavelength whenever we plan a trip."
+    },
+    {
+      "expression": "to shop around",
+      "meaning": "to compare several sellers before buying",
+      "translation": "порівнювати пропозиції в різних магазинах",
+      "example": "I shopped around before buying my headphones and saved enough for a case."
+    },
+    {
+      "expression": "to ask a specialist retailer for advice",
+      "meaning": "to buy from a small retailer for the guidance it offers",
+      "translation": "звертатися за порадою до спеціалізованої крамниці",
+      "example": "I ask a specialist retailer for advice when buying unfamiliar equipment."
+    },
+    {
+      "expression": "worth every penny",
+      "translation": "вартий кожної витраченої копійки",
+      "meaning": "fully deserving the money spent",
+      "example": "The course was expensive but worth every penny."
+    },
+    {
+      "expression": "to go off without a hitch",
+      "translation": "пройти без жодної заминки",
+      "meaning": "to happen without any problems",
+      "example": "The whole evening seemed to go off without a hitch."
+    },
+    {
+      "expression": "to weather a rough patch",
+      "translation": "пережити важкий період",
+      "meaning": "to get through a difficult period together",
+      "example": "Being honest helped us to weather a rough patch."
+    },
+    {
+      "expression": "the highlight of the day",
+      "translation": "найяскравіша мить дня",
+      "meaning": "the best part of an event",
+      "example": "The surprise visit was the highlight of the day."
+    },
+    {
+      "expression": "a shoestring budget",
+      "translation": "дуже скромний бюджет",
+      "meaning": "very little money available to spend",
+      "example": "We planned the outing on a shoestring budget."
+    },
+    {
+      "expression": "to mean the world to someone",
+      "translation": "означати дуже багато для когось",
+      "meaning": "to have enormous emotional value",
+      "example": "A simple note can come to mean the world to someone."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      22,
+      21,
+      2,
+      14,
+      18,
+      4,
+      0,
+      5,
+      17,
+      11,
+      3,
+      1,
+      16,
+      8,
+      7,
+      12,
+      13,
+      9,
+      6,
+      19
+    ],
+    "5.5": [
+      31,
+      28,
+      29,
+      23,
+      16,
+      25,
+      26,
+      32,
+      10,
+      5,
+      20,
+      33,
+      15,
+      39,
+      30,
+      38,
+      17,
+      3,
+      4,
+      2
+    ],
+    "6.0": [
+      40,
+      29,
+      15,
+      27,
+      24,
+      8,
+      34,
+      30,
+      28,
+      7,
+      6,
+      23,
+      35,
+      42,
+      18,
+      43,
+      41,
+      9,
+      19,
+      31
+    ],
+    "6.5": [
+      27,
+      13,
+      36,
+      22,
+      32,
+      42,
+      39,
+      11,
+      33,
+      26,
+      40,
+      12,
+      14,
+      24,
+      43,
+      21,
+      37,
+      20,
+      38,
+      41
+    ],
+    "7.0": [
+      17,
+      27,
+      44,
+      22,
+      26,
+      19,
+      53,
+      25,
+      21,
+      45,
+      55,
+      52,
+      18,
+      16,
+      49,
+      47,
+      23,
+      54,
+      50,
+      48
+    ],
+    "7.5": [
+      56,
+      58,
+      31,
+      46,
+      33,
+      45,
+      32,
+      48,
+      30,
+      51,
+      40,
+      37,
+      59,
+      49,
+      28,
+      44,
+      57,
+      29,
+      36,
+      41
+    ],
+    "8.0": [
+      28,
+      34,
+      62,
+      61,
+      63,
+      52,
+      32,
+      35,
+      42,
+      46,
+      53,
+      44,
+      38,
+      60,
+      43,
+      29,
+      64,
+      33,
+      50,
+      39
+    ],
+    "8.5": [
+      42,
+      55,
+      67,
+      41,
+      51,
+      65,
+      69,
+      39,
+      45,
+      66,
+      31,
+      54,
+      68,
+      43,
+      30,
+      38,
+      50,
+      60,
+      47,
+      40
+    ],
+    "9.0": [
+      56,
+      53,
+      69,
+      68,
+      64,
+      52,
+      57,
+      49,
+      54,
+      71,
+      48,
+      58,
+      61,
+      63,
+      67,
+      70,
+      66,
+      55,
+      59,
+      62
+    ]
+  }
+}

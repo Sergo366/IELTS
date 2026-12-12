@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { Navigate, useParams } from 'react-router-dom';
-import { sourcePdf, speakingParts } from '../../entities/speaking';
+import { speakingParts } from '../../entities/speaking';
 import { TargetBandVocabulary } from '../../features/target-band-vocabulary';
 import { speakingPath, speakingRoute } from '../../shared/config/routes';
 import { SectionsMenu, TopicMenu } from '../../widgets/speaking-navigation';
@@ -11,9 +11,8 @@ export function SpeakingPage() {
   const part = Number(/^part-([123])$/.exec(partSlug ?? '')?.[1]);
   const bank = speakingParts[part]?.bank;
   const entry = bank?.find(candidate => candidate.id === id);
-  const title = entry?.title ?? (bank ? `Part ${part}` : 'Speaking');
+  const partLabel = bank ? `Part ${part}` : 'Speaking';
   const main = useRef(null);
-  const showVocabulary = part === 1 && Boolean(entry);
 
   useEffect(() => {
     document.title = bank ? `${entry?.title ?? 'Speaking'} · Part ${part} · IELTS Studio` : 'IELTS Studio · Speaking';
@@ -31,19 +30,17 @@ export function SpeakingPage() {
       <SectionsMenu part={part} entry={entry} />
       {bank && <TopicMenu key={part === 1 ? 'topics' : 'cards'} part={part} bank={bank} entry={entry} />}
       <main ref={main}>
-        <div className={showVocabulary ? 'content speaking-content--vocabulary' : 'content'}>
+        <div className={entry ? 'content speaking-content--vocabulary' : 'content'}>
           <p className="eyebrow">IELTS SPEAKING PRACTICE</p>
-          <h1>{title}</h1>
+          {bank ? (
+            <p className="part-label">{partLabel}{part === 1 && entry && ` · ${entry.title}`}</p>
+          ) : <h1>{partLabel}</h1>}
           {entry ? (
-            <div className={showVocabulary ? 'speaking-practice-grid' : undefined}>
+            <div className="speaking-practice-grid">
               <Practice part={part} entry={entry} />
-              {showVocabulary && <TargetBandVocabulary topicId={entry.id} />}
+              <TargetBandVocabulary vocabularyKey={entry.vocabularyKey} />
             </div>
           ) : <p id="selection-hint">{hint}</p>}
-          <footer>
-            <a href="https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking">Official test format ↗</a>
-            <a href={sourcePdf}>Sep–Dec 2026 question bank (PDF) ↗</a>
-          </footer>
         </div>
       </main>
     </div>

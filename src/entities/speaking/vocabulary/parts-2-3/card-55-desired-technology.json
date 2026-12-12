@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a small amount",
+      "translation": "невелика сума",
+      "meaning": "a little money",
+      "example": "I put aside a small amount each week."
+    },
+    {
+      "expression": "a charging cable",
+      "translation": "кабель для заряджання",
+      "meaning": "a lead used to supply power",
+      "example": "I keep a charging cable in my bag."
+    },
+    {
+      "expression": "an online account",
+      "translation": "обліковий запис в інтернеті",
+      "meaning": "a personal profile for using a service",
+      "example": "I set up an online account for the course."
+    },
+    {
+      "expression": "a blank screen",
+      "translation": "порожній екран",
+      "meaning": "a display showing nothing",
+      "example": "I was staring at a blank screen for five minutes."
+    },
+    {
+      "expression": "touchscreens",
+      "meaning": "displays operated with your fingers",
+      "translation": "сенсорні екрани",
+      "example": "I started thinking about touchscreens when my laptop broke."
+    },
+    {
+      "expression": "a basic model",
+      "translation": "базова модель",
+      "meaning": "a version with standard features only",
+      "example": "I bought a basic model for my parents."
+    },
+    {
+      "expression": "seasonal sales",
+      "meaning": "discount events at certain times of year",
+      "translation": "сезонні розпродажі",
+      "example": "I realised how little I knew about seasonal sales while looking for a winter coat."
+    },
+    {
+      "expression": "a free trial",
+      "translation": "безплатний пробний період",
+      "meaning": "a chance to try a service without paying",
+      "example": "I signed up for a free trial last week."
+    },
+    {
+      "expression": "a power button",
+      "translation": "кнопка живлення",
+      "meaning": "a switch for turning a device on or off",
+      "example": "There's a power button on the side."
+    },
+    {
+      "expression": "to compare prices",
+      "translation": "порівнювати ціни",
+      "meaning": "to check which option costs less",
+      "example": "I use my phone to compare prices."
+    },
+    {
+      "expression": "to carry a tablet to class",
+      "meaning": "to take a tablet with you to a lesson",
+      "translation": "носити планшет на заняття",
+      "example": "I carry a tablet to class instead of carrying several books."
+    },
+    {
+      "expression": "to weigh up whether I need something",
+      "meaning": "to decide if you have a real use for an item",
+      "translation": "зважувати, чи справді мені потрібна річ",
+      "example": "I weigh up whether I need something before adding it to my basket."
+    },
+    {
+      "expression": "to look out for discounts",
+      "meaning": "to watch for times when shops reduce their prices",
+      "translation": "стежити за розпродажами",
+      "example": "I look out for discounts on things I already need."
+    },
+    {
+      "expression": "a monthly budget",
+      "translation": "місячний бюджет",
+      "meaning": "a spending plan for one month",
+      "example": "I stick to a monthly budget for clothes."
+    },
+    {
+      "expression": "to turn on my laptop",
+      "meaning": "to start up a portable computer",
+      "translation": "вмикати ноутбук",
+      "example": "I turn on my laptop before my first lecture."
+    },
+    {
+      "expression": "to type a long message",
+      "meaning": "to write a substantial message using a keyboard",
+      "translation": "друкувати довге повідомлення",
+      "example": "I prefer a keyboard when I type a long message."
+    },
+    {
+      "expression": "to buy food once a week",
+      "meaning": "to purchase groceries on a weekly basis",
+      "translation": "купувати продукти раз на тиждень",
+      "example": "I buy food once a week on Sunday mornings."
+    },
+    {
+      "expression": "to protect my account with a password",
+      "meaning": "to use a password to prevent others entering your account",
+      "translation": "захищати обліковий запис паролем",
+      "example": "I protect my account with a password before saving private documents."
+    },
+    {
+      "expression": "to ask where an item is",
+      "meaning": "to ask someone to help locate a product",
+      "translation": "питати, де лежить потрібний товар",
+      "example": "I ask where an item is when I can't find a particular aisle."
+    },
+    {
+      "expression": "a faulty charger",
+      "translation": "несправний зарядний пристрій",
+      "meaning": "a charger that does not work properly",
+      "example": "The cause was a faulty charger."
+    },
+    {
+      "expression": "a search bar",
+      "translation": "рядок пошуку",
+      "meaning": "a box for entering search terms",
+      "example": "There's a search bar at the top."
+    },
+    {
+      "expression": "a user manual",
+      "translation": "інструкція користувача",
+      "meaning": "a guide explaining how something works",
+      "example": "The device came with a user manual."
+    },
+    {
+      "expression": "to get more done with a full keyboard",
+      "meaning": "to complete work more efficiently on a large physical keyboard",
+      "translation": "встигати більше з повнорозмірною клавіатурою",
+      "example": "I get more done with a full keyboard when drafting a report."
+    },
+    {
+      "expression": "portable devices",
+      "meaning": "electronics you can easily carry around",
+      "translation": "портативні пристрої",
+      "example": "I finally gave some thought to portable devices when I started commuting by train."
+    },
+    {
+      "expression": "a weak signal",
+      "translation": "слабкий сигнал",
+      "meaning": "a poor connection to a network",
+      "example": "We had a weak signal on the train."
+    },
+    {
+      "expression": "to take handwritten notes on-screen",
+      "meaning": "to write notes by hand on a tablet screen",
+      "translation": "робити рукописні нотатки на планшеті",
+      "example": "I take handwritten notes on-screen with a stylus during lectures."
+    },
+    {
+      "expression": "to choose a device based on the task",
+      "meaning": "to pick hardware that suits the task",
+      "translation": "вибирати пристрій відповідно до завдання",
+      "example": "I choose a device based on the task rather than buying the largest screen."
+    },
+    {
+      "expression": "to shop around for something durable",
+      "meaning": "to compare sellers to find a product that will last",
+      "translation": "шукати довговічну річ у різних магазинах",
+      "example": "I shop around for something durable before replacing an appliance."
+    },
+    {
+      "expression": "a monthly subscription",
+      "translation": "щомісячна передплата",
+      "meaning": "regular payment for access to a service",
+      "example": "I cancelled a monthly subscription I hardly used."
+    },
+    {
+      "expression": "to save up",
+      "translation": "накопичувати гроші",
+      "meaning": "to gradually collect money for something",
+      "example": "It took months to save up for a bicycle."
+    },
+    {
+      "expression": "to run out of battery",
+      "translation": "розрядитися",
+      "meaning": "to use up stored power",
+      "example": "My tablet tends to run out of battery on long trips."
+    },
+    {
+      "expression": "within my budget",
+      "translation": "у межах мого бюджету",
+      "meaning": "affordable with the money available",
+      "example": "The smaller model was within my budget."
+    },
+    {
+      "expression": "technical support",
+      "translation": "технічна підтримка",
+      "meaning": "help with using or repairing equipment",
+      "example": "I contacted technical support as soon as the screen froze."
+    },
+    {
+      "expression": "to mute notifications",
+      "translation": "вимкнути звук сповіщень",
+      "meaning": "to silence alerts",
+      "example": "I tend to mute notifications during lessons."
+    },
+    {
+      "expression": "to order things online after my shift",
+      "meaning": "to buy goods online after finishing work",
+      "translation": "купувати онлайн після роботи",
+      "example": "I order things online after my shift when the local shops are closed."
+    },
+    {
+      "expression": "to search for information",
+      "meaning": "to search for facts you need",
+      "translation": "шукати інформацію",
+      "example": "I search for information before installing unfamiliar software."
+    },
+    {
+      "expression": "a software update",
+      "translation": "оновлення програмного забезпечення",
+      "meaning": "a newer version of a program",
+      "example": "I installed a software update yesterday."
+    },
+    {
+      "expression": "to stream videos in bed",
+      "meaning": "to watch recordings while lying in bed",
+      "translation": "дивитися відео в ліжку",
+      "example": "I sometimes stream videos in bed on my tablet."
+    },
+    {
+      "expression": "to read my inbox on a tablet",
+      "meaning": "to read email using a tablet",
+      "translation": "перевіряти пошту на планшеті",
+      "example": "I read my inbox on a tablet over breakfast."
+    },
+    {
+      "expression": "an unexpected expense",
+      "translation": "непередбачена витрата",
+      "meaning": "a cost you had not planned for",
+      "example": "A broken laptop was an unexpected expense."
+    },
+    {
+      "expression": "to reset the settings",
+      "translation": "скинути налаштування",
+      "meaning": "to return options to their original values",
+      "example": "The assistant showed me how to reset the settings."
+    },
+    {
+      "expression": "a reliable connection",
+      "translation": "стабільне з’єднання",
+      "meaning": "internet access that rarely cuts out",
+      "example": "Video lessons require a reliable connection."
+    },
+    {
+      "expression": "file backups",
+      "meaning": "extra copies kept in case data is lost",
+      "translation": "резервні копії файлів",
+      "example": "I brought up file backups after a hard drive failed."
+    },
+    {
+      "expression": "a handy feature",
+      "translation": "зручна функція",
+      "meaning": "a particularly useful function",
+      "example": "Voice control is a handy feature when I'm cooking."
+    },
+    {
+      "expression": "to cut back on spending",
+      "translation": "скоротити витрати",
+      "meaning": "to spend less than before",
+      "example": "I started cooking at home to cut back on spending."
+    },
+    {
+      "expression": "to adapt to a new interface",
+      "meaning": "to become comfortable with a new way of operating software",
+      "translation": "звикати до нового інтерфейсу",
+      "example": "It takes me a few days to adapt to a new interface."
+    },
+    {
+      "expression": "to restart a device",
+      "translation": "перезавантажити пристрій",
+      "meaning": "to switch equipment off and back on",
+      "example": "I learnt how to restart a device without losing my settings."
+    },
+    {
+      "expression": "a system crash",
+      "translation": "аварійне завершення роботи системи",
+      "meaning": "a sudden failure that stops a computer working",
+      "example": "I lost a paragraph after a system crash."
+    },
+    {
+      "expression": "to make ends meet",
+      "translation": "зводити кінці з кінцями",
+      "meaning": "to cover basic living costs",
+      "example": "Some students work weekends to make ends meet."
+    },
+    {
+      "expression": "a built-in feature",
+      "translation": "вбудована функція",
+      "meaning": "a function already included in a product",
+      "example": "The timer is a built-in feature."
+    },
+    {
+      "expression": "to filter out distractions",
+      "translation": "відсіювати відволікальні чинники",
+      "meaning": "to remove interruptions that prevent focus",
+      "example": "I use a timer to filter out distractions."
+    },
+    {
+      "expression": "to get the hang of keeping my files in sync",
+      "meaning": "to learn how to do something through practice",
+      "translation": "навчитися синхронізувати файли",
+      "example": "It took me a while to get the hang of keeping my files in sync."
+    },
+    {
+      "expression": "a sluggish laptop",
+      "meaning": "a computer that responds slowly",
+      "translation": "повільний ноутбук",
+      "example": "I replaced my sluggish laptop before starting university."
+    },
+    {
+      "expression": "interchangeable lenses",
+      "translation": "змінні об’єктиви",
+      "meaning": "lenses that can be removed and replaced with others",
+      "example": "I'd love a camera with interchangeable lenses."
+    },
+    {
+      "expression": "a personalised recommendation",
+      "translation": "персоналізована рекомендація",
+      "meaning": "a suggestion based on previous behaviour",
+      "example": "I discovered the course through a personalised recommendation."
+    },
+    {
+      "expression": "a cracked screen",
+      "meaning": "a display with a visible split in the glass",
+      "translation": "тріснутий екран",
+      "example": "I used my tablet for months with a cracked screen."
+    },
+    {
+      "expression": "to grind to a halt",
+      "meaning": "to slow down until almost nothing works",
+      "translation": "поступово зовсім зупинитися",
+      "example": "My laptop grinds to a halt if I open two editing apps."
+    },
+    {
+      "expression": "to put money aside",
+      "translation": "відкладати гроші",
+      "meaning": "to reserve money for later",
+      "example": "I try to put money aside as soon as I get paid."
+    },
+    {
+      "expression": "a compatibility issue",
+      "translation": "проблема сумісності",
+      "meaning": "a problem caused by two things not working together",
+      "example": "My old printer had a compatibility issue with the laptop."
+    },
+    {
+      "expression": "user-friendly",
+      "translation": "зручний у користуванні",
+      "meaning": "easy to understand and operate",
+      "example": "The controls are surprisingly user-friendly."
+    },
+    {
+      "expression": "to pinpoint the cause",
+      "translation": "точно визначити причину",
+      "meaning": "to identify the exact source of a problem",
+      "example": "It took a technician an hour to pinpoint the cause."
+    },
+    {
+      "expression": "to pick up where I left off on another device",
+      "meaning": "to continue the same task on another device without starting again",
+      "translation": "продовжувати роботу на іншому пристрої з того місця, де зупинився",
+      "example": "Cloud storage lets me pick up where I left off on another device."
+    },
+    {
+      "expression": "digital literacy",
+      "translation": "цифрова грамотність",
+      "meaning": "the ability to use and evaluate digital tools",
+      "example": "Schools can build digital literacy through practical tasks."
+    },
+    {
+      "expression": "worth every penny",
+      "translation": "вартий кожної витраченої копійки",
+      "meaning": "fully deserving the money spent",
+      "example": "The course was expensive but worth every penny."
+    },
+    {
+      "expression": "a recurring fault",
+      "translation": "повторювана несправність",
+      "meaning": "a problem that keeps coming back",
+      "example": "The technician confirmed it was a recurring fault."
+    },
+    {
+      "expression": "to be second nature",
+      "meaning": "to feel automatic after lots of practice",
+      "translation": "бути чимось цілком природним",
+      "example": "By now, keeping my files in sync is second nature to me."
+    },
+    {
+      "expression": "to back up files",
+      "meaning": "to make extra copies of files in case the originals are lost",
+      "translation": "створювати резервні копії файлів",
+      "example": "I back up my lecture notes every Friday because I once lost a whole term's work."
+    },
+    {
+      "expression": "to sleep on a purchase",
+      "meaning": "to wait until the next day before deciding whether to buy something",
+      "translation": "відкладати рішення про покупку до наступного дня",
+      "example": "If a jacket is expensive, I sleep on the purchase before going back for it."
+    },
+    {
+      "expression": "a shoestring budget",
+      "translation": "дуже скромний бюджет",
+      "meaning": "very little money available to spend",
+      "example": "We planned the outing on a shoestring budget."
+    },
+    {
+      "expression": "to become obsolete",
+      "translation": "застаріти",
+      "meaning": "to stop being useful because newer options exist",
+      "example": "I worry that expensive gadgets will soon start to become obsolete."
+    },
+    {
+      "expression": "overreliance on technology",
+      "translation": "надмірна залежність від технологій",
+      "meaning": "depending too heavily on digital tools",
+      "example": "I worry about overreliance on technology in the classroom."
+    },
+    {
+      "expression": "a design flaw",
+      "translation": "недолік конструкції",
+      "meaning": "a problem in the way something was designed",
+      "example": "The awkward button placement is a design flaw."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      13,
+      3,
+      2,
+      14,
+      11,
+      4,
+      22,
+      5,
+      0,
+      16,
+      7,
+      6,
+      1,
+      12,
+      17,
+      8,
+      18,
+      19,
+      9,
+      21
+    ],
+    "5.5": [
+      31,
+      29,
+      32,
+      5,
+      20,
+      25,
+      39,
+      16,
+      3,
+      2,
+      10,
+      30,
+      28,
+      26,
+      33,
+      38,
+      15,
+      17,
+      4,
+      23
+    ],
+    "6.0": [
+      6,
+      41,
+      24,
+      43,
+      40,
+      18,
+      19,
+      15,
+      23,
+      34,
+      29,
+      30,
+      42,
+      27,
+      35,
+      7,
+      8,
+      9,
+      31,
+      28
+    ],
+    "6.5": [
+      27,
+      12,
+      14,
+      40,
+      22,
+      38,
+      26,
+      37,
+      36,
+      41,
+      13,
+      43,
+      24,
+      42,
+      33,
+      39,
+      32,
+      20,
+      21,
+      11
+    ],
+    "7.0": [
+      53,
+      48,
+      23,
+      21,
+      45,
+      16,
+      25,
+      18,
+      49,
+      55,
+      17,
+      52,
+      47,
+      22,
+      44,
+      19,
+      50,
+      54,
+      26,
+      27
+    ],
+    "7.5": [
+      58,
+      45,
+      57,
+      32,
+      29,
+      56,
+      41,
+      51,
+      36,
+      46,
+      33,
+      49,
+      59,
+      28,
+      44,
+      37,
+      30,
+      40,
+      31,
+      48
+    ],
+    "8.0": [
+      53,
+      39,
+      43,
+      52,
+      34,
+      32,
+      63,
+      64,
+      33,
+      50,
+      38,
+      35,
+      28,
+      29,
+      42,
+      44,
+      61,
+      62,
+      60,
+      46
+    ],
+    "8.5": [
+      42,
+      50,
+      51,
+      65,
+      68,
+      39,
+      43,
+      30,
+      69,
+      31,
+      67,
+      60,
+      66,
+      41,
+      55,
+      47,
+      40,
+      38,
+      45,
+      54
+    ],
+    "9.0": [
+      53,
+      68,
+      49,
+      55,
+      70,
+      52,
+      48,
+      63,
+      67,
+      64,
+      71,
+      58,
+      69,
+      61,
+      56,
+      57,
+      59,
+      66,
+      62,
+      54
+    ]
+  }
+}

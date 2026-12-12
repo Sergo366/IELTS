@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a good listener",
+      "translation": "уважний слухач",
+      "meaning": "someone who gives others their full attention",
+      "example": "She's a good listener even when she's tired."
+    },
+    {
+      "expression": "two options",
+      "translation": "два варіанти",
+      "meaning": "two possible courses of action",
+      "example": "I had two options left by Friday."
+    },
+    {
+      "expression": "small milestones",
+      "meaning": "minor achievements along the way",
+      "translation": "невеликі проміжні цілі",
+      "example": "I brought up small milestones while training for my first race."
+    },
+    {
+      "expression": "a fresh start",
+      "translation": "новий початок",
+      "meaning": "a chance to begin again",
+      "example": "Moving gave me a fresh start."
+    },
+    {
+      "expression": "to lend a hand",
+      "translation": "допомогти",
+      "meaning": "to help with a practical task",
+      "example": "I offered to lend a hand with the shopping."
+    },
+    {
+      "expression": "to keep trying",
+      "translation": "продовжувати спроби",
+      "meaning": "to make further attempts despite difficulties",
+      "example": "My parents encouraged me to keep trying."
+    },
+    {
+      "expression": "a clear aim",
+      "translation": "чітка мета",
+      "meaning": "a specific result you hope to achieve",
+      "example": "I started the year with a clear aim."
+    },
+    {
+      "expression": "a warm smile",
+      "translation": "привітна усмішка",
+      "meaning": "a friendly expression that puts others at ease",
+      "example": "He greeted me with a warm smile."
+    },
+    {
+      "expression": "to try something different",
+      "translation": "спробувати щось інше",
+      "meaning": "to choose an unfamiliar approach",
+      "example": "I wanted to try something different after years in one role."
+    },
+    {
+      "expression": "to dream of living abroad",
+      "meaning": "to imagine living in a different country",
+      "translation": "мріяти про життя за кордоном",
+      "example": "I often dream of living abroad when I'm learning a language."
+    },
+    {
+      "expression": "to think it over",
+      "translation": "обміркувати це",
+      "meaning": "to consider something before deciding",
+      "example": "I asked for a day to think it over."
+    },
+    {
+      "expression": "to keep my options open",
+      "meaning": "to avoid committing to just one future choice",
+      "translation": "залишати різні варіанти відкритими",
+      "example": "I keep my options open while deciding what to study."
+    },
+    {
+      "expression": "to share the load",
+      "translation": "розділити навантаження",
+      "meaning": "to divide responsibilities between people",
+      "example": "We took turns to share the load."
+    },
+    {
+      "expression": "a clear choice",
+      "translation": "очевидний вибір",
+      "meaning": "an option that obviously suits you",
+      "example": "The cheaper course seemed like a clear choice."
+    },
+    {
+      "expression": "to stay calm",
+      "translation": "зберігати спокій",
+      "meaning": "to avoid becoming upset under pressure",
+      "example": "She manages to stay calm when everyone else panics."
+    },
+    {
+      "expression": "to work towards a goal",
+      "translation": "працювати над досягненням мети",
+      "meaning": "to take steps towards a desired result",
+      "example": "It helps to work towards a goal with a friend."
+    },
+    {
+      "expression": "a backup plan",
+      "translation": "запасний план",
+      "meaning": "another arrangement in case the first fails",
+      "example": "We needed a backup plan in case it rained."
+    },
+    {
+      "expression": "to ask for advice",
+      "translation": "попросити поради",
+      "meaning": "to request suggestions from someone",
+      "example": "I wasn't afraid to ask for advice when I got stuck."
+    },
+    {
+      "expression": "to work out what matters to me",
+      "meaning": "to identify what you personally value",
+      "translation": "з’ясовувати, що для мене важливо",
+      "example": "Taking a break helped me work out what matters to me."
+    },
+    {
+      "expression": "good company",
+      "translation": "приємний співрозмовник",
+      "meaning": "someone enjoyable to spend time with",
+      "example": "He's good company on long journeys."
+    },
+    {
+      "expression": "to move steadily towards my goal",
+      "meaning": "to move gradually and consistently towards success",
+      "translation": "стабільно просуватися вперед",
+      "example": "I move steadily towards my goal by practising a little each day."
+    },
+    {
+      "expression": "to find a goal worth pursuing",
+      "meaning": "to choose an aim important enough to justify the effort",
+      "translation": "знайти мету, варту зусиль",
+      "example": "I had to try several jobs to find a goal worth pursuing."
+    },
+    {
+      "expression": "to ask for a second opinion",
+      "translation": "звернутися по іншу думку",
+      "meaning": "to seek another person's judgement",
+      "example": "I decided to ask for a second opinion before signing."
+    },
+    {
+      "expression": "to face a setback",
+      "translation": "зіткнутися з невдачею",
+      "meaning": "to experience something that delays progress",
+      "example": "Nobody expects to face a setback so early."
+    },
+    {
+      "expression": "long-term goals",
+      "meaning": "aims that may take years to achieve",
+      "translation": "довгострокові цілі",
+      "example": "I started thinking about long-term goals when I chose a degree."
+    },
+    {
+      "expression": "to bounce back from setbacks",
+      "meaning": "to deal with disappointments without losing momentum",
+      "translation": "спокійно долати невдачі",
+      "example": "My coach taught me to bounce back from setbacks."
+    },
+    {
+      "expression": "to stick with it",
+      "translation": "не кидати розпочате",
+      "meaning": "to continue despite difficulty",
+      "example": "The first month was hard but I decided to stick with it."
+    },
+    {
+      "expression": "to check in on someone",
+      "translation": "провідати когось",
+      "meaning": "to find out whether someone is all right",
+      "example": "A quick call is enough to check in on someone."
+    },
+    {
+      "expression": "down-to-earth",
+      "translation": "простий у спілкуванні",
+      "meaning": "practical and unpretentious",
+      "example": "Despite her success she's remarkably down-to-earth."
+    },
+    {
+      "expression": "to change course",
+      "translation": "змінити напрям",
+      "meaning": "to take a different approach",
+      "example": "New information persuaded me to change course."
+    },
+    {
+      "expression": "to weigh my options",
+      "translation": "зважити свої варіанти",
+      "meaning": "to compare possible choices carefully",
+      "example": "I needed a weekend to weigh my options."
+    },
+    {
+      "expression": "to pay off",
+      "translation": "дати результат",
+      "meaning": "to lead to a worthwhile result",
+      "example": "All that practice began to pay off in spring."
+    },
+    {
+      "expression": "a word of encouragement",
+      "translation": "слово підтримки",
+      "meaning": "a short comment that gives confidence",
+      "example": "Sometimes a word of encouragement is all you need."
+    },
+    {
+      "expression": "personal ambition",
+      "meaning": "a strong desire to succeed",
+      "translation": "особисті амбіції",
+      "example": "I learnt a lot about personal ambition when my friends started new jobs."
+    },
+    {
+      "expression": "to put money aside for a trip",
+      "meaning": "to keep money to pay for a future journey",
+      "translation": "заощаджувати на подорож",
+      "example": "I put money aside for a trip from each pay cheque."
+    },
+    {
+      "expression": "to think ahead",
+      "meaning": "to think about what you will do later in life",
+      "translation": "планувати майбутнє",
+      "example": "I try to think ahead without planning every detail."
+    },
+    {
+      "expression": "a gradual shift",
+      "translation": "поступова зміна",
+      "meaning": "a change happening in small stages",
+      "example": "I noticed a gradual shift in my attitude."
+    },
+    {
+      "expression": "a tough call",
+      "translation": "непросте рішення",
+      "meaning": "a difficult choice between alternatives",
+      "example": "Leaving my job was a tough call."
+    },
+    {
+      "expression": "considerate",
+      "translation": "уважний до інших",
+      "meaning": "careful about other people's needs",
+      "example": "He's considerate enough to ask before giving advice."
+    },
+    {
+      "expression": "to make a start on a personal goal",
+      "meaning": "to begin doing something to achieve an aim",
+      "translation": "робити перший крок до мети",
+      "example": "I make a start on a personal goal by writing down one small task."
+    },
+    {
+      "expression": "to step in",
+      "translation": "втрутитися, щоб допомогти",
+      "meaning": "to become involved when help is needed",
+      "example": "My neighbour offered to step in while I was away."
+    },
+    {
+      "expression": "to make adjustments",
+      "translation": "внести корективи",
+      "meaning": "to change details to improve a situation",
+      "example": "We had to make adjustments after the first week."
+    },
+    {
+      "expression": "a sense of achievement",
+      "translation": "відчуття досягнення",
+      "meaning": "satisfaction after completing something difficult",
+      "example": "Finishing gave me a sense of achievement."
+    },
+    {
+      "expression": "to trust my instincts",
+      "translation": "довіритися інтуїції",
+      "meaning": "to rely on my natural judgement",
+      "example": "I chose to trust my instincts on this occasion."
+    },
+    {
+      "expression": "to bring out the best in people",
+      "translation": "допомагати людям розкритися",
+      "meaning": "to help others show their strongest qualities",
+      "example": "She seems to bring out the best in people without even trying."
+    },
+    {
+      "expression": "a fallback plan",
+      "meaning": "an alternative if your first choice fails",
+      "translation": "запасний план",
+      "example": "Teaching is my fallback plan if acting doesn't work out."
+    },
+    {
+      "expression": "to be there for someone",
+      "translation": "бути поруч у скрутну хвилину",
+      "meaning": "to offer reliable emotional support",
+      "example": "You don't need money to be there for someone."
+    },
+    {
+      "expression": "an uphill struggle",
+      "translation": "важка боротьба",
+      "meaning": "a task made especially hard by obstacles",
+      "example": "Getting that first contract was an uphill struggle."
+    },
+    {
+      "expression": "a trade-off",
+      "translation": "компроміс між перевагами та втратами",
+      "meaning": "a balance between gaining one thing and losing another",
+      "example": "There was a trade-off between cost and comfort."
+    },
+    {
+      "expression": "quiet confidence",
+      "translation": "спокійна впевненість",
+      "meaning": "self-belief without showing off",
+      "example": "I admire his quiet confidence in unfamiliar situations."
+    },
+    {
+      "expression": "to bounce back",
+      "translation": "оговтатися після невдачі",
+      "meaning": "to recover after a disappointment",
+      "example": "It took him weeks to bounce back after the rejection."
+    },
+    {
+      "expression": "practical support",
+      "translation": "практична допомога",
+      "meaning": "help with real tasks rather than advice alone",
+      "example": "New parents often need practical support with meals."
+    },
+    {
+      "expression": "to take it in my stride",
+      "translation": "спокійно поставитися до цього",
+      "meaning": "to cope calmly with something unexpected",
+      "example": "I tried to take it in my stride when the date changed."
+    },
+    {
+      "expression": "to persevere",
+      "translation": "наполегливо продовжувати",
+      "meaning": "to keep working despite repeated obstacles",
+      "example": "She chose to persevere even when progress seemed slow."
+    },
+    {
+      "expression": "to rule something out",
+      "translation": "відкинути варіант",
+      "meaning": "to remove an option from consideration",
+      "example": "I hate having to rule something out just because of the price."
+    },
+    {
+      "expression": "to put people at ease",
+      "translation": "допомагати людям почуватися невимушено",
+      "meaning": "to help others relax",
+      "example": "He uses gentle humour to put people at ease."
+    },
+    {
+      "expression": "to take the guesswork out of turning a dream into a plan",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of turning a dream into a plan."
+    },
+    {
+      "expression": "to aim high",
+      "meaning": "to choose a challenging goal",
+      "translation": "ставити амбітні цілі",
+      "example": "My parents always encouraged me to aim high."
+    },
+    {
+      "expression": "a turning point in my life",
+      "translation": "поворотний момент у моєму житті",
+      "meaning": "an event that sent my life in a new direction",
+      "example": "That conversation was a turning point in my life."
+    },
+    {
+      "expression": "to find an ambition worth pursuing",
+      "meaning": "to choose an aim important enough to justify the effort",
+      "translation": "знайти мету, заради якої варто докласти зусиль",
+      "example": "I had to try several jobs to find an ambition worth pursuing."
+    },
+    {
+      "expression": "a pipe dream",
+      "meaning": "an appealing idea that seems unlikely to happen",
+      "translation": "нездійсненна мрія",
+      "example": "Opening a café felt like a pipe dream until I found a business partner."
+    },
+    {
+      "expression": "unassuming",
+      "translation": "скромний",
+      "meaning": "not drawing attention to your achievements",
+      "example": "She's so unassuming that few people know what she's achieved."
+    },
+    {
+      "expression": "to go the extra mile",
+      "translation": "зробити більше, ніж очікують",
+      "meaning": "to make a special effort to help",
+      "example": "Our volunteers are willing to go the extra mile for older residents."
+    },
+    {
+      "expression": "to set my sights on something",
+      "meaning": "to choose a particular goal and aim for it",
+      "translation": "поставити собі щось за мету",
+      "example": "After my first race, I set my sights on finishing a half marathon."
+    },
+    {
+      "expression": "to make an informed decision",
+      "translation": "ухвалити обґрунтоване рішення",
+      "meaning": "to choose after considering relevant evidence",
+      "example": "I read several reviews to make an informed decision."
+    },
+    {
+      "expression": "to be within reach",
+      "translation": "бути досяжним",
+      "meaning": "to be close enough to achieve",
+      "example": "My goal finally seemed to be within reach."
+    },
+    {
+      "expression": "in a nutshell",
+      "meaning": "in a short summary",
+      "translation": "у двох словах",
+      "example": "In a nutshell, I had no idea how to fund my first project."
+    },
+    {
+      "expression": "to take someone under your wing",
+      "translation": "взяти когось під опіку",
+      "meaning": "to guide a less experienced person",
+      "example": "It takes patience to take someone under your wing at work."
+    },
+    {
+      "expression": "to go back to square one",
+      "translation": "починати знову з нуля",
+      "meaning": "to start again after an unsuccessful attempt",
+      "example": "We had to go back to square one when funding fell through."
+    },
+    {
+      "expression": "to go the distance",
+      "translation": "витримати до кінця",
+      "meaning": "to keep going until a demanding task is finished",
+      "example": "It takes discipline to go the distance on a long project."
+    },
+    {
+      "expression": "to second-guess myself",
+      "translation": "сумніватися у власному рішенні",
+      "meaning": "to question whether my judgement was right",
+      "example": "I began to second-guess myself after speaking to my friends."
+    },
+    {
+      "expression": "to have a way with people",
+      "translation": "уміти знаходити підхід до людей",
+      "meaning": "to connect with others naturally",
+      "example": "He seems to have a way with people even in awkward situations."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      13,
+      17,
+      22,
+      9,
+      21,
+      12,
+      1,
+      7,
+      6,
+      5,
+      8,
+      14,
+      18,
+      19,
+      11,
+      3,
+      2,
+      4,
+      16,
+      0
+    ],
+    "5.5": [
+      25,
+      29,
+      26,
+      23,
+      10,
+      15,
+      20,
+      5,
+      4,
+      30,
+      31,
+      17,
+      39,
+      2,
+      28,
+      38,
+      32,
+      3,
+      33,
+      16
+    ],
+    "6.0": [
+      9,
+      28,
+      29,
+      18,
+      8,
+      19,
+      41,
+      6,
+      7,
+      35,
+      43,
+      34,
+      42,
+      24,
+      31,
+      40,
+      27,
+      15,
+      30,
+      23
+    ],
+    "6.5": [
+      26,
+      27,
+      39,
+      20,
+      14,
+      36,
+      38,
+      11,
+      24,
+      37,
+      40,
+      12,
+      41,
+      42,
+      21,
+      43,
+      33,
+      22,
+      32,
+      13
+    ],
+    "7.0": [
+      47,
+      55,
+      54,
+      22,
+      49,
+      53,
+      50,
+      45,
+      26,
+      48,
+      27,
+      21,
+      19,
+      52,
+      23,
+      44,
+      17,
+      16,
+      25,
+      18
+    ],
+    "7.5": [
+      28,
+      57,
+      40,
+      58,
+      48,
+      36,
+      46,
+      44,
+      32,
+      49,
+      31,
+      41,
+      45,
+      56,
+      59,
+      33,
+      51,
+      29,
+      30,
+      37
+    ],
+    "8.0": [
+      63,
+      39,
+      62,
+      33,
+      52,
+      43,
+      53,
+      64,
+      50,
+      42,
+      29,
+      32,
+      46,
+      60,
+      34,
+      38,
+      44,
+      35,
+      28,
+      61
+    ],
+    "8.5": [
+      47,
+      51,
+      43,
+      60,
+      45,
+      66,
+      54,
+      38,
+      30,
+      31,
+      40,
+      69,
+      67,
+      65,
+      68,
+      50,
+      42,
+      55,
+      41,
+      39
+    ],
+    "9.0": [
+      53,
+      68,
+      62,
+      49,
+      48,
+      70,
+      61,
+      67,
+      52,
+      54,
+      59,
+      66,
+      64,
+      56,
+      71,
+      69,
+      55,
+      63,
+      58,
+      57
+    ]
+  }
+}

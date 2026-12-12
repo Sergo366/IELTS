@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a return ticket",
+      "translation": "квиток туди й назад",
+      "meaning": "a ticket covering both directions",
+      "example": "I bought a return ticket at the station."
+    },
+    {
+      "expression": "a nearby café",
+      "translation": "кафе неподалік",
+      "meaning": "a café a short distance away",
+      "example": "We stopped at a nearby café for lunch."
+    },
+    {
+      "expression": "fresh air",
+      "translation": "свіже повітря",
+      "meaning": "clean air outdoors",
+      "example": "I go there for fresh air after work."
+    },
+    {
+      "expression": "walking paths",
+      "meaning": "routes intended for people on foot",
+      "translation": "прогулянкові доріжки",
+      "example": "I realised how little I knew about walking paths when we planned a family walk."
+    },
+    {
+      "expression": "a wooded area",
+      "translation": "лісиста місцевість",
+      "meaning": "land covered with trees",
+      "example": "The trail crosses a wooded area."
+    },
+    {
+      "expression": "to use a park to break up a busy day",
+      "meaning": "to divide a busy day with a visit to a green space",
+      "translation": "відпочивати в парку посеред напруженого дня",
+      "example": "I use a park to break up a busy day when I can take a longer lunch."
+    },
+    {
+      "expression": "to watch a park football game",
+      "meaning": "to watch other people playing a football game",
+      "translation": "дивитися, як люди грають у футбол",
+      "example": "I watch a park football game from the bench by the pitch."
+    },
+    {
+      "expression": "easy to reach",
+      "translation": "легкодоступний",
+      "meaning": "simple to get to",
+      "example": "It's easy to reach by bus."
+    },
+    {
+      "expression": "a travel companion",
+      "translation": "супутник у подорожі",
+      "meaning": "someone travelling with you",
+      "example": "My sister is great as a travel companion."
+    },
+    {
+      "expression": "to work out a rough itinerary",
+      "meaning": "to make a general plan of the places you will visit",
+      "translation": "складати приблизний маршрут",
+      "example": "I work out a rough itinerary without planning every hour."
+    },
+    {
+      "expression": "local wildlife",
+      "translation": "місцева дика фауна",
+      "meaning": "wild animals living nearby",
+      "example": "I enjoy watching local wildlife at sunrise."
+    },
+    {
+      "expression": "to find a secluded corner",
+      "meaning": "to locate a place with fewer people around",
+      "translation": "знаходити місце подалі від натовпу",
+      "example": "I find a secluded corner away from the playground."
+    },
+    {
+      "expression": "to enjoy having open space close to home",
+      "meaning": "to appreciate having an open area nearby",
+      "translation": "радіти відкритому простору біля дому",
+      "example": "I enjoy having open space close to home most during a busy week."
+    },
+    {
+      "expression": "to ask for directions",
+      "meaning": "to ask someone to explain the route",
+      "translation": "питати дорогу",
+      "example": "I ask for directions when the map is unclear."
+    },
+    {
+      "expression": "to cycle along a park path",
+      "meaning": "to ride a bicycle along a path in a park",
+      "translation": "їхати велосипедом парковою доріжкою",
+      "example": "I cycle along a park path instead of cycling beside traffic."
+    },
+    {
+      "expression": "to see how planting changes through the seasons",
+      "meaning": "to observe how different plants appear throughout the year",
+      "translation": "бачити зміну насаджень у різні пори року",
+      "example": "I see how planting changes through the seasons because I walk past them daily."
+    },
+    {
+      "expression": "to avoid crowded paths at peak times",
+      "meaning": "to choose less crowded routes at popular times",
+      "translation": "уникати переповнених доріжок у години пік",
+      "example": "I avoid crowded paths at peak times on Sunday afternoons."
+    },
+    {
+      "expression": "to play outside with friends",
+      "meaning": "to play outdoors with people you know",
+      "translation": "гратися надворі з друзями",
+      "example": "I play outside with friends on dry weekends."
+    },
+    {
+      "expression": "a meeting point",
+      "translation": "місце зустрічі",
+      "meaning": "a spot where people arrange to meet",
+      "example": "The entrance is a meeting point for students."
+    },
+    {
+      "expression": "to take a book to the park",
+      "meaning": "to bring something to read while visiting the park",
+      "translation": "брати книжку до парку",
+      "example": "I take a book to the park if I'm spending the afternoon there."
+    },
+    {
+      "expression": "to go for a walk in the park",
+      "meaning": "to walk for pleasure in a public green space",
+      "translation": "гуляти в парку",
+      "example": "I go for a walk in the park on my lunch break."
+    },
+    {
+      "expression": "to book ahead",
+      "translation": "бронювати заздалегідь",
+      "meaning": "to reserve something before arriving",
+      "example": "It's cheaper to book ahead in summer."
+    },
+    {
+      "expression": "to keep my itinerary flexible",
+      "meaning": "to allow time for places you discover on the way",
+      "translation": "залишати час на незаплановані зупинки",
+      "example": "I keep my itinerary flexible in case somebody recommends a stop."
+    },
+    {
+      "expression": "light packing",
+      "meaning": "taking very little luggage",
+      "translation": "подорожі з мінімумом речей",
+      "example": "I started thinking about light packing before a weekend rail trip."
+    },
+    {
+      "expression": "to notice whether a park is easy to reach on foot",
+      "meaning": "to assess whether people can walk to a park easily",
+      "translation": "помічати, чи легко дістатися парку пішки",
+      "example": "I notice whether a park is easy to reach on foot when visiting with my grandparents."
+    },
+    {
+      "expression": "park accessibility",
+      "meaning": "how easy it is for different people to enter and use a park",
+      "translation": "доступність парків",
+      "example": "I brought up park accessibility when a friend visited with a wheelchair."
+    },
+    {
+      "expression": "to spend enough time somewhere to get a feel for it",
+      "meaning": "to stay long enough to understand a place's atmosphere",
+      "translation": "проводити в місці достатньо часу, щоб його відчути",
+      "example": "I try to spend enough time somewhere to get a feel for it, even on a short trip."
+    },
+    {
+      "expression": "a nature reserve",
+      "translation": "природний заповідник",
+      "meaning": "land protected for plants and animals",
+      "example": "We visited a nature reserve outside town."
+    },
+    {
+      "expression": "shaded areas",
+      "meaning": "places sheltered from direct sunlight",
+      "translation": "затінені зони",
+      "example": "I learnt a lot about shaded areas during a heatwave."
+    },
+    {
+      "expression": "to appreciate learning about plants in a public garden",
+      "meaning": "to enjoy learning about plant life in a shared garden",
+      "translation": "цінувати можливість дізнаватися про рослини в громадському саду",
+      "example": "I appreciate learning about plants in a public garden by reading the labels next to the beds."
+    },
+    {
+      "expression": "a walking trail",
+      "translation": "пішохідна стежка",
+      "meaning": "a marked route for walkers",
+      "example": "There's a walking trail around the lake."
+    },
+    {
+      "expression": "a guided tour",
+      "translation": "екскурсія з гідом",
+      "meaning": "a visit led by someone who explains the sights",
+      "example": "We joined a guided tour of the old port."
+    },
+    {
+      "expression": "a change of scenery",
+      "translation": "зміна обстановки",
+      "meaning": "a break from familiar surroundings",
+      "example": "We needed a change of scenery after a week indoors."
+    },
+    {
+      "expression": "to reserve a hotel room",
+      "meaning": "to arrange to have a hotel room",
+      "translation": "бронювати готель",
+      "example": "I reserve a hotel room near the station on short trips."
+    },
+    {
+      "expression": "to buy my ticket at the station",
+      "meaning": "to purchase your travel ticket at the railway station",
+      "translation": "купувати квиток на вокзалі",
+      "example": "I buy my ticket at the station when my plans are uncertain."
+    },
+    {
+      "expression": "to explore an unfamiliar city",
+      "meaning": "to go to a city you have not visited before",
+      "translation": "відвідувати нове місто",
+      "example": "I like to explore an unfamiliar city on foot."
+    },
+    {
+      "expression": "to see the spring flowers",
+      "meaning": "to look at flowers that appear in spring",
+      "translation": "бачити квіти навесні",
+      "example": "I see the spring flowers on the walk to work."
+    },
+    {
+      "expression": "to have a picnic outdoors",
+      "meaning": "to bring food for a meal outdoors",
+      "translation": "влаштовувати пікнік",
+      "example": "We have a picnic outdoors when the grass is dry."
+    },
+    {
+      "expression": "a relaxed atmosphere",
+      "translation": "невимушена атмосфера",
+      "meaning": "a setting where people feel comfortable",
+      "example": "The outdoor tables create a relaxed atmosphere."
+    },
+    {
+      "expression": "local food",
+      "meaning": "dishes typical of an area",
+      "translation": "місцева їжа",
+      "example": "I realised how little I knew about local food on my first evening abroad."
+    },
+    {
+      "expression": "to rest on a park bench",
+      "meaning": "to rest on a long outdoor seat",
+      "translation": "сидіти на лавці",
+      "example": "I rest on a park bench when my legs get tired."
+    },
+    {
+      "expression": "to sit out of the sun",
+      "meaning": "to enjoy an area protected from direct sunlight",
+      "translation": "насолоджуватися затінком",
+      "example": "I sit out of the sun under the big trees."
+    },
+    {
+      "expression": "a stopover",
+      "translation": "зупинка в дорозі",
+      "meaning": "a short stay on a longer journey",
+      "example": "We had a stopover in a small seaside town."
+    },
+    {
+      "expression": "to exercise without a gym membership",
+      "meaning": "to be physically active without paying to join a gym",
+      "translation": "тренуватися без оплати спортзалу",
+      "example": "I exercise without a gym membership by running the park loop."
+    },
+    {
+      "expression": "public gardens",
+      "meaning": "gardens open to everyone",
+      "translation": "громадські сади",
+      "example": "I started thinking about public gardens on a spring afternoon."
+    },
+    {
+      "expression": "to escape the crowds",
+      "translation": "уникнути натовпу",
+      "meaning": "to get away from busy places",
+      "example": "I arrive early to escape the crowds."
+    },
+    {
+      "expression": "out of the way",
+      "translation": "осторонь звичних маршрутів",
+      "meaning": "far from busy areas",
+      "example": "It's a bit out of the way but worth the journey."
+    },
+    {
+      "expression": "a round trip",
+      "translation": "подорож туди й назад",
+      "meaning": "a journey to a place and back",
+      "example": "It's a round trip of about sixty kilometres."
+    },
+    {
+      "expression": "a natural habitat",
+      "translation": "природне середовище існування",
+      "meaning": "the environment in which a species normally lives",
+      "example": "The marsh provides a natural habitat for birds."
+    },
+    {
+      "expression": "a shady spot",
+      "meaning": "a place sheltered from direct sunlight",
+      "translation": "затінок",
+      "example": "We found a shady spot under an oak."
+    },
+    {
+      "expression": "a winding path",
+      "meaning": "a route with several bends",
+      "translation": "звивиста стежка",
+      "example": "A winding path leads down to the lake."
+    },
+    {
+      "expression": "to stop short of walking through the gardens",
+      "meaning": "to almost do something but decide against the final step",
+      "translation": "так і не наважитися прогулятися садами",
+      "example": "I considered it, but I stopped short of walking through the gardens."
+    },
+    {
+      "expression": "sweeping views",
+      "translation": "широкі панорамні краєвиди",
+      "meaning": "views that stretch across a large area",
+      "example": "The hillside trail offers sweeping views of the valley."
+    },
+    {
+      "expression": "a sense of space",
+      "translation": "відчуття простору",
+      "meaning": "the impression of having plenty of room",
+      "example": "High ceilings give the hall a sense of space."
+    },
+    {
+      "expression": "to travel light",
+      "translation": "подорожувати без зайвих речей",
+      "meaning": "to take very little luggage",
+      "example": "I prefer to travel light on trains."
+    },
+    {
+      "expression": "well-kept grounds",
+      "meaning": "outdoor areas maintained in good condition",
+      "translation": "доглянута територія",
+      "example": "We chose that park for its well-kept grounds."
+    },
+    {
+      "expression": "to disturb wildlife",
+      "translation": "турбувати диких тварин",
+      "meaning": "to interrupt animals in their surroundings",
+      "example": "We stayed on the path so as not to disturb wildlife."
+    },
+    {
+      "expression": "to tell the whole story",
+      "meaning": "to give a complete account of a situation",
+      "translation": "розкрити всю суть справи",
+      "example": "That doesn't tell the whole story, though. What mattered was that the park was packed with families."
+    },
+    {
+      "expression": "a welcome respite",
+      "meaning": "a pleasant break from something tiring",
+      "translation": "довгоочікуваний перепочинок",
+      "example": "The riverside gardens offer a welcome respite from the traffic."
+    },
+    {
+      "expression": "to travel on a shoestring",
+      "meaning": "to travel with very little money",
+      "translation": "подорожувати з мінімальним бюджетом",
+      "example": "As students we travelled on a shoestring and stayed in hostels."
+    },
+    {
+      "expression": "a haven of peace",
+      "meaning": "a quiet place where you can escape noise and activity",
+      "translation": "оаза спокою",
+      "example": "The rose garden is a haven of peace just off a busy road."
+    },
+    {
+      "expression": "to get the hang of finding a shady spot",
+      "meaning": "to learn how to do something through practice",
+      "translation": "навчитися знайти місце в затінку",
+      "example": "It took me a while to get the hang of finding a shady spot."
+    },
+    {
+      "expression": "biodiversity",
+      "translation": "біорізноманіття",
+      "meaning": "the variety of living species in an area",
+      "example": "Our guide explained why biodiversity matters."
+    },
+    {
+      "expression": "to live up to expectations",
+      "translation": "виправдати очікування",
+      "meaning": "to be as good as anticipated",
+      "example": "The venue failed to live up to expectations."
+    },
+    {
+      "expression": "to catch a connecting train",
+      "meaning": "to get the next train needed to continue a journey",
+      "translation": "встигати на потяг для пересадки",
+      "example": "I left extra time in Lyon so I could catch my connecting train without rushing."
+    },
+    {
+      "expression": "to venture further afield",
+      "translation": "вирушити далі від звичних місць",
+      "meaning": "to explore somewhere more distant",
+      "example": "Next time I'd like to venture further afield."
+    },
+    {
+      "expression": "to ramble along a winding path",
+      "meaning": "to walk leisurely along a path with many bends",
+      "translation": "неспішно прогулюватися звивистою стежкою",
+      "example": "I ramble along the winding path by the lake when I have a free afternoon."
+    },
+    {
+      "expression": "a far cry from",
+      "translation": "зовсім не схожий на",
+      "meaning": "very different from",
+      "example": "The square today is a far cry from the one I remember."
+    },
+    {
+      "expression": "a tourist trap",
+      "translation": "пастка для туристів",
+      "meaning": "an overpriced place designed to attract visitors",
+      "example": "The café looked like a tourist trap so we kept walking."
+    },
+    {
+      "expression": "to take the scenic route",
+      "meaning": "to choose a route for its views even if it takes longer",
+      "translation": "обирати мальовничий шлях",
+      "example": "I take the scenic route through the park when I'm not in a hurry."
+    },
+    {
+      "expression": "to hit home",
+      "meaning": "to finally be fully understood on a personal level",
+      "translation": "дійти до свідомості",
+      "example": "That was when it really hit home that the park was packed with families."
+    },
+    {
+      "expression": "to leave no trace",
+      "translation": "не залишати слідів",
+      "meaning": "to avoid leaving rubbish or damage behind",
+      "example": "We try to leave no trace whenever we go camping."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      22,
+      8,
+      16,
+      1,
+      19,
+      12,
+      7,
+      13,
+      0,
+      21,
+      9,
+      14,
+      6,
+      3,
+      4,
+      18,
+      2,
+      17,
+      11,
+      5
+    ],
+    "5.5": [
+      23,
+      20,
+      25,
+      2,
+      31,
+      26,
+      38,
+      3,
+      32,
+      39,
+      15,
+      28,
+      29,
+      17,
+      5,
+      10,
+      4,
+      16,
+      33,
+      30
+    ],
+    "6.0": [
+      19,
+      23,
+      43,
+      34,
+      42,
+      27,
+      40,
+      9,
+      29,
+      8,
+      24,
+      31,
+      7,
+      6,
+      30,
+      35,
+      41,
+      15,
+      18,
+      28
+    ],
+    "6.5": [
+      21,
+      38,
+      20,
+      11,
+      37,
+      24,
+      13,
+      14,
+      12,
+      42,
+      41,
+      26,
+      43,
+      22,
+      32,
+      40,
+      39,
+      36,
+      33,
+      27
+    ],
+    "7.0": [
+      52,
+      27,
+      16,
+      53,
+      17,
+      26,
+      49,
+      45,
+      23,
+      44,
+      19,
+      25,
+      55,
+      21,
+      54,
+      47,
+      48,
+      50,
+      22,
+      18
+    ],
+    "7.5": [
+      33,
+      51,
+      58,
+      57,
+      40,
+      46,
+      36,
+      59,
+      49,
+      41,
+      45,
+      28,
+      44,
+      32,
+      48,
+      30,
+      31,
+      37,
+      29,
+      56
+    ],
+    "8.0": [
+      52,
+      63,
+      28,
+      43,
+      53,
+      42,
+      61,
+      44,
+      64,
+      33,
+      39,
+      35,
+      50,
+      60,
+      38,
+      32,
+      34,
+      62,
+      29,
+      46
+    ],
+    "8.5": [
+      39,
+      41,
+      54,
+      68,
+      30,
+      40,
+      47,
+      60,
+      43,
+      69,
+      45,
+      42,
+      38,
+      50,
+      31,
+      66,
+      51,
+      55,
+      65,
+      67
+    ],
+    "9.0": [
+      52,
+      69,
+      59,
+      49,
+      53,
+      58,
+      66,
+      55,
+      62,
+      61,
+      71,
+      64,
+      63,
+      70,
+      68,
+      54,
+      67,
+      56,
+      57,
+      48
+    ]
+  }
+}

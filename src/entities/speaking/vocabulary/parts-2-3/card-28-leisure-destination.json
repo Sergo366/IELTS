@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a shared interest",
+      "translation": "спільний інтерес",
+      "meaning": "something two people both enjoy",
+      "example": "We bonded over a shared interest in music."
+    },
+    {
+      "expression": "fresh air",
+      "translation": "свіже повітря",
+      "meaning": "clean air outdoors",
+      "example": "I go there for fresh air after work."
+    },
+    {
+      "expression": "a nearby café",
+      "translation": "кафе неподалік",
+      "meaning": "a café a short distance away",
+      "example": "We stopped at a nearby café for lunch."
+    },
+    {
+      "expression": "a return ticket",
+      "translation": "квиток туди й назад",
+      "meaning": "a ticket covering both directions",
+      "example": "I bought a return ticket at the station."
+    },
+    {
+      "expression": "to take a break from my routine",
+      "meaning": "to do something different from your normal pattern",
+      "translation": "відпочивати від звичного розпорядку",
+      "example": "Days off give me a chance to take a break from my routine."
+    },
+    {
+      "expression": "days off",
+      "meaning": "days when you do not have to work",
+      "translation": "вихідні дні",
+      "example": "I started thinking about days off when I started weekend shifts."
+    },
+    {
+      "expression": "a flexible itinerary",
+      "meaning": "a travel plan that can change",
+      "translation": "гнучкий маршрут",
+      "example": "I brought up a flexible itinerary after a train cancellation."
+    },
+    {
+      "expression": "to stay close",
+      "translation": "залишатися близькими",
+      "meaning": "to maintain a strong personal connection",
+      "example": "We managed to stay close despite living abroad."
+    },
+    {
+      "expression": "easy to reach",
+      "translation": "легкодоступний",
+      "meaning": "simple to get to",
+      "example": "It's easy to reach by bus."
+    },
+    {
+      "expression": "to travel with friends",
+      "meaning": "to make a journey with friends",
+      "translation": "подорожувати з друзями",
+      "example": "I prefer to travel with friends on longer trips."
+    },
+    {
+      "expression": "a wooded area",
+      "translation": "лісиста місцевість",
+      "meaning": "land covered with trees",
+      "example": "The trail crosses a wooded area."
+    },
+    {
+      "expression": "a travel companion",
+      "translation": "супутник у подорожі",
+      "meaning": "someone travelling with you",
+      "example": "My sister is great as a travel companion."
+    },
+    {
+      "expression": "to spend time outdoors",
+      "meaning": "to spend time outside rather than indoors",
+      "translation": "проводити час на свіжому повітрі",
+      "example": "I spend time outdoors when I've spent the week at a desk."
+    },
+    {
+      "expression": "to take a day trip",
+      "meaning": "to visit another place and return the same day",
+      "translation": "їздити на одноденну екскурсію",
+      "example": "I take a day trip without booking a hotel."
+    },
+    {
+      "expression": "to sleep late",
+      "meaning": "to stay in bed later than usual",
+      "translation": "довго спати вранці",
+      "example": "I sleep late on my first day off."
+    },
+    {
+      "expression": "to get on top of household jobs",
+      "meaning": "to finish household jobs you have fallen behind on",
+      "translation": "надолужувати домашні справи",
+      "example": "I get on top of household jobs before the new week begins."
+    },
+    {
+      "expression": "to make time for family",
+      "meaning": "to ensure you have time to spend with family",
+      "translation": "знаходити час для родини",
+      "example": "I make time for family on Sundays."
+    },
+    {
+      "expression": "to set aside time for myself",
+      "meaning": "to keep some time for your own needs",
+      "translation": "виділяти час для себе",
+      "example": "I set aside time for myself even when family visits."
+    },
+    {
+      "expression": "to try local food",
+      "meaning": "to taste dishes associated with the place you are visiting",
+      "translation": "куштувати місцеву їжу",
+      "example": "I try local food on my first evening in a new place."
+    },
+    {
+      "expression": "to ask for directions",
+      "meaning": "to ask someone to explain the route",
+      "translation": "питати дорогу",
+      "example": "I ask for directions when the map is unclear."
+    },
+    {
+      "expression": "to book ahead",
+      "translation": "бронювати заздалегідь",
+      "meaning": "to reserve something before arriving",
+      "example": "It's cheaper to book ahead in summer."
+    },
+    {
+      "expression": "to go for a bike ride",
+      "meaning": "to ride a bicycle for pleasure",
+      "translation": "кататися на велосипеді",
+      "example": "I go for a bike ride along the canal when it's dry."
+    },
+    {
+      "expression": "to get together",
+      "translation": "збиратися разом",
+      "meaning": "to meet socially",
+      "example": "We try to get together at least once a month."
+    },
+    {
+      "expression": "local wildlife",
+      "translation": "місцева дика фауна",
+      "meaning": "wild animals living nearby",
+      "example": "I enjoy watching local wildlife at sunrise."
+    },
+    {
+      "expression": "to keep my itinerary flexible",
+      "meaning": "to allow time for places you discover on the way",
+      "translation": "залишати час на незаплановані зупинки",
+      "example": "I keep my itinerary flexible in case somebody recommends a stop."
+    },
+    {
+      "expression": "to squeeze in a workout",
+      "meaning": "to find time for physical activity in your day",
+      "translation": "знаходити час на фізичні вправи",
+      "example": "I squeeze in a workout between errands."
+    },
+    {
+      "expression": "a meeting point",
+      "translation": "місце зустрічі",
+      "meaning": "a spot where people arrange to meet",
+      "example": "The entrance is a meeting point for students."
+    },
+    {
+      "expression": "to stay in my pyjamas",
+      "meaning": "to spend part of the day in sleepwear",
+      "translation": "залишатися в піжамі",
+      "example": "I stay in my pyjamas when I have no visitors."
+    },
+    {
+      "expression": "to get back to work feeling rested",
+      "meaning": "to go back to work with renewed energy",
+      "translation": "повертатися на роботу відпочилим",
+      "example": "A proper break helps me get back to work feeling rested."
+    },
+    {
+      "expression": "to plan something to look forward to",
+      "meaning": "to arrange something you will enjoy anticipating",
+      "translation": "планувати щось, чого чекатиму з нетерпінням",
+      "example": "I plan something to look forward to at the end of a busy month."
+    },
+    {
+      "expression": "to balance errands with proper downtime",
+      "meaning": "to allow time for both practical tasks and real rest",
+      "translation": "поєднувати справи з повноцінним відпочинком",
+      "example": "I try to balance errands with proper downtime by keeping my afternoons free."
+    },
+    {
+      "expression": "a lie-in",
+      "meaning": "a chance to stay in bed longer than usual",
+      "translation": "можливість поспати довше",
+      "example": "I realised how little I knew about a lie-in after a late Friday shift."
+    },
+    {
+      "expression": "a nature reserve",
+      "translation": "природний заповідник",
+      "meaning": "land protected for plants and animals",
+      "example": "We visited a nature reserve outside town."
+    },
+    {
+      "expression": "a circle of friends",
+      "translation": "коло друзів",
+      "meaning": "a group of people who know each other socially",
+      "example": "It took time to build a circle of friends in a new town."
+    },
+    {
+      "expression": "to enjoy my own company for a day",
+      "meaning": "to enjoy spending a day on your own",
+      "translation": "радіти дню, присвяченому собі",
+      "example": "I enjoy my own company for a day after a very social week."
+    },
+    {
+      "expression": "a guided tour",
+      "translation": "екскурсія з гідом",
+      "meaning": "a visit led by someone who explains the sights",
+      "example": "We joined a guided tour of the old port."
+    },
+    {
+      "expression": "a change of scenery",
+      "translation": "зміна обстановки",
+      "meaning": "a break from familiar surroundings",
+      "example": "We needed a change of scenery after a week indoors."
+    },
+    {
+      "expression": "to keep someone company",
+      "translation": "скласти комусь компанію",
+      "meaning": "to spend time with someone so they are not alone",
+      "example": "You don't need a special reason to keep someone company."
+    },
+    {
+      "expression": "a walking trail",
+      "translation": "пішохідна стежка",
+      "meaning": "a marked route for walkers",
+      "example": "There's a walking trail around the lake."
+    },
+    {
+      "expression": "a relaxed atmosphere",
+      "translation": "невимушена атмосфера",
+      "meaning": "a setting where people feel comfortable",
+      "example": "The outdoor tables create a relaxed atmosphere."
+    },
+    {
+      "expression": "weekend chores",
+      "meaning": "household tasks done on Saturday or Sunday",
+      "translation": "хатні справи на вихідних",
+      "example": "I finally gave some thought to weekend chores when I moved into my own place."
+    },
+    {
+      "expression": "to go out for a midday meal",
+      "meaning": "to have your midday meal away from home",
+      "translation": "обідати поза домом",
+      "example": "We go out for a midday meal if the weather is good."
+    },
+    {
+      "expression": "to drop in on a friend",
+      "meaning": "to go to see someone you are friends with",
+      "translation": "відвідувати друга",
+      "example": "I drop in on a friend when I have a free morning."
+    },
+    {
+      "expression": "a stopover",
+      "translation": "зупинка в дорозі",
+      "meaning": "a short stay on a longer journey",
+      "example": "We had a stopover in a small seaside town."
+    },
+    {
+      "expression": "to get off the main tourist route",
+      "meaning": "to visit places away from the busiest tourist routes",
+      "translation": "сходити з основних туристичних маршрутів",
+      "example": "I get off the main tourist route when time allows."
+    },
+    {
+      "expression": "to carry a map",
+      "meaning": "to bring a map for navigation",
+      "translation": "брати карту",
+      "example": "I carry a map when the mobile signal is unreliable."
+    },
+    {
+      "expression": "to have a lot in common",
+      "translation": "мати багато спільного",
+      "meaning": "to share many interests or experiences",
+      "example": "We turned out to have a lot in common despite our age difference."
+    },
+    {
+      "expression": "to escape the crowds",
+      "translation": "уникнути натовпу",
+      "meaning": "to get away from busy places",
+      "example": "I arrive early to escape the crowds."
+    },
+    {
+      "expression": "a natural habitat",
+      "translation": "природне середовище існування",
+      "meaning": "the environment in which a species normally lives",
+      "example": "The marsh provides a natural habitat for birds."
+    },
+    {
+      "expression": "out of the way",
+      "translation": "осторонь звичних маршрутів",
+      "meaning": "far from busy areas",
+      "example": "It's a bit out of the way but worth the journey."
+    },
+    {
+      "expression": "a day trip",
+      "meaning": "a visit somewhere and back in one day",
+      "translation": "одноденна поїздка",
+      "example": "We took a day trip to the coast."
+    },
+    {
+      "expression": "a round trip",
+      "translation": "подорож туди й назад",
+      "meaning": "a journey to a place and back",
+      "example": "It's a round trip of about sixty kilometres."
+    },
+    {
+      "expression": "to make time for each other",
+      "translation": "знаходити час одне для одного",
+      "meaning": "to prioritise spending time together",
+      "example": "Busy families have to make time for each other."
+    },
+    {
+      "expression": "a duvet day",
+      "meaning": "a lazy day spent resting at home",
+      "translation": "день відпочинку в ліжку",
+      "example": "After a hectic week I sometimes fancy a duvet day."
+    },
+    {
+      "expression": "a hidden gem",
+      "meaning": "a lovely place few visitors know about",
+      "translation": "маловідоме чудове місце",
+      "example": "That little seaside village was a hidden gem."
+    },
+    {
+      "expression": "a perfect weekend getaway",
+      "translation": "ідеальне місце для відпочинку на вихідних",
+      "meaning": "a great destination for a short break",
+      "example": "That village would make a perfect weekend getaway."
+    },
+    {
+      "expression": "a sense of space",
+      "translation": "відчуття простору",
+      "meaning": "the impression of having plenty of room",
+      "example": "High ceilings give the hall a sense of space."
+    },
+    {
+      "expression": "mutual trust",
+      "translation": "взаємна довіра",
+      "meaning": "confidence that each person can rely on the other",
+      "example": "Our friendship rests on mutual trust."
+    },
+    {
+      "expression": "to travel light",
+      "translation": "подорожувати без зайвих речей",
+      "meaning": "to take very little luggage",
+      "example": "I prefer to travel light on trains."
+    },
+    {
+      "expression": "to be no mean feat",
+      "meaning": "to require considerable skill or effort",
+      "translation": "бути неабияким досягненням",
+      "example": "Believe me, making time for myself is no mean feat."
+    },
+    {
+      "expression": "to disturb wildlife",
+      "translation": "турбувати диких тварин",
+      "meaning": "to interrupt animals in their surroundings",
+      "example": "We stayed on the path so as not to disturb wildlife."
+    },
+    {
+      "expression": "to get my bearings",
+      "meaning": "to work out where I am in unfamiliar surroundings",
+      "translation": "зорієнтуватися на місцевості",
+      "example": "I use the river to get my bearings."
+    },
+    {
+      "expression": "to have a day to myself",
+      "meaning": "to spend a whole day as you choose without other people's demands",
+      "translation": "мати цілий день у своєму розпорядженні",
+      "example": "When I have a day to myself, I take a book to the park and leave my phone at home."
+    },
+    {
+      "expression": "to venture further afield",
+      "translation": "вирушити далі від звичних місць",
+      "meaning": "to explore somewhere more distant",
+      "example": "Next time I'd like to venture further afield."
+    },
+    {
+      "expression": "biodiversity",
+      "translation": "біорізноманіття",
+      "meaning": "the variety of living species in an area",
+      "example": "Our guide explained why biodiversity matters."
+    },
+    {
+      "expression": "to live up to expectations",
+      "translation": "виправдати очікування",
+      "meaning": "to be as good as anticipated",
+      "example": "The venue failed to live up to expectations."
+    },
+    {
+      "expression": "to be on the same wavelength",
+      "translation": "бути на одній хвилі",
+      "meaning": "to understand one another easily",
+      "example": "We seem to be on the same wavelength whenever we plan a trip."
+    },
+    {
+      "expression": "a far cry from",
+      "translation": "зовсім не схожий на",
+      "meaning": "very different from",
+      "example": "The square today is a far cry from the one I remember."
+    },
+    {
+      "expression": "to weather a rough patch",
+      "translation": "пережити важкий період",
+      "meaning": "to get through a difficult period together",
+      "example": "Being honest helped us to weather a rough patch."
+    },
+    {
+      "expression": "a tourist trap",
+      "translation": "пастка для туристів",
+      "meaning": "an overpriced place designed to attract visitors",
+      "example": "The café looked like a tourist trap so we kept walking."
+    },
+    {
+      "expression": "to take a day off",
+      "meaning": "to spend a day away from work or study",
+      "translation": "взяти вихідний",
+      "example": "I took a day off on Friday so I could visit my grandparents."
+    },
+    {
+      "expression": "to leave no trace",
+      "translation": "не залишати слідів",
+      "meaning": "to avoid leaving rubbish or damage behind",
+      "example": "We try to leave no trace whenever we go camping."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      14,
+      12,
+      11,
+      6,
+      18,
+      2,
+      3,
+      19,
+      9,
+      4,
+      7,
+      22,
+      16,
+      5,
+      8,
+      1,
+      21,
+      13,
+      0,
+      17
+    ],
+    "5.5": [
+      39,
+      3,
+      16,
+      2,
+      33,
+      10,
+      26,
+      32,
+      38,
+      17,
+      5,
+      20,
+      28,
+      29,
+      31,
+      25,
+      23,
+      30,
+      4,
+      15
+    ],
+    "6.0": [
+      27,
+      6,
+      42,
+      18,
+      31,
+      29,
+      40,
+      15,
+      8,
+      28,
+      9,
+      23,
+      43,
+      34,
+      7,
+      19,
+      24,
+      41,
+      30,
+      35
+    ],
+    "6.5": [
+      20,
+      37,
+      11,
+      26,
+      43,
+      13,
+      32,
+      12,
+      14,
+      41,
+      33,
+      22,
+      39,
+      36,
+      38,
+      42,
+      21,
+      40,
+      24,
+      27
+    ],
+    "7.0": [
+      55,
+      23,
+      18,
+      44,
+      48,
+      50,
+      17,
+      52,
+      27,
+      49,
+      53,
+      25,
+      21,
+      54,
+      45,
+      16,
+      22,
+      26,
+      19,
+      47
+    ],
+    "7.5": [
+      56,
+      29,
+      49,
+      44,
+      32,
+      48,
+      30,
+      59,
+      46,
+      36,
+      33,
+      28,
+      45,
+      41,
+      51,
+      57,
+      37,
+      58,
+      31,
+      40
+    ],
+    "8.0": [
+      53,
+      43,
+      33,
+      64,
+      38,
+      39,
+      44,
+      62,
+      28,
+      52,
+      35,
+      29,
+      61,
+      34,
+      32,
+      60,
+      46,
+      42,
+      50,
+      63
+    ],
+    "8.5": [
+      55,
+      51,
+      67,
+      43,
+      65,
+      31,
+      38,
+      50,
+      40,
+      68,
+      54,
+      39,
+      41,
+      45,
+      66,
+      69,
+      42,
+      47,
+      60,
+      30
+    ],
+    "9.0": [
+      55,
+      57,
+      70,
+      56,
+      63,
+      54,
+      53,
+      52,
+      59,
+      66,
+      58,
+      67,
+      62,
+      64,
+      61,
+      68,
+      48,
+      71,
+      49,
+      69
+    ]
+  }
+}

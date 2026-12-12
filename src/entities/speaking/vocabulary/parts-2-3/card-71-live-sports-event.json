@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a practice run",
+      "translation": "тренувальна спроба",
+      "meaning": "an attempt before the real event",
+      "example": "The coach suggested a practice run before the race."
+    },
+    {
+      "expression": "a home crowd",
+      "translation": "місцеві вболівальники",
+      "meaning": "fans supporting the local side",
+      "example": "Playing in front of a home crowd can be exciting."
+    },
+    {
+      "expression": "loud music",
+      "translation": "гучна музика",
+      "meaning": "music played at high volume",
+      "example": "I could hear loud music through the wall."
+    },
+    {
+      "expression": "sports commentary",
+      "meaning": "spoken descriptions of the action",
+      "translation": "спортивний коментар",
+      "example": "I learnt a lot about sports commentary while watching a sport I barely knew."
+    },
+    {
+      "expression": "to work on team communication",
+      "meaning": "to improve the way players share information",
+      "translation": "покращувати спілкування в команді",
+      "example": "We work on team communication by calling for the ball clearly."
+    },
+    {
+      "expression": "a guest list",
+      "translation": "список гостей",
+      "meaning": "the names of people invited",
+      "example": "We drew up a guest list over lunch."
+    },
+    {
+      "expression": "to get up to date with the scores",
+      "meaning": "to find out the results you missed",
+      "translation": "переглядати останні результати",
+      "example": "I get up to date with the scores on the bus home."
+    },
+    {
+      "expression": "good teamwork",
+      "meaning": "players working well together",
+      "translation": "злагоджена командна робота",
+      "example": "I learnt a lot about good teamwork after joining a five-a-side team."
+    },
+    {
+      "expression": "to win a medal",
+      "translation": "здобути медаль",
+      "meaning": "to earn an award in a competition",
+      "example": "She was the first in our town to win a medal."
+    },
+    {
+      "expression": "to follow a tournament",
+      "meaning": "to keep track of a competition with several matches",
+      "translation": "стежити за турніром",
+      "example": "I follow a tournament throughout the summer."
+    },
+    {
+      "expression": "a special occasion",
+      "translation": "особлива подія",
+      "meaning": "an important event worth celebrating",
+      "example": "We saved the cake for a special occasion."
+    },
+    {
+      "expression": "a quiet corner",
+      "translation": "тихий куточок",
+      "meaning": "a spot away from activity",
+      "example": "We found a quiet corner near the entrance."
+    },
+    {
+      "expression": "a training session",
+      "translation": "тренування",
+      "meaning": "time devoted to improving performance",
+      "example": "I watched a training session before the event."
+    },
+    {
+      "expression": "to play football with friends",
+      "meaning": "to play an informal game of football with friends",
+      "translation": "грати у футбол із друзями",
+      "example": "I play football with friends in the park on Sundays."
+    },
+    {
+      "expression": "to steer clear of the result until the replay",
+      "meaning": "to avoid learning the result before seeing the delayed broadcast",
+      "translation": "уникати спойлерів до перегляду запису",
+      "example": "I steer clear of the result until the replay by silencing match alerts."
+    },
+    {
+      "expression": "to adapt to a teammate's style",
+      "meaning": "to change your play to suit the way another teammate plays",
+      "translation": "підлаштовуватися під стиль товариша по команді",
+      "example": "I adapt to a teammate's style when we have a new goalkeeper."
+    },
+    {
+      "expression": "to watch a match on TV",
+      "meaning": "to watch a sports match on television",
+      "translation": "дивитися матч по телевізору",
+      "example": "I watch a match on TV when my team plays away."
+    },
+    {
+      "expression": "to tune in for the pre-match coverage",
+      "meaning": "to watch the coverage leading up to the start of a match",
+      "translation": "дивитися передматчеву програму",
+      "example": "I tune in for the pre-match coverage when the line-up is uncertain."
+    },
+    {
+      "expression": "to see a replay of a goal",
+      "meaning": "to watch an important scoring moment again",
+      "translation": "дивитися повтор гола",
+      "example": "I see a replay of a goal to see who provided the pass."
+    },
+    {
+      "expression": "a family gathering",
+      "translation": "родинна зустріч",
+      "meaning": "an occasion when relatives meet",
+      "example": "It started as a family gathering at home."
+    },
+    {
+      "expression": "background noise",
+      "translation": "фоновий шум",
+      "meaning": "sounds behind what you want to hear",
+      "example": "I struggle to concentrate with background noise."
+    },
+    {
+      "expression": "a team captain",
+      "translation": "капітан команди",
+      "meaning": "the player who leads a team",
+      "example": "She became a team captain at eighteen."
+    },
+    {
+      "expression": "a close finish",
+      "translation": "напружений фініш",
+      "meaning": "an ending with little difference between competitors",
+      "example": "We expected a close finish in the final."
+    },
+    {
+      "expression": "to get drawn in by a close finish",
+      "meaning": "to become excited by a contest with a very close result",
+      "translation": "захоплюватися напруженою кінцівкою",
+      "example": "I get drawn in by a close finish even if I don't support either team."
+    },
+    {
+      "expression": "to watch a game with friends",
+      "meaning": "to watch sport together with friends",
+      "translation": "дивитися гру з друзями",
+      "example": "I watch a game with friends when our teams play each other."
+    },
+    {
+      "expression": "to keep the team organised under pressure",
+      "meaning": "to help your team keep its structure when the opposition attacks",
+      "translation": "підтримувати порядок у команді під тиском",
+      "example": "We keep the team organised under pressure by talking constantly."
+    },
+    {
+      "expression": "to cheer for teammates",
+      "meaning": "to show support for the other players on your side",
+      "translation": "вболівати за товаришів по команді",
+      "example": "I cheer for teammates even when I'm on the bench."
+    },
+    {
+      "expression": "replays",
+      "meaning": "recorded moments shown again",
+      "translation": "повтори",
+      "example": "I brought up replays during a disputed goal."
+    },
+    {
+      "expression": "to compare how different broadcasts cover the same event",
+      "meaning": "to look at differences between broadcasters' coverage of one event",
+      "translation": "порівнювати, як різні трансляції висвітлюють ту саму подію",
+      "example": "I compare how different broadcasts cover the same event when a decision is controversial."
+    },
+    {
+      "expression": "to prefer highlights when I am short on time",
+      "meaning": "to choose a brief summary when you cannot watch the whole event",
+      "translation": "віддавати перевагу огляду, коли бракує часу",
+      "example": "I prefer highlights when I am short on time, especially during the week."
+    },
+    {
+      "expression": "to set a record",
+      "translation": "встановити рекорд",
+      "meaning": "to achieve the best result so far",
+      "example": "He hopes to set a record next season."
+    },
+    {
+      "expression": "a lively atmosphere",
+      "translation": "жвава атмосфера",
+      "meaning": "an energetic and cheerful mood",
+      "example": "The band created a lively atmosphere."
+    },
+    {
+      "expression": "a qualifying round",
+      "translation": "відбірковий етап",
+      "meaning": "a stage deciding who can compete further",
+      "example": "He nearly missed a qualifying round after an injury."
+    },
+    {
+      "expression": "to cheer someone on",
+      "translation": "підбадьорювати когось",
+      "meaning": "to shout encouragement to a competitor",
+      "example": "It's exciting to cheer someone on from the stands."
+    },
+    {
+      "expression": "to raise my voice",
+      "translation": "підвищувати голос",
+      "meaning": "to speak more loudly",
+      "example": "I had to raise my voice just to be heard."
+    },
+    {
+      "expression": "to book a venue",
+      "translation": "забронювати місце проведення",
+      "meaning": "to reserve a space for an event",
+      "example": "We had to book a venue months ahead."
+    },
+    {
+      "expression": "to catch the post-match highlights",
+      "meaning": "to watch the important parts of a game after work",
+      "translation": "дивитися найкращі моменти після роботи",
+      "example": "I catch the post-match highlights instead of watching a recording of the whole game."
+    },
+    {
+      "expression": "a constant hum",
+      "translation": "постійний гул",
+      "meaning": "a low continuous noise",
+      "example": "There was a constant hum from the air conditioning."
+    },
+    {
+      "expression": "to sign up for the local side",
+      "meaning": "to become part of a team in your area",
+      "translation": "вступати до місцевої команди",
+      "example": "I hope to sign up for the local side when the season starts."
+    },
+    {
+      "expression": "to do a pre-match warm-up",
+      "meaning": "to prepare your body for a game through light exercise",
+      "translation": "розминатися перед матчем",
+      "example": "We do a pre-match warm-up even for friendly games."
+    },
+    {
+      "expression": "match highlights",
+      "meaning": "the most exciting moments of a game",
+      "translation": "найкращі моменти матчу",
+      "example": "I realised how little I knew about match highlights after missing a match."
+    },
+    {
+      "expression": "to spot a tactical adjustment",
+      "meaning": "to notice when a team changes its approach to the game",
+      "translation": "помічати зміни в тактиці команди",
+      "example": "I sometimes spot a tactical adjustment when a team changes formation."
+    },
+    {
+      "expression": "a tense atmosphere",
+      "translation": "напружена атмосфера",
+      "meaning": "a mood of nervous excitement",
+      "example": "There was a tense atmosphere in the stadium."
+    },
+    {
+      "expression": "to run smoothly",
+      "translation": "проходити без проблем",
+      "meaning": "to happen without disruption",
+      "example": "I wanted everything to run smoothly."
+    },
+    {
+      "expression": "a fierce rival",
+      "translation": "сильний суперник",
+      "meaning": "someone who competes intensely against you",
+      "example": "Her training partner is also a fierce rival."
+    },
+    {
+      "expression": "to check the kick-off time",
+      "meaning": "to check the time at which play will begin",
+      "translation": "дізнаватися час початку матчу",
+      "example": "I check the kick-off time before inviting anyone over."
+    },
+    {
+      "expression": "to keep the noise down",
+      "translation": "поводитися тихіше",
+      "meaning": "to avoid making too much sound",
+      "example": "We asked the group to keep the noise down."
+    },
+    {
+      "expression": "a winning goal",
+      "translation": "переможний гол",
+      "meaning": "a goal that decides the result",
+      "example": "Scoring a winning goal was his childhood dream."
+    },
+    {
+      "expression": "an underdog",
+      "translation": "учасник, якому пророкують поразку",
+      "meaning": "a competitor expected to lose",
+      "example": "Everyone loves seeing an underdog win."
+    },
+    {
+      "expression": "a memorable occasion",
+      "translation": "незабутня подія",
+      "meaning": "an event worth remembering",
+      "example": "The speeches made it a memorable occasion."
+    },
+    {
+      "expression": "a pundit",
+      "meaning": "someone who analyses sport for an audience",
+      "translation": "спортивний експерт",
+      "example": "My favourite pundit explains tactics in plain English."
+    },
+    {
+      "expression": "ear-splitting",
+      "translation": "оглушливий",
+      "meaning": "extremely loud and unpleasant",
+      "example": "The whistle was ear-splitting."
+    },
+    {
+      "expression": "a winning streak",
+      "meaning": "several wins in a row",
+      "translation": "серія перемог",
+      "example": "We went on a winning streak after changing coaches."
+    },
+    {
+      "expression": "edge-of-your-seat excitement",
+      "meaning": "the thrill of watching an uncertain outcome",
+      "translation": "захопливе напруження",
+      "example": "I watch cup finals for the edge-of-your-seat excitement."
+    },
+    {
+      "expression": "a slow-motion replay",
+      "meaning": "a recording shown at reduced speed",
+      "translation": "уповільнений повтор",
+      "example": "The slow-motion replay showed how close the finish was."
+    },
+    {
+      "expression": "to be glued to the screen",
+      "meaning": "to watch with complete attention",
+      "translation": "не відриватися від екрана",
+      "example": "We were glued to the screen throughout the penalty shootout."
+    },
+    {
+      "expression": "a standing ovation",
+      "translation": "овація стоячи",
+      "meaning": "applause given while standing up",
+      "example": "The crowd gave the team a standing ovation."
+    },
+    {
+      "expression": "a narrow victory",
+      "translation": "перемога з мінімальною перевагою",
+      "meaning": "a win by a small margin",
+      "example": "It was a narrow victory decided in the final seconds."
+    },
+    {
+      "expression": "to mark the occasion",
+      "translation": "відзначити подію",
+      "meaning": "to celebrate a significant event",
+      "example": "We took a group photo to mark the occasion."
+    },
+    {
+      "expression": "peak performance",
+      "translation": "найкраща форма",
+      "meaning": "the highest level someone can achieve",
+      "example": "Good preparation is essential for peak performance."
+    },
+    {
+      "expression": "a nail-biter",
+      "meaning": "a contest that keeps you anxious about the result until the end",
+      "translation": "напружений матч із невідомим до кінця результатом",
+      "example": "The final was a nail-biter right down to the last penalty."
+    },
+    {
+      "expression": "to make a comeback",
+      "translation": "повернутися після невдачі",
+      "meaning": "to recover after falling behind",
+      "example": "The team managed to make a comeback after half-time."
+    },
+    {
+      "expression": "to read the game",
+      "meaning": "to anticipate what other players are likely to do next",
+      "translation": "читати гру й передбачати дії гравців",
+      "example": "Our captain reads the game so well that she's often in position before anyone calls for help."
+    },
+    {
+      "expression": "a welcome silence",
+      "translation": "довгоочікувана тиша",
+      "meaning": "quiet that comes as a relief",
+      "example": "There was a welcome silence when the machinery stopped."
+    },
+    {
+      "expression": "to rise to the occasion",
+      "translation": "гідно проявити себе у вирішальний момент",
+      "meaning": "to perform especially well under pressure",
+      "example": "She managed to rise to the occasion in her first final."
+    },
+    {
+      "expression": "to go off without a hitch",
+      "translation": "пройти без жодної заминки",
+      "meaning": "to happen without any problems",
+      "example": "The whole evening seemed to go off without a hitch."
+    },
+    {
+      "expression": "to mark an opponent",
+      "meaning": "to stay close to an opposing player to limit their chances",
+      "translation": "опікати гравця суперника",
+      "example": "Our coach asked me to mark their fastest player at corners."
+    },
+    {
+      "expression": "to tune out distractions",
+      "translation": "не зважати на відволікальні чинники",
+      "meaning": "to stop noticing things that interrupt concentration",
+      "example": "I find it difficult to tune out distractions in a crowd."
+    },
+    {
+      "expression": "the highlight of the day",
+      "translation": "найяскравіша мить дня",
+      "meaning": "the best part of an event",
+      "example": "The surprise visit was the highlight of the day."
+    },
+    {
+      "expression": "a decisive lead",
+      "translation": "вирішальна перевага",
+      "meaning": "an advantage great enough to determine the result",
+      "example": "She took a decisive lead in the last lap."
+    },
+    {
+      "expression": "a career-defining moment",
+      "translation": "визначальний момент кар’єри",
+      "meaning": "an event that shapes how a career is remembered",
+      "example": "Winning abroad was a career-defining moment for him."
+    },
+    {
+      "expression": "to come as a bit of a shock",
+      "meaning": "to be unexpectedly upsetting",
+      "translation": "стати неприємною несподіванкою",
+      "example": "It came as a bit of a shock to find out that my friends kept texting me the score."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      3,
+      7,
+      12,
+      8,
+      2,
+      21,
+      13,
+      16,
+      9,
+      4,
+      11,
+      22,
+      6,
+      14,
+      5,
+      1,
+      19,
+      0,
+      18,
+      17
+    ],
+    "5.5": [
+      17,
+      5,
+      26,
+      15,
+      3,
+      31,
+      20,
+      38,
+      28,
+      25,
+      32,
+      16,
+      10,
+      29,
+      2,
+      4,
+      23,
+      30,
+      33,
+      39
+    ],
+    "6.0": [
+      42,
+      34,
+      31,
+      18,
+      6,
+      8,
+      30,
+      41,
+      29,
+      23,
+      24,
+      9,
+      15,
+      7,
+      40,
+      35,
+      43,
+      19,
+      27,
+      28
+    ],
+    "6.5": [
+      21,
+      42,
+      14,
+      43,
+      27,
+      24,
+      11,
+      36,
+      22,
+      38,
+      13,
+      12,
+      33,
+      32,
+      20,
+      26,
+      37,
+      40,
+      41,
+      39
+    ],
+    "7.0": [
+      52,
+      53,
+      50,
+      16,
+      26,
+      55,
+      49,
+      25,
+      45,
+      17,
+      47,
+      19,
+      27,
+      44,
+      54,
+      23,
+      22,
+      21,
+      18,
+      48
+    ],
+    "7.5": [
+      56,
+      44,
+      36,
+      49,
+      33,
+      30,
+      58,
+      28,
+      48,
+      51,
+      45,
+      31,
+      32,
+      41,
+      40,
+      37,
+      57,
+      59,
+      29,
+      46
+    ],
+    "8.0": [
+      50,
+      33,
+      34,
+      32,
+      46,
+      62,
+      28,
+      29,
+      53,
+      42,
+      60,
+      61,
+      38,
+      52,
+      64,
+      44,
+      63,
+      43,
+      35,
+      39
+    ],
+    "8.5": [
+      31,
+      38,
+      66,
+      42,
+      39,
+      65,
+      43,
+      45,
+      50,
+      54,
+      55,
+      60,
+      30,
+      40,
+      69,
+      68,
+      41,
+      47,
+      67,
+      51
+    ],
+    "9.0": [
+      56,
+      55,
+      71,
+      54,
+      61,
+      67,
+      68,
+      53,
+      52,
+      58,
+      70,
+      64,
+      63,
+      66,
+      59,
+      57,
+      49,
+      62,
+      48,
+      69
+    ]
+  }
+}

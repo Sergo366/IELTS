@@ -72,6 +72,7 @@ a:focus-visible { outline: 2px solid #27886a; outline-offset: 3px; }
 main { grid-area: main; padding: clamp(20px, 0vw, 30px); }
 .content { max-width: 760px; margin-inline: auto; }
 .eyebrow { color: var(--green); font-size: 12px; font-weight: 750; letter-spacing: .12em; }
+.part-label { margin: 12px 0 24px; font-size: 26px; }
 h1 { margin: 12px 0 24px; font-size: clamp(36px, 5vw, 64px); letter-spacing: -.055em; line-height: 1.05; }
 #parts { display: grid; gap: 4px; margin: 8px 0 0 12px; }
 #parts a { padding: 9px 12px; text-decoration: none; border-radius: 8px; }
@@ -91,7 +92,12 @@ h1 { margin: 12px 0 24px; font-size: clamp(36px, 5vw, 64px); letter-spacing: -.0
   border-radius: 16px;
 }
 
-#practice h2 { margin: 0; font-size: clamp(20px, 3vw, 26px); letter-spacing: -.025em; }
+.practice-title {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 700;
+}
 .duration { color: #4b6257; margin: 8px 0 22px; font-size: 14px; }
 #practice li { padding-inline-start: 5px; margin-bottom: 10px; line-height: 1.5; }
 #practice ol, #practice ul { margin: 0; padding-inline-start: 22px; }
@@ -165,7 +171,6 @@ footer { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 24px; font-
   }
 }
 
-.source-link { display: inline-block; margin-top: 20px; color: var(--green); }
 
 #practice h3 { margin: 0 0 12px; font-size: 16px; }
 

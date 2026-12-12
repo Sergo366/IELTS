@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a practice session",
+      "translation": "практичне заняття",
+      "meaning": "time spent training a skill",
+      "example": "We have a practice session every Tuesday."
+    },
+    {
+      "expression": "a childhood memory",
+      "translation": "дитячий спогад",
+      "meaning": "something remembered from early life",
+      "example": "The smell brought back a childhood memory."
+    },
+    {
+      "expression": "a good listener",
+      "translation": "уважний слухач",
+      "meaning": "someone who gives others their full attention",
+      "example": "She's a good listener even when she's tired."
+    },
+    {
+      "expression": "a local custom",
+      "translation": "місцевий звичай",
+      "meaning": "a practice common in one area",
+      "example": "Sharing bread is a local custom here."
+    },
+    {
+      "expression": "to compare different accounts of an event",
+      "meaning": "to look for similarities and differences between descriptions of one event",
+      "translation": "порівнювати різні описи події",
+      "example": "I compare different accounts of an event because witnesses can remember different details."
+    },
+    {
+      "expression": "to learn by doing",
+      "translation": "навчатися на практиці",
+      "meaning": "to gain skills through direct experience",
+      "example": "I prefer to learn by doing rather than watching."
+    },
+    {
+      "expression": "to lose myself in a story",
+      "meaning": "to become completely involved in what you are reading",
+      "translation": "занурюватися в історію",
+      "example": "I lose myself in a story more easily when the room is quiet."
+    },
+    {
+      "expression": "a warm smile",
+      "translation": "привітна усмішка",
+      "meaning": "a friendly expression that puts others at ease",
+      "example": "He greeted me with a warm smile."
+    },
+    {
+      "expression": "a folk song",
+      "translation": "народна пісня",
+      "meaning": "a traditional song from a community",
+      "example": "My aunt taught us a folk song."
+    },
+    {
+      "expression": "to read on my phone",
+      "meaning": "to read text using a phone screen",
+      "translation": "читати на телефоні",
+      "example": "I read on my phone when I've left my book at home."
+    },
+    {
+      "expression": "to remember clearly",
+      "translation": "чітко пам’ятати",
+      "meaning": "to recall something in detail",
+      "example": "I still seem to remember clearly what she said."
+    },
+    {
+      "expression": "to walk around a historic site",
+      "meaning": "to walk through a place associated with past events",
+      "translation": "гуляти історичним місцем",
+      "example": "I walk around a historic site so I can see how the buildings fit together."
+    },
+    {
+      "expression": "to stay calm",
+      "translation": "зберігати спокій",
+      "meaning": "to avoid becoming upset under pressure",
+      "example": "She manages to stay calm when everyone else panics."
+    },
+    {
+      "expression": "to notice whose stories are missing from an account",
+      "meaning": "to recognise which people's experiences an account leaves out",
+      "translation": "помічати, чиїх історій немає в описі",
+      "example": "I notice whose stories are missing from an account by asking who was able to write things down."
+    },
+    {
+      "expression": "to read about the past",
+      "meaning": "to read about events or lives in earlier times",
+      "translation": "читати про минуле",
+      "example": "I read about the past before visiting a historic town."
+    },
+    {
+      "expression": "to set a book aside if I lose interest",
+      "meaning": "to stop reading a book that no longer interests you",
+      "translation": "відкладати книжку, якщо втрачаю інтерес",
+      "example": "I set a book aside if I lose interest if I'm still struggling after a few chapters."
+    },
+    {
+      "expression": "to copy a technique",
+      "translation": "повторити прийом",
+      "meaning": "to imitate a way of doing something",
+      "example": "It's easier to copy a technique when someone shows you slowly."
+    },
+    {
+      "expression": "to read an article for the gist",
+      "meaning": "to read quickly to understand the main points",
+      "translation": "побіжно переглядати довгу статтю",
+      "example": "I read an article for the gist before deciding whether to save it."
+    },
+    {
+      "expression": "to read a few pages at night",
+      "meaning": "to read a small amount before sleeping",
+      "translation": "читати кілька сторінок увечері",
+      "example": "I read a few pages at night to unwind."
+    },
+    {
+      "expression": "to read for half an hour",
+      "meaning": "to spend thirty minutes reading",
+      "translation": "читати пів години",
+      "example": "I read for half an hour after dinner."
+    },
+    {
+      "expression": "to look beyond chronology to causes",
+      "meaning": "to look for reasons behind events rather than memorising their dates",
+      "translation": "дивитися далі за дати, щоб зрозуміти причини",
+      "example": "I look beyond chronology to causes when several events happen close together."
+    },
+    {
+      "expression": "to annotate the margins",
+      "meaning": "to write short comments beside the printed text",
+      "translation": "робити нотатки на полях",
+      "example": "I annotate the margins when a passage raises a question."
+    },
+    {
+      "expression": "to put a decision in its historical context",
+      "meaning": "to consider a decision alongside the conditions of its own era",
+      "translation": "розглядати рішення в його історичному контексті",
+      "example": "I put a decision in its historical context before judging it by today's standards."
+    },
+    {
+      "expression": "a familiar scene",
+      "translation": "знайома картина",
+      "meaning": "a sight you recognise",
+      "example": "The photo showed a familiar scene from my school days."
+    },
+    {
+      "expression": "competing interpretations",
+      "meaning": "different explanations of the same evidence",
+      "translation": "різні тлумачення події",
+      "example": "I finally gave some thought to competing interpretations when comparing two textbooks."
+    },
+    {
+      "expression": "a national holiday",
+      "translation": "національне свято",
+      "meaning": "a day celebrated across a country",
+      "example": "The parade takes place on a national holiday."
+    },
+    {
+      "expression": "to enquire into ordinary life in the past",
+      "meaning": "to ask how ordinary people lived in a particular period",
+      "translation": "питати, яким було повсякденне життя в той час",
+      "example": "I enquire into ordinary life in the past rather than focusing only on kings and battles."
+    },
+    {
+      "expression": "at my own pace",
+      "translation": "у власному темпі",
+      "meaning": "as fast or slowly as suits me",
+      "example": "Recorded lessons let me work at my own pace."
+    },
+    {
+      "expression": "to make steady progress",
+      "translation": "стабільно просуватися",
+      "meaning": "to improve gradually and consistently",
+      "example": "Short lessons helped me to make steady progress."
+    },
+    {
+      "expression": "good company",
+      "translation": "приємний співрозмовник",
+      "meaning": "someone enjoyable to spend time with",
+      "example": "He's good company on long journeys."
+    },
+    {
+      "expression": "down-to-earth",
+      "translation": "простий у спілкуванні",
+      "meaning": "practical and unpretentious",
+      "example": "Despite her success she's remarkably down-to-earth."
+    },
+    {
+      "expression": "a vivid memory",
+      "translation": "яскравий спогад",
+      "meaning": "a very clear recollection",
+      "example": "I have a vivid memory of that afternoon."
+    },
+    {
+      "expression": "a practical demonstration",
+      "translation": "показ на практиці",
+      "meaning": "an example performed in front of learners",
+      "example": "We started with a practical demonstration before trying it ourselves."
+    },
+    {
+      "expression": "to look at a photograph from years ago",
+      "meaning": "to look at a photograph taken long ago",
+      "translation": "бачити стару фотографію",
+      "example": "I look at a photograph from years ago to see how my street has changed."
+    },
+    {
+      "expression": "to follow the news on the web",
+      "meaning": "to read news reports on the internet",
+      "translation": "читати новини онлайн",
+      "example": "I follow the news on the web over breakfast."
+    },
+    {
+      "expression": "a traditional costume",
+      "translation": "традиційне вбрання",
+      "meaning": "clothing associated with a cultural tradition",
+      "example": "My cousin wore a traditional costume for the dance."
+    },
+    {
+      "expression": "to see a period film",
+      "meaning": "to see a film set in the past",
+      "translation": "дивитися історичний фільм",
+      "example": "I see a period film when the costumes and setting look convincing."
+    },
+    {
+      "expression": "firsthand accounts",
+      "meaning": "descriptions by people who witnessed events",
+      "translation": "свідчення очевидців",
+      "example": "I brought up firsthand accounts while reading a wartime diary."
+    },
+    {
+      "expression": "to bring something to read on a trip",
+      "meaning": "to bring a book when travelling",
+      "translation": "брати книжку в дорогу",
+      "example": "I bring something to read on a trip in case the train is delayed."
+    },
+    {
+      "expression": "a good opening chapter",
+      "meaning": "a first section that makes you want to keep reading",
+      "translation": "вдалий початковий розділ",
+      "example": "I finally gave some thought to a good opening chapter while browsing in the library."
+    },
+    {
+      "expression": "considerate",
+      "translation": "уважний до інших",
+      "meaning": "careful about other people's needs",
+      "example": "He's considerate enough to ask before giving advice."
+    },
+    {
+      "expression": "to jog my memory",
+      "translation": "освіжити мою пам’ять",
+      "meaning": "to help me recall something",
+      "example": "I looked through photos to jog my memory."
+    },
+    {
+      "expression": "to trace the development of a place",
+      "meaning": "to follow the changes in an area across many years",
+      "translation": "простежувати, як місце змінювалося з часом",
+      "example": "I trace the development of a place through maps drawn decades apart."
+    },
+    {
+      "expression": "to build on the basics",
+      "translation": "спиратися на базові знання",
+      "meaning": "to develop skills using what you already know",
+      "example": "You need to build on the basics before trying advanced techniques."
+    },
+    {
+      "expression": "from generation to generation",
+      "translation": "з покоління в покоління",
+      "meaning": "passed from older people to younger ones",
+      "example": "The recipe travels from generation to generation."
+    },
+    {
+      "expression": "a lasting impression",
+      "translation": "незабутнє враження",
+      "meaning": "an effect that remains in your mind",
+      "example": "That first meeting made a lasting impression on me."
+    },
+    {
+      "expression": "to bring out the best in people",
+      "translation": "допомагати людям розкритися",
+      "meaning": "to help others show their strongest qualities",
+      "example": "She seems to bring out the best in people without even trying."
+    },
+    {
+      "expression": "to break it down",
+      "translation": "розкласти це на частини",
+      "meaning": "to divide a difficult task into simpler steps",
+      "example": "My tutor knew how to break it down for beginners."
+    },
+    {
+      "expression": "quiet confidence",
+      "translation": "спокійна впевненість",
+      "meaning": "self-belief without showing off",
+      "example": "I admire his quiet confidence in unfamiliar situations."
+    },
+    {
+      "expression": "to keep a tradition alive",
+      "translation": "підтримувати традицію",
+      "meaning": "to continue practising a custom",
+      "example": "Families meet each year to keep a tradition alive."
+    },
+    {
+      "expression": "to learn from scratch",
+      "translation": "навчитися з нуля",
+      "meaning": "to begin with no previous knowledge",
+      "example": "I had to learn from scratch because nobody at home could teach me."
+    },
+    {
+      "expression": "a sense of the past",
+      "translation": "відчуття минулого",
+      "meaning": "an idea of what life was like before our time",
+      "example": "He reads old diaries to get a sense of the past."
+    },
+    {
+      "expression": "a dog-eared copy",
+      "meaning": "a well-used book with bent page corners",
+      "translation": "зачитаний примірник із загнутими кутиками",
+      "example": "I still own a dog-eared copy of my first novel."
+    },
+    {
+      "expression": "to take me back",
+      "translation": "навіяти мені спогади",
+      "meaning": "to remind me strongly of the past",
+      "example": "It only takes one song to take me back to that summer."
+    },
+    {
+      "expression": "to take a while to sink in",
+      "meaning": "to take time to be fully understood",
+      "translation": "потребувати часу для усвідомлення",
+      "example": "It took a while to sink in that the two eyewitness accounts contradicted each other."
+    },
+    {
+      "expression": "to lose my place",
+      "meaning": "to forget which line or page I was reading",
+      "translation": "загубити місце в тексті",
+      "example": "I lose my place if someone interrupts me."
+    },
+    {
+      "expression": "to get the hang of checking a historical claim",
+      "meaning": "to learn how to do something through practice",
+      "translation": "навчитися перевірити історичне твердження",
+      "example": "It took me a while to get the hang of checking a historical claim."
+    },
+    {
+      "expression": "a page-turner",
+      "meaning": "a book so gripping that you keep reading",
+      "translation": "книжка, від якої важко відірватися",
+      "example": "It was a real page-turner and I finished it on the train."
+    },
+    {
+      "expression": "a gap in my knowledge",
+      "translation": "прогалина в моїх знаннях",
+      "meaning": "something relevant I have yet to learn",
+      "example": "The first exercise revealed a gap in my knowledge."
+    },
+    {
+      "expression": "to look for a source from the time",
+      "meaning": "to find evidence produced while the event was happening",
+      "translation": "шукати джерело з тієї доби",
+      "example": "I look for a source from the time such as a letter written that week."
+    },
+    {
+      "expression": "to put people at ease",
+      "translation": "допомагати людям почуватися невимушено",
+      "meaning": "to help others relax",
+      "example": "He uses gentle humour to put people at ease."
+    },
+    {
+      "expression": "a tall order",
+      "meaning": "something that is particularly difficult to achieve",
+      "translation": "непросте завдання",
+      "example": "At first, checking a historical claim seemed like a tall order."
+    },
+    {
+      "expression": "a blur",
+      "translation": "щось нечітке в пам’яті",
+      "meaning": "a period you can barely remember clearly",
+      "example": "The rest of the day is a blur."
+    },
+    {
+      "expression": "cultural identity",
+      "translation": "культурна ідентичність",
+      "meaning": "a sense of connection to a culture",
+      "example": "Music is part of our cultural identity."
+    },
+    {
+      "expression": "to take an account with a pinch of salt",
+      "meaning": "to treat a story as possibly exaggerated or inaccurate",
+      "translation": "ставитися до розповіді з певною недовірою",
+      "example": "I take that account with a pinch of salt because the writer was defending his own decision."
+    },
+    {
+      "expression": "to sink in",
+      "translation": "вкластися в голові",
+      "meaning": "to become fully understood",
+      "example": "I needed a day for the lesson to sink in."
+    },
+    {
+      "expression": "unassuming",
+      "translation": "скромний",
+      "meaning": "not drawing attention to your achievements",
+      "example": "She's so unassuming that few people know what she's achieved."
+    },
+    {
+      "expression": "deeply rooted",
+      "translation": "глибоко вкорінений",
+      "meaning": "firmly established over a long period",
+      "example": "The custom is deeply rooted in village life."
+    },
+    {
+      "expression": "to piece together the past",
+      "meaning": "to use separate clues to work out what happened in earlier times",
+      "translation": "відтворювати минуле за окремими свідченнями",
+      "example": "We pieced together the past of our street using old maps and my neighbour's photographs."
+    },
+    {
+      "expression": "etched in my memory",
+      "translation": "закарбований у моїй пам’яті",
+      "meaning": "remembered very clearly for a long time",
+      "example": "That scene is still etched in my memory."
+    },
+    {
+      "expression": "to have a way with people",
+      "translation": "уміти знаходити підхід до людей",
+      "meaning": "to connect with others naturally",
+      "example": "He seems to have a way with people even in awkward situations."
+    },
+    {
+      "expression": "to unlearn a habit",
+      "translation": "позбутися засвоєної звички",
+      "meaning": "to stop doing something previously learnt",
+      "example": "It's hard to unlearn a habit you've had for years."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      7,
+      22,
+      6,
+      21,
+      18,
+      11,
+      3,
+      0,
+      2,
+      5,
+      16,
+      14,
+      19,
+      13,
+      4,
+      17,
+      8,
+      12,
+      9,
+      1
+    ],
+    "5.5": [
+      5,
+      2,
+      38,
+      3,
+      39,
+      29,
+      20,
+      17,
+      4,
+      28,
+      16,
+      31,
+      15,
+      25,
+      10,
+      33,
+      26,
+      32,
+      23,
+      30
+    ],
+    "6.0": [
+      7,
+      6,
+      9,
+      23,
+      18,
+      15,
+      31,
+      30,
+      24,
+      40,
+      41,
+      43,
+      34,
+      28,
+      42,
+      8,
+      27,
+      35,
+      29,
+      19
+    ],
+    "6.5": [
+      26,
+      40,
+      20,
+      27,
+      43,
+      12,
+      33,
+      41,
+      14,
+      39,
+      11,
+      37,
+      13,
+      32,
+      36,
+      24,
+      42,
+      38,
+      21,
+      22
+    ],
+    "7.0": [
+      21,
+      25,
+      47,
+      52,
+      16,
+      18,
+      50,
+      26,
+      19,
+      45,
+      54,
+      27,
+      44,
+      55,
+      22,
+      49,
+      48,
+      17,
+      53,
+      23
+    ],
+    "7.5": [
+      51,
+      28,
+      36,
+      58,
+      56,
+      37,
+      30,
+      44,
+      33,
+      59,
+      49,
+      46,
+      32,
+      41,
+      40,
+      29,
+      45,
+      57,
+      31,
+      48
+    ],
+    "8.0": [
+      50,
+      44,
+      60,
+      64,
+      28,
+      35,
+      42,
+      29,
+      61,
+      33,
+      39,
+      52,
+      38,
+      43,
+      32,
+      34,
+      53,
+      46,
+      62,
+      63
+    ],
+    "8.5": [
+      51,
+      30,
+      41,
+      65,
+      38,
+      66,
+      31,
+      47,
+      45,
+      55,
+      69,
+      43,
+      39,
+      60,
+      42,
+      54,
+      50,
+      40,
+      67,
+      68
+    ],
+    "9.0": [
+      55,
+      63,
+      53,
+      56,
+      59,
+      62,
+      70,
+      71,
+      49,
+      68,
+      69,
+      52,
+      66,
+      57,
+      54,
+      61,
+      48,
+      64,
+      58,
+      67
+    ]
+  }
+}

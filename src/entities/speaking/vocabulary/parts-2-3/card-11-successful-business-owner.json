@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a good listener",
+      "translation": "уважний слухач",
+      "meaning": "someone who gives others their full attention",
+      "example": "She's a good listener even when she's tired."
+    },
+    {
+      "expression": "a small firm",
+      "translation": "невелика компанія",
+      "meaning": "a business with few employees",
+      "example": "My cousin runs a small firm with two friends."
+    },
+    {
+      "expression": "a full-time job",
+      "translation": "робота на повну ставку",
+      "meaning": "work covering the usual working week",
+      "example": "I wanted a full-time job after graduation."
+    },
+    {
+      "expression": "work experience",
+      "meaning": "practical knowledge gained in a workplace",
+      "translation": "досвід роботи",
+      "example": "I finally gave some thought to work experience during the school holidays."
+    },
+    {
+      "expression": "a small amount",
+      "translation": "невелика сума",
+      "meaning": "a little money",
+      "example": "I put aside a small amount each week."
+    },
+    {
+      "expression": "to attract customers",
+      "translation": "залучати клієнтів",
+      "meaning": "to get people interested in buying",
+      "example": "They offer samples to attract customers."
+    },
+    {
+      "expression": "a warm smile",
+      "translation": "привітна усмішка",
+      "meaning": "a friendly expression that puts others at ease",
+      "example": "He greeted me with a warm smile."
+    },
+    {
+      "expression": "to talk to people in my field",
+      "meaning": "to talk to people working in the same profession",
+      "translation": "спілкуватися з людьми зі своєї галузі",
+      "example": "I talk to people in my field at local meetups."
+    },
+    {
+      "expression": "a flexible schedule",
+      "translation": "гнучкий розклад",
+      "meaning": "working hours that can be adjusted",
+      "example": "She appreciates a flexible schedule during the school holidays."
+    },
+    {
+      "expression": "to compare prices",
+      "translation": "порівнювати ціни",
+      "meaning": "to check which option costs less",
+      "example": "I use my phone to compare prices."
+    },
+    {
+      "expression": "a team meeting",
+      "translation": "командна нарада",
+      "meaning": "a discussion between people working together",
+      "example": "We start Monday with a team meeting."
+    },
+    {
+      "expression": "to weigh up whether I need something",
+      "meaning": "to decide if you have a real use for an item",
+      "translation": "зважувати, чи справді мені потрібна річ",
+      "example": "I weigh up whether I need something before adding it to my basket."
+    },
+    {
+      "expression": "a monthly budget",
+      "translation": "місячний бюджет",
+      "meaning": "a spending plan for one month",
+      "example": "I stick to a monthly budget for clothes."
+    },
+    {
+      "expression": "to put my name forward",
+      "meaning": "to offer yourself as a candidate",
+      "translation": "пропонувати свою кандидатуру",
+      "example": "I decided to put my name forward for the student committee."
+    },
+    {
+      "expression": "to make a profit",
+      "translation": "отримати прибуток",
+      "meaning": "to earn more than you spend",
+      "example": "It took a year to make a profit."
+    },
+    {
+      "expression": "to find out about a programme",
+      "meaning": "to seek details of a programme",
+      "translation": "дізнаватися про програму",
+      "example": "I want to find out about a programme that a classmate recommended."
+    },
+    {
+      "expression": "to stay calm",
+      "translation": "зберігати спокій",
+      "meaning": "to avoid becoming upset under pressure",
+      "example": "She manages to stay calm when everyone else panics."
+    },
+    {
+      "expression": "to return a shirt that does not fit",
+      "meaning": "to give an unsuitable shirt back to the seller",
+      "translation": "повертати сорочку, яка не підійшла",
+      "example": "I return a shirt that does not fit while I still have the receipt."
+    },
+    {
+      "expression": "to make the most of a chance",
+      "meaning": "to use a promising opportunity well",
+      "translation": "якнайкраще використовувати нагоду",
+      "example": "I try to make the most of a chance when the timing feels right."
+    },
+    {
+      "expression": "to buy food once a week",
+      "meaning": "to purchase groceries on a weekly basis",
+      "translation": "купувати продукти раз на тиждень",
+      "example": "I buy food once a week on Sunday mornings."
+    },
+    {
+      "expression": "to read the returns policy",
+      "meaning": "to find out how a shop handles unwanted purchases",
+      "translation": "перевіряти правила повернення",
+      "example": "I read the returns policy when buying shoes online."
+    },
+    {
+      "expression": "to think over an offer",
+      "meaning": "to consider whether to accept a proposal",
+      "translation": "обмірковувати пропозицію",
+      "example": "I need time to think over an offer before I commit."
+    },
+    {
+      "expression": "to get a chance to travel",
+      "meaning": "to have an occasion to visit another place",
+      "translation": "отримувати нагоду подорожувати",
+      "example": "I rarely get a chance to travel during term time."
+    },
+    {
+      "expression": "to save up",
+      "translation": "накопичувати гроші",
+      "meaning": "to gradually collect money for something",
+      "example": "It took months to save up for a bicycle."
+    },
+    {
+      "expression": "a business partner",
+      "translation": "діловий партнер",
+      "meaning": "someone who shares ownership or management",
+      "example": "He needed a business partner with marketing experience."
+    },
+    {
+      "expression": "good company",
+      "translation": "приємний співрозмовник",
+      "meaning": "someone enjoyable to spend time with",
+      "example": "He's good company on long journeys."
+    },
+    {
+      "expression": "new openings",
+      "meaning": "recent opportunities to apply for a position",
+      "translation": "нові можливості",
+      "example": "I started thinking about new openings while looking for my first job."
+    },
+    {
+      "expression": "to shop around for something durable",
+      "meaning": "to compare sellers to find a product that will last",
+      "translation": "шукати довговічну річ у різних магазинах",
+      "example": "I shop around for something durable before replacing an appliance."
+    },
+    {
+      "expression": "to make contacts through volunteering",
+      "meaning": "to meet useful contacts while doing unpaid community work",
+      "translation": "налагоджувати контакти завдяки волонтерству",
+      "example": "I make contacts through volunteering at a community festival."
+    },
+    {
+      "expression": "to divide up the work",
+      "translation": "розподілити роботу",
+      "meaning": "to give different tasks to different people",
+      "example": "We met to divide up the work fairly."
+    },
+    {
+      "expression": "a steady income",
+      "translation": "стабільний дохід",
+      "meaning": "money earned on a regular basis",
+      "example": "I value a steady income more than occasional bonuses."
+    },
+    {
+      "expression": "start-up costs",
+      "translation": "початкові витрати",
+      "meaning": "expenses involved in launching a business",
+      "example": "Rent was the biggest item in our start-up costs."
+    },
+    {
+      "expression": "down-to-earth",
+      "translation": "простий у спілкуванні",
+      "meaning": "practical and unpretentious",
+      "example": "Despite her success she's remarkably down-to-earth."
+    },
+    {
+      "expression": "within my budget",
+      "translation": "у межах мого бюджету",
+      "meaning": "affordable with the money available",
+      "example": "The smaller model was within my budget."
+    },
+    {
+      "expression": "to enrol on a course",
+      "meaning": "to put your name on a class list",
+      "translation": "записуватися на заняття",
+      "example": "I hope to enrol on a course during the holidays."
+    },
+    {
+      "expression": "impulse buying",
+      "meaning": "buying things without planning to",
+      "translation": "імпульсивні покупки",
+      "example": "I brought up impulse buying after checking my bank statement."
+    },
+    {
+      "expression": "to gain experience",
+      "translation": "набути досвіду",
+      "meaning": "to develop knowledge through practice",
+      "example": "I volunteered to gain experience before applying."
+    },
+    {
+      "expression": "value for money",
+      "meaning": "quality worth the price paid",
+      "translation": "співвідношення ціни та якості",
+      "example": "I finally gave some thought to value for money when buying a new backpack."
+    },
+    {
+      "expression": "a training course",
+      "meaning": "a series of lessons to develop skills",
+      "translation": "навчальний курс",
+      "example": "I realised how little I knew about a training course when my manager suggested one."
+    },
+    {
+      "expression": "a job offer",
+      "meaning": "an invitation to take a paid position",
+      "translation": "пропозиція роботи",
+      "example": "I learnt a lot about a job offer after a second interview."
+    },
+    {
+      "expression": "an unexpected expense",
+      "translation": "непередбачена витрата",
+      "meaning": "a cost you had not planned for",
+      "example": "A broken laptop was an unexpected expense."
+    },
+    {
+      "expression": "to resist impulse purchases",
+      "meaning": "to resist buying things without thinking first",
+      "translation": "уникати імпульсивних покупок",
+      "example": "I resist impulse purchases by leaving items in my basket overnight."
+    },
+    {
+      "expression": "considerate",
+      "translation": "уважний до інших",
+      "meaning": "careful about other people's needs",
+      "example": "He's considerate enough to ask before giving advice."
+    },
+    {
+      "expression": "word of mouth",
+      "translation": "усні рекомендації",
+      "meaning": "information shared through personal recommendations",
+      "example": "Most of their orders come through word of mouth."
+    },
+    {
+      "expression": "to cut back on spending",
+      "translation": "скоротити витрати",
+      "meaning": "to spend less than before",
+      "example": "I started cooking at home to cut back on spending."
+    },
+    {
+      "expression": "to bring out the best in people",
+      "translation": "допомагати людям розкритися",
+      "meaning": "to help others show their strongest qualities",
+      "example": "She seems to bring out the best in people without even trying."
+    },
+    {
+      "expression": "to put myself forward",
+      "meaning": "to offer yourself as a candidate",
+      "translation": "висувати свою кандидатуру",
+      "example": "I decided to put myself forward for the student committee."
+    },
+    {
+      "expression": "job satisfaction",
+      "translation": "задоволення від роботи",
+      "meaning": "a feeling of fulfilment at work",
+      "example": "For me, job satisfaction depends on seeing results."
+    },
+    {
+      "expression": "to break even",
+      "translation": "вийти в нуль",
+      "meaning": "to cover expenses without making a profit",
+      "example": "We sold just enough to break even."
+    },
+    {
+      "expression": "a competitive edge",
+      "translation": "конкурентна перевага",
+      "meaning": "something that helps a business outperform rivals",
+      "example": "Fast delivery gives them a competitive edge."
+    },
+    {
+      "expression": "to delegate tasks",
+      "translation": "делегувати завдання",
+      "meaning": "to give others responsibility for specific jobs",
+      "example": "Our manager knows when to delegate tasks."
+    },
+    {
+      "expression": "a loyal customer base",
+      "translation": "коло постійних клієнтів",
+      "meaning": "a group of buyers who keep returning",
+      "example": "My neighbour built a loyal customer base by remembering every order."
+    },
+    {
+      "expression": "quiet confidence",
+      "translation": "спокійна впевненість",
+      "meaning": "self-belief without showing off",
+      "example": "I admire his quiet confidence in unfamiliar situations."
+    },
+    {
+      "expression": "to make ends meet",
+      "translation": "зводити кінці з кінцями",
+      "meaning": "to cover basic living costs",
+      "example": "Some students work weekends to make ends meet."
+    },
+    {
+      "expression": "a rip-off",
+      "meaning": "something that costs far more than it is worth",
+      "translation": "невиправдано дорога покупка",
+      "example": "That tiny bottle of water was a rip-off."
+    },
+    {
+      "expression": "to be my strong suit",
+      "meaning": "to be something you do particularly well",
+      "translation": "бути моєю сильною стороною",
+      "example": "I wouldn't say sticking to a shopping budget is my strong suit."
+    },
+    {
+      "expression": "to take the lead",
+      "translation": "взяти на себе керівництво",
+      "meaning": "to guide others on a task",
+      "example": "I volunteered to take the lead on the presentation."
+    },
+    {
+      "expression": "an impulse buy",
+      "meaning": "something bought on a sudden urge",
+      "translation": "спонтанна покупка",
+      "example": "My bright yellow coat was an impulse buy."
+    },
+    {
+      "expression": "to take me aback",
+      "meaning": "to surprise me so much that I pause",
+      "translation": "приголомшити мене",
+      "example": "I was taken aback when I realised that the discount only applied to the second item."
+    },
+    {
+      "expression": "to put people at ease",
+      "translation": "допомагати людям почуватися невимушено",
+      "meaning": "to help others relax",
+      "example": "He uses gentle humour to put people at ease."
+    },
+    {
+      "expression": "to put money aside",
+      "translation": "відкладати гроші",
+      "meaning": "to reserve money for later",
+      "example": "I try to put money aside as soon as I get paid."
+    },
+    {
+      "expression": "a gap in the market",
+      "translation": "незаповнена ніша на ринку",
+      "meaning": "a customer need that few businesses meet",
+      "example": "She spotted a gap in the market for affordable repairs."
+    },
+    {
+      "expression": "staff turnover",
+      "translation": "плинність кадрів",
+      "meaning": "the rate at which employees leave and are replaced",
+      "example": "Better working hours helped reduce staff turnover."
+    },
+    {
+      "expression": "unassuming",
+      "translation": "скромний",
+      "meaning": "not drawing attention to your achievements",
+      "example": "She's so unassuming that few people know what she's achieved."
+    },
+    {
+      "expression": "to stay afloat",
+      "translation": "утриматися на плаву",
+      "meaning": "to keep operating despite financial difficulty",
+      "example": "The shop relied on local orders to stay afloat."
+    },
+    {
+      "expression": "to get a foot in the door",
+      "meaning": "to gain a first opportunity that may lead to others",
+      "translation": "отримати перший шанс закріпитися у певній сфері",
+      "example": "That summer internship helped me get a foot in the door at a design studio."
+    },
+    {
+      "expression": "worth every penny",
+      "translation": "вартий кожної витраченої копійки",
+      "meaning": "fully deserving the money spent",
+      "example": "The course was expensive but worth every penny."
+    },
+    {
+      "expression": "to pull together",
+      "translation": "діяти спільно",
+      "meaning": "to cooperate towards a common aim",
+      "example": "We had to pull together to finish on time."
+    },
+    {
+      "expression": "to have a way with people",
+      "translation": "уміти знаходити підхід до людей",
+      "meaning": "to connect with others naturally",
+      "example": "He seems to have a way with people even in awkward situations."
+    },
+    {
+      "expression": "to come as a bit of a shock",
+      "meaning": "to be unexpectedly upsetting",
+      "translation": "стати неприємною несподіванкою",
+      "example": "It came as a bit of a shock to find out that the application deadline was only two days away."
+    },
+    {
+      "expression": "a viable business",
+      "translation": "життєздатний бізнес",
+      "meaning": "a company able to survive economically",
+      "example": "She turned a weekend hobby into a viable business."
+    },
+    {
+      "expression": "a shoestring budget",
+      "translation": "дуже скромний бюджет",
+      "meaning": "very little money available to spend",
+      "example": "We planned the outing on a shoestring budget."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      2,
+      1,
+      6,
+      3,
+      22,
+      18,
+      19,
+      8,
+      13,
+      17,
+      5,
+      7,
+      14,
+      0,
+      9,
+      21,
+      11,
+      16,
+      4,
+      12
+    ],
+    "5.5": [
+      39,
+      17,
+      38,
+      16,
+      28,
+      5,
+      31,
+      3,
+      23,
+      29,
+      32,
+      2,
+      26,
+      15,
+      20,
+      30,
+      33,
+      4,
+      10,
+      25
+    ],
+    "6.0": [
+      35,
+      23,
+      34,
+      24,
+      9,
+      8,
+      18,
+      19,
+      15,
+      29,
+      28,
+      40,
+      31,
+      7,
+      27,
+      43,
+      41,
+      30,
+      6,
+      42
+    ],
+    "6.5": [
+      21,
+      26,
+      32,
+      42,
+      37,
+      38,
+      22,
+      33,
+      36,
+      14,
+      39,
+      24,
+      12,
+      27,
+      20,
+      11,
+      43,
+      40,
+      13,
+      41
+    ],
+    "7.0": [
+      54,
+      49,
+      16,
+      55,
+      17,
+      18,
+      26,
+      53,
+      48,
+      19,
+      45,
+      25,
+      44,
+      50,
+      47,
+      22,
+      52,
+      23,
+      21,
+      27
+    ],
+    "7.5": [
+      51,
+      45,
+      41,
+      59,
+      48,
+      40,
+      56,
+      31,
+      57,
+      49,
+      29,
+      28,
+      33,
+      58,
+      30,
+      32,
+      36,
+      44,
+      37,
+      46
+    ],
+    "8.0": [
+      64,
+      33,
+      38,
+      63,
+      42,
+      39,
+      32,
+      35,
+      46,
+      50,
+      43,
+      34,
+      28,
+      52,
+      29,
+      62,
+      53,
+      44,
+      60,
+      61
+    ],
+    "8.5": [
+      51,
+      65,
+      68,
+      67,
+      55,
+      40,
+      41,
+      47,
+      43,
+      31,
+      50,
+      66,
+      38,
+      69,
+      39,
+      45,
+      30,
+      42,
+      60,
+      54
+    ],
+    "9.0": [
+      68,
+      61,
+      66,
+      49,
+      64,
+      59,
+      71,
+      54,
+      53,
+      52,
+      70,
+      62,
+      69,
+      57,
+      63,
+      48,
+      55,
+      58,
+      67,
+      56
+    ]
+  }
+}

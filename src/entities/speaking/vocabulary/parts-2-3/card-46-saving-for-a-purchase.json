@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a small amount",
+      "translation": "невелика сума",
+      "meaning": "a little money",
+      "example": "I put aside a small amount each week."
+    },
+    {
+      "expression": "a small firm",
+      "translation": "невелика компанія",
+      "meaning": "a business with few employees",
+      "example": "My cousin runs a small firm with two friends."
+    },
+    {
+      "expression": "two options",
+      "translation": "два варіанти",
+      "meaning": "two possible courses of action",
+      "example": "I had two options left by Friday."
+    },
+    {
+      "expression": "a birthday present",
+      "translation": "подарунок на день народження",
+      "meaning": "something given to celebrate a birthday",
+      "example": "I got it as a birthday present."
+    },
+    {
+      "expression": "to keep trying",
+      "translation": "продовжувати спроби",
+      "meaning": "to make further attempts despite difficulties",
+      "example": "My parents encouraged me to keep trying."
+    },
+    {
+      "expression": "to check prices across retailers",
+      "meaning": "to look at several prices before committing to a purchase",
+      "translation": "порівнювати ціни перед покупкою",
+      "example": "I check prices across retailers before buying electronics."
+    },
+    {
+      "expression": "to think it over",
+      "translation": "обміркувати це",
+      "meaning": "to consider something before deciding",
+      "example": "I asked for a day to think it over."
+    },
+    {
+      "expression": "a clear aim",
+      "translation": "чітка мета",
+      "meaning": "a specific result you hope to achieve",
+      "example": "I started the year with a clear aim."
+    },
+    {
+      "expression": "to compare prices",
+      "translation": "порівнювати ціни",
+      "meaning": "to check which option costs less",
+      "example": "I use my phone to compare prices."
+    },
+    {
+      "expression": "to attract customers",
+      "translation": "залучати клієнтів",
+      "meaning": "to get people interested in buying",
+      "example": "They offer samples to attract customers."
+    },
+    {
+      "expression": "a gift box",
+      "translation": "подарункова коробка",
+      "meaning": "a decorative container for a present",
+      "example": "It arrived in a gift box."
+    },
+    {
+      "expression": "to buy a gift for a friend",
+      "meaning": "to choose and buy a present for a friend",
+      "translation": "купувати подарунок другові",
+      "example": "I buy a gift for a friend by thinking about their hobbies."
+    },
+    {
+      "expression": "to make a profit",
+      "translation": "отримати прибуток",
+      "meaning": "to earn more than you spend",
+      "example": "It took a year to make a profit."
+    },
+    {
+      "expression": "to work towards a goal",
+      "translation": "працювати над досягненням мети",
+      "meaning": "to take steps towards a desired result",
+      "example": "It helps to work towards a goal with a friend."
+    },
+    {
+      "expression": "a clear choice",
+      "translation": "очевидний вибір",
+      "meaning": "an option that obviously suits you",
+      "example": "The cheaper course seemed like a clear choice."
+    },
+    {
+      "expression": "a monthly budget",
+      "translation": "місячний бюджет",
+      "meaning": "a spending plan for one month",
+      "example": "I stick to a monthly budget for clothes."
+    },
+    {
+      "expression": "to set a goal",
+      "meaning": "to decide on something you want to achieve",
+      "translation": "ставити мету",
+      "example": "I set a goal at the start of each term."
+    },
+    {
+      "expression": "to share my plans with friends",
+      "meaning": "to tell friends what you hope to do",
+      "translation": "ділитися планами з друзями",
+      "example": "I share my plans with friends when I need encouragement."
+    },
+    {
+      "expression": "to decide whether a discount is worthwhile",
+      "meaning": "to judge whether a price reduction gives genuine value",
+      "translation": "вирішувати, чи вигідна знижка",
+      "example": "I decide whether a discount is worthwhile by checking last month's price."
+    },
+    {
+      "expression": "to ask for a second opinion",
+      "translation": "звернутися по іншу думку",
+      "meaning": "to seek another person's judgement",
+      "example": "I decided to ask for a second opinion before signing."
+    },
+    {
+      "expression": "to choose an independent shop for better advice",
+      "meaning": "to buy from a small retailer for the guidance it offers",
+      "translation": "обирати незалежну крамницю заради кращої поради",
+      "example": "I choose an independent shop for better advice when buying unfamiliar equipment."
+    },
+    {
+      "expression": "shopping lists",
+      "meaning": "notes of things you need to buy",
+      "translation": "списки покупок",
+      "example": "I started thinking about shopping lists before my weekly supermarket trip."
+    },
+    {
+      "expression": "to wrap a present",
+      "translation": "загорнути подарунок",
+      "meaning": "to cover a gift in decorative paper",
+      "example": "I learnt how to wrap a present neatly."
+    },
+    {
+      "expression": "to face a setback",
+      "translation": "зіткнутися з невдачею",
+      "meaning": "to experience something that delays progress",
+      "example": "Nobody expects to face a setback so early."
+    },
+    {
+      "expression": "career plans",
+      "meaning": "intentions for your working life",
+      "translation": "кар’єрні плани",
+      "example": "I realised how little I knew about career plans during a careers workshop."
+    },
+    {
+      "expression": "to save up",
+      "translation": "накопичувати гроші",
+      "meaning": "to gradually collect money for something",
+      "example": "It took months to save up for a bicycle."
+    },
+    {
+      "expression": "a business partner",
+      "translation": "діловий партнер",
+      "meaning": "someone who shares ownership or management",
+      "example": "He needed a business partner with marketing experience."
+    },
+    {
+      "expression": "start-up costs",
+      "translation": "початкові витрати",
+      "meaning": "expenses involved in launching a business",
+      "example": "Rent was the biggest item in our start-up costs."
+    },
+    {
+      "expression": "to stick with it",
+      "translation": "не кидати розпочате",
+      "meaning": "to continue despite difficulty",
+      "example": "The first month was hard but I decided to stick with it."
+    },
+    {
+      "expression": "to weigh my options",
+      "translation": "зважити свої варіанти",
+      "meaning": "to compare possible choices carefully",
+      "example": "I needed a weekend to weigh my options."
+    },
+    {
+      "expression": "to try an item on for size",
+      "meaning": "to put on clothing briefly to see how it fits",
+      "translation": "щось приміряти",
+      "example": "I try an item on for size if the shape looks unusual."
+    },
+    {
+      "expression": "to set up a business of my own",
+      "meaning": "to create a business that you own",
+      "translation": "відкривати власну справу",
+      "example": "I hope to set up a business of my own once I have more experience."
+    },
+    {
+      "expression": "within my budget",
+      "translation": "у межах мого бюджету",
+      "meaning": "affordable with the money available",
+      "example": "The smaller model was within my budget."
+    },
+    {
+      "expression": "to rethink a career choice",
+      "meaning": "to reconsider the job or profession you want",
+      "translation": "змінювати думку щодо кар’єри",
+      "example": "A work placement made me rethink a career choice."
+    },
+    {
+      "expression": "word of mouth",
+      "translation": "усні рекомендації",
+      "meaning": "information shared through personal recommendations",
+      "example": "Most of their orders come through word of mouth."
+    },
+    {
+      "expression": "an unexpected expense",
+      "translation": "непередбачена витрата",
+      "meaning": "a cost you had not planned for",
+      "example": "A broken laptop was an unexpected expense."
+    },
+    {
+      "expression": "a thoughtful gesture",
+      "translation": "уважний вчинок",
+      "meaning": "an action showing that you care",
+      "example": "Remembering my favourite colour was a thoughtful gesture."
+    },
+    {
+      "expression": "impulse buying",
+      "meaning": "buying things without planning to",
+      "translation": "імпульсивні покупки",
+      "example": "I brought up impulse buying after checking my bank statement."
+    },
+    {
+      "expression": "a tough call",
+      "translation": "непросте рішення",
+      "meaning": "a difficult choice between alternatives",
+      "example": "Leaving my job was a tough call."
+    },
+    {
+      "expression": "to pay off",
+      "translation": "дати результат",
+      "meaning": "to lead to a worthwhile result",
+      "example": "All that practice began to pay off in spring."
+    },
+    {
+      "expression": "to use my bank card at the till",
+      "meaning": "to use a bank card to make a payment",
+      "translation": "платити карткою",
+      "example": "I use my bank card at the till so I can track my spending."
+    },
+    {
+      "expression": "to trust my instincts",
+      "translation": "довіритися інтуїції",
+      "meaning": "to rely on my natural judgement",
+      "example": "I chose to trust my instincts on this occasion."
+    },
+    {
+      "expression": "to cut back on spending",
+      "translation": "скоротити витрати",
+      "meaning": "to spend less than before",
+      "example": "I started cooking at home to cut back on spending."
+    },
+    {
+      "expression": "a keepsake",
+      "translation": "річ на згадку",
+      "meaning": "an object kept to remember someone or something",
+      "example": "I kept the card as a keepsake."
+    },
+    {
+      "expression": "to break even",
+      "translation": "вийти в нуль",
+      "meaning": "to cover expenses without making a profit",
+      "example": "We sold just enough to break even."
+    },
+    {
+      "expression": "a sense of achievement",
+      "translation": "відчуття досягнення",
+      "meaning": "satisfaction after completing something difficult",
+      "example": "Finishing gave me a sense of achievement."
+    },
+    {
+      "expression": "a trade-off",
+      "translation": "компроміс між перевагами та втратами",
+      "meaning": "a balance between gaining one thing and losing another",
+      "example": "There was a trade-off between cost and comfort."
+    },
+    {
+      "expression": "to make ends meet",
+      "translation": "зводити кінці з кінцями",
+      "meaning": "to cover basic living costs",
+      "example": "Some students work weekends to make ends meet."
+    },
+    {
+      "expression": "a personal touch",
+      "translation": "індивідуальний штрих",
+      "meaning": "a detail chosen especially for someone",
+      "example": "A handwritten note adds a personal touch."
+    },
+    {
+      "expression": "a competitive edge",
+      "translation": "конкурентна перевага",
+      "meaning": "something that helps a business outperform rivals",
+      "example": "Fast delivery gives them a competitive edge."
+    },
+    {
+      "expression": "to bounce back",
+      "translation": "оговтатися після невдачі",
+      "meaning": "to recover after a disappointment",
+      "example": "It took him weeks to bounce back after the rejection."
+    },
+    {
+      "expression": "a separate savings account",
+      "translation": "окремий ощадний рахунок",
+      "meaning": "an account set aside for building up savings",
+      "example": "I opened a separate savings account for the trip."
+    },
+    {
+      "expression": "to rule something out",
+      "translation": "відкинути варіант",
+      "meaning": "to remove an option from consideration",
+      "example": "I hate having to rule something out just because of the price."
+    },
+    {
+      "expression": "a rip-off",
+      "meaning": "something that costs far more than it is worth",
+      "translation": "невиправдано дорога покупка",
+      "example": "That tiny bottle of water was a rip-off."
+    },
+    {
+      "expression": "to put money aside",
+      "translation": "відкладати гроші",
+      "meaning": "to reserve money for later",
+      "example": "I try to put money aside as soon as I get paid."
+    },
+    {
+      "expression": "to get my money's worth",
+      "meaning": "to get enough use or satisfaction to justify the price",
+      "translation": "отримати сповна за свої гроші",
+      "example": "I got my money's worth out of those boots in a single winter."
+    },
+    {
+      "expression": "a token of appreciation",
+      "translation": "знак вдячності",
+      "meaning": "a small gift expressing thanks",
+      "example": "We gave her flowers as a token of appreciation."
+    },
+    {
+      "expression": "a gap in the market",
+      "translation": "незаповнена ніша на ринку",
+      "meaning": "a customer need that few businesses meet",
+      "example": "She spotted a gap in the market for affordable repairs."
+    },
+    {
+      "expression": "to persevere",
+      "translation": "наполегливо продовжувати",
+      "meaning": "to keep working despite repeated obstacles",
+      "example": "She chose to persevere even when progress seemed slow."
+    },
+    {
+      "expression": "to sleep on a purchase",
+      "meaning": "to wait until the next day before deciding whether to buy something",
+      "translation": "відкладати рішення про покупку до наступного дня",
+      "example": "If a jacket is expensive, I sleep on the purchase before going back for it."
+    },
+    {
+      "expression": "a pipe dream",
+      "meaning": "an appealing idea that seems unlikely to happen",
+      "translation": "нездійсненна мрія",
+      "example": "Opening a café felt like a pipe dream until I found a business partner."
+    },
+    {
+      "expression": "to be within reach",
+      "translation": "бути досяжним",
+      "meaning": "to be close enough to achieve",
+      "example": "My goal finally seemed to be within reach."
+    },
+    {
+      "expression": "to stay afloat",
+      "translation": "утриматися на плаву",
+      "meaning": "to keep operating despite financial difficulty",
+      "example": "The shop relied on local orders to stay afloat."
+    },
+    {
+      "expression": "to have a knack for turning a dream into a plan",
+      "meaning": "to be naturally good at a particular task",
+      "translation": "мати хист до того, щоб перетворити мрію на план",
+      "example": "My sister has a real knack for turning a dream into a plan."
+    },
+    {
+      "expression": "worth every penny",
+      "translation": "вартий кожної витраченої копійки",
+      "meaning": "fully deserving the money spent",
+      "example": "The course was expensive but worth every penny."
+    },
+    {
+      "expression": "to ask a specialist retailer for advice",
+      "meaning": "to buy from a small retailer for the guidance it offers",
+      "translation": "звертатися за порадою до спеціалізованої крамниці",
+      "example": "I ask a specialist retailer for advice when buying unfamiliar equipment."
+    },
+    {
+      "expression": "to make an informed decision",
+      "translation": "ухвалити обґрунтоване рішення",
+      "meaning": "to choose after considering relevant evidence",
+      "example": "I read several reviews to make an informed decision."
+    },
+    {
+      "expression": "a viable business",
+      "translation": "життєздатний бізнес",
+      "meaning": "a company able to survive economically",
+      "example": "She turned a weekend hobby into a viable business."
+    },
+    {
+      "expression": "a shoestring budget",
+      "translation": "дуже скромний бюджет",
+      "meaning": "very little money available to spend",
+      "example": "We planned the outing on a shoestring budget."
+    },
+    {
+      "expression": "to second-guess myself",
+      "translation": "сумніватися у власному рішенні",
+      "meaning": "to question whether my judgement was right",
+      "example": "I began to second-guess myself after speaking to my friends."
+    },
+    {
+      "expression": "to go the distance",
+      "translation": "витримати до кінця",
+      "meaning": "to keep going until a demanding task is finished",
+      "example": "It takes discipline to go the distance on a long project."
+    },
+    {
+      "expression": "to mean the world to someone",
+      "translation": "означати дуже багато для когось",
+      "meaning": "to have enormous emotional value",
+      "example": "A simple note can come to mean the world to someone."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      13,
+      1,
+      3,
+      0,
+      4,
+      5,
+      16,
+      22,
+      12,
+      18,
+      14,
+      11,
+      19,
+      6,
+      9,
+      7,
+      8,
+      21,
+      17,
+      2
+    ],
+    "5.5": [
+      32,
+      20,
+      33,
+      17,
+      2,
+      38,
+      16,
+      26,
+      30,
+      5,
+      31,
+      25,
+      23,
+      28,
+      15,
+      3,
+      29,
+      4,
+      39,
+      10
+    ],
+    "6.0": [
+      41,
+      6,
+      42,
+      40,
+      7,
+      43,
+      34,
+      28,
+      19,
+      15,
+      18,
+      9,
+      8,
+      23,
+      30,
+      31,
+      27,
+      35,
+      29,
+      24
+    ],
+    "6.5": [
+      27,
+      36,
+      22,
+      33,
+      21,
+      42,
+      11,
+      14,
+      43,
+      26,
+      37,
+      40,
+      13,
+      41,
+      38,
+      32,
+      20,
+      12,
+      39,
+      24
+    ],
+    "7.0": [
+      50,
+      17,
+      53,
+      22,
+      18,
+      49,
+      47,
+      48,
+      26,
+      23,
+      27,
+      55,
+      54,
+      21,
+      52,
+      44,
+      25,
+      16,
+      19,
+      45
+    ],
+    "7.5": [
+      51,
+      56,
+      40,
+      36,
+      41,
+      57,
+      59,
+      46,
+      32,
+      28,
+      31,
+      58,
+      44,
+      49,
+      29,
+      33,
+      48,
+      37,
+      30,
+      45
+    ],
+    "8.0": [
+      61,
+      32,
+      60,
+      39,
+      43,
+      64,
+      35,
+      62,
+      52,
+      34,
+      33,
+      63,
+      38,
+      53,
+      46,
+      29,
+      28,
+      50,
+      42,
+      44
+    ],
+    "8.5": [
+      51,
+      39,
+      42,
+      65,
+      50,
+      43,
+      68,
+      67,
+      60,
+      55,
+      41,
+      38,
+      66,
+      30,
+      40,
+      54,
+      31,
+      45,
+      47,
+      69
+    ],
+    "9.0": [
+      53,
+      48,
+      66,
+      70,
+      57,
+      58,
+      54,
+      64,
+      67,
+      55,
+      71,
+      63,
+      68,
+      52,
+      59,
+      62,
+      69,
+      61,
+      49,
+      56
+    ]
+  }
+}

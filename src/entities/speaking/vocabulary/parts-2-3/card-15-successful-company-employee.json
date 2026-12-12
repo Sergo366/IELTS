@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a full-time job",
+      "translation": "робота на повну ставку",
+      "meaning": "work covering the usual working week",
+      "example": "I wanted a full-time job after graduation."
+    },
+    {
+      "expression": "a good listener",
+      "translation": "уважний слухач",
+      "meaning": "someone who gives others their full attention",
+      "example": "She's a good listener even when she's tired."
+    },
+    {
+      "expression": "to meet a deadline",
+      "meaning": "to finish work by the agreed time",
+      "translation": "вкладатися у визначений термін",
+      "example": "I had to turn my phone off to meet the deadline for my essay."
+    },
+    {
+      "expression": "a small firm",
+      "translation": "невелика компанія",
+      "meaning": "a business with few employees",
+      "example": "My cousin runs a small firm with two friends."
+    },
+    {
+      "expression": "work experience",
+      "meaning": "practical knowledge gained in a workplace",
+      "translation": "досвід роботи",
+      "example": "I finally gave some thought to work experience during the school holidays."
+    },
+    {
+      "expression": "a flexible schedule",
+      "translation": "гнучкий розклад",
+      "meaning": "working hours that can be adjusted",
+      "example": "She appreciates a flexible schedule during the school holidays."
+    },
+    {
+      "expression": "to attract customers",
+      "translation": "залучати клієнтів",
+      "meaning": "to get people interested in buying",
+      "example": "They offer samples to attract customers."
+    },
+    {
+      "expression": "a warm smile",
+      "translation": "привітна усмішка",
+      "meaning": "a friendly expression that puts others at ease",
+      "example": "He greeted me with a warm smile."
+    },
+    {
+      "expression": "to talk to people in my field",
+      "meaning": "to talk to people working in the same profession",
+      "translation": "спілкуватися з людьми зі своєї галузі",
+      "example": "I talk to people in my field at local meetups."
+    },
+    {
+      "expression": "to pick up skills at work",
+      "meaning": "to gain practical skills while doing a job",
+      "translation": "навчатися під час роботи",
+      "example": "I prefer to pick up skills at work by watching a colleague."
+    },
+    {
+      "expression": "to plan my week",
+      "meaning": "to decide when to do things over the next seven days",
+      "translation": "планувати свій тиждень",
+      "example": "I plan my week on Sunday evening."
+    },
+    {
+      "expression": "to share ideas with colleagues",
+      "meaning": "to discuss possible approaches with coworkers",
+      "translation": "ділитися ідеями з колегами",
+      "example": "I share ideas with colleagues when I'm stuck on a design."
+    },
+    {
+      "expression": "to take on more responsibility",
+      "meaning": "to accept additional duties",
+      "translation": "брати на себе більше відповідальності",
+      "example": "I offered to take on more responsibility while our supervisor was away."
+    },
+    {
+      "expression": "to work in a small team",
+      "meaning": "to do a job alongside a few colleagues",
+      "translation": "працювати в невеликій команді",
+      "example": "I work in a small team with just two other designers."
+    },
+    {
+      "expression": "to apply for a course",
+      "meaning": "to formally ask to join a course",
+      "translation": "подавати заявку на курс",
+      "example": "I plan to apply for a course before the deadline."
+    },
+    {
+      "expression": "to make the most of a chance",
+      "meaning": "to use a promising opportunity well",
+      "translation": "якнайкраще використовувати нагоду",
+      "example": "I try to make the most of a chance when the timing feels right."
+    },
+    {
+      "expression": "to ask for feedback",
+      "meaning": "to invite comments that can help improve your work",
+      "translation": "просити відгук про свою роботу",
+      "example": "I ask for feedback before I submit the final version."
+    },
+    {
+      "expression": "to stay calm",
+      "translation": "зберігати спокій",
+      "meaning": "to avoid becoming upset under pressure",
+      "example": "She manages to stay calm when everyone else panics."
+    },
+    {
+      "expression": "to take a measured risk",
+      "meaning": "to accept risk after considering the likely outcome",
+      "translation": "іти на обдуманий ризик",
+      "example": "Changing careers meant I had to take a measured risk."
+    },
+    {
+      "expression": "to make a profit",
+      "translation": "отримати прибуток",
+      "meaning": "to earn more than you spend",
+      "example": "It took a year to make a profit."
+    },
+    {
+      "expression": "a team meeting",
+      "translation": "командна нарада",
+      "meaning": "a discussion between people working together",
+      "example": "We start Monday with a team meeting."
+    },
+    {
+      "expression": "to finish an assignment",
+      "meaning": "to complete a task set by a teacher",
+      "translation": "завершувати завдання",
+      "example": "I usually finish an assignment before starting the next one."
+    },
+    {
+      "expression": "to put my name forward",
+      "meaning": "to offer yourself as a candidate",
+      "translation": "пропонувати свою кандидатуру",
+      "example": "I decided to put my name forward for the student committee."
+    },
+    {
+      "expression": "to fit studying around work",
+      "meaning": "to arrange your learning around your working hours",
+      "translation": "поєднувати навчання з роботою",
+      "example": "I fit studying around work by taking evening classes."
+    },
+    {
+      "expression": "new openings",
+      "meaning": "recent opportunities to apply for a position",
+      "translation": "нові можливості",
+      "example": "I started thinking about new openings while looking for my first job."
+    },
+    {
+      "expression": "a heavy workload",
+      "meaning": "a lot of work to get through",
+      "translation": "велике навантаження",
+      "example": "I realised how little I knew about a heavy workload during exam season."
+    },
+    {
+      "expression": "working from home",
+      "meaning": "doing your job without going into the office",
+      "translation": "робота з дому",
+      "example": "I brought up working from home when my office closed."
+    },
+    {
+      "expression": "to move a project forward",
+      "meaning": "to bring a piece of work closer to completion",
+      "translation": "просуватися в роботі над проєктом",
+      "example": "Even a short conversation can help me move a project forward."
+    },
+    {
+      "expression": "a business partner",
+      "translation": "діловий партнер",
+      "meaning": "someone who shares ownership or management",
+      "example": "He needed a business partner with marketing experience."
+    },
+    {
+      "expression": "good company",
+      "translation": "приємний співрозмовник",
+      "meaning": "someone enjoyable to spend time with",
+      "example": "He's good company on long journeys."
+    },
+    {
+      "expression": "to think over an offer",
+      "meaning": "to consider whether to accept a proposal",
+      "translation": "обмірковувати пропозицію",
+      "example": "I need time to think over an offer before I commit."
+    },
+    {
+      "expression": "to divide up the work",
+      "translation": "розподілити роботу",
+      "meaning": "to give different tasks to different people",
+      "example": "We met to divide up the work fairly."
+    },
+    {
+      "expression": "to turn an unexpected offer into experience",
+      "meaning": "to learn something useful by accepting an unplanned offer",
+      "translation": "перетворювати несподівану пропозицію на досвід",
+      "example": "A last-minute invitation allowed me to turn an unexpected offer into experience."
+    },
+    {
+      "expression": "a steady income",
+      "translation": "стабільний дохід",
+      "meaning": "money earned on a regular basis",
+      "example": "I value a steady income more than occasional bonuses."
+    },
+    {
+      "expression": "down-to-earth",
+      "translation": "простий у спілкуванні",
+      "meaning": "practical and unpretentious",
+      "example": "Despite her success she's remarkably down-to-earth."
+    },
+    {
+      "expression": "to learn from a more experienced colleague",
+      "meaning": "to gain knowledge from someone with more experience",
+      "translation": "навчатися в досвідченої людини",
+      "example": "My placement let me learn from a more experienced colleague."
+    },
+    {
+      "expression": "start-up costs",
+      "translation": "початкові витрати",
+      "meaning": "expenses involved in launching a business",
+      "example": "Rent was the biggest item in our start-up costs."
+    },
+    {
+      "expression": "to deliver work on schedule",
+      "meaning": "to finish the required work by an agreed time",
+      "translation": "вкладатися у встановлений термін",
+      "example": "I have to deliver work on schedule even when the brief changes."
+    },
+    {
+      "expression": "to revise for a test",
+      "meaning": "to prepare for a test by reviewing material",
+      "translation": "готуватися до іспиту",
+      "example": "I revise for a test by explaining the material aloud."
+    },
+    {
+      "expression": "to make new connections",
+      "meaning": "to become acquainted with people you did not know",
+      "translation": "знайомитися з новими людьми",
+      "example": "Conferences help me make new connections."
+    },
+    {
+      "expression": "to arrive ahead of my shift",
+      "meaning": "to arrive before the working day begins",
+      "translation": "приходити на роботу рано",
+      "example": "I usually arrive ahead of my shift so I can grab a coffee."
+    },
+    {
+      "expression": "word of mouth",
+      "translation": "усні рекомендації",
+      "meaning": "information shared through personal recommendations",
+      "example": "Most of their orders come through word of mouth."
+    },
+    {
+      "expression": "to gain experience",
+      "translation": "набути досвіду",
+      "meaning": "to develop knowledge through practice",
+      "example": "I volunteered to gain experience before applying."
+    },
+    {
+      "expression": "to enrol on a course",
+      "meaning": "to put your name on a class list",
+      "translation": "записуватися на заняття",
+      "example": "I hope to enrol on a course during the holidays."
+    },
+    {
+      "expression": "practical experience",
+      "meaning": "knowledge gained by doing things yourself",
+      "translation": "практичний досвід",
+      "example": "I finally gave some thought to practical experience during a summer internship."
+    },
+    {
+      "expression": "teamwork",
+      "meaning": "people combining their efforts on a task",
+      "translation": "командна робота",
+      "example": "I started thinking about teamwork during a group placement."
+    },
+    {
+      "expression": "considerate",
+      "translation": "уважний до інших",
+      "meaning": "careful about other people's needs",
+      "example": "He's considerate enough to ask before giving advice."
+    },
+    {
+      "expression": "a training course",
+      "meaning": "a series of lessons to develop skills",
+      "translation": "навчальний курс",
+      "example": "I realised how little I knew about a training course when my manager suggested one."
+    },
+    {
+      "expression": "to get involved in an event",
+      "meaning": "to participate in an organised occasion",
+      "translation": "брати участь у заході",
+      "example": "I'd like to get involved in an event rather than just watch."
+    },
+    {
+      "expression": "to break even",
+      "translation": "вийти в нуль",
+      "meaning": "to cover expenses without making a profit",
+      "example": "We sold just enough to break even."
+    },
+    {
+      "expression": "to voice my opinion in meetings",
+      "meaning": "to contribute an opinion during a group discussion",
+      "translation": "висловлюватися на нарадах",
+      "example": "I voice my opinion in meetings when I can offer a concrete example."
+    },
+    {
+      "expression": "job satisfaction",
+      "translation": "задоволення від роботи",
+      "meaning": "a feeling of fulfilment at work",
+      "example": "For me, job satisfaction depends on seeing results."
+    },
+    {
+      "expression": "to bring out the best in people",
+      "translation": "допомагати людям розкритися",
+      "meaning": "to help others show their strongest qualities",
+      "example": "She seems to bring out the best in people without even trying."
+    },
+    {
+      "expression": "a competitive edge",
+      "translation": "конкурентна перевага",
+      "meaning": "something that helps a business outperform rivals",
+      "example": "Fast delivery gives them a competitive edge."
+    },
+    {
+      "expression": "a stepping stone",
+      "meaning": "something that helps you reach a bigger goal",
+      "translation": "сходинка до мети",
+      "example": "My first job was a stepping stone to a career in design."
+    },
+    {
+      "expression": "quiet confidence",
+      "translation": "спокійна впевненість",
+      "meaning": "self-belief without showing off",
+      "example": "I admire his quiet confidence in unfamiliar situations."
+    },
+    {
+      "expression": "good promotion prospects",
+      "translation": "гарні перспективи підвищення",
+      "meaning": "a strong chance of moving into a more senior position",
+      "example": "She joined a firm with good promotion prospects."
+    },
+    {
+      "expression": "to delegate tasks",
+      "translation": "делегувати завдання",
+      "meaning": "to give others responsibility for specific jobs",
+      "example": "Our manager knows when to delegate tasks."
+    },
+    {
+      "expression": "to take the lead",
+      "translation": "взяти на себе керівництво",
+      "meaning": "to guide others on a task",
+      "example": "I volunteered to take the lead on the presentation."
+    },
+    {
+      "expression": "to be snowed under",
+      "meaning": "to have more work than you can comfortably handle",
+      "translation": "мати роботи по горло",
+      "example": "I'm snowed under whenever two assignments are due on the same day."
+    },
+    {
+      "expression": "a gap in the market",
+      "translation": "незаповнена ніша на ринку",
+      "meaning": "a customer need that few businesses meet",
+      "example": "She spotted a gap in the market for affordable repairs."
+    },
+    {
+      "expression": "to be half the battle",
+      "meaning": "to be a major step towards solving a problem",
+      "translation": "бути половиною справи",
+      "example": "For me, getting through a heavy workload is half the battle."
+    },
+    {
+      "expression": "to put people at ease",
+      "translation": "допомагати людям почуватися невимушено",
+      "meaning": "to help others relax",
+      "example": "He uses gentle humour to put people at ease."
+    },
+    {
+      "expression": "unassuming",
+      "translation": "скромний",
+      "meaning": "not drawing attention to your achievements",
+      "example": "She's so unassuming that few people know what she's achieved."
+    },
+    {
+      "expression": "a steep learning curve",
+      "meaning": "having to master a lot very quickly",
+      "translation": "потреба швидко опанувати багато нового",
+      "example": "There was a steep learning curve in my first job, especially with the booking software."
+    },
+    {
+      "expression": "staff turnover",
+      "translation": "плинність кадрів",
+      "meaning": "the rate at which employees leave and are replaced",
+      "example": "Better working hours helped reduce staff turnover."
+    },
+    {
+      "expression": "to take someone up on an offer",
+      "meaning": "to accept help or an opportunity that someone has proposed",
+      "translation": "приймати чиюсь пропозицію",
+      "example": "A neighbour offered to teach me pottery, and this summer I finally took her up on the offer."
+    },
+    {
+      "expression": "to stay afloat",
+      "translation": "утриматися на плаву",
+      "meaning": "to keep operating despite financial difficulty",
+      "example": "The shop relied on local orders to stay afloat."
+    },
+    {
+      "expression": "to juggle competing deadlines",
+      "meaning": "to organise your time when several pieces of work are due around the same time",
+      "translation": "поєднувати роботу над завданнями з різними дедлайнами",
+      "example": "I juggle competing deadlines by asking which task really needs to be finished first."
+    },
+    {
+      "expression": "a viable business",
+      "translation": "життєздатний бізнес",
+      "meaning": "a company able to survive economically",
+      "example": "She turned a weekend hobby into a viable business."
+    },
+    {
+      "expression": "to have a way with people",
+      "translation": "уміти знаходити підхід до людей",
+      "meaning": "to connect with others naturally",
+      "example": "He seems to have a way with people even in awkward situations."
+    },
+    {
+      "expression": "to pull together",
+      "translation": "діяти спільно",
+      "meaning": "to cooperate towards a common aim",
+      "example": "We had to pull together to finish on time."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      0,
+      5,
+      16,
+      14,
+      2,
+      9,
+      4,
+      7,
+      17,
+      1,
+      13,
+      18,
+      8,
+      3,
+      6,
+      12,
+      11,
+      22,
+      19,
+      21
+    ],
+    "5.5": [
+      33,
+      32,
+      16,
+      28,
+      26,
+      29,
+      30,
+      31,
+      3,
+      5,
+      23,
+      17,
+      39,
+      4,
+      15,
+      38,
+      10,
+      25,
+      20,
+      2
+    ],
+    "6.0": [
+      30,
+      24,
+      34,
+      29,
+      7,
+      15,
+      43,
+      8,
+      40,
+      9,
+      19,
+      35,
+      6,
+      31,
+      27,
+      42,
+      28,
+      23,
+      18,
+      41
+    ],
+    "6.5": [
+      40,
+      42,
+      39,
+      27,
+      12,
+      26,
+      32,
+      41,
+      36,
+      11,
+      14,
+      33,
+      24,
+      20,
+      22,
+      13,
+      37,
+      21,
+      43,
+      38
+    ],
+    "7.0": [
+      18,
+      17,
+      19,
+      52,
+      45,
+      26,
+      22,
+      50,
+      47,
+      48,
+      23,
+      21,
+      27,
+      53,
+      25,
+      44,
+      16,
+      54,
+      49,
+      55
+    ],
+    "7.5": [
+      56,
+      28,
+      41,
+      37,
+      32,
+      45,
+      46,
+      33,
+      29,
+      36,
+      57,
+      40,
+      58,
+      48,
+      31,
+      30,
+      59,
+      44,
+      51,
+      49
+    ],
+    "8.0": [
+      60,
+      64,
+      28,
+      38,
+      39,
+      50,
+      29,
+      63,
+      44,
+      32,
+      34,
+      61,
+      62,
+      46,
+      53,
+      43,
+      33,
+      52,
+      42,
+      35
+    ],
+    "8.5": [
+      30,
+      51,
+      41,
+      55,
+      38,
+      31,
+      45,
+      65,
+      50,
+      67,
+      60,
+      40,
+      47,
+      68,
+      69,
+      54,
+      42,
+      43,
+      39,
+      66
+    ],
+    "9.0": [
+      56,
+      58,
+      71,
+      48,
+      66,
+      67,
+      55,
+      52,
+      49,
+      59,
+      64,
+      62,
+      69,
+      68,
+      57,
+      54,
+      53,
+      70,
+      61,
+      63
+    ]
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "local residents",
+      "translation": "місцеві мешканці",
+      "meaning": "people living in the area",
+      "example": "The plans surprised local residents."
+    },
+    {
+      "expression": "a basic rule",
+      "translation": "основне правило",
+      "meaning": "a simple standard everyone should follow",
+      "example": "Cleaning up afterwards is a basic rule at school."
+    },
+    {
+      "expression": "a school uniform",
+      "translation": "шкільна форма",
+      "meaning": "clothes pupils must wear at school",
+      "example": "I wore a school uniform until I was sixteen."
+    },
+    {
+      "expression": "a clear reason",
+      "translation": "чітка причина",
+      "meaning": "an explanation that is easy to understand",
+      "example": "She gave me a clear reason for changing her mind."
+    },
+    {
+      "expression": "to prepare for end-of-school exams",
+      "meaning": "to study material again before the final examinations",
+      "translation": "повторювати матеріал до випускних іспитів",
+      "example": "I used flashcards to prepare for end-of-school exams."
+    },
+    {
+      "expression": "a public space",
+      "translation": "громадський простір",
+      "meaning": "a place open to everyone",
+      "example": "The courtyard became a public space."
+    },
+    {
+      "expression": "the main benefit",
+      "translation": "головна перевага",
+      "meaning": "the most important advantage",
+      "example": "For me, the main benefit was having more free time."
+    },
+    {
+      "expression": "a fine",
+      "translation": "штраф",
+      "meaning": "money paid as a punishment",
+      "example": "People who drop litter may face a fine."
+    },
+    {
+      "expression": "a class rule",
+      "translation": "правило класу",
+      "meaning": "an instruction agreed for one class",
+      "example": "We had a class rule about taking turns."
+    },
+    {
+      "expression": "to cope with a strict timetable",
+      "meaning": "to organise your work around a demanding school schedule",
+      "translation": "справлятися із суворим розкладом",
+      "example": "I had to cope with a strict timetable while playing sport."
+    },
+    {
+      "expression": "to pick subjects for my final years",
+      "meaning": "to select the subjects you will study near the end of school",
+      "translation": "вибирати предмети на останні роки школи",
+      "example": "I asked my teacher for advice before I had to pick subjects for my final years."
+    },
+    {
+      "expression": "a possible drawback",
+      "translation": "можливий недолік",
+      "meaning": "something that could make an option less attractive",
+      "example": "Cost is a possible drawback for students."
+    },
+    {
+      "expression": "to join an after-school club",
+      "meaning": "to become a member of a group that meets after lessons",
+      "translation": "відвідувати позашкільний гурток",
+      "example": "I decided to join an after-school club to meet people outside my class."
+    },
+    {
+      "expression": "to obey the law",
+      "translation": "дотримуватися закону",
+      "meaning": "to follow legal requirements",
+      "example": "Everyone is expected to obey the law."
+    },
+    {
+      "expression": "to wear a school uniform",
+      "meaning": "to wear the clothes required by a school",
+      "translation": "носити шкільну форму",
+      "example": "I used to wear a school uniform even on exam days."
+    },
+    {
+      "expression": "to get used to heavier schoolwork",
+      "meaning": "to adjust to having more schoolwork than before",
+      "translation": "звикати до більшого навчального навантаження",
+      "example": "It took me a term to get used to heavier schoolwork."
+    },
+    {
+      "expression": "to go for an evening walk",
+      "meaning": "to go outside to walk at the end of the day",
+      "translation": "виходити на вечірню прогулянку",
+      "example": "I go for an evening walk after dinner."
+    },
+    {
+      "expression": "to get to know people nearby",
+      "meaning": "to become familiar with people who live near you",
+      "translation": "знайомитися з людьми по сусідству",
+      "example": "A street party helped me get to know people nearby."
+    },
+    {
+      "expression": "to take part in a school assembly",
+      "meaning": "to attend a large formal gathering of pupils",
+      "translation": "брати участь у шкільних зборах",
+      "example": "We used to take part in a school assembly on Monday mornings."
+    },
+    {
+      "expression": "a local council",
+      "translation": "місцева рада",
+      "meaning": "a body responsible for local services",
+      "example": "I think a local council should consult residents first."
+    },
+    {
+      "expression": "to set an example",
+      "translation": "показувати приклад",
+      "meaning": "to show others how to behave through your own actions",
+      "example": "Adults need to set an example by following the rules too."
+    },
+    {
+      "expression": "to spend time in shared spaces",
+      "meaning": "to use places that are available to several residents",
+      "translation": "проводити час у спільних просторах",
+      "example": "We spend time in shared spaces for our residents' meetings."
+    },
+    {
+      "expression": "a warning",
+      "translation": "попередження",
+      "meaning": "a notice that behaviour must change",
+      "example": "I would start with a warning for a first offence."
+    },
+    {
+      "expression": "to look back on my school years fondly",
+      "meaning": "to remember the years you spent at school with pleasure",
+      "translation": "з теплом згадувати шкільні роки",
+      "example": "I look back on my school years fondly because of the people I met."
+    },
+    {
+      "expression": "a personal preference",
+      "translation": "особисте вподобання",
+      "meaning": "a choice based on individual taste",
+      "example": "For me it's a personal preference rather than a rule."
+    },
+    {
+      "expression": "to carry a lesson from school into adult life",
+      "meaning": "to use something learned at school in later life",
+      "translation": "застосовувати шкільний урок у дорослому житті",
+      "example": "Team projects taught me how to carry a lesson from school into adult life."
+    },
+    {
+      "expression": "final exams",
+      "meaning": "tests at the end of a course",
+      "translation": "випускні іспити",
+      "example": "I realised how little I knew about final exams in my final school year."
+    },
+    {
+      "expression": "to introduce a law",
+      "translation": "запровадити закон",
+      "meaning": "to establish a new legal rule",
+      "example": "The government wants to introduce a law on waste."
+    },
+    {
+      "expression": "fair treatment",
+      "translation": "справедливе ставлення",
+      "meaning": "behaviour that respects everyone's rights equally",
+      "example": "Children expect fair treatment from adults."
+    },
+    {
+      "expression": "a convincing argument",
+      "translation": "переконливий аргумент",
+      "meaning": "a reason strong enough to change a view",
+      "example": "My friend made a convincing argument for waiting."
+    },
+    {
+      "expression": "a community centre",
+      "translation": "громадський центр",
+      "meaning": "a place for local groups and activities",
+      "example": "We meet at a community centre near the school."
+    },
+    {
+      "expression": "to take a formal test",
+      "meaning": "to take an examination",
+      "translation": "складати іспит",
+      "example": "We had to take a formal test at the end of term."
+    },
+    {
+      "expression": "to cut through the back streets",
+      "meaning": "to take a quicker route back to your home",
+      "translation": "повертатися додому коротшим шляхом",
+      "example": "I cut through the back streets to avoid the main junction."
+    },
+    {
+      "expression": "to take maths and science classes",
+      "meaning": "to take lessons in mathematics and science",
+      "translation": "вивчати математику й природничі науки",
+      "example": "I chose to take maths and science classes in my final year."
+    },
+    {
+      "expression": "to represent my school in sport",
+      "meaning": "to play for a team that represents your school",
+      "translation": "грати за шкільну команду",
+      "example": "I got to represent my school in sport in a regional tournament."
+    },
+    {
+      "expression": "to enforce a rule",
+      "translation": "забезпечити виконання правила",
+      "meaning": "to make sure people follow a requirement",
+      "example": "It's hard to enforce a rule nobody understands."
+    },
+    {
+      "expression": "to explain the consequences",
+      "translation": "пояснити наслідки",
+      "meaning": "to say what will happen as a result",
+      "example": "Teachers need to explain the consequences before applying a penalty."
+    },
+    {
+      "expression": "a legal obligation",
+      "translation": "юридичний обов’язок",
+      "meaning": "a duty required by law",
+      "example": "I'd make recycling a legal obligation for large firms."
+    },
+    {
+      "expression": "to look at both sides",
+      "translation": "розглянути обидві сторони",
+      "meaning": "to consider opposing views",
+      "example": "I tried to look at both sides before answering."
+    },
+    {
+      "expression": "to get to know pupils in my year",
+      "meaning": "to form friendships with students in the same school year",
+      "translation": "дружити з ровесниками зі школи",
+      "example": "Group work helped me get to know pupils in my year."
+    },
+    {
+      "expression": "to bring people together",
+      "translation": "об’єднувати людей",
+      "meaning": "to encourage people to connect",
+      "example": "The project helped to bring people together."
+    },
+    {
+      "expression": "to keep an open mind",
+      "translation": "залишатися відкритим до інших думок",
+      "meaning": "to consider new ideas without prejudice",
+      "example": "I try to keep an open mind when someone disagrees."
+    },
+    {
+      "expression": "to take advantage of neighbourhood amenities",
+      "meaning": "to use services and spaces available in your neighbourhood",
+      "translation": "користуватися місцевою інфраструктурою",
+      "example": "I take advantage of neighbourhood amenities by using the pool and library."
+    },
+    {
+      "expression": "a sense of belonging",
+      "translation": "відчуття належності",
+      "meaning": "the feeling of being accepted in a group",
+      "example": "Volunteering gave me a sense of belonging."
+    },
+    {
+      "expression": "a repeat offender",
+      "translation": "повторний порушник",
+      "meaning": "someone who breaks a rule more than once",
+      "example": "I think a repeat offender should face a larger fine."
+    },
+    {
+      "expression": "to jump to conclusions",
+      "translation": "робити поспішні висновки",
+      "meaning": "to form a judgement without enough evidence",
+      "example": "It's tempting to jump to conclusions after one bad experience."
+    },
+    {
+      "expression": "a corner shop",
+      "meaning": "a small local shop selling everyday goods",
+      "translation": "крамниця біля дому",
+      "example": "Our corner shop stays open till midnight."
+    },
+    {
+      "expression": "to bend the rules",
+      "translation": "зробити виняток із правил",
+      "meaning": "to allow a small departure from the rules",
+      "example": "Our teacher was willing to bend the rules on special occasions."
+    },
+    {
+      "expression": "a form tutor",
+      "meaning": "a teacher responsible for a particular group of pupils",
+      "translation": "класний керівник",
+      "example": "Our form tutor helped me settle in."
+    },
+    {
+      "expression": "a double standard",
+      "translation": "подвійний стандарт",
+      "meaning": "an unfair difference in how similar cases are judged",
+      "example": "Children quickly notice a double standard."
+    },
+    {
+      "expression": "a nationwide ban",
+      "translation": "загальнонаціональна заборона",
+      "meaning": "a rule stopping something throughout a country",
+      "example": "I'd introduce a nationwide ban on advertising aimed at toddlers."
+    },
+    {
+      "expression": "a deterrent",
+      "translation": "стримувальний чинник",
+      "meaning": "something that discourages harmful behaviour",
+      "example": "A fine can act as a deterrent."
+    },
+    {
+      "expression": "a neighbourhood initiative",
+      "translation": "районна ініціатива",
+      "meaning": "a project started by local people",
+      "example": "The garden began as a neighbourhood initiative."
+    },
+    {
+      "expression": "a loophole",
+      "translation": "лазівка в законі",
+      "meaning": "a gap in a rule that allows people to avoid it",
+      "example": "The proposal would close a loophole in the current rules."
+    },
+    {
+      "expression": "to learn by rote",
+      "meaning": "to memorise through repetition without necessarily understanding",
+      "translation": "заучувати механічно",
+      "example": "At school we learnt poems by rote before we discussed them."
+    },
+    {
+      "expression": "to take the guesswork out of finding a quiet place to live",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of finding a quiet place to live."
+    },
+    {
+      "expression": "to be a sticking point",
+      "meaning": "to be the difficulty that prevents progress",
+      "translation": "бути каменем спотикання",
+      "example": "For me, juggling homework and sport was always the sticking point."
+    },
+    {
+      "expression": "a deciding factor",
+      "translation": "вирішальний чинник",
+      "meaning": "something that determines the final choice",
+      "example": "The distance was a deciding factor for us."
+    },
+    {
+      "expression": "off the beaten track",
+      "meaning": "away from places most people visit",
+      "translation": "осторонь звичних маршрутів",
+      "example": "Our street is off the beaten track, so we get very little traffic."
+    },
+    {
+      "expression": "to be on first-name terms with the neighbours",
+      "meaning": "to know the people next door well enough to address them by their first names",
+      "translation": "бути із сусідами на «ти» й звертатися одне до одного на ім’я",
+      "example": "We're on first-name terms with the neighbours, so borrowing a ladder is never awkward."
+    },
+    {
+      "expression": "to put a lot of effort into juggling homework and sport",
+      "meaning": "to work hard towards a result",
+      "translation": "докладати багато зусиль, щоб поєднувати домашні завдання зі спортом",
+      "example": "I've put a lot of effort into juggling homework and sport."
+    },
+    {
+      "expression": "to strike a balance",
+      "translation": "знайти рівновагу",
+      "meaning": "to find a sensible middle position",
+      "example": "Schools have to strike a balance between discipline and freedom."
+    },
+    {
+      "expression": "public funding",
+      "translation": "державне фінансування",
+      "meaning": "money provided by government bodies",
+      "example": "The project depends on public funding."
+    },
+    {
+      "expression": "to scrape through",
+      "meaning": "to pass by a very small margin",
+      "translation": "ледве скласти іспит",
+      "example": "I scraped through chemistry but did well in languages."
+    },
+    {
+      "expression": "to get the hang of finding a quiet place to live",
+      "meaning": "to learn how to do something through practice",
+      "translation": "навчитися знайти тихе місце для життя",
+      "example": "It took me a while to get the hang of finding a quiet place to live."
+    },
+    {
+      "expression": "proportionate penalties",
+      "translation": "співмірні покарання",
+      "meaning": "punishments matching the seriousness of an offence",
+      "example": "I'd favour proportionate penalties for different offences."
+    },
+    {
+      "expression": "to outweigh the risks",
+      "translation": "переважати ризики",
+      "meaning": "to matter more than possible harm",
+      "example": "The benefits seemed to outweigh the risks."
+    },
+    {
+      "expression": "to act as a deterrent",
+      "translation": "служити стримувальним чинником",
+      "meaning": "to discourage someone from breaking a rule",
+      "example": "A warning can sometimes be enough to act as a deterrent."
+    },
+    {
+      "expression": "to put things in perspective",
+      "translation": "подивитися на ситуацію в ширшому контексті",
+      "meaning": "to judge importance by considering the wider situation",
+      "example": "A conversation with my sister helped me to put things in perspective."
+    },
+    {
+      "expression": "to hold companies accountable",
+      "translation": "притягати компанії до відповідальності",
+      "meaning": "to require businesses to answer for their actions",
+      "example": "The aim is to hold companies accountable for pollution."
+    },
+    {
+      "expression": "to have reservations about starting secondary school",
+      "meaning": "to have specific doubts about a plan",
+      "translation": "мати сумніви щодо того, чи варто перейти до середньої школи",
+      "example": "I had a few reservations about starting secondary school at first."
+    },
+    {
+      "expression": "to have a say",
+      "translation": "мати право голосу",
+      "meaning": "to influence a decision",
+      "example": "Residents deserve to have a say in local planning."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      1,
+      5,
+      22,
+      18,
+      16,
+      14,
+      4,
+      19,
+      12,
+      7,
+      17,
+      6,
+      11,
+      2,
+      21,
+      3,
+      9,
+      0,
+      13,
+      8
+    ],
+    "5.5": [
+      33,
+      26,
+      30,
+      15,
+      4,
+      38,
+      23,
+      3,
+      20,
+      29,
+      39,
+      10,
+      31,
+      28,
+      5,
+      17,
+      2,
+      16,
+      32,
+      25
+    ],
+    "6.0": [
+      7,
+      27,
+      40,
+      31,
+      28,
+      24,
+      30,
+      6,
+      19,
+      18,
+      8,
+      35,
+      43,
+      29,
+      42,
+      41,
+      34,
+      9,
+      15,
+      23
+    ],
+    "6.5": [
+      27,
+      20,
+      13,
+      38,
+      11,
+      21,
+      22,
+      41,
+      40,
+      14,
+      33,
+      24,
+      26,
+      43,
+      42,
+      37,
+      32,
+      39,
+      36,
+      12
+    ],
+    "7.0": [
+      50,
+      48,
+      25,
+      19,
+      22,
+      54,
+      17,
+      21,
+      18,
+      45,
+      47,
+      49,
+      23,
+      55,
+      44,
+      26,
+      52,
+      27,
+      16,
+      53
+    ],
+    "7.5": [
+      57,
+      28,
+      51,
+      36,
+      31,
+      46,
+      48,
+      49,
+      59,
+      56,
+      29,
+      30,
+      37,
+      32,
+      33,
+      41,
+      58,
+      45,
+      44,
+      40
+    ],
+    "8.0": [
+      50,
+      62,
+      42,
+      63,
+      29,
+      61,
+      39,
+      46,
+      60,
+      32,
+      33,
+      64,
+      28,
+      35,
+      44,
+      53,
+      43,
+      34,
+      38,
+      52
+    ],
+    "8.5": [
+      50,
+      30,
+      41,
+      31,
+      65,
+      47,
+      51,
+      69,
+      45,
+      42,
+      38,
+      39,
+      54,
+      67,
+      43,
+      40,
+      60,
+      68,
+      66,
+      55
+    ],
+    "9.0": [
+      70,
+      52,
+      56,
+      71,
+      67,
+      54,
+      62,
+      63,
+      66,
+      68,
+      69,
+      59,
+      55,
+      58,
+      48,
+      53,
+      57,
+      61,
+      64,
+      49
+    ]
+  }
+}

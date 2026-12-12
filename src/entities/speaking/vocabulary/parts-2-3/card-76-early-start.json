@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "in a good mood",
+      "translation": "у гарному настрої",
+      "meaning": "feeling happy at the time",
+      "example": "I was in a good mood all morning."
+    },
+    {
+      "expression": "a daily habit",
+      "translation": "щоденна звичка",
+      "meaning": "something you do every day",
+      "example": "Reading before bed became a daily habit."
+    },
+    {
+      "expression": "a short break",
+      "translation": "коротка перерва",
+      "meaning": "a brief pause in an activity",
+      "example": "We took a short break before continuing."
+    },
+    {
+      "expression": "to take a short rest",
+      "meaning": "to pause for a little while to recover",
+      "translation": "трохи відпочивати",
+      "example": "I take a short rest when my concentration starts slipping."
+    },
+    {
+      "expression": "to snooze my alarm",
+      "meaning": "to delay an alarm until it rings again",
+      "translation": "натискати кнопку повтору будильника",
+      "example": "I snooze my alarm once when I've had a late night."
+    },
+    {
+      "expression": "to make a cup of coffee",
+      "meaning": "to prepare coffee to drink",
+      "translation": "готувати чашку кави",
+      "example": "I make a cup of coffee while the toast is cooking."
+    },
+    {
+      "expression": "early starts",
+      "meaning": "days that begin unusually early",
+      "translation": "ранні підйоми",
+      "example": "I started thinking about early starts when I started an early shift."
+    },
+    {
+      "expression": "a pleasant surprise",
+      "translation": "приємна несподіванка",
+      "meaning": "something unexpected that brings joy",
+      "example": "The invitation was a pleasant surprise."
+    },
+    {
+      "expression": "a regular break",
+      "translation": "регулярна перерва",
+      "meaning": "a pause taken at set intervals",
+      "example": "I take a regular break from my screen."
+    },
+    {
+      "expression": "to arrive early",
+      "translation": "приїхати завчасно",
+      "meaning": "to get somewhere before the expected time",
+      "example": "I prefer to arrive early for appointments."
+    },
+    {
+      "expression": "to get up early",
+      "meaning": "to leave your bed early in the day",
+      "translation": "рано вставати",
+      "example": "I have to get up early on workdays."
+    },
+    {
+      "expression": "to stick to a morning routine",
+      "meaning": "to follow the same sequence of morning activities",
+      "translation": "дотримуватися ранкового розпорядку",
+      "example": "I try to stick to a morning routine even on weekends."
+    },
+    {
+      "expression": "to pack my bag the night before",
+      "meaning": "to prepare the things you need before going to bed",
+      "translation": "збирати сумку з вечора",
+      "example": "I pack my bag the night before so I can leave calmly."
+    },
+    {
+      "expression": "to give myself time to wake up",
+      "meaning": "to take time to become alert at the start of the day",
+      "translation": "поступово налаштовуватися на день",
+      "example": "I give myself time to wake up with a cup of tea."
+    },
+    {
+      "expression": "to feel tired after work",
+      "meaning": "to have little energy left after finishing work",
+      "translation": "почуватися втомленим після роботи",
+      "example": "I feel tired after work if I've been standing all day."
+    },
+    {
+      "expression": "to get ready in a hurry",
+      "meaning": "to prepare yourself very quickly",
+      "translation": "збиратися похапцем",
+      "example": "I get ready in a hurry if my alarm doesn't go off."
+    },
+    {
+      "expression": "to close my eyes for a few minutes",
+      "meaning": "to give your eyes a brief rest",
+      "translation": "заплющувати очі на кілька хвилин",
+      "example": "I close my eyes for a few minutes on the train home."
+    },
+    {
+      "expression": "a bit nervous",
+      "translation": "трохи схвильований",
+      "meaning": "slightly anxious",
+      "example": "I felt a bit nervous at first."
+    },
+    {
+      "expression": "a spare hour",
+      "translation": "вільна година",
+      "meaning": "an hour with no commitments",
+      "example": "I had a spare hour before lunch."
+    },
+    {
+      "expression": "to stretch before breakfast",
+      "meaning": "to gently stretch your muscles before eating",
+      "translation": "розтягуватися перед сніданком",
+      "example": "I stretch before breakfast for five minutes on the balcony."
+    },
+    {
+      "expression": "to make up for lost sleep",
+      "meaning": "to sleep more after a period of insufficient sleep",
+      "translation": "надолужувати недосип",
+      "example": "I make up for lost sleep with a lie-in on Saturdays."
+    },
+    {
+      "expression": "to allow time to recuperate",
+      "meaning": "to allow yourself enough rest to feel better",
+      "translation": "давати собі час відновитися",
+      "example": "I allow time to recuperate after a night shift."
+    },
+    {
+      "expression": "to overdo it during the week",
+      "meaning": "to do more during the week than your energy allows",
+      "translation": "перевтомлюватися протягом тижня",
+      "example": "I sometimes overdo it during the week when deadlines overlap."
+    },
+    {
+      "expression": "to skip breakfast when I am rushed",
+      "meaning": "to go without your morning meal because you are in a hurry",
+      "translation": "пропускати сніданок, коли поспішаю",
+      "example": "I sometimes skip breakfast when I am rushed before an early shift."
+    },
+    {
+      "expression": "to check the weather",
+      "meaning": "to find out what the weather is likely to be",
+      "translation": "перевіряти погоду",
+      "example": "I check the weather before choosing a coat."
+    },
+    {
+      "expression": "to spread out demanding tasks",
+      "meaning": "to use your energy at a sustainable rate",
+      "translation": "розподіляти сили в напружені дні",
+      "example": "I spread out demanding tasks so I still have energy in the evening."
+    },
+    {
+      "expression": "to start small",
+      "translation": "починати з малого",
+      "meaning": "to begin with a manageable step",
+      "example": "I decided to start small with ten minutes a day."
+    },
+    {
+      "expression": "to leave extra time for the commute",
+      "meaning": "to give yourself more time than usual to get to work",
+      "translation": "залишати запас часу на дорогу",
+      "example": "I leave extra time for the commute on rainy mornings."
+    },
+    {
+      "expression": "to wake up before sunrise",
+      "meaning": "to stop sleeping before the sun comes up",
+      "translation": "прокидатися до сходу сонця",
+      "example": "I tend to wake up before sunrise in summer."
+    },
+    {
+      "expression": "a morning routine",
+      "meaning": "things you do every morning",
+      "translation": "ранковий розпорядок",
+      "example": "I realised how little I knew about a morning routine on school mornings."
+    },
+    {
+      "expression": "the morning commute",
+      "meaning": "the regular journey to work at the start of the day",
+      "translation": "ранкова дорога на роботу",
+      "example": "I finally gave some thought to the morning commute after changing jobs."
+    },
+    {
+      "expression": "to get some fresh air first thing",
+      "meaning": "to go outdoors early for fresh air",
+      "translation": "виходити на свіже повітря одразу зранку",
+      "example": "I get some fresh air first thing while the kettle boils."
+    },
+    {
+      "expression": "to run out of time",
+      "translation": "не встигнути через брак часу",
+      "meaning": "to have no time left to finish",
+      "example": "I didn't want to run out of time halfway through."
+    },
+    {
+      "expression": "a huge relief",
+      "translation": "величезне полегшення",
+      "meaning": "a strong feeling that worry has ended",
+      "example": "Hearing the news was a huge relief."
+    },
+    {
+      "expression": "to put on my work clothes",
+      "meaning": "to put on the clothes you need for your job",
+      "translation": "одягатися на роботу",
+      "example": "I put on my work clothes after breakfast."
+    },
+    {
+      "expression": "to switch off my alarm",
+      "meaning": "to stop your alarm from sounding",
+      "translation": "вимикати будильник",
+      "example": "I switch off my alarm before it wakes my partner."
+    },
+    {
+      "expression": "to brew some coffee",
+      "meaning": "to prepare coffee to drink",
+      "translation": "заварювати каву",
+      "example": "I brew some coffee while the toast is cooking."
+    },
+    {
+      "expression": "to have a glass of water",
+      "meaning": "to drink water from a glass",
+      "translation": "випивати склянку води",
+      "example": "I have a glass of water when I notice I've been sitting at my desk for hours."
+    },
+    {
+      "expression": "to stick to a routine",
+      "translation": "дотримуватися режиму",
+      "meaning": "to follow the same pattern regularly",
+      "example": "It's harder to stick to a routine when I travel."
+    },
+    {
+      "expression": "to lift my spirits",
+      "translation": "підняти мені настрій",
+      "meaning": "to make me feel more cheerful",
+      "example": "A quiet walk is enough to lift my spirits."
+    },
+    {
+      "expression": "to set aside time",
+      "translation": "виділити час",
+      "meaning": "to reserve time for a purpose",
+      "example": "I try to set aside time for planning on Sundays."
+    },
+    {
+      "expression": "short naps",
+      "meaning": "brief periods of sleep during the day",
+      "translation": "короткий денний сон",
+      "example": "I learnt a lot about short naps during my lunch break."
+    },
+    {
+      "expression": "a quick breakfast",
+      "meaning": "a morning meal that takes little time",
+      "translation": "швидкий сніданок",
+      "example": "I learnt a lot about a quick breakfast on busy weekdays."
+    },
+    {
+      "expression": "to give myself a gentle start",
+      "meaning": "to begin the day without rushing",
+      "translation": "починати день без поспіху",
+      "example": "I like to give myself a gentle start on Sundays."
+    },
+    {
+      "expression": "morning exercise",
+      "meaning": "physical activity early in the day",
+      "translation": "ранкова зарядка",
+      "example": "I brought up morning exercise before my first class."
+    },
+    {
+      "expression": "to fall behind schedule",
+      "translation": "відстати від графіка",
+      "meaning": "to progress more slowly than planned",
+      "example": "A delay caused us to fall behind schedule."
+    },
+    {
+      "expression": "to turn in early",
+      "meaning": "to go to bed earlier than usual",
+      "translation": "рано лягати спати",
+      "example": "I turn in early the night before a long drive."
+    },
+    {
+      "expression": "to get a head start on the day",
+      "meaning": "to begin your tasks before the day gets busy",
+      "translation": "завчасно братися за справи",
+      "example": "I get a head start on the day while the house is quiet."
+    },
+    {
+      "expression": "to find my concentration slipping",
+      "meaning": "to find it harder to concentrate later in the day",
+      "translation": "втрачати зосередженість після обіду",
+      "example": "I find my concentration slipping when I work through lunch."
+    },
+    {
+      "expression": "out of habit",
+      "translation": "за звичкою",
+      "meaning": "automatically through repetition",
+      "example": "I still check my phone out of habit."
+    },
+    {
+      "expression": "a sense of anticipation",
+      "translation": "відчуття передчуття",
+      "meaning": "excitement about something approaching",
+      "example": "There was a sense of anticipation in the room."
+    },
+    {
+      "expression": "bleary-eyed",
+      "meaning": "unable to see clearly because you are tired",
+      "translation": "сонний, із заспаними очима",
+      "example": "I'm still bleary-eyed when I make my coffee."
+    },
+    {
+      "expression": "to slip back into old habits",
+      "translation": "повернутися до старих звичок",
+      "meaning": "to resume previous patterns of behaviour",
+      "example": "It's easy to slip back into old habits during the holidays."
+    },
+    {
+      "expression": "a tight deadline",
+      "translation": "стислий термін",
+      "meaning": "a time limit that is hard to meet",
+      "example": "We were working to a tight deadline."
+    },
+    {
+      "expression": "groggy",
+      "meaning": "slow and confused from tiredness",
+      "translation": "млявий після сну",
+      "example": "Long naps leave me groggy."
+    },
+    {
+      "expression": "to oversleep",
+      "meaning": "to sleep longer than intended",
+      "translation": "проспати",
+      "example": "I overslept and missed breakfast."
+    },
+    {
+      "expression": "well before dawn",
+      "translation": "задовго до світанку",
+      "meaning": "long before daylight begins",
+      "example": "I was awake well before dawn to catch my flight."
+    },
+    {
+      "expression": "a morning person",
+      "meaning": "someone who feels energetic early in the day",
+      "translation": "жайворонок",
+      "example": "I'm a morning person, so I study before breakfast."
+    },
+    {
+      "expression": "to free up time",
+      "translation": "вивільнити час",
+      "meaning": "to make more time available",
+      "example": "I changed my routine to free up time in the evening."
+    },
+    {
+      "expression": "a creature of habit",
+      "meaning": "someone who likes to follow the same routine",
+      "translation": "людина, яка звикла до сталого розпорядку",
+      "example": "I'm a creature of habit, right down to the mug I use for breakfast."
+    },
+    {
+      "expression": "to feel overwhelmed",
+      "translation": "почуватися перевантаженим",
+      "meaning": "to feel unable to handle everything at once",
+      "example": "I began to feel overwhelmed by all the attention."
+    },
+    {
+      "expression": "to beat the morning rush",
+      "meaning": "to leave early enough to avoid the busiest part of the morning",
+      "translation": "встигати до ранкової години пік",
+      "example": "I beat the morning rush by leaving half an hour before the schools open."
+    },
+    {
+      "expression": "to hit a wall",
+      "meaning": "to suddenly feel too tired to carry on at the same pace",
+      "translation": "раптово вибитися із сил",
+      "example": "I hit a wall halfway through my afternoon shift."
+    },
+    {
+      "expression": "to keep myself on track",
+      "translation": "не збиватися з наміченого шляху",
+      "meaning": "to maintain progress towards my aim",
+      "example": "I use reminders to keep myself on track."
+    },
+    {
+      "expression": "to lose track of time",
+      "translation": "втратити відчуття часу",
+      "meaning": "to forget how much time has passed",
+      "example": "It's easy to lose track of time when you're busy."
+    },
+    {
+      "expression": "to run on empty",
+      "meaning": "to keep going when you have almost no energy left",
+      "translation": "триматися з останніх сил",
+      "example": "By the end of my shift, I was running on empty and ready for bed."
+    },
+    {
+      "expression": "a welcome distraction",
+      "translation": "приємна нагода відволіктися",
+      "meaning": "something pleasant that takes your mind off a worry",
+      "example": "The conversation was a welcome distraction."
+    },
+    {
+      "expression": "to feel drained",
+      "meaning": "to have very little energy left",
+      "translation": "почуватися виснажено",
+      "example": "I feel drained after back-to-back meetings, even if I've been sitting all day."
+    },
+    {
+      "expression": "with time to spare",
+      "translation": "із запасом часу",
+      "meaning": "before the deadline with time left over",
+      "example": "We got there with time to spare."
+    },
+    {
+      "expression": "a bittersweet moment",
+      "translation": "момент радості й смутку водночас",
+      "meaning": "a time of mixed happiness and sadness",
+      "example": "Saying goodbye was a bittersweet moment."
+    },
+    {
+      "expression": "to have reservations about working a night shift",
+      "meaning": "to have specific doubts about a plan",
+      "translation": "мати сумніви щодо того, чи варто працювати в нічну зміну",
+      "example": "I had a few reservations about working a night shift at first."
+    },
+    {
+      "expression": "a hard habit to break",
+      "translation": "звичка, якої важко позбутися",
+      "meaning": "a behaviour that is difficult to stop",
+      "example": "Late-night scrolling is a hard habit to break."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      8,
+      17,
+      22,
+      11,
+      16,
+      6,
+      21,
+      2,
+      19,
+      9,
+      13,
+      3,
+      0,
+      1,
+      14,
+      18,
+      4,
+      5,
+      12,
+      7
+    ],
+    "5.5": [
+      15,
+      23,
+      16,
+      2,
+      17,
+      38,
+      3,
+      33,
+      5,
+      28,
+      31,
+      39,
+      30,
+      4,
+      25,
+      26,
+      29,
+      10,
+      32,
+      20
+    ],
+    "6.0": [
+      40,
+      41,
+      30,
+      19,
+      31,
+      9,
+      24,
+      28,
+      34,
+      43,
+      27,
+      18,
+      7,
+      29,
+      8,
+      23,
+      6,
+      42,
+      35,
+      15
+    ],
+    "6.5": [
+      24,
+      14,
+      36,
+      33,
+      21,
+      41,
+      42,
+      38,
+      11,
+      12,
+      22,
+      39,
+      40,
+      20,
+      27,
+      37,
+      13,
+      43,
+      26,
+      32
+    ],
+    "7.0": [
+      17,
+      49,
+      19,
+      16,
+      53,
+      55,
+      21,
+      52,
+      54,
+      47,
+      50,
+      44,
+      45,
+      23,
+      26,
+      25,
+      27,
+      48,
+      18,
+      22
+    ],
+    "7.5": [
+      56,
+      59,
+      46,
+      36,
+      51,
+      37,
+      28,
+      32,
+      41,
+      30,
+      40,
+      31,
+      48,
+      58,
+      49,
+      33,
+      29,
+      44,
+      57,
+      45
+    ],
+    "8.0": [
+      42,
+      53,
+      28,
+      32,
+      34,
+      61,
+      62,
+      50,
+      52,
+      63,
+      60,
+      46,
+      38,
+      29,
+      43,
+      39,
+      64,
+      33,
+      44,
+      35
+    ],
+    "8.5": [
+      30,
+      69,
+      39,
+      51,
+      31,
+      65,
+      60,
+      55,
+      42,
+      38,
+      43,
+      47,
+      40,
+      41,
+      45,
+      54,
+      67,
+      68,
+      50,
+      66
+    ],
+    "9.0": [
+      56,
+      66,
+      52,
+      58,
+      61,
+      63,
+      57,
+      62,
+      69,
+      71,
+      53,
+      49,
+      54,
+      64,
+      59,
+      67,
+      55,
+      68,
+      70,
+      48
+    ]
+  }
+}

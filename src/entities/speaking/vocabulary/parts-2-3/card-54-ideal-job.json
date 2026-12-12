@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a full-time job",
+      "translation": "робота на повну ставку",
+      "meaning": "work covering the usual working week",
+      "example": "I wanted a full-time job after graduation."
+    },
+    {
+      "expression": "to keep trying",
+      "translation": "продовжувати спроби",
+      "meaning": "to make further attempts despite difficulties",
+      "example": "My parents encouraged me to keep trying."
+    },
+    {
+      "expression": "two options",
+      "translation": "два варіанти",
+      "meaning": "two possible courses of action",
+      "example": "I had two options left by Friday."
+    },
+    {
+      "expression": "a fresh start",
+      "translation": "новий початок",
+      "meaning": "a chance to begin again",
+      "example": "Moving gave me a fresh start."
+    },
+    {
+      "expression": "to make good use of a free afternoon",
+      "meaning": "to do something useful with a free afternoon",
+      "translation": "використовувати вільний післяобідній час",
+      "example": "I make good use of a free afternoon by visiting the careers office."
+    },
+    {
+      "expression": "a flexible schedule",
+      "translation": "гнучкий розклад",
+      "meaning": "working hours that can be adjusted",
+      "example": "She appreciates a flexible schedule during the school holidays."
+    },
+    {
+      "expression": "to keep up with the reading",
+      "meaning": "to finish the reading your course requires on time",
+      "translation": "встигати читати задані матеріали",
+      "example": "I keep up with the reading by taking my textbook on the train."
+    },
+    {
+      "expression": "a clear aim",
+      "translation": "чітка мета",
+      "meaning": "a specific result you hope to achieve",
+      "example": "I started the year with a clear aim."
+    },
+    {
+      "expression": "to think it over",
+      "translation": "обміркувати це",
+      "meaning": "to consider something before deciding",
+      "example": "I asked for a day to think it over."
+    },
+    {
+      "expression": "to try something different",
+      "translation": "спробувати щось інше",
+      "meaning": "to choose an unfamiliar approach",
+      "example": "I wanted to try something different after years in one role."
+    },
+    {
+      "expression": "to work in a small team",
+      "meaning": "to do a job alongside a few colleagues",
+      "translation": "працювати в невеликій команді",
+      "example": "I work in a small team with just two other designers."
+    },
+    {
+      "expression": "to share ideas with colleagues",
+      "meaning": "to discuss possible approaches with coworkers",
+      "translation": "ділитися ідеями з колегами",
+      "example": "I share ideas with colleagues when I'm stuck on a design."
+    },
+    {
+      "expression": "to make the most of a chance",
+      "meaning": "to use a promising opportunity well",
+      "translation": "якнайкраще використовувати нагоду",
+      "example": "I try to make the most of a chance when the timing feels right."
+    },
+    {
+      "expression": "to plan my week",
+      "meaning": "to decide when to do things over the next seven days",
+      "translation": "планувати свій тиждень",
+      "example": "I plan my week on Sunday evening."
+    },
+    {
+      "expression": "a team meeting",
+      "translation": "командна нарада",
+      "meaning": "a discussion between people working together",
+      "example": "We start Monday with a team meeting."
+    },
+    {
+      "expression": "a backup plan",
+      "translation": "запасний план",
+      "meaning": "another arrangement in case the first fails",
+      "example": "We needed a backup plan in case it rained."
+    },
+    {
+      "expression": "a clear choice",
+      "translation": "очевидний вибір",
+      "meaning": "an option that obviously suits you",
+      "example": "The cheaper course seemed like a clear choice."
+    },
+    {
+      "expression": "to handle a busy workload",
+      "meaning": "to deal with many responsibilities without falling behind",
+      "translation": "справлятися з великим обсягом роботи",
+      "example": "I handle a busy workload by agreeing priorities with my manager."
+    },
+    {
+      "expression": "to work towards a goal",
+      "translation": "працювати над досягненням мети",
+      "meaning": "to take steps towards a desired result",
+      "example": "It helps to work towards a goal with a friend."
+    },
+    {
+      "expression": "to take a measured risk",
+      "meaning": "to accept risk after considering the likely outcome",
+      "translation": "іти на обдуманий ризик",
+      "example": "Changing careers meant I had to take a measured risk."
+    },
+    {
+      "expression": "to take on more responsibility",
+      "meaning": "to accept additional duties",
+      "translation": "брати на себе більше відповідальності",
+      "example": "I offered to take on more responsibility while our supervisor was away."
+    },
+    {
+      "expression": "to switch between tasks",
+      "meaning": "to move your attention from one job to another",
+      "translation": "перемикатися між завданнями",
+      "example": "I switch between tasks when several clients need help."
+    },
+    {
+      "expression": "to recognise an opening when it comes up",
+      "meaning": "to notice an opportunity that fits your situation",
+      "translation": "впізнавати слушну нагоду",
+      "example": "Talking to graduates helped me recognise an opening when it comes up."
+    },
+    {
+      "expression": "a heavy workload",
+      "meaning": "a lot of work to get through",
+      "translation": "велике навантаження",
+      "example": "I realised how little I knew about a heavy workload during exam season."
+    },
+    {
+      "expression": "to think over an offer",
+      "meaning": "to consider whether to accept a proposal",
+      "translation": "обмірковувати пропозицію",
+      "example": "I need time to think over an offer before I commit."
+    },
+    {
+      "expression": "to ask for a second opinion",
+      "translation": "звернутися по іншу думку",
+      "meaning": "to seek another person's judgement",
+      "example": "I decided to ask for a second opinion before signing."
+    },
+    {
+      "expression": "to ask for feedback",
+      "meaning": "to invite comments that can help improve your work",
+      "translation": "просити відгук про свою роботу",
+      "example": "I ask for feedback before I submit the final version."
+    },
+    {
+      "expression": "to divide up the work",
+      "translation": "розподілити роботу",
+      "meaning": "to give different tasks to different people",
+      "example": "We met to divide up the work fairly."
+    },
+    {
+      "expression": "to make contacts through volunteering",
+      "meaning": "to meet useful contacts while doing unpaid community work",
+      "translation": "налагоджувати контакти завдяки волонтерству",
+      "example": "I make contacts through volunteering at a community festival."
+    },
+    {
+      "expression": "to apply what I learn",
+      "meaning": "to use knowledge in a real situation",
+      "translation": "застосовувати вивчене",
+      "example": "Lab sessions let me apply what I learn."
+    },
+    {
+      "expression": "to move a project forward",
+      "meaning": "to bring a piece of work closer to completion",
+      "translation": "просуватися в роботі над проєктом",
+      "example": "Even a short conversation can help me move a project forward."
+    },
+    {
+      "expression": "working from home",
+      "meaning": "doing your job without going into the office",
+      "translation": "робота з дому",
+      "example": "I brought up working from home when my office closed."
+    },
+    {
+      "expression": "to face a setback",
+      "translation": "зіткнутися з невдачею",
+      "meaning": "to experience something that delays progress",
+      "example": "Nobody expects to face a setback so early."
+    },
+    {
+      "expression": "volunteering",
+      "meaning": "working by choice without pay",
+      "translation": "волонтерство",
+      "example": "I brought up volunteering at our community centre."
+    },
+    {
+      "expression": "to weigh my options",
+      "translation": "зважити свої варіанти",
+      "meaning": "to compare possible choices carefully",
+      "example": "I needed a weekend to weigh my options."
+    },
+    {
+      "expression": "a steady income",
+      "translation": "стабільний дохід",
+      "meaning": "money earned on a regular basis",
+      "example": "I value a steady income more than occasional bonuses."
+    },
+    {
+      "expression": "to change course",
+      "translation": "змінити напрям",
+      "meaning": "to take a different approach",
+      "example": "New information persuaded me to change course."
+    },
+    {
+      "expression": "to deliver work on schedule",
+      "meaning": "to finish the required work by an agreed time",
+      "translation": "вкладатися у встановлений термін",
+      "example": "I have to deliver work on schedule even when the brief changes."
+    },
+    {
+      "expression": "to stick with it",
+      "translation": "не кидати розпочате",
+      "meaning": "to continue despite difficulty",
+      "example": "The first month was hard but I decided to stick with it."
+    },
+    {
+      "expression": "to gain experience",
+      "translation": "набути досвіду",
+      "meaning": "to develop knowledge through practice",
+      "example": "I volunteered to gain experience before applying."
+    },
+    {
+      "expression": "a tough call",
+      "translation": "непросте рішення",
+      "meaning": "a difficult choice between alternatives",
+      "example": "Leaving my job was a tough call."
+    },
+    {
+      "expression": "a gradual shift",
+      "translation": "поступова зміна",
+      "meaning": "a change happening in small stages",
+      "example": "I noticed a gradual shift in my attitude."
+    },
+    {
+      "expression": "to jot down the key points",
+      "meaning": "to write down important points during a lesson",
+      "translation": "занотовувати на заняттях",
+      "example": "I jot down the key points instead of copying every slide."
+    },
+    {
+      "expression": "a job offer",
+      "meaning": "an invitation to take a paid position",
+      "translation": "пропозиція роботи",
+      "example": "I learnt a lot about a job offer after a second interview."
+    },
+    {
+      "expression": "to pay off",
+      "translation": "дати результат",
+      "meaning": "to lead to a worthwhile result",
+      "example": "All that practice began to pay off in spring."
+    },
+    {
+      "expression": "a sense of achievement",
+      "translation": "відчуття досягнення",
+      "meaning": "satisfaction after completing something difficult",
+      "example": "Finishing gave me a sense of achievement."
+    },
+    {
+      "expression": "job satisfaction",
+      "translation": "задоволення від роботи",
+      "meaning": "a feeling of fulfilment at work",
+      "example": "For me, job satisfaction depends on seeing results."
+    },
+    {
+      "expression": "to trust my instincts",
+      "translation": "довіритися інтуїції",
+      "meaning": "to rely on my natural judgement",
+      "example": "I chose to trust my instincts on this occasion."
+    },
+    {
+      "expression": "to make adjustments",
+      "translation": "внести корективи",
+      "meaning": "to change details to improve a situation",
+      "example": "We had to make adjustments after the first week."
+    },
+    {
+      "expression": "a good work-life balance",
+      "translation": "хороший баланс між роботою та особистим життям",
+      "meaning": "enough time for both work and personal life",
+      "example": "My ideal job would offer a good work-life balance."
+    },
+    {
+      "expression": "flexitime",
+      "meaning": "a system that lets you choose when to start and finish work",
+      "translation": "гнучкий графік",
+      "example": "Flexitime means I can get to lectures after work."
+    },
+    {
+      "expression": "a trade-off",
+      "translation": "компроміс між перевагами та втратами",
+      "meaning": "a balance between gaining one thing and losing another",
+      "example": "There was a trade-off between cost and comfort."
+    },
+    {
+      "expression": "to bounce back",
+      "translation": "оговтатися після невдачі",
+      "meaning": "to recover after a disappointment",
+      "example": "It took him weeks to bounce back after the rejection."
+    },
+    {
+      "expression": "a split shift",
+      "meaning": "a working day divided into two separate periods",
+      "translation": "зміна з великою перервою",
+      "example": "I work a split shift so I study between lunch and dinner service."
+    },
+    {
+      "expression": "to delegate tasks",
+      "translation": "делегувати завдання",
+      "meaning": "to give others responsibility for specific jobs",
+      "example": "Our manager knows when to delegate tasks."
+    },
+    {
+      "expression": "to take it in my stride",
+      "translation": "спокійно поставитися до цього",
+      "meaning": "to cope calmly with something unexpected",
+      "example": "I tried to take it in my stride when the date changed."
+    },
+    {
+      "expression": "to take the lead",
+      "translation": "взяти на себе керівництво",
+      "meaning": "to guide others on a task",
+      "example": "I volunteered to take the lead on the presentation."
+    },
+    {
+      "expression": "to pass up a chance",
+      "meaning": "to choose not to take an opportunity",
+      "translation": "відмовитися від нагоди",
+      "example": "I couldn't pass up a chance to study abroad."
+    },
+    {
+      "expression": "to cram",
+      "meaning": "to study a lot just before a test",
+      "translation": "зубрити перед іспитом",
+      "example": "I used to cram the night before every exam."
+    },
+    {
+      "expression": "to be snowed under",
+      "meaning": "to have more work than you can comfortably handle",
+      "translation": "мати роботи по горло",
+      "example": "I'm snowed under whenever two assignments are due on the same day."
+    },
+    {
+      "expression": "to persevere",
+      "translation": "наполегливо продовжувати",
+      "meaning": "to keep working despite repeated obstacles",
+      "example": "She chose to persevere even when progress seemed slow."
+    },
+    {
+      "expression": "to rule something out",
+      "translation": "відкинути варіант",
+      "meaning": "to remove an option from consideration",
+      "example": "I hate having to rule something out just because of the price."
+    },
+    {
+      "expression": "a steep learning curve",
+      "meaning": "having to master a lot very quickly",
+      "translation": "потреба швидко опанувати багато нового",
+      "example": "There was a steep learning curve in my first job, especially with the booking software."
+    },
+    {
+      "expression": "a turning point in my life",
+      "translation": "поворотний момент у моєму житті",
+      "meaning": "an event that sent my life in a new direction",
+      "example": "That conversation was a turning point in my life."
+    },
+    {
+      "expression": "to make an informed decision",
+      "translation": "ухвалити обґрунтоване рішення",
+      "meaning": "to choose after considering relevant evidence",
+      "example": "I read several reviews to make an informed decision."
+    },
+    {
+      "expression": "to be within reach",
+      "translation": "бути досяжним",
+      "meaning": "to be close enough to achieve",
+      "example": "My goal finally seemed to be within reach."
+    },
+    {
+      "expression": "staff turnover",
+      "translation": "плинність кадрів",
+      "meaning": "the rate at which employees leave and are replaced",
+      "example": "Better working hours helped reduce staff turnover."
+    },
+    {
+      "expression": "to juggle competing deadlines",
+      "meaning": "to organise your time when several pieces of work are due around the same time",
+      "translation": "поєднувати роботу над завданнями з різними дедлайнами",
+      "example": "I juggle competing deadlines by asking which task really needs to be finished first."
+    },
+    {
+      "expression": "to go back to square one",
+      "translation": "починати знову з нуля",
+      "meaning": "to start again after an unsuccessful attempt",
+      "example": "We had to go back to square one when funding fell through."
+    },
+    {
+      "expression": "to go the distance",
+      "translation": "витримати до кінця",
+      "meaning": "to keep going until a demanding task is finished",
+      "example": "It takes discipline to go the distance on a long project."
+    },
+    {
+      "expression": "to second-guess myself",
+      "translation": "сумніватися у власному рішенні",
+      "meaning": "to question whether my judgement was right",
+      "example": "I began to second-guess myself after speaking to my friends."
+    },
+    {
+      "expression": "to pull together",
+      "translation": "діяти спільно",
+      "meaning": "to cooperate towards a common aim",
+      "example": "We had to pull together to finish on time."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      16,
+      0,
+      3,
+      11,
+      8,
+      7,
+      2,
+      6,
+      17,
+      22,
+      19,
+      18,
+      5,
+      4,
+      21,
+      12,
+      9,
+      14,
+      1,
+      13
+    ],
+    "5.5": [
+      38,
+      4,
+      5,
+      2,
+      33,
+      29,
+      26,
+      32,
+      17,
+      39,
+      23,
+      31,
+      30,
+      16,
+      3,
+      10,
+      25,
+      20,
+      15,
+      28
+    ],
+    "6.0": [
+      30,
+      31,
+      6,
+      23,
+      15,
+      34,
+      28,
+      35,
+      18,
+      24,
+      19,
+      8,
+      27,
+      9,
+      42,
+      41,
+      7,
+      40,
+      29,
+      43
+    ],
+    "6.5": [
+      27,
+      21,
+      33,
+      11,
+      20,
+      26,
+      42,
+      41,
+      39,
+      36,
+      40,
+      32,
+      24,
+      37,
+      14,
+      22,
+      12,
+      43,
+      38,
+      13
+    ],
+    "7.0": [
+      49,
+      21,
+      52,
+      54,
+      17,
+      48,
+      50,
+      16,
+      53,
+      26,
+      45,
+      27,
+      22,
+      47,
+      19,
+      44,
+      18,
+      55,
+      23,
+      25
+    ],
+    "7.5": [
+      49,
+      44,
+      31,
+      28,
+      33,
+      29,
+      58,
+      41,
+      56,
+      40,
+      36,
+      48,
+      59,
+      57,
+      30,
+      37,
+      32,
+      46,
+      45,
+      51
+    ],
+    "8.0": [
+      42,
+      32,
+      29,
+      44,
+      28,
+      62,
+      38,
+      53,
+      46,
+      61,
+      50,
+      60,
+      34,
+      39,
+      43,
+      64,
+      33,
+      52,
+      63,
+      35
+    ],
+    "8.5": [
+      67,
+      54,
+      40,
+      60,
+      69,
+      45,
+      50,
+      51,
+      42,
+      47,
+      30,
+      41,
+      55,
+      39,
+      66,
+      65,
+      68,
+      38,
+      43,
+      31
+    ],
+    "9.0": [
+      49,
+      67,
+      57,
+      56,
+      69,
+      58,
+      52,
+      63,
+      66,
+      61,
+      70,
+      71,
+      59,
+      64,
+      54,
+      48,
+      68,
+      55,
+      62,
+      53
+    ]
+  }
+}

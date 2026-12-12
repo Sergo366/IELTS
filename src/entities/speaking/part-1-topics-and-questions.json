@@ -12,7 +12,8 @@
       "What work do you do?",
       "Would you like to do a different job in the future? What job would you like to do?",
       "Why did you choose to do that type of work/job?"
-    ]
+    ],
+    "vocabularyKey": "part-1/work-or-studies"
   },
   {
     "id": "home-and-accommodation",
@@ -27,7 +28,8 @@
       "Can you describe it?",
       "Do you plan to live there for a long time?",
       "If you could improve one thing in your home, what would it be?"
-    ]
+    ],
+    "vocabularyKey": "part-1/home-and-accommodation"
   },
   {
     "id": "hometown",
@@ -42,7 +44,8 @@
       "Is that a big city or a small place?",
       "Is it a good place for young people?",
       "Do you think you will continue living there for a long time?"
-    ]
+    ],
+    "vocabularyKey": "part-1/hometown"
   },
   {
     "id": "the-area-you-live-in",
@@ -57,7 +60,8 @@
       "Where do you like to go in that area?",
       "Is the area where you live now busy or quiet?",
       "Have you lived in this area for a long time?"
-    ]
+    ],
+    "vocabularyKey": "part-1/the-area-you-live-in"
   },
   {
     "id": "morning-time",
@@ -72,7 +76,8 @@
       "Have you ever had to wake up very early in the morning?",
       "What do you usually do in the morning?",
       "What is your daily study or work routine?"
-    ]
+    ],
+    "vocabularyKey": "part-1/morning-time"
   },
   {
     "id": "tidiness",
@@ -87,7 +92,8 @@
       "Do you like to keep things tidy?",
       "How do you keep things tidy?",
       "Do you think that it is necessary to be tidy?"
-    ]
+    ],
+    "vocabularyKey": "part-1/tidiness"
   },
   {
     "id": "tiredness",
@@ -102,7 +108,8 @@
       "How do you keep yourself awake when you’re feeling very tired?",
       "Do you think people feel less tired as they get older?",
       "How does tiredness affect your work or studies?"
-    ]
+    ],
+    "vocabularyKey": "part-1/tiredness"
   },
   {
     "id": "evening-time",
@@ -115,7 +122,8 @@
       "What did you do in the evening when you were little? Why?",
       "Are there any differences between what you do in the evening now and what you did in the past?",
       "Do you spend your evenings doing the same things on both weekends and weekdays? Why?"
-    ]
+    ],
+    "vocabularyKey": "part-1/evening-time"
   },
   {
     "id": "feeling-bored",
@@ -130,7 +138,8 @@
       "What do you do to stop yourself feeling bored?",
       "How did you deal with boredom as a child?",
       "Is it ever good to feel bored?"
-    ]
+    ],
+    "vocabularyKey": "part-1/feeling-bored"
   },
   {
     "id": "opportunities",
@@ -145,7 +154,8 @@
       "Is it important to you to look for new opportunities in life?",
       "Do you often get new opportunities?",
       "Is it important to seize opportunities when they come?"
-    ]
+    ],
+    "vocabularyKey": "part-1/opportunities"
   },
   {
     "id": "fruit-and-vegetables",
@@ -160,7 +170,8 @@
       "Do people in your country like planting vegetables?",
       "What kind of fruits and vegetables do you dislike?",
       "Do you like eating vegetables?"
-    ]
+    ],
+    "vocabularyKey": "part-1/fruit-and-vegetables"
   },
   {
     "id": "dreams-and-ambitions",
@@ -173,7 +184,8 @@
       "What is your dream job?",
       "What was your dream job when you were young?",
       "Have you changed your mind about your dream job?"
-    ]
+    ],
+    "vocabularyKey": "part-1/dreams-and-ambitions"
   },
   {
     "id": "punctuality",
@@ -185,7 +197,8 @@
       "How do you feel when others are late?",
       "How do you remind yourself to be on time?",
       "Why are some people consistently late?"
-    ]
+    ],
+    "vocabularyKey": "part-1/punctuality"
   },
   {
     "id": "days-off",
@@ -196,7 +209,8 @@
       "Do you prefer spending a day off alone or with friends?",
       "When did you last have a day off?",
       "What would you like to do if you had a whole day free?"
-    ]
+    ],
+    "vocabularyKey": "part-1/days-off"
   },
   {
     "id": "dreams",
@@ -207,7 +221,8 @@
       "Do you share your dreams with others?",
       "Do you think dreams have special meanings?",
       "Have you ever had the same dream more than once?"
-    ]
+    ],
+    "vocabularyKey": "part-1/dreams"
   },
   {
     "id": "food",
@@ -218,7 +233,8 @@
       "What kind of food did you like when you were young?",
       "Do you eat different foods at different times of the year?",
       "Has your favourite food changed since you were a child?"
-    ]
+    ],
+    "vocabularyKey": "part-1/food"
   },
   {
     "id": "politeness",
@@ -233,7 +249,8 @@
       "When do you think it’s most important to be polite?",
       "What did you do to show your politeness as a child?",
       "Who taught you to be polite?"
-    ]
+    ],
+    "vocabularyKey": "part-1/politeness"
   },
   {
     "id": "remembering-names",
@@ -246,7 +263,8 @@
       "Is there anything you do to help you remember a person’s name?",
       "How do you remember people’s names?",
       "Have you ever felt bad because you couldn’t remember a person’s name?"
-    ]
+    ],
+    "vocabularyKey": "part-1/remembering-names"
   },
   {
     "id": "teachers",
@@ -261,7 +279,8 @@
       "Are you still in touch with your primary school teachers?",
       "What kind of teacher do you prefer?",
       "Are you still in contact with any of your teachers?"
-    ]
+    ],
+    "vocabularyKey": "part-1/teachers"
   },
   {
     "id": "friends",
@@ -276,7 +295,8 @@
       "What do you usually do with your friends?",
       "How important are friends to you?",
       "Do you often go out with your friends?"
-    ]
+    ],
+    "vocabularyKey": "part-1/friends"
   },
   {
     "id": "talking-to-older-people",
@@ -286,7 +306,8 @@
       "Do you often talk to older people?",
       "Who do you usually talk to among older people?",
       "What do you usually talk about with older people?"
-    ]
+    ],
+    "vocabularyKey": "part-1/talking-to-older-people"
   },
   {
     "id": "relatives",
@@ -299,7 +320,8 @@
       "What do people usually do when visiting relatives?",
       "Do you enjoy spending time with your relatives?",
       "Do you prefer visiting your relatives or your friends?"
-    ]
+    ],
+    "vocabularyKey": "part-1/relatives"
   },
   {
     "id": "secondary-school",
@@ -314,7 +336,8 @@
       "Would you recommend your secondary/high school to other people?",
       "What was your secondary school like?",
       "How did you usually spend your breaks at school?"
-    ]
+    ],
+    "vocabularyKey": "part-1/secondary-school"
   },
   {
     "id": "advertisements",
@@ -329,7 +352,8 @@
       "Where can you see advertisements?",
       "Do you have a favourite advertisement on TV or the internet?",
       "What kind of advertising do you like?"
-    ]
+    ],
+    "vocabularyKey": "part-1/advertisements"
   },
   {
     "id": "headphones",
@@ -344,7 +368,8 @@
       "What type of headphones do you use?",
       "When would you use headphones?",
       "Do you think headphones are useful?"
-    ]
+    ],
+    "vocabularyKey": "part-1/headphones"
   },
   {
     "id": "watches",
@@ -359,7 +384,8 @@
       "Would you spend a lot of money on a watch?",
       "What kind of watches do you like?",
       "When did you get your first watch?"
-    ]
+    ],
+    "vocabularyKey": "part-1/watches"
   },
   {
     "id": "paper",
@@ -374,7 +400,8 @@
       "Do most people recycle paper where you live?",
       "Do you usually keep important documents on paper or on a computer?",
       "Have you ever sent or received a paper letter?"
-    ]
+    ],
+    "vocabularyKey": "part-1/paper"
   },
   {
     "id": "collecting-things",
@@ -387,7 +414,8 @@
       "Where do you usually keep things you need?",
       "Have you ever kept something from your childhood?",
       "What kinds of things do people around you like to collect?"
-    ]
+    ],
+    "vocabularyKey": "part-1/collecting-things"
   },
   {
     "id": "computers-and-tablets",
@@ -398,7 +426,8 @@
       "In what conditions would you use a computer or tablet?",
       "When was the first time you used a computer or tablet?",
       "What would your life be like without computers or tablets?"
-    ]
+    ],
+    "vocabularyKey": "part-1/computers-and-tablets"
   },
   {
     "id": "lost-and-found",
@@ -410,7 +439,8 @@
       "Have you ever lost things?",
       "Will you post on social media if you lose your item?",
       "Have you ever lost your keys?"
-    ]
+    ],
+    "vocabularyKey": "part-1/lost-and-found"
   },
   {
     "id": "clothing",
@@ -425,7 +455,8 @@
       "Would you ever buy clothes just because of the brand name?",
       "Do you spend a lot of time choosing clothes?",
       "What colour clothes do you like?"
-    ]
+    ],
+    "vocabularyKey": "part-1/clothing"
   },
   {
     "id": "shoes",
@@ -440,7 +471,8 @@
       "How much money do you usually spend on shoes?",
       "What is your favourite type of shoes?",
       "What kind of shoes do you wear most often?"
-    ]
+    ],
+    "vocabularyKey": "part-1/shoes"
   },
   {
     "id": "social-media",
@@ -455,7 +487,8 @@
       "In the future, do you think you will spend more or less time on social media?",
       "Do your friends use social media?",
       "What do people often do on social media?"
-    ]
+    ],
+    "vocabularyKey": "part-1/social-media"
   },
   {
     "id": "websites",
@@ -470,7 +503,8 @@
       "How have websites helped you in your work or studies?",
       "Are there any changes to the websites you often visit?",
       "What kinds of websites are popular in your country?"
-    ]
+    ],
+    "vocabularyKey": "part-1/websites"
   },
   {
     "id": "emails",
@@ -481,7 +515,8 @@
       "Do you think sending emails will be more or less popular in the future?",
       "Did you receive any handwritten letters when you were a child?",
       "Which do you prefer, writing a letter or sending a message?"
-    ]
+    ],
+    "vocabularyKey": "part-1/emails"
   },
   {
     "id": "mirrors",
@@ -496,7 +531,8 @@
       "Do you like having lots of mirrors at home?",
       "Why do some shops and restaurants have so many mirrors?",
       "How did you feel about looking in the mirror as a teenager?"
-    ]
+    ],
+    "vocabularyKey": "part-1/mirrors"
   },
   {
     "id": "typing",
@@ -507,7 +543,8 @@
       "Do you type on a desktop or laptop keyboard every day?",
       "When did you learn how to type on a keyboard?",
       "How do you improve your typing?"
-    ]
+    ],
+    "vocabularyKey": "part-1/typing"
   },
   {
     "id": "singing",
@@ -522,7 +559,8 @@
       "Have you ever learnt how to sing?",
       "Who do you want to sing for?",
       "Do you think singing can bring happiness to people?"
-    ]
+    ],
+    "vocabularyKey": "part-1/singing"
   },
   {
     "id": "films-and-cinemas",
@@ -536,7 +574,8 @@
       "Did you ever go to the cinema alone as a child?",
       "Do you often go to the cinema with your friends?",
       "Do you think going to the cinema is a good way to spend time with friends?"
-    ]
+    ],
+    "vocabularyKey": "part-1/films-and-cinemas"
   },
   {
     "id": "jokes-and-comedy",
@@ -551,7 +590,8 @@
       "Would you ever go to see a live comedy show?",
       "Have you ever watched a live show?",
       "What kind of comedy do you enjoy?"
-    ]
+    ],
+    "vocabularyKey": "part-1/jokes-and-comedy"
   },
   {
     "id": "music",
@@ -566,7 +606,8 @@
       "Do you sometimes dislike music that you hear?",
       "Do you listen to music while doing other things?",
       "Do you think music can change the way people feel?"
-    ]
+    ],
+    "vocabularyKey": "part-1/music"
   },
   {
     "id": "reading",
@@ -577,7 +618,8 @@
       "Do you prefer to read on paper or on a screen?",
       "When do you need to read carefully, and when not?",
       "Do you prefer scanning or detailed reading?"
-    ]
+    ],
+    "vocabularyKey": "part-1/reading"
   },
   {
     "id": "shopping",
@@ -592,7 +634,8 @@
       "Is it difficult for you to make choices when you shop?",
       "Do you think expensive products are always better than cheaper ones?",
       "What was the last thing you bought?"
-    ]
+    ],
+    "vocabularyKey": "part-1/shopping"
   },
   {
     "id": "street-markets",
@@ -605,7 +648,8 @@
       "When was the last time you went to a street market?",
       "Do you often go to street markets?",
       "What’s the difference between street markets and supermarkets?"
-    ]
+    ],
+    "vocabularyKey": "part-1/street-markets"
   },
   {
     "id": "travelling",
@@ -620,7 +664,8 @@
       "How often do you travel?",
       "Who do you usually travel with?",
       "What kind of places do you like to visit?"
-    ]
+    ],
+    "vocabularyKey": "part-1/travelling"
   },
   {
     "id": "art",
@@ -633,7 +678,8 @@
       "Do you want to be an artist?",
       "Do you like drawing?",
       "What are the differences between old and modern art?"
-    ]
+    ],
+    "vocabularyKey": "part-1/art"
   },
   {
     "id": "hobbies",
@@ -644,7 +690,8 @@
       "Did you have any hobbies when you were a child?",
       "Do you have a hobby that you’ve had since childhood?",
       "Do you have the same hobbies as your family members?"
-    ]
+    ],
+    "vocabularyKey": "part-1/hobbies"
   },
   {
     "id": "sports-programmes",
@@ -657,7 +704,8 @@
       "What kinds of games do you expect to watch in the future?",
       "Do you prefer to watch sports games alone or with a group of friends?",
       "Have you ever watched a sports game in a stadium?"
-    ]
+    ],
+    "vocabularyKey": "part-1/sports-programmes"
   },
   {
     "id": "team-sports",
@@ -668,7 +716,8 @@
       "Are team sports popular in your culture?",
       "Do you like watching team games? Why?",
       "What are the differences between team sports and individual sports?"
-    ]
+    ],
+    "vocabularyKey": "part-1/team-sports"
   },
   {
     "id": "cars",
@@ -683,7 +732,8 @@
       "What types of cars do you like?",
       "How often do you use the car?",
       "Do you think there are too many cars in the area where you live?"
-    ]
+    ],
+    "vocabularyKey": "part-1/cars"
   },
   {
     "id": "old-buildings",
@@ -694,7 +744,8 @@
       "Do you think we should preserve old buildings in cities?",
       "Do you prefer living in an old building or a modern house?",
       "Are there any old buildings you want to see in the future? Why?"
-    ]
+    ],
+    "vocabularyKey": "part-1/old-buildings"
   },
   {
     "id": "the-city-you-live-in",
@@ -709,7 +760,8 @@
       "Are there people of different ages living in this city?",
       "Are the people friendly in the city?",
       "Is the city friendly to children and old people?"
-    ]
+    ],
+    "vocabularyKey": "part-1/the-city-you-live-in"
   },
   {
     "id": "outer-space-and-stars",
@@ -724,7 +776,8 @@
       "Do you want to know more about outer space?",
       "Do you like looking at the stars?",
       "How often can you see stars where you live?"
-    ]
+    ],
+    "vocabularyKey": "part-1/outer-space-and-stars"
   },
   {
     "id": "public-gardens-and-parks",
@@ -739,7 +792,8 @@
       "How are the parks today different from those you visited as a kid?",
       "What do you like to do when visiting a park?",
       "Would you like to play in a public garden or park?"
-    ]
+    ],
+    "vocabularyKey": "part-1/public-gardens-and-parks"
   },
   {
     "id": "rubbish-and-recycling",
@@ -754,7 +808,8 @@
       "How do you feel when you see rubbish or trash lying in the street?",
       "What do you do when you see rubbish on the street?",
       "Would you ever pick up rubbish or trash in a beautiful place?"
-    ]
+    ],
+    "vocabularyKey": "part-1/rubbish-and-recycling"
   },
   {
     "id": "science",
@@ -769,7 +824,8 @@
       "Which science subject is interesting to you?",
       "Do you think you could enjoy working as a scientist?",
       "What kinds of interesting things have you done with science?"
-    ]
+    ],
+    "vocabularyKey": "part-1/science"
   },
   {
     "id": "flowers-and-plants",
@@ -780,7 +836,8 @@
       "Did you learn how to grow plants when you were a child?",
       "Have you ever given someone flowers?",
       "Would you like to have a garden in the future?"
-    ]
+    ],
+    "vocabularyKey": "part-1/flowers-and-plants"
   },
   {
     "id": "growing-vegetables-and-fruit",
@@ -791,7 +848,8 @@
       "Is growing vegetables popular in your country?",
       "Do you think it is easy to grow vegetables?",
       "Should schools teach students how to grow vegetables?"
-    ]
+    ],
+    "vocabularyKey": "part-1/growing-vegetables-and-fruit"
   },
   {
     "id": "history",
@@ -802,6 +860,7 @@
       "When was the last time you read about history?",
       "Do you like history?",
       "Have you ever been to historical museums?"
-    ]
+    ],
+    "vocabularyKey": "part-1/history"
   }
 ]

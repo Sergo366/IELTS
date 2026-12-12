@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "to keep trying",
+      "translation": "продовжувати спроби",
+      "meaning": "to make further attempts despite difficulties",
+      "example": "My parents encouraged me to keep trying."
+    },
+    {
+      "expression": "a short break",
+      "translation": "коротка перерва",
+      "meaning": "a brief pause in an activity",
+      "example": "We took a short break before continuing."
+    },
+    {
+      "expression": "a fresh start",
+      "translation": "новий початок",
+      "meaning": "a chance to begin again",
+      "example": "Moving gave me a fresh start."
+    },
+    {
+      "expression": "two options",
+      "translation": "два варіанти",
+      "meaning": "two possible courses of action",
+      "example": "I had two options left by Friday."
+    },
+    {
+      "expression": "to set realistic milestones",
+      "meaning": "to choose achievable intermediate targets",
+      "translation": "визначати реалістичні проміжні цілі",
+      "example": "I set realistic milestones instead of chasing one distant result."
+    },
+    {
+      "expression": "to make good use of a free afternoon",
+      "meaning": "to do something useful with a free afternoon",
+      "translation": "використовувати вільний післяобідній час",
+      "example": "I make good use of a free afternoon by visiting the careers office."
+    },
+    {
+      "expression": "to think it over",
+      "translation": "обміркувати це",
+      "meaning": "to consider something before deciding",
+      "example": "I asked for a day to think it over."
+    },
+    {
+      "expression": "small milestones",
+      "meaning": "minor achievements along the way",
+      "translation": "невеликі проміжні цілі",
+      "example": "I brought up small milestones while training for my first race."
+    },
+    {
+      "expression": "to try something different",
+      "translation": "спробувати щось інше",
+      "meaning": "to choose an unfamiliar approach",
+      "example": "I wanted to try something different after years in one role."
+    },
+    {
+      "expression": "a clear aim",
+      "translation": "чітка мета",
+      "meaning": "a specific result you hope to achieve",
+      "example": "I started the year with a clear aim."
+    },
+    {
+      "expression": "to arrive early",
+      "translation": "приїхати завчасно",
+      "meaning": "to get somewhere before the expected time",
+      "example": "I prefer to arrive early for appointments."
+    },
+    {
+      "expression": "a clear choice",
+      "translation": "очевидний вибір",
+      "meaning": "an option that obviously suits you",
+      "example": "The cheaper course seemed like a clear choice."
+    },
+    {
+      "expression": "a spare hour",
+      "translation": "вільна година",
+      "meaning": "an hour with no commitments",
+      "example": "I had a spare hour before lunch."
+    },
+    {
+      "expression": "to move steadily towards my goal",
+      "meaning": "to move gradually and consistently towards success",
+      "translation": "стабільно просуватися вперед",
+      "example": "I move steadily towards my goal by practising a little each day."
+    },
+    {
+      "expression": "to stick with a long-term plan",
+      "meaning": "to continue following a plan over a long period",
+      "translation": "дотримуватися довгострокового плану",
+      "example": "It helps to have a friend remind me to stick with a long-term plan."
+    },
+    {
+      "expression": "to work towards a goal",
+      "translation": "працювати над досягненням мети",
+      "meaning": "to take steps towards a desired result",
+      "example": "It helps to work towards a goal with a friend."
+    },
+    {
+      "expression": "to recognise an opening when it comes up",
+      "meaning": "to notice an opportunity that fits your situation",
+      "translation": "впізнавати слушну нагоду",
+      "example": "Talking to graduates helped me recognise an opening when it comes up."
+    },
+    {
+      "expression": "long-term goals",
+      "meaning": "aims that may take years to achieve",
+      "translation": "довгострокові цілі",
+      "example": "I started thinking about long-term goals when I chose a degree."
+    },
+    {
+      "expression": "to revise my plans as I go",
+      "meaning": "to adjust a plan as circumstances change",
+      "translation": "переглядати плани в процесі",
+      "example": "I revise my plans as I go when a new opportunity comes up."
+    },
+    {
+      "expression": "to work towards a qualification",
+      "meaning": "to study or train for a recognised certificate",
+      "translation": "працювати над здобуттям кваліфікації",
+      "example": "I work towards a qualification in my spare time."
+    },
+    {
+      "expression": "a backup plan",
+      "translation": "запасний план",
+      "meaning": "another arrangement in case the first fails",
+      "example": "We needed a backup plan in case it rained."
+    },
+    {
+      "expression": "to share my plans with friends",
+      "meaning": "to tell friends what you hope to do",
+      "translation": "ділитися планами з друзями",
+      "example": "I share my plans with friends when I need encouragement."
+    },
+    {
+      "expression": "to run out of time",
+      "translation": "не встигнути через брак часу",
+      "meaning": "to have no time left to finish",
+      "example": "I didn't want to run out of time halfway through."
+    },
+    {
+      "expression": "to ask for a second opinion",
+      "translation": "звернутися по іншу думку",
+      "meaning": "to seek another person's judgement",
+      "example": "I decided to ask for a second opinion before signing."
+    },
+    {
+      "expression": "to bounce back from setbacks",
+      "meaning": "to deal with disappointments without losing momentum",
+      "translation": "спокійно долати невдачі",
+      "example": "My coach taught me to bounce back from setbacks."
+    },
+    {
+      "expression": "to balance ambition with other priorities",
+      "meaning": "to consider other needs alongside your desire to succeed",
+      "translation": "поєднувати амбіції з іншими пріоритетами",
+      "example": "I balance ambition with other priorities before agreeing to more work."
+    },
+    {
+      "expression": "to find a goal worth pursuing",
+      "meaning": "to choose an aim important enough to justify the effort",
+      "translation": "знайти мету, варту зусиль",
+      "example": "I had to try several jobs to find a goal worth pursuing."
+    },
+    {
+      "expression": "to face a setback",
+      "translation": "зіткнутися з невдачею",
+      "meaning": "to experience something that delays progress",
+      "example": "Nobody expects to face a setback so early."
+    },
+    {
+      "expression": "career plans",
+      "meaning": "intentions for your working life",
+      "translation": "кар’єрні плани",
+      "example": "I realised how little I knew about career plans during a careers workshop."
+    },
+    {
+      "expression": "to change course",
+      "translation": "змінити напрям",
+      "meaning": "to take a different approach",
+      "example": "New information persuaded me to change course."
+    },
+    {
+      "expression": "to weigh my options",
+      "translation": "зважити свої варіанти",
+      "meaning": "to compare possible choices carefully",
+      "example": "I needed a weekend to weigh my options."
+    },
+    {
+      "expression": "to set aside time",
+      "translation": "виділити час",
+      "meaning": "to reserve time for a purpose",
+      "example": "I try to set aside time for planning on Sundays."
+    },
+    {
+      "expression": "to learn from a more experienced colleague",
+      "meaning": "to gain knowledge from someone with more experience",
+      "translation": "навчатися в досвідченої людини",
+      "example": "My placement let me learn from a more experienced colleague."
+    },
+    {
+      "expression": "to stick with it",
+      "translation": "не кидати розпочате",
+      "meaning": "to continue despite difficulty",
+      "example": "The first month was hard but I decided to stick with it."
+    },
+    {
+      "expression": "to put money aside for a trip",
+      "meaning": "to keep money to pay for a future journey",
+      "translation": "заощаджувати на подорож",
+      "example": "I put money aside for a trip from each pay cheque."
+    },
+    {
+      "expression": "to think ahead",
+      "meaning": "to think about what you will do later in life",
+      "translation": "планувати майбутнє",
+      "example": "I try to think ahead without planning every detail."
+    },
+    {
+      "expression": "to enquire about a vacancy",
+      "meaning": "to request information about a possible job",
+      "translation": "питати про роботу",
+      "example": "I stopped by the café to enquire about a vacancy."
+    },
+    {
+      "expression": "to set up a business of my own",
+      "meaning": "to create a business that you own",
+      "translation": "відкривати власну справу",
+      "example": "I hope to set up a business of my own once I have more experience."
+    },
+    {
+      "expression": "a tough call",
+      "translation": "непросте рішення",
+      "meaning": "a difficult choice between alternatives",
+      "example": "Leaving my job was a tough call."
+    },
+    {
+      "expression": "to pay off",
+      "translation": "дати результат",
+      "meaning": "to lead to a worthwhile result",
+      "example": "All that practice began to pay off in spring."
+    },
+    {
+      "expression": "a gradual shift",
+      "translation": "поступова зміна",
+      "meaning": "a change happening in small stages",
+      "example": "I noticed a gradual shift in my attitude."
+    },
+    {
+      "expression": "career setbacks",
+      "meaning": "problems that slow your professional progress",
+      "translation": "кар’єрні невдачі",
+      "example": "I finally gave some thought to career setbacks after an unsuccessful interview."
+    },
+    {
+      "expression": "to fall behind schedule",
+      "translation": "відстати від графіка",
+      "meaning": "to progress more slowly than planned",
+      "example": "A delay caused us to fall behind schedule."
+    },
+    {
+      "expression": "to translate an idea into a workable goal",
+      "meaning": "to turn a general ambition into a specific achievable aim",
+      "translation": "перетворювати ідею на практичну мету",
+      "example": "A mentor helped me translate an idea into a workable goal."
+    },
+    {
+      "expression": "to make adjustments",
+      "translation": "внести корективи",
+      "meaning": "to change details to improve a situation",
+      "example": "We had to make adjustments after the first week."
+    },
+    {
+      "expression": "a sense of achievement",
+      "translation": "відчуття досягнення",
+      "meaning": "satisfaction after completing something difficult",
+      "example": "Finishing gave me a sense of achievement."
+    },
+    {
+      "expression": "to trust my instincts",
+      "translation": "довіритися інтуїції",
+      "meaning": "to rely on my natural judgement",
+      "example": "I chose to trust my instincts on this occasion."
+    },
+    {
+      "expression": "to bounce back",
+      "translation": "оговтатися після невдачі",
+      "meaning": "to recover after a disappointment",
+      "example": "It took him weeks to bounce back after the rejection."
+    },
+    {
+      "expression": "a fallback plan",
+      "meaning": "an alternative if your first choice fails",
+      "translation": "запасний план",
+      "example": "Teaching is my fallback plan if acting doesn't work out."
+    },
+    {
+      "expression": "a tight deadline",
+      "translation": "стислий термін",
+      "meaning": "a time limit that is hard to meet",
+      "example": "We were working to a tight deadline."
+    },
+    {
+      "expression": "a lifelong ambition",
+      "meaning": "a goal you have had for many years",
+      "translation": "мрія всього життя",
+      "example": "Writing a novel is a lifelong ambition of mine."
+    },
+    {
+      "expression": "a stepping stone",
+      "meaning": "something that helps you reach a bigger goal",
+      "translation": "сходинка до мети",
+      "example": "My first job was a stepping stone to a career in design."
+    },
+    {
+      "expression": "to take it in my stride",
+      "translation": "спокійно поставитися до цього",
+      "meaning": "to cope calmly with something unexpected",
+      "example": "I tried to take it in my stride when the date changed."
+    },
+    {
+      "expression": "a trade-off",
+      "translation": "компроміс між перевагами та втратами",
+      "meaning": "a balance between gaining one thing and losing another",
+      "example": "There was a trade-off between cost and comfort."
+    },
+    {
+      "expression": "financial independence",
+      "translation": "фінансова незалежність",
+      "meaning": "being able to support yourself without relying on others",
+      "example": "My main goal is financial independence by the age of thirty."
+    },
+    {
+      "expression": "to take the guesswork out of turning a dream into a plan",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of turning a dream into a plan."
+    },
+    {
+      "expression": "to aim high",
+      "meaning": "to choose a challenging goal",
+      "translation": "ставити амбітні цілі",
+      "example": "My parents always encouraged me to aim high."
+    },
+    {
+      "expression": "to persevere",
+      "translation": "наполегливо продовжувати",
+      "meaning": "to keep working despite repeated obstacles",
+      "example": "She chose to persevere even when progress seemed slow."
+    },
+    {
+      "expression": "to free up time",
+      "translation": "вивільнити час",
+      "meaning": "to make more time available",
+      "example": "I changed my routine to free up time in the evening."
+    },
+    {
+      "expression": "to rule something out",
+      "translation": "відкинути варіант",
+      "meaning": "to remove an option from consideration",
+      "example": "I hate having to rule something out just because of the price."
+    },
+    {
+      "expression": "to have a knack for turning a dream into a plan",
+      "meaning": "to be naturally good at a particular task",
+      "translation": "мати хист до того, щоб перетворити мрію на план",
+      "example": "My sister has a real knack for turning a dream into a plan."
+    },
+    {
+      "expression": "to work my way up",
+      "meaning": "to gradually gain the skills or position needed to reach a higher level",
+      "translation": "поступово просуватися вгору завдяки досвіду й праці",
+      "example": "I'd like to work my way up from assisting in a kitchen to running one myself."
+    },
+    {
+      "expression": "to find an ambition worth pursuing",
+      "meaning": "to choose an aim important enough to justify the effort",
+      "translation": "знайти мету, заради якої варто докласти зусиль",
+      "example": "I had to try several jobs to find an ambition worth pursuing."
+    },
+    {
+      "expression": "a turning point in my life",
+      "translation": "поворотний момент у моєму житті",
+      "meaning": "an event that sent my life in a new direction",
+      "example": "That conversation was a turning point in my life."
+    },
+    {
+      "expression": "to lose track of time",
+      "translation": "втратити відчуття часу",
+      "meaning": "to forget how much time has passed",
+      "example": "It's easy to lose track of time when you're busy."
+    },
+    {
+      "expression": "to get a foot in the door",
+      "meaning": "to gain a first opportunity that may lead to others",
+      "translation": "отримати перший шанс закріпитися у певній сфері",
+      "example": "That summer internship helped me get a foot in the door at a design studio."
+    },
+    {
+      "expression": "to make an informed decision",
+      "translation": "ухвалити обґрунтоване рішення",
+      "meaning": "to choose after considering relevant evidence",
+      "example": "I read several reviews to make an informed decision."
+    },
+    {
+      "expression": "to be within reach",
+      "translation": "бути досяжним",
+      "meaning": "to be close enough to achieve",
+      "example": "My goal finally seemed to be within reach."
+    },
+    {
+      "expression": "to go back to square one",
+      "translation": "починати знову з нуля",
+      "meaning": "to start again after an unsuccessful attempt",
+      "example": "We had to go back to square one when funding fell through."
+    },
+    {
+      "expression": "to second-guess myself",
+      "translation": "сумніватися у власному рішенні",
+      "meaning": "to question whether my judgement was right",
+      "example": "I began to second-guess myself after speaking to my friends."
+    },
+    {
+      "expression": "to go the distance",
+      "translation": "витримати до кінця",
+      "meaning": "to keep going until a demanding task is finished",
+      "example": "It takes discipline to go the distance on a long project."
+    },
+    {
+      "expression": "with time to spare",
+      "translation": "із запасом часу",
+      "meaning": "before the deadline with time left over",
+      "example": "We got there with time to spare."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      8,
+      18,
+      7,
+      2,
+      21,
+      17,
+      13,
+      16,
+      19,
+      12,
+      5,
+      14,
+      22,
+      1,
+      3,
+      11,
+      4,
+      6,
+      9,
+      0
+    ],
+    "5.5": [
+      33,
+      2,
+      26,
+      38,
+      39,
+      16,
+      20,
+      15,
+      23,
+      32,
+      28,
+      31,
+      29,
+      30,
+      3,
+      17,
+      5,
+      25,
+      10,
+      4
+    ],
+    "6.0": [
+      43,
+      29,
+      28,
+      34,
+      24,
+      40,
+      6,
+      8,
+      19,
+      9,
+      31,
+      30,
+      42,
+      23,
+      15,
+      35,
+      18,
+      7,
+      41,
+      27
+    ],
+    "6.5": [
+      27,
+      26,
+      20,
+      42,
+      12,
+      13,
+      22,
+      33,
+      24,
+      32,
+      38,
+      11,
+      41,
+      39,
+      37,
+      40,
+      43,
+      14,
+      36,
+      21
+    ],
+    "7.0": [
+      54,
+      55,
+      18,
+      48,
+      27,
+      52,
+      19,
+      44,
+      53,
+      26,
+      45,
+      17,
+      47,
+      25,
+      21,
+      49,
+      22,
+      16,
+      50,
+      23
+    ],
+    "7.5": [
+      49,
+      48,
+      46,
+      30,
+      36,
+      41,
+      44,
+      37,
+      45,
+      31,
+      58,
+      40,
+      51,
+      59,
+      56,
+      33,
+      29,
+      57,
+      28,
+      32
+    ],
+    "8.0": [
+      43,
+      38,
+      53,
+      44,
+      28,
+      32,
+      62,
+      63,
+      33,
+      34,
+      46,
+      35,
+      61,
+      42,
+      39,
+      52,
+      64,
+      29,
+      50,
+      60
+    ],
+    "8.5": [
+      54,
+      47,
+      42,
+      40,
+      60,
+      38,
+      69,
+      31,
+      65,
+      39,
+      41,
+      45,
+      55,
+      50,
+      51,
+      67,
+      66,
+      30,
+      43,
+      68
+    ],
+    "9.0": [
+      54,
+      59,
+      48,
+      68,
+      64,
+      71,
+      56,
+      49,
+      61,
+      66,
+      70,
+      58,
+      52,
+      57,
+      69,
+      67,
+      63,
+      62,
+      53,
+      55
+    ]
+  }
+}

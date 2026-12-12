@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a practice session",
+      "translation": "практичне заняття",
+      "meaning": "time spent training a skill",
+      "example": "We have a practice session every Tuesday."
+    },
+    {
+      "expression": "a famous face",
+      "translation": "відоме обличчя",
+      "meaning": "a person many people recognise",
+      "example": "I spotted a famous face in the crowd."
+    },
+    {
+      "expression": "a good listener",
+      "translation": "уважний слухач",
+      "meaning": "someone who gives others their full attention",
+      "example": "She's a good listener even when she's tired."
+    },
+    {
+      "expression": "local residents",
+      "translation": "місцеві мешканці",
+      "meaning": "people living in the area",
+      "example": "The plans surprised local residents."
+    },
+    {
+      "expression": "to learn by doing",
+      "translation": "навчатися на практиці",
+      "meaning": "to gain skills through direct experience",
+      "example": "I prefer to learn by doing rather than watching."
+    },
+    {
+      "expression": "school uniforms",
+      "meaning": "clothes pupils are required to wear",
+      "translation": "шкільна форма",
+      "example": "I started thinking about school uniforms on my first day at a new school."
+    },
+    {
+      "expression": "to prepare for end-of-school exams",
+      "meaning": "to study material again before the final examinations",
+      "translation": "повторювати матеріал до випускних іспитів",
+      "example": "I used flashcards to prepare for end-of-school exams."
+    },
+    {
+      "expression": "to watch the town change",
+      "meaning": "to notice how your town develops over time",
+      "translation": "спостерігати за змінами в місті",
+      "example": "I have been able to watch the town change over the years."
+    },
+    {
+      "expression": "a public space",
+      "translation": "громадський простір",
+      "meaning": "a place open to everyone",
+      "example": "The courtyard became a public space."
+    },
+    {
+      "expression": "a warm smile",
+      "translation": "привітна усмішка",
+      "meaning": "a friendly expression that puts others at ease",
+      "example": "He greeted me with a warm smile."
+    },
+    {
+      "expression": "a fan base",
+      "translation": "коло шанувальників",
+      "meaning": "a group of loyal followers",
+      "example": "She built a fan base through local concerts."
+    },
+    {
+      "expression": "to copy a technique",
+      "translation": "повторити прийом",
+      "meaning": "to imitate a way of doing something",
+      "example": "It's easier to copy a technique when someone shows you slowly."
+    },
+    {
+      "expression": "to cope with a strict timetable",
+      "meaning": "to organise your work around a demanding school schedule",
+      "translation": "справлятися із суворим розкладом",
+      "example": "I had to cope with a strict timetable while playing sport."
+    },
+    {
+      "expression": "to stay calm",
+      "translation": "зберігати спокій",
+      "meaning": "to avoid becoming upset under pressure",
+      "example": "She manages to stay calm when everyone else panics."
+    },
+    {
+      "expression": "to visit family at weekends",
+      "meaning": "to spend part of the weekend with relatives",
+      "translation": "відвідувати родину на вихідних",
+      "example": "I try to visit family at weekends when trains are running."
+    },
+    {
+      "expression": "to live close to my relatives",
+      "meaning": "to have a home near members of your family",
+      "translation": "жити неподалік від родичів",
+      "example": "I want to live close to my relatives when I move house."
+    },
+    {
+      "expression": "to eat lunch with classmates",
+      "meaning": "to eat the midday meal with other pupils",
+      "translation": "обідати з однокласниками",
+      "example": "I liked to eat lunch with classmates outside on warm days."
+    },
+    {
+      "expression": "a local council",
+      "translation": "місцева рада",
+      "meaning": "a body responsible for local services",
+      "example": "I think a local council should consult residents first."
+    },
+    {
+      "expression": "at my own pace",
+      "translation": "у власному темпі",
+      "meaning": "as fast or slowly as suits me",
+      "example": "Recorded lessons let me work at my own pace."
+    },
+    {
+      "expression": "to maintain ties with people back home",
+      "meaning": "to continue communicating with people from your hometown",
+      "translation": "підтримувати зв’язок із людьми з рідного міста",
+      "example": "I maintain ties with people back home through our school group chat."
+    },
+    {
+      "expression": "to look back on my school years fondly",
+      "meaning": "to remember the years you spent at school with pleasure",
+      "translation": "з теплом згадувати шкільні роки",
+      "example": "I look back on my school years fondly because of the people I met."
+    },
+    {
+      "expression": "to take part in a school assembly",
+      "meaning": "to attend a large formal gathering of pupils",
+      "translation": "брати участь у шкільних зборах",
+      "example": "We used to take part in a school assembly on Monday mornings."
+    },
+    {
+      "expression": "public attention",
+      "translation": "увага громадськості",
+      "meaning": "interest from many people",
+      "example": "He finds public attention uncomfortable."
+    },
+    {
+      "expression": "to take the bus to school",
+      "meaning": "to travel to school using a bus",
+      "translation": "їхати до школи автобусом",
+      "example": "I used to take the bus to school with my sister."
+    },
+    {
+      "expression": "to stay on track across several subjects",
+      "meaning": "to maintain your progress in several classes",
+      "translation": "встигати з кількох предметів",
+      "example": "A weekly planner helped me stay on track across several subjects."
+    },
+    {
+      "expression": "to find my way around easily",
+      "meaning": "to know how to reach places without getting lost",
+      "translation": "легко орієнтуватися в місті",
+      "example": "I can still find my way around easily even after years away."
+    },
+    {
+      "expression": "to notice new developments",
+      "meaning": "to notice recently built areas or buildings",
+      "translation": "помічати нову забудову",
+      "example": "I notice new developments each time I revisit the old station."
+    },
+    {
+      "expression": "to carry a lesson from school into adult life",
+      "meaning": "to use something learned at school in later life",
+      "translation": "застосовувати шкільний урок у дорослому житті",
+      "example": "Team projects taught me how to carry a lesson from school into adult life."
+    },
+    {
+      "expression": "good company",
+      "translation": "приємний співрозмовник",
+      "meaning": "someone enjoyable to spend time with",
+      "example": "He's good company on long journeys."
+    },
+    {
+      "expression": "to take part in local events",
+      "meaning": "to participate in occasions organised in the community",
+      "translation": "брати участь у місцевих заходах",
+      "example": "I take part in local events whenever the summer festival is on."
+    },
+    {
+      "expression": "to make steady progress",
+      "translation": "стабільно просуватися",
+      "meaning": "to improve gradually and consistently",
+      "example": "Short lessons helped me to make steady progress."
+    },
+    {
+      "expression": "new developments",
+      "meaning": "recent building projects",
+      "translation": "нова забудова",
+      "example": "I brought up new developments when the old cinema was knocked down."
+    },
+    {
+      "expression": "down-to-earth",
+      "translation": "простий у спілкуванні",
+      "meaning": "practical and unpretentious",
+      "example": "Despite her success she's remarkably down-to-earth."
+    },
+    {
+      "expression": "a community centre",
+      "translation": "громадський центр",
+      "meaning": "a place for local groups and activities",
+      "example": "We meet at a community centre near the school."
+    },
+    {
+      "expression": "a public figure",
+      "translation": "публічна особа",
+      "meaning": "someone widely known in society",
+      "example": "Life as a public figure can be stressful."
+    },
+    {
+      "expression": "a practical demonstration",
+      "translation": "показ на практиці",
+      "meaning": "an example performed in front of learners",
+      "example": "We started with a practical demonstration before trying it ourselves."
+    },
+    {
+      "expression": "to complete assignments after lessons",
+      "meaning": "to complete work set by teachers outside school hours",
+      "translation": "робити домашнє завдання після школи",
+      "example": "I used to complete assignments after lessons at the kitchen table."
+    },
+    {
+      "expression": "classroom projects",
+      "meaning": "tasks pupils work on over several lessons",
+      "translation": "шкільні проєкти",
+      "example": "I finally gave some thought to classroom projects while preparing a group presentation."
+    },
+    {
+      "expression": "to spot people I know",
+      "meaning": "to notice people whose faces you know",
+      "translation": "впізнавати знайомі обличчя",
+      "example": "I often spot people I know at the Saturday market."
+    },
+    {
+      "expression": "considerate",
+      "translation": "уважний до інших",
+      "meaning": "careful about other people's needs",
+      "example": "He's considerate enough to ask before giving advice."
+    },
+    {
+      "expression": "to represent my school in sport",
+      "meaning": "to play for a team that represents your school",
+      "translation": "грати за шкільну команду",
+      "example": "I got to represent my school in sport in a regional tournament."
+    },
+    {
+      "expression": "local businesses",
+      "meaning": "companies based in the area",
+      "translation": "місцевий бізнес",
+      "example": "I learnt a lot about local businesses when our corner shop closed."
+    },
+    {
+      "expression": "a household name",
+      "translation": "ім’я, відоме кожному",
+      "meaning": "a person known by almost everyone",
+      "example": "The show made her a household name."
+    },
+    {
+      "expression": "to bring people together",
+      "translation": "об’єднувати людей",
+      "meaning": "to encourage people to connect",
+      "example": "The project helped to bring people together."
+    },
+    {
+      "expression": "to get to know pupils in my year",
+      "meaning": "to form friendships with students in the same school year",
+      "translation": "дружити з ровесниками зі школи",
+      "example": "Group work helped me get to know pupils in my year."
+    },
+    {
+      "expression": "school rules",
+      "meaning": "standards of behaviour pupils must follow",
+      "translation": "шкільні правила",
+      "example": "I brought up school rules at a school council meeting."
+    },
+    {
+      "expression": "to build on the basics",
+      "translation": "спиратися на базові знання",
+      "meaning": "to develop skills using what you already know",
+      "example": "You need to build on the basics before trying advanced techniques."
+    },
+    {
+      "expression": "to bring out the best in people",
+      "translation": "допомагати людям розкритися",
+      "meaning": "to help others show their strongest qualities",
+      "example": "She seems to bring out the best in people without even trying."
+    },
+    {
+      "expression": "to break it down",
+      "translation": "розкласти це на частини",
+      "meaning": "to divide a difficult task into simpler steps",
+      "example": "My tutor knew how to break it down for beginners."
+    },
+    {
+      "expression": "quiet confidence",
+      "translation": "спокійна впевненість",
+      "meaning": "self-belief without showing off",
+      "example": "I admire his quiet confidence in unfamiliar situations."
+    },
+    {
+      "expression": "in the spotlight",
+      "translation": "у центрі уваги",
+      "meaning": "receiving a lot of public attention",
+      "example": "He grew up in the spotlight."
+    },
+    {
+      "expression": "a sense of belonging",
+      "translation": "відчуття належності",
+      "meaning": "the feeling of being accepted in a group",
+      "example": "Volunteering gave me a sense of belonging."
+    },
+    {
+      "expression": "to move away",
+      "meaning": "to leave the area where you live",
+      "translation": "переїхати в інше місце",
+      "example": "Most of my school friends moved away for work."
+    },
+    {
+      "expression": "to learn from scratch",
+      "translation": "навчитися з нуля",
+      "meaning": "to begin with no previous knowledge",
+      "example": "I had to learn from scratch because nobody at home could teach me."
+    },
+    {
+      "expression": "a familiar face",
+      "translation": "знайоме обличчя",
+      "meaning": "a person many people recognise",
+      "example": "Our local baker became a familiar face on television."
+    },
+    {
+      "expression": "a neighbourhood initiative",
+      "translation": "районна ініціатива",
+      "meaning": "a project started by local people",
+      "example": "The garden began as a neighbourhood initiative."
+    },
+    {
+      "expression": "a double period",
+      "meaning": "two consecutive lessons in the same subject",
+      "translation": "здвоєний урок",
+      "example": "We had a double period of chemistry on Fridays."
+    },
+    {
+      "expression": "to keep a low profile",
+      "translation": "не привертати до себе уваги",
+      "meaning": "to avoid publicity",
+      "example": "She prefers to keep a low profile outside work."
+    },
+    {
+      "expression": "to put people at ease",
+      "translation": "допомагати людям почуватися невимушено",
+      "meaning": "to help others relax",
+      "example": "He uses gentle humour to put people at ease."
+    },
+    {
+      "expression": "to learn by rote",
+      "meaning": "to memorise through repetition without necessarily understanding",
+      "translation": "заучувати механічно",
+      "example": "At school we learnt poems by rote before we discussed them."
+    },
+    {
+      "expression": "a gap in my knowledge",
+      "translation": "прогалина в моїх знаннях",
+      "meaning": "something relevant I have yet to learn",
+      "example": "The first exercise revealed a gap in my knowledge."
+    },
+    {
+      "expression": "unassuming",
+      "translation": "скромний",
+      "meaning": "not drawing attention to your achievements",
+      "example": "She's so unassuming that few people know what she's achieved."
+    },
+    {
+      "expression": "public funding",
+      "translation": "державне фінансування",
+      "meaning": "money provided by government bodies",
+      "example": "The project depends on public funding."
+    },
+    {
+      "expression": "overnight fame",
+      "translation": "раптова популярність",
+      "meaning": "recognition gained very quickly",
+      "example": "One performance brought him overnight fame."
+    },
+    {
+      "expression": "to put a lot of effort into juggling homework and sport",
+      "meaning": "to work hard towards a result",
+      "translation": "докладати багато зусиль, щоб поєднувати домашні завдання зі спортом",
+      "example": "I've put a lot of effort into juggling homework and sport."
+    },
+    {
+      "expression": "to sink in",
+      "translation": "вкластися в голові",
+      "meaning": "to become fully understood",
+      "example": "I needed a day for the lesson to sink in."
+    },
+    {
+      "expression": "to knuckle down to revision",
+      "meaning": "to start concentrating seriously on preparing for an exam",
+      "translation": "серйозно братися за повторення матеріалу до іспиту",
+      "example": "I finally knuckled down to revision when the exam timetable came out."
+    },
+    {
+      "expression": "to unlearn a habit",
+      "translation": "позбутися засвоєної звички",
+      "meaning": "to stop doing something previously learnt",
+      "example": "It's hard to unlearn a habit you've had for years."
+    },
+    {
+      "expression": "public scrutiny",
+      "translation": "пильна увага громадськості",
+      "meaning": "close examination of someone's actions by the public",
+      "example": "Constant public scrutiny can affect family life."
+    },
+    {
+      "expression": "to have a say",
+      "translation": "мати право голосу",
+      "meaning": "to influence a decision",
+      "example": "Residents deserve to have a say in local planning."
+    },
+    {
+      "expression": "to have reservations about starting secondary school",
+      "meaning": "to have specific doubts about a plan",
+      "translation": "мати сумніви щодо того, чи варто перейти до середньої школи",
+      "example": "I had a few reservations about starting secondary school at first."
+    },
+    {
+      "expression": "to have a way with people",
+      "translation": "уміти знаходити підхід до людей",
+      "meaning": "to connect with others naturally",
+      "example": "He seems to have a way with people even in awkward situations."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      22,
+      14,
+      13,
+      1,
+      9,
+      17,
+      5,
+      21,
+      16,
+      18,
+      19,
+      12,
+      3,
+      2,
+      0,
+      11,
+      4,
+      7,
+      6,
+      8
+    ],
+    "5.5": [
+      3,
+      39,
+      5,
+      28,
+      16,
+      25,
+      4,
+      33,
+      30,
+      29,
+      15,
+      26,
+      23,
+      32,
+      2,
+      38,
+      20,
+      17,
+      31,
+      10
+    ],
+    "6.0": [
+      31,
+      29,
+      42,
+      15,
+      34,
+      28,
+      41,
+      9,
+      30,
+      40,
+      43,
+      8,
+      24,
+      7,
+      35,
+      19,
+      23,
+      27,
+      18,
+      6
+    ],
+    "6.5": [
+      33,
+      40,
+      36,
+      24,
+      11,
+      12,
+      43,
+      20,
+      39,
+      41,
+      21,
+      42,
+      22,
+      14,
+      13,
+      27,
+      37,
+      26,
+      32,
+      38
+    ],
+    "7.0": [
+      54,
+      44,
+      21,
+      55,
+      23,
+      48,
+      16,
+      52,
+      27,
+      53,
+      49,
+      45,
+      17,
+      25,
+      19,
+      22,
+      26,
+      50,
+      18,
+      47
+    ],
+    "7.5": [
+      58,
+      49,
+      45,
+      40,
+      29,
+      57,
+      51,
+      30,
+      46,
+      59,
+      28,
+      31,
+      44,
+      48,
+      56,
+      32,
+      33,
+      37,
+      36,
+      41
+    ],
+    "8.0": [
+      53,
+      28,
+      29,
+      50,
+      38,
+      32,
+      39,
+      33,
+      46,
+      60,
+      34,
+      35,
+      63,
+      42,
+      52,
+      61,
+      64,
+      62,
+      43,
+      44
+    ],
+    "8.5": [
+      54,
+      30,
+      68,
+      31,
+      47,
+      66,
+      50,
+      69,
+      51,
+      38,
+      55,
+      67,
+      43,
+      39,
+      41,
+      65,
+      42,
+      40,
+      60,
+      45
+    ],
+    "9.0": [
+      54,
+      53,
+      67,
+      70,
+      52,
+      55,
+      64,
+      49,
+      58,
+      69,
+      71,
+      62,
+      61,
+      66,
+      68,
+      57,
+      63,
+      48,
+      59,
+      56
+    ]
+  }
+}

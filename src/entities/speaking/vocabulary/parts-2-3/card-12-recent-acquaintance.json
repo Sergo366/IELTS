@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a shared interest",
+      "translation": "спільний інтерес",
+      "meaning": "something two people both enjoy",
+      "example": "We bonded over a shared interest in music."
+    },
+    {
+      "expression": "a good listener",
+      "translation": "уважний слухач",
+      "meaning": "someone who gives others their full attention",
+      "example": "She's a good listener even when she's tired."
+    },
+    {
+      "expression": "a childhood memory",
+      "translation": "дитячий спогад",
+      "meaning": "something remembered from early life",
+      "example": "The smell brought back a childhood memory."
+    },
+    {
+      "expression": "to talk through my day",
+      "meaning": "to tell a friend about what happened during the day",
+      "translation": "обговорювати з другом події свого дня",
+      "example": "I talk through my day with a friend on the walk home."
+    },
+    {
+      "expression": "a friendly chat",
+      "translation": "дружня розмова",
+      "meaning": "a relaxed informal conversation",
+      "example": "We had a friendly chat over coffee."
+    },
+    {
+      "expression": "a warm smile",
+      "translation": "привітна усмішка",
+      "meaning": "a friendly expression that puts others at ease",
+      "example": "He greeted me with a warm smile."
+    },
+    {
+      "expression": "name pronunciation",
+      "meaning": "how someone's name is said aloud",
+      "translation": "вимова імен",
+      "example": "I learnt a lot about name pronunciation when I met my new classmates."
+    },
+    {
+      "expression": "to stay close",
+      "translation": "залишатися близькими",
+      "meaning": "to maintain a strong personal connection",
+      "example": "We managed to stay close despite living abroad."
+    },
+    {
+      "expression": "to remember clearly",
+      "translation": "чітко пам’ятати",
+      "meaning": "to recall something in detail",
+      "example": "I still seem to remember clearly what she said."
+    },
+    {
+      "expression": "to listen carefully",
+      "translation": "слухати уважно",
+      "meaning": "to pay close attention to what is said",
+      "example": "I tried to listen carefully despite the noise."
+    },
+    {
+      "expression": "to save a name in my phone",
+      "meaning": "to store someone's name in your phone contacts",
+      "translation": "зберігати ім’я в телефоні",
+      "example": "I save a name in my phone straight after a meeting."
+    },
+    {
+      "expression": "to talk through a falling-out",
+      "meaning": "to resolve a disagreement through discussion",
+      "translation": "розв’язувати суперечку",
+      "example": "I prefer to talk through a falling-out in person."
+    },
+    {
+      "expression": "to get together",
+      "translation": "збиратися разом",
+      "meaning": "to meet socially",
+      "example": "We try to get together at least once a month."
+    },
+    {
+      "expression": "to associate a name with a detail",
+      "meaning": "to connect someone's name with a memorable detail",
+      "translation": "пов’язувати ім’я з деталлю",
+      "example": "I associate a name with a detail when I meet several people at once."
+    },
+    {
+      "expression": "to ask how to spell a name",
+      "meaning": "to check the letters used in someone's name",
+      "translation": "питати, як пишеться ім’я",
+      "example": "I ask how to spell a name before sending an invitation."
+    },
+    {
+      "expression": "to stay calm",
+      "translation": "зберігати спокій",
+      "meaning": "to avoid becoming upset under pressure",
+      "example": "She manages to stay calm when everyone else panics."
+    },
+    {
+      "expression": "to get the pronunciation right",
+      "meaning": "to say someone's name correctly",
+      "translation": "правильно вимовляти ім’я",
+      "example": "I ask people to repeat it so I can get the pronunciation right."
+    },
+    {
+      "expression": "to remember where we first met",
+      "meaning": "to remember the place where you first met",
+      "translation": "пам’ятати, де ми вперше зустрілися",
+      "example": "I remember where we first met when a name escapes me."
+    },
+    {
+      "expression": "to write a name down",
+      "meaning": "to make a written record of someone's name",
+      "translation": "записувати ім’я",
+      "example": "I write a name down after meeting a client."
+    },
+    {
+      "expression": "a familiar scene",
+      "translation": "знайома картина",
+      "meaning": "a sight you recognise",
+      "example": "The photo showed a familiar scene from my school days."
+    },
+    {
+      "expression": "to change the subject",
+      "translation": "змінити тему",
+      "meaning": "to start talking about something different",
+      "example": "I decided to change the subject when he looked uncomfortable."
+    },
+    {
+      "expression": "to smooth over a slip-up",
+      "meaning": "to deal calmly with having used the wrong name",
+      "translation": "гідно виходити з незручної помилки",
+      "example": "A quick apology helps me smooth over a slip-up."
+    },
+    {
+      "expression": "a circle of friends",
+      "translation": "коло друзів",
+      "meaning": "a group of people who know each other socially",
+      "example": "It took time to build a circle of friends in a new town."
+    },
+    {
+      "expression": "to take turns",
+      "translation": "говорити по черзі",
+      "meaning": "to let each person speak in order",
+      "example": "We agreed to take turns during the discussion."
+    },
+    {
+      "expression": "to use a familiar association to recall a name",
+      "meaning": "to use a known connection to bring a name back to mind",
+      "translation": "користуватися знайомою асоціацією, щоб пригадати ім’я",
+      "example": "I often use a familiar association to recall a name by thinking about our first conversation."
+    },
+    {
+      "expression": "good company",
+      "translation": "приємний співрозмовник",
+      "meaning": "someone enjoyable to spend time with",
+      "example": "He's good company on long journeys."
+    },
+    {
+      "expression": "a vivid memory",
+      "translation": "яскравий спогад",
+      "meaning": "a very clear recollection",
+      "example": "I have a vivid memory of that afternoon."
+    },
+    {
+      "expression": "unfamiliar names",
+      "meaning": "names you have rarely heard before",
+      "translation": "незнайомі імена",
+      "example": "I started thinking about unfamiliar names at a crowded welcome event."
+    },
+    {
+      "expression": "down-to-earth",
+      "translation": "простий у спілкуванні",
+      "meaning": "practical and unpretentious",
+      "example": "Despite her success she's remarkably down-to-earth."
+    },
+    {
+      "expression": "an awkward pause",
+      "translation": "незручна пауза",
+      "meaning": "an uncomfortable silence in conversation",
+      "example": "There was an awkward pause after my question."
+    },
+    {
+      "expression": "to keep someone company",
+      "translation": "скласти комусь компанію",
+      "meaning": "to spend time with someone so they are not alone",
+      "example": "You don't need a special reason to keep someone company."
+    },
+    {
+      "expression": "to let a name slip my mind",
+      "meaning": "to fail to remember a name shortly after hearing it",
+      "translation": "одразу забувати ім’я",
+      "example": "I sometimes let a name slip my mind during a hurried introduction."
+    },
+    {
+      "expression": "to check someone's name tag",
+      "meaning": "to look at a badge to find a person's name",
+      "translation": "дивитися на іменний бейдж",
+      "example": "I discreetly check someone's name tag if I'm unsure."
+    },
+    {
+      "expression": "to address someone by name",
+      "meaning": "to say someone's name while speaking with them",
+      "translation": "вживати ім’я в розмові",
+      "example": "I address someone by name when we next meet."
+    },
+    {
+      "expression": "to make the first introduction",
+      "meaning": "to tell others your name before they introduce themselves",
+      "translation": "представлятися першим",
+      "example": "I make the first introduction when nobody else knows each other."
+    },
+    {
+      "expression": "to repeat a name aloud",
+      "meaning": "to repeat a person's name to remember it",
+      "translation": "двічі повторювати ім’я",
+      "example": "I repeat a name aloud so I remember it."
+    },
+    {
+      "expression": "considerate",
+      "translation": "уважний до інших",
+      "meaning": "careful about other people's needs",
+      "example": "He's considerate enough to ask before giving advice."
+    },
+    {
+      "expression": "first introductions",
+      "meaning": "occasions when people give their names on meeting",
+      "translation": "перше знайомство",
+      "example": "I finally gave some thought to first introductions on the first day of my course."
+    },
+    {
+      "expression": "to quietly ask for a reminder",
+      "meaning": "to ask quietly for help remembering a name",
+      "translation": "ненав’язливо просити нагадати ім’я",
+      "example": "I quietly ask for a reminder rather than guessing."
+    },
+    {
+      "expression": "to find common ground",
+      "translation": "знайти щось спільне",
+      "meaning": "to discover shared interests or views",
+      "example": "Sport helped us to find common ground."
+    },
+    {
+      "expression": "to jog my memory",
+      "translation": "освіжити мою пам’ять",
+      "meaning": "to help me recall something",
+      "example": "I looked through photos to jog my memory."
+    },
+    {
+      "expression": "to feel free to be myself",
+      "meaning": "to feel able to act naturally around someone",
+      "translation": "комфортно почуватися собою",
+      "example": "I feel free to be myself around my oldest friends."
+    },
+    {
+      "expression": "to confuse two people's names",
+      "meaning": "to use one person's name when you mean another's",
+      "translation": "плутати два імені",
+      "example": "I occasionally confuse two people's names if they sound alike."
+    },
+    {
+      "expression": "to have a lot in common",
+      "translation": "мати багато спільного",
+      "meaning": "to share many interests or experiences",
+      "example": "We turned out to have a lot in common despite our age difference."
+    },
+    {
+      "expression": "to put a name to a face",
+      "meaning": "to remember the name of someone you recognise",
+      "translation": "пригадати ім’я знайомої на вигляд людини",
+      "example": "I recognised her from school, but I couldn't put a name to the face."
+    },
+    {
+      "expression": "to bring out the best in people",
+      "translation": "допомагати людям розкритися",
+      "meaning": "to help others show their strongest qualities",
+      "example": "She seems to bring out the best in people without even trying."
+    },
+    {
+      "expression": "a lasting impression",
+      "translation": "незабутнє враження",
+      "meaning": "an effect that remains in your mind",
+      "example": "That first meeting made a lasting impression on me."
+    },
+    {
+      "expression": "to make time for each other",
+      "translation": "знаходити час одне для одного",
+      "meaning": "to prioritise spending time together",
+      "example": "Busy families have to make time for each other."
+    },
+    {
+      "expression": "quiet confidence",
+      "translation": "спокійна впевненість",
+      "meaning": "self-belief without showing off",
+      "example": "I admire his quiet confidence in unfamiliar situations."
+    },
+    {
+      "expression": "to get a word in",
+      "translation": "вставити слово",
+      "meaning": "to find a chance to speak",
+      "example": "It was hard to get a word in because he talked so quickly."
+    },
+    {
+      "expression": "a namesake",
+      "meaning": "someone who shares your name",
+      "translation": "тезка",
+      "example": "I met my namesake on my first day at work."
+    },
+    {
+      "expression": "to take me back",
+      "translation": "навіяти мені спогади",
+      "meaning": "to remind me strongly of the past",
+      "example": "It only takes one song to take me back to that summer."
+    },
+    {
+      "expression": "a memory aid",
+      "meaning": "something that helps you remember",
+      "translation": "засіб для запам’ятовування",
+      "example": "I use a seating plan as a memory aid."
+    },
+    {
+      "expression": "to take the guesswork out of remembering everyone's names",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of remembering everyone's names."
+    },
+    {
+      "expression": "a chance encounter",
+      "translation": "випадкова зустріч",
+      "meaning": "an unplanned meeting",
+      "example": "We had a chance encounter at a book fair."
+    },
+    {
+      "expression": "to put people at ease",
+      "translation": "допомагати людям почуватися невимушено",
+      "meaning": "to help others relax",
+      "example": "He uses gentle humour to put people at ease."
+    },
+    {
+      "expression": "a mutual friend",
+      "meaning": "someone both people know as a friend",
+      "translation": "спільний друг",
+      "example": "We met through a mutual friend."
+    },
+    {
+      "expression": "a tall order",
+      "meaning": "something that is particularly difficult to achieve",
+      "translation": "непросте завдання",
+      "example": "At first, remembering everyone's names seemed like a tall order."
+    },
+    {
+      "expression": "to hear someone out",
+      "translation": "вислухати когось до кінця",
+      "meaning": "to listen until someone has finished",
+      "example": "It's polite to hear someone out before disagreeing."
+    },
+    {
+      "expression": "mutual trust",
+      "translation": "взаємна довіра",
+      "meaning": "confidence that each person can rely on the other",
+      "example": "Our friendship rests on mutual trust."
+    },
+    {
+      "expression": "on the tip of my tongue",
+      "meaning": "almost remembered but still impossible to say",
+      "translation": "крутиться на язиці",
+      "example": "Her name was on the tip of my tongue all through lunch."
+    },
+    {
+      "expression": "unassuming",
+      "translation": "скромний",
+      "meaning": "not drawing attention to your achievements",
+      "example": "She's so unassuming that few people know what she's achieved."
+    },
+    {
+      "expression": "a blur",
+      "translation": "щось нечітке в пам’яті",
+      "meaning": "a period you can barely remember clearly",
+      "example": "The rest of the day is a blur."
+    },
+    {
+      "expression": "to dawn on me",
+      "meaning": "to become clear to me gradually",
+      "translation": "поступово дійти до мене",
+      "example": "It slowly dawned on me that I met twelve new colleagues in one morning."
+    },
+    {
+      "expression": "to be on the same wavelength",
+      "translation": "бути на одній хвилі",
+      "meaning": "to understand one another easily",
+      "example": "We seem to be on the same wavelength whenever we plan a trip."
+    },
+    {
+      "expression": "to read between the lines",
+      "translation": "читати між рядками",
+      "meaning": "to understand what is implied indirectly",
+      "example": "Sometimes you need to read between the lines to understand a reply."
+    },
+    {
+      "expression": "to draw a blank on a name",
+      "meaning": "to be temporarily unable to recall someone's name",
+      "translation": "ніяк не могти пригадати чиєсь ім’я",
+      "example": "I recognised our former neighbour immediately but drew a blank on his name."
+    },
+    {
+      "expression": "to have a way with people",
+      "translation": "уміти знаходити підхід до людей",
+      "meaning": "to connect with others naturally",
+      "example": "He seems to have a way with people even in awkward situations."
+    },
+    {
+      "expression": "to strike a chord",
+      "translation": "знайти відгук",
+      "meaning": "to connect with someone's own experience",
+      "example": "Her story seemed to strike a chord with the audience."
+    },
+    {
+      "expression": "to come as a bit of a shock",
+      "meaning": "to be unexpectedly upsetting",
+      "translation": "стати неприємною несподіванкою",
+      "example": "It came as a bit of a shock to find out that I met twelve new colleagues in one morning."
+    },
+    {
+      "expression": "etched in my memory",
+      "translation": "закарбований у моїй пам’яті",
+      "meaning": "remembered very clearly for a long time",
+      "example": "That scene is still etched in my memory."
+    },
+    {
+      "expression": "to weather a rough patch",
+      "translation": "пережити важкий період",
+      "meaning": "to get through a difficult period together",
+      "example": "Being honest helped us to weather a rough patch."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      11,
+      21,
+      12,
+      16,
+      7,
+      9,
+      18,
+      22,
+      17,
+      5,
+      19,
+      6,
+      13,
+      3,
+      8,
+      14,
+      2,
+      1,
+      0,
+      4
+    ],
+    "5.5": [
+      2,
+      5,
+      10,
+      32,
+      30,
+      20,
+      23,
+      26,
+      31,
+      38,
+      25,
+      3,
+      29,
+      15,
+      39,
+      4,
+      17,
+      28,
+      33,
+      16
+    ],
+    "6.0": [
+      24,
+      9,
+      15,
+      40,
+      28,
+      43,
+      7,
+      30,
+      42,
+      34,
+      41,
+      8,
+      31,
+      23,
+      27,
+      35,
+      19,
+      6,
+      18,
+      29
+    ],
+    "6.5": [
+      11,
+      39,
+      41,
+      12,
+      32,
+      20,
+      38,
+      24,
+      43,
+      36,
+      21,
+      40,
+      13,
+      42,
+      14,
+      27,
+      37,
+      22,
+      26,
+      33
+    ],
+    "7.0": [
+      54,
+      52,
+      45,
+      50,
+      23,
+      19,
+      18,
+      53,
+      22,
+      21,
+      27,
+      26,
+      55,
+      16,
+      44,
+      49,
+      47,
+      48,
+      25,
+      17
+    ],
+    "7.5": [
+      45,
+      31,
+      48,
+      29,
+      30,
+      59,
+      49,
+      41,
+      44,
+      46,
+      56,
+      33,
+      36,
+      28,
+      58,
+      40,
+      32,
+      57,
+      37,
+      51
+    ],
+    "8.0": [
+      34,
+      33,
+      53,
+      28,
+      44,
+      60,
+      64,
+      32,
+      43,
+      46,
+      39,
+      61,
+      63,
+      38,
+      35,
+      42,
+      62,
+      52,
+      50,
+      29
+    ],
+    "8.5": [
+      54,
+      50,
+      39,
+      60,
+      43,
+      41,
+      65,
+      31,
+      38,
+      66,
+      67,
+      45,
+      30,
+      55,
+      69,
+      42,
+      68,
+      40,
+      47,
+      51
+    ],
+    "9.0": [
+      54,
+      66,
+      56,
+      52,
+      67,
+      71,
+      55,
+      70,
+      63,
+      49,
+      64,
+      68,
+      58,
+      57,
+      61,
+      62,
+      53,
+      48,
+      69,
+      59
+    ]
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "an invitation",
+      "translation": "запрошення",
+      "meaning": "a request to attend an event",
+      "example": "I received an invitation from my cousin."
+    },
+    {
+      "expression": "a family recipe",
+      "translation": "родинний рецепт",
+      "meaning": "instructions for a dish passed through a family",
+      "example": "We use a family recipe for the filling."
+    },
+    {
+      "expression": "a local custom",
+      "translation": "місцевий звичай",
+      "meaning": "a practice common in one area",
+      "example": "Sharing bread is a local custom here."
+    },
+    {
+      "expression": "a guest list",
+      "translation": "список гостей",
+      "meaning": "the names of people invited",
+      "example": "We drew up a guest list over lunch."
+    },
+    {
+      "expression": "in a good mood",
+      "translation": "у гарному настрої",
+      "meaning": "feeling happy at the time",
+      "example": "I was in a good mood all morning."
+    },
+    {
+      "expression": "a special occasion",
+      "translation": "особлива подія",
+      "meaning": "an important event worth celebrating",
+      "example": "We saved the cake for a special occasion."
+    },
+    {
+      "expression": "musical taste",
+      "meaning": "the kinds of music a person likes",
+      "translation": "музичний смак",
+      "example": "I finally gave some thought to musical taste while making a playlist with friends."
+    },
+    {
+      "expression": "a pleasant surprise",
+      "translation": "приємна несподіванка",
+      "meaning": "something unexpected that brings joy",
+      "example": "The invitation was a pleasant surprise."
+    },
+    {
+      "expression": "a slice of cake",
+      "translation": "шматок торта",
+      "meaning": "one portion cut from a cake",
+      "example": "Everyone got a slice of cake after dinner."
+    },
+    {
+      "expression": "a folk song",
+      "translation": "народна пісня",
+      "meaning": "a traditional song from a community",
+      "example": "My aunt taught us a folk song."
+    },
+    {
+      "expression": "a group photo",
+      "translation": "групове фото",
+      "meaning": "a picture of several people together",
+      "example": "We took a group photo before dinner."
+    },
+    {
+      "expression": "to listen to the lyrics",
+      "meaning": "to pay attention to the words being sung",
+      "translation": "вслухатися у слова пісні",
+      "example": "I listen to the lyrics the second time I hear it."
+    },
+    {
+      "expression": "to discover music through friends",
+      "meaning": "to find new music through recommendations from friends",
+      "translation": "знаходити нову музику через друзів",
+      "example": "I discover music through friends instead of relying on the charts."
+    },
+    {
+      "expression": "to have a melody running through my head",
+      "meaning": "to keep hearing a tune in your mind after it stops",
+      "translation": "не могти викинути мелодію з голови",
+      "example": "I often have a melody running through my head after hearing a catchy advert."
+    },
+    {
+      "expression": "to notice how a song builds",
+      "meaning": "to notice a gradual increase in a song's energy",
+      "translation": "помічати, як наростає звучання пісні",
+      "example": "I love to notice how a song builds before the final chorus."
+    },
+    {
+      "expression": "a family gathering",
+      "translation": "родинна зустріч",
+      "meaning": "an occasion when relatives meet",
+      "example": "It started as a family gathering at home."
+    },
+    {
+      "expression": "to listen to music on the way home",
+      "meaning": "to listen to songs while travelling home",
+      "translation": "слухати музику дорогою додому",
+      "example": "I listen to music on the way home to unwind after work."
+    },
+    {
+      "expression": "a bit nervous",
+      "translation": "трохи схвильований",
+      "meaning": "slightly anxious",
+      "example": "I felt a bit nervous at first."
+    },
+    {
+      "expression": "to listen to music while studying",
+      "meaning": "to play music in the background while you study",
+      "translation": "слухати музику під час навчання",
+      "example": "I listen to music while studying if the track has no lyrics."
+    },
+    {
+      "expression": "a main course",
+      "translation": "основна страва",
+      "meaning": "the central dish of a meal",
+      "example": "We served fish as a main course."
+    },
+    {
+      "expression": "a national holiday",
+      "translation": "національне свято",
+      "meaning": "a day celebrated across a country",
+      "example": "The parade takes place on a national holiday."
+    },
+    {
+      "expression": "to connect a song with a particular memory",
+      "meaning": "to link a piece of music with a particular experience",
+      "translation": "пов’язувати пісню з конкретним спогадом",
+      "example": "I connect a song with a particular memory when I hear songs from school."
+    },
+    {
+      "expression": "to find something new in a style I usually overlook",
+      "meaning": "to find something enjoyable in a musical style you normally skip",
+      "translation": "знаходити щось нове в стилі, якого зазвичай не помічаю",
+      "example": "I find something new in a style I usually overlook when a friend explains what to listen for."
+    },
+    {
+      "expression": "a shared meal",
+      "translation": "спільна трапеза",
+      "meaning": "food enjoyed together",
+      "example": "We started with a shared meal at home."
+    },
+    {
+      "expression": "song lyrics",
+      "meaning": "the words of a song",
+      "translation": "тексти пісень",
+      "example": "I realised how little I knew about song lyrics while learning a favourite song."
+    },
+    {
+      "expression": "to appreciate the difference between live and recorded music",
+      "meaning": "to notice what distinguishes a live performance from a recording",
+      "translation": "цінувати різницю між живим виконанням і записом",
+      "example": "I appreciate the difference between live and recorded music when the singer changes the phrasing."
+    },
+    {
+      "expression": "extended family",
+      "meaning": "relatives beyond parents and children",
+      "translation": "ширше коло родичів",
+      "example": "I realised how little I knew about extended family when we made a family tree."
+    },
+    {
+      "expression": "a sweet tooth",
+      "translation": "любов до солодкого",
+      "meaning": "a strong liking for sugary food",
+      "example": "My brother has a sweet tooth."
+    },
+    {
+      "expression": "live music",
+      "meaning": "music performed in front of an audience",
+      "translation": "жива музика",
+      "example": "I started thinking about live music at a summer festival."
+    },
+    {
+      "expression": "a lively atmosphere",
+      "translation": "жвава атмосфера",
+      "meaning": "an energetic and cheerful mood",
+      "example": "The band created a lively atmosphere."
+    },
+    {
+      "expression": "a huge relief",
+      "translation": "величезне полегшення",
+      "meaning": "a strong feeling that worry has ended",
+      "example": "Hearing the news was a huge relief."
+    },
+    {
+      "expression": "a warm welcome",
+      "translation": "теплий прийом",
+      "meaning": "a friendly greeting on arrival",
+      "example": "Everyone received a warm welcome at the door."
+    },
+    {
+      "expression": "to book a venue",
+      "translation": "забронювати місце проведення",
+      "meaning": "to reserve a space for an event",
+      "example": "We had to book a venue months ahead."
+    },
+    {
+      "expression": "to put on a familiar song",
+      "meaning": "to play a song you already recognise",
+      "translation": "вмикати знайому пісню",
+      "example": "I put on a familiar song when I need a lift."
+    },
+    {
+      "expression": "a traditional costume",
+      "translation": "традиційне вбрання",
+      "meaning": "clothing associated with a cultural tradition",
+      "example": "My cousin wore a traditional costume for the dance."
+    },
+    {
+      "expression": "to lift my spirits",
+      "translation": "підняти мені настрій",
+      "meaning": "to make me feel more cheerful",
+      "example": "A quiet walk is enough to lift my spirits."
+    },
+    {
+      "expression": "to spend holidays with relatives",
+      "meaning": "to meet family members during a holiday",
+      "translation": "бачитися з родичами на свята",
+      "example": "We spend holidays with relatives when we can coordinate our plans."
+    },
+    {
+      "expression": "freshly baked",
+      "translation": "щойно спечений",
+      "meaning": "recently cooked in an oven",
+      "example": "The bread was freshly baked that morning."
+    },
+    {
+      "expression": "to see a live gig",
+      "meaning": "to attend a live musical performance",
+      "translation": "ходити на концерт",
+      "example": "I see a live gig whenever my favourite band comes to town."
+    },
+    {
+      "expression": "to sit down to a family meal",
+      "meaning": "to eat together with people in your family",
+      "translation": "їсти разом із родиною",
+      "example": "We sit down to a family meal on birthdays."
+    },
+    {
+      "expression": "to put together a playlist",
+      "meaning": "to create an ordered selection of songs",
+      "translation": "складати плейліст",
+      "example": "I put together a playlist before a long trip."
+    },
+    {
+      "expression": "music streaming",
+      "meaning": "listening to music online as it plays",
+      "translation": "потокове прослуховування музики",
+      "example": "I brought up music streaming when my old music player broke."
+    },
+    {
+      "expression": "to lower the music volume",
+      "meaning": "to reduce the volume of the music",
+      "translation": "робити музику тихішою",
+      "example": "I lower the music volume when someone starts speaking."
+    },
+    {
+      "expression": "to run smoothly",
+      "translation": "проходити без проблем",
+      "meaning": "to happen without disruption",
+      "example": "I wanted everything to run smoothly."
+    },
+    {
+      "expression": "a generous portion",
+      "translation": "щедра порція",
+      "meaning": "more food than usually served",
+      "example": "My aunt gave me a generous portion of pie."
+    },
+    {
+      "expression": "from generation to generation",
+      "translation": "з покоління в покоління",
+      "meaning": "passed from older people to younger ones",
+      "example": "The recipe travels from generation to generation."
+    },
+    {
+      "expression": "a special treat",
+      "translation": "особлива приємність",
+      "meaning": "something enjoyable you rarely have",
+      "example": "The dessert was a special treat for the children."
+    },
+    {
+      "expression": "to sing along",
+      "meaning": "to join in with a song that is playing",
+      "translation": "підспівувати",
+      "example": "I sing along in the car when nobody else is there."
+    },
+    {
+      "expression": "a sense of anticipation",
+      "translation": "відчуття передчуття",
+      "meaning": "excitement about something approaching",
+      "example": "There was a sense of anticipation in the room."
+    },
+    {
+      "expression": "a bassline",
+      "meaning": "the low notes that give a song its foundation",
+      "translation": "басова партія",
+      "example": "I recognised the song from the bassline alone."
+    },
+    {
+      "expression": "to keep a tradition alive",
+      "translation": "підтримувати традицію",
+      "meaning": "to continue practising a custom",
+      "example": "Families meet each year to keep a tradition alive."
+    },
+    {
+      "expression": "a heartfelt speech",
+      "translation": "щира промова",
+      "meaning": "words spoken with genuine emotion",
+      "example": "My aunt gave a heartfelt speech after dinner."
+    },
+    {
+      "expression": "a memorable occasion",
+      "translation": "незабутня подія",
+      "meaning": "an event worth remembering",
+      "example": "The speeches made it a memorable occasion."
+    },
+    {
+      "expression": "a rich flavour",
+      "translation": "насичений смак",
+      "meaning": "a strong and satisfying taste",
+      "example": "The nuts give it a rich flavour."
+    },
+    {
+      "expression": "a surprise performance",
+      "translation": "несподіваний виступ",
+      "meaning": "a show the audience did not know was planned",
+      "example": "The highlight was a surprise performance by her school friends."
+    },
+    {
+      "expression": "a live set",
+      "meaning": "a group of songs performed together in concert",
+      "translation": "концертна програма",
+      "example": "Their live set sounded better than the album."
+    },
+    {
+      "expression": "to feel overwhelmed",
+      "translation": "почуватися перевантаженим",
+      "meaning": "to feel unable to handle everything at once",
+      "example": "I began to feel overwhelmed by all the attention."
+    },
+    {
+      "expression": "to mark the occasion",
+      "translation": "відзначити подію",
+      "meaning": "to celebrate a significant event",
+      "example": "We took a group photo to mark the occasion."
+    },
+    {
+      "expression": "a stripped-back version",
+      "meaning": "a recording with most of the instruments removed",
+      "translation": "версія з мінімальним аранжуванням",
+      "example": "I prefer the stripped-back version with just a voice and a piano."
+    },
+    {
+      "expression": "a family feast",
+      "translation": "родинне застілля",
+      "meaning": "a large special meal for relatives",
+      "example": "We prepared a family feast for the holiday."
+    },
+    {
+      "expression": "cultural identity",
+      "translation": "культурна ідентичність",
+      "meaning": "a sense of connection to a culture",
+      "example": "Music is part of our cultural identity."
+    },
+    {
+      "expression": "a welcome distraction",
+      "translation": "приємна нагода відволіктися",
+      "meaning": "something pleasant that takes your mind off a worry",
+      "example": "The conversation was a welcome distraction."
+    },
+    {
+      "expression": "to raise a toast",
+      "translation": "виголосити тост",
+      "meaning": "to invite people to drink in celebration",
+      "example": "My father stood up to raise a toast to the couple."
+    },
+    {
+      "expression": "an earworm",
+      "meaning": "a tune that keeps repeating in your mind",
+      "translation": "нав’язлива мелодія",
+      "example": "That chorus is such an earworm that I was humming it all morning."
+    },
+    {
+      "expression": "to melt in your mouth",
+      "translation": "танути в роті",
+      "meaning": "to feel very soft and delicate when eaten",
+      "example": "The pastry seems to melt in your mouth."
+    },
+    {
+      "expression": "to go off without a hitch",
+      "translation": "пройти без жодної заминки",
+      "meaning": "to happen without any problems",
+      "example": "The whole evening seemed to go off without a hitch."
+    },
+    {
+      "expression": "a fitting tribute",
+      "translation": "гідна данина пошани",
+      "meaning": "a suitable way of honouring someone",
+      "example": "The concert was a fitting tribute to our teacher."
+    },
+    {
+      "expression": "to play a track on repeat",
+      "meaning": "to listen to the same recording again and again",
+      "translation": "слухати композицію на повторі",
+      "example": "I played that track on repeat on the trip home because I loved the bass line."
+    },
+    {
+      "expression": "a bittersweet moment",
+      "translation": "момент радості й смутку водночас",
+      "meaning": "a time of mixed happiness and sadness",
+      "example": "Saying goodbye was a bittersweet moment."
+    },
+    {
+      "expression": "deeply rooted",
+      "translation": "глибоко вкорінений",
+      "meaning": "firmly established over a long period",
+      "example": "The custom is deeply rooted in village life."
+    },
+    {
+      "expression": "a crowd-pleaser",
+      "translation": "те, що подобається майже всім",
+      "meaning": "something enjoyed by a wide range of people",
+      "example": "Chocolate cake is always a crowd-pleaser."
+    },
+    {
+      "expression": "the highlight of the day",
+      "translation": "найяскравіша мить дня",
+      "meaning": "the best part of an event",
+      "example": "The surprise visit was the highlight of the day."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      4,
+      7,
+      14,
+      18,
+      22,
+      21,
+      12,
+      9,
+      2,
+      17,
+      6,
+      3,
+      13,
+      11,
+      16,
+      1,
+      5,
+      8,
+      0,
+      19
+    ],
+    "5.5": [
+      26,
+      28,
+      38,
+      33,
+      3,
+      20,
+      15,
+      29,
+      17,
+      30,
+      2,
+      32,
+      39,
+      23,
+      31,
+      5,
+      16,
+      25,
+      4,
+      10
+    ],
+    "6.0": [
+      30,
+      24,
+      8,
+      23,
+      6,
+      27,
+      41,
+      35,
+      29,
+      42,
+      19,
+      28,
+      7,
+      15,
+      18,
+      9,
+      34,
+      43,
+      31,
+      40
+    ],
+    "6.5": [
+      40,
+      36,
+      24,
+      42,
+      33,
+      32,
+      20,
+      37,
+      22,
+      12,
+      43,
+      41,
+      21,
+      11,
+      39,
+      13,
+      14,
+      27,
+      26,
+      38
+    ],
+    "7.0": [
+      54,
+      52,
+      16,
+      21,
+      44,
+      45,
+      17,
+      53,
+      48,
+      18,
+      25,
+      26,
+      22,
+      27,
+      47,
+      55,
+      50,
+      49,
+      23,
+      19
+    ],
+    "7.5": [
+      37,
+      56,
+      36,
+      51,
+      44,
+      30,
+      58,
+      41,
+      40,
+      45,
+      59,
+      32,
+      33,
+      46,
+      31,
+      29,
+      28,
+      48,
+      49,
+      57
+    ],
+    "8.0": [
+      39,
+      52,
+      50,
+      38,
+      28,
+      32,
+      35,
+      33,
+      64,
+      62,
+      60,
+      63,
+      46,
+      29,
+      61,
+      53,
+      42,
+      34,
+      43,
+      44
+    ],
+    "8.5": [
+      54,
+      38,
+      51,
+      66,
+      43,
+      45,
+      41,
+      47,
+      40,
+      39,
+      60,
+      42,
+      50,
+      31,
+      67,
+      65,
+      30,
+      68,
+      69,
+      55
+    ],
+    "9.0": [
+      54,
+      49,
+      52,
+      70,
+      68,
+      66,
+      61,
+      58,
+      64,
+      56,
+      55,
+      67,
+      62,
+      57,
+      63,
+      69,
+      53,
+      48,
+      71,
+      59
+    ]
+  }
+}

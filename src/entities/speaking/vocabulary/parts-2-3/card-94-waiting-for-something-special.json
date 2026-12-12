@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "in a good mood",
+      "translation": "у гарному настрої",
+      "meaning": "feeling happy at the time",
+      "example": "I was in a good mood all morning."
+    },
+    {
+      "expression": "a short break",
+      "translation": "коротка перерва",
+      "meaning": "a brief pause in an activity",
+      "example": "We took a short break before continuing."
+    },
+    {
+      "expression": "to keep trying",
+      "translation": "продовжувати спроби",
+      "meaning": "to make further attempts despite difficulties",
+      "example": "My parents encouraged me to keep trying."
+    },
+    {
+      "expression": "a long wait",
+      "translation": "довге очікування",
+      "meaning": "a considerable delay before something happens",
+      "example": "We had a long wait outside the office."
+    },
+    {
+      "expression": "to check how much time I have left",
+      "meaning": "to look at a clock to learn the time",
+      "translation": "перевіряти, скільки часу в мене залишилося",
+      "example": "I check how much time I have left before leaving the office."
+    },
+    {
+      "expression": "small milestones",
+      "meaning": "minor achievements along the way",
+      "translation": "невеликі проміжні цілі",
+      "example": "I brought up small milestones while training for my first race."
+    },
+    {
+      "expression": "a clear aim",
+      "translation": "чітка мета",
+      "meaning": "a specific result you hope to achieve",
+      "example": "I started the year with a clear aim."
+    },
+    {
+      "expression": "being on time",
+      "meaning": "arriving at the agreed time",
+      "translation": "пунктуальність",
+      "example": "I started thinking about being on time when I started working shifts."
+    },
+    {
+      "expression": "a delayed reply",
+      "translation": "запізніла відповідь",
+      "meaning": "an answer that arrives later than expected",
+      "example": "I apologised for a delayed reply."
+    },
+    {
+      "expression": "a pleasant surprise",
+      "translation": "приємна несподіванка",
+      "meaning": "something unexpected that brings joy",
+      "example": "The invitation was a pleasant surprise."
+    },
+    {
+      "expression": "to arrive early",
+      "translation": "приїхати завчасно",
+      "meaning": "to get somewhere before the expected time",
+      "example": "I prefer to arrive early for appointments."
+    },
+    {
+      "expression": "to get there before a meeting starts",
+      "meaning": "to get to a meeting before its starting time",
+      "translation": "приходити до початку зустрічі",
+      "example": "I like to get there before a meeting starts so I can get settled."
+    },
+    {
+      "expression": "to tell someone I am running late",
+      "meaning": "to inform someone that you will arrive behind schedule",
+      "translation": "попереджати, що запізнююся",
+      "example": "I tell someone I am running late if my train stops unexpectedly."
+    },
+    {
+      "expression": "a spare hour",
+      "translation": "вільна година",
+      "meaning": "an hour with no commitments",
+      "example": "I had a spare hour before lunch."
+    },
+    {
+      "expression": "to stick to an agreed time",
+      "meaning": "to do something at the time you promised",
+      "translation": "дотримуватися домовленого часу",
+      "example": "I stick to an agreed time even if it's only a casual coffee."
+    },
+    {
+      "expression": "to leave myself some leeway",
+      "meaning": "to leave spare minutes between planned activities",
+      "translation": "закладати резерв часу",
+      "example": "I leave myself some leeway between classes and appointments."
+    },
+    {
+      "expression": "a bit nervous",
+      "translation": "трохи схвильований",
+      "meaning": "slightly anxious",
+      "example": "I felt a bit nervous at first."
+    },
+    {
+      "expression": "to set a goal",
+      "meaning": "to decide on something you want to achieve",
+      "translation": "ставити мету",
+      "example": "I set a goal at the start of each term."
+    },
+    {
+      "expression": "to plan around unreliable transport",
+      "meaning": "to make travel plans that allow for transport problems",
+      "translation": "планувати з урахуванням ненадійного транспорту",
+      "example": "I plan around unreliable transport by checking two possible bus routes."
+    },
+    {
+      "expression": "to work towards a goal",
+      "translation": "працювати над досягненням мети",
+      "meaning": "to take steps towards a desired result",
+      "example": "It helps to work towards a goal with a friend."
+    },
+    {
+      "expression": "to count the days",
+      "translation": "лічити дні",
+      "meaning": "to look forward to something eagerly",
+      "example": "I started to count the days until the announcement."
+    },
+    {
+      "expression": "to wait for a friend",
+      "meaning": "to remain somewhere until a friend arrives",
+      "translation": "чекати на друга",
+      "example": "I often wait for a friend outside the station."
+    },
+    {
+      "expression": "to leave before rush hour",
+      "meaning": "to set off before the roads become crowded",
+      "translation": "виїжджати до години пік",
+      "example": "I leave before rush hour if I have an early flight."
+    },
+    {
+      "expression": "to revise my plans as I go",
+      "meaning": "to adjust a plan as circumstances change",
+      "translation": "переглядати плани в процесі",
+      "example": "I revise my plans as I go when a new opportunity comes up."
+    },
+    {
+      "expression": "to run out of time",
+      "translation": "не встигнути через брак часу",
+      "meaning": "to have no time left to finish",
+      "example": "I didn't want to run out of time halfway through."
+    },
+    {
+      "expression": "to be ready at short notice",
+      "meaning": "to be prepared to go with very little warning",
+      "translation": "бути готовим без довгого попередження",
+      "example": "I keep my bag packed so I can be ready at short notice."
+    },
+    {
+      "expression": "to avoid keeping people waiting",
+      "meaning": "to prevent others from losing time waiting for you",
+      "translation": "не змушувати людей чекати",
+      "example": "I avoid keeping people waiting by messaging them before I leave."
+    },
+    {
+      "expression": "career plans",
+      "meaning": "intentions for your working life",
+      "translation": "кар’єрні плани",
+      "example": "I realised how little I knew about career plans during a careers workshop."
+    },
+    {
+      "expression": "to estimate the journey time",
+      "meaning": "to work out the likely duration of a journey",
+      "translation": "оцінювати тривалість поїздки",
+      "example": "I estimate the journey time before saying when I can meet."
+    },
+    {
+      "expression": "to face a setback",
+      "translation": "зіткнутися з невдачею",
+      "meaning": "to experience something that delays progress",
+      "example": "Nobody expects to face a setback so early."
+    },
+    {
+      "expression": "to make a habit of arriving a few minutes early",
+      "meaning": "to routinely aim to arrive a little before the agreed time",
+      "translation": "привчити себе приходити на кілька хвилин раніше",
+      "example": "I make a habit of arriving a few minutes early so a red light doesn't make me late."
+    },
+    {
+      "expression": "unexpected delays",
+      "meaning": "things that make you late without warning",
+      "translation": "несподівані затримки",
+      "example": "I realised how little I knew about unexpected delays when the trains were cancelled."
+    },
+    {
+      "expression": "a huge relief",
+      "translation": "величезне полегшення",
+      "meaning": "a strong feeling that worry has ended",
+      "example": "Hearing the news was a huge relief."
+    },
+    {
+      "expression": "to pass the time",
+      "translation": "згаяти час",
+      "meaning": "to occupy yourself during a wait",
+      "example": "I read a magazine to pass the time."
+    },
+    {
+      "expression": "to fail to catch my bus",
+      "meaning": "to fail to get on a bus before it leaves",
+      "translation": "не встигати на автобус",
+      "example": "I sometimes fail to catch my bus if I leave after eight."
+    },
+    {
+      "expression": "to stick with it",
+      "translation": "не кидати розпочате",
+      "meaning": "to continue despite difficulty",
+      "example": "The first month was hard but I decided to stick with it."
+    },
+    {
+      "expression": "to set aside time",
+      "translation": "виділити час",
+      "meaning": "to reserve time for a purpose",
+      "example": "I try to set aside time for planning on Sundays."
+    },
+    {
+      "expression": "to put money aside for a trip",
+      "meaning": "to keep money to pay for a future journey",
+      "translation": "заощаджувати на подорож",
+      "example": "I put money aside for a trip from each pay cheque."
+    },
+    {
+      "expression": "to arrive late for a lesson",
+      "meaning": "to arrive after a lesson has started",
+      "translation": "запізнюватися на заняття",
+      "example": "I try never to arrive late for a lesson."
+    },
+    {
+      "expression": "to pay off",
+      "translation": "дати результат",
+      "meaning": "to lead to a worthwhile result",
+      "example": "All that practice began to pay off in spring."
+    },
+    {
+      "expression": "to get impatient",
+      "translation": "втрачати терпіння",
+      "meaning": "to become annoyed about a delay",
+      "example": "I started to get impatient after an hour."
+    },
+    {
+      "expression": "to lift my spirits",
+      "translation": "підняти мені настрій",
+      "meaning": "to make me feel more cheerful",
+      "example": "A quiet walk is enough to lift my spirits."
+    },
+    {
+      "expression": "unreliable transport",
+      "meaning": "services you cannot count on to run on time",
+      "translation": "ненадійний транспорт",
+      "example": "I finally gave some thought to unreliable transport after missing the last bus."
+    },
+    {
+      "expression": "to fall behind schedule",
+      "translation": "відстати від графіка",
+      "meaning": "to progress more slowly than planned",
+      "example": "A delay caused us to fall behind schedule."
+    },
+    {
+      "expression": "to keep checking my phone",
+      "translation": "постійно перевіряти телефон",
+      "meaning": "to look repeatedly for news or messages",
+      "example": "I tried not to keep checking my phone during dinner."
+    },
+    {
+      "expression": "a tight deadline",
+      "translation": "стислий термін",
+      "meaning": "a time limit that is hard to meet",
+      "example": "We were working to a tight deadline."
+    },
+    {
+      "expression": "a sense of achievement",
+      "translation": "відчуття досягнення",
+      "meaning": "satisfaction after completing something difficult",
+      "example": "Finishing gave me a sense of achievement."
+    },
+    {
+      "expression": "a sense of anticipation",
+      "translation": "відчуття передчуття",
+      "meaning": "excitement about something approaching",
+      "example": "There was a sense of anticipation in the room."
+    },
+    {
+      "expression": "to bear in mind",
+      "meaning": "to remember a relevant detail when judging a situation",
+      "translation": "мати на увазі",
+      "example": "You have to bear in mind that the bus was already ten minutes late."
+    },
+    {
+      "expression": "to bounce back",
+      "translation": "оговтатися після невдачі",
+      "meaning": "to recover after a disappointment",
+      "example": "It took him weeks to bounce back after the rejection."
+    },
+    {
+      "expression": "to feel overwhelmed",
+      "translation": "почуватися перевантаженим",
+      "meaning": "to feel unable to handle everything at once",
+      "example": "I began to feel overwhelmed by all the attention."
+    },
+    {
+      "expression": "a fallback plan",
+      "meaning": "an alternative if your first choice fails",
+      "translation": "запасний план",
+      "example": "Teaching is my fallback plan if acting doesn't work out."
+    },
+    {
+      "expression": "on tenterhooks",
+      "translation": "у напруженому очікуванні",
+      "meaning": "anxious and excited about an uncertain outcome",
+      "example": "I was on tenterhooks waiting for the results."
+    },
+    {
+      "expression": "a tense silence",
+      "translation": "напружена тиша",
+      "meaning": "quiet caused by nervous anticipation",
+      "example": "There was a tense silence before they read the results."
+    },
+    {
+      "expression": "to persevere",
+      "translation": "наполегливо продовжувати",
+      "meaning": "to keep working despite repeated obstacles",
+      "example": "She chose to persevere even when progress seemed slow."
+    },
+    {
+      "expression": "on the dot",
+      "meaning": "at exactly the agreed time",
+      "translation": "рівно в зазначений час",
+      "example": "My teacher starts at nine on the dot."
+    },
+    {
+      "expression": "to free up time",
+      "translation": "вивільнити час",
+      "meaning": "to make more time available",
+      "example": "I changed my routine to free up time in the evening."
+    },
+    {
+      "expression": "a buffer",
+      "meaning": "extra time allowed for delays",
+      "translation": "запас часу",
+      "example": "I leave a ten-minute buffer between appointments."
+    },
+    {
+      "expression": "to work my way up",
+      "meaning": "to gradually gain the skills or position needed to reach a higher level",
+      "translation": "поступово просуватися вгору завдяки досвіду й праці",
+      "example": "I'd like to work my way up from assisting in a kitchen to running one myself."
+    },
+    {
+      "expression": "to take the guesswork out of turning a dream into a plan",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of turning a dream into a plan."
+    },
+    {
+      "expression": "to leave it to the last minute",
+      "meaning": "to wait until very little time remains before doing something",
+      "translation": "відкладати до останньої хвилини",
+      "example": "I used to leave it to the last minute and then sprint for the bus."
+    },
+    {
+      "expression": "to be within reach",
+      "translation": "бути досяжним",
+      "meaning": "to be close enough to achieve",
+      "example": "My goal finally seemed to be within reach."
+    },
+    {
+      "expression": "a welcome distraction",
+      "translation": "приємна нагода відволіктися",
+      "meaning": "something pleasant that takes your mind off a worry",
+      "example": "The conversation was a welcome distraction."
+    },
+    {
+      "expression": "to be worth the wait",
+      "translation": "бути вартим очікування",
+      "meaning": "to be good enough to justify waiting",
+      "example": "The news turned out to be worth the wait."
+    },
+    {
+      "expression": "to lose track of time",
+      "translation": "втратити відчуття часу",
+      "meaning": "to forget how much time has passed",
+      "example": "It's easy to lose track of time when you're busy."
+    },
+    {
+      "expression": "to cut it fine",
+      "meaning": "to leave barely enough time to arrive or finish on time",
+      "translation": "залишати собі обмаль часу",
+      "example": "I caught the train with seconds to spare. I really cut it fine."
+    },
+    {
+      "expression": "to set my sights on something",
+      "meaning": "to choose a particular goal and aim for it",
+      "translation": "поставити собі щось за мету",
+      "example": "After my first race, I set my sights on finishing a half marathon."
+    },
+    {
+      "expression": "with time to spare",
+      "translation": "із запасом часу",
+      "meaning": "before the deadline with time left over",
+      "example": "We got there with time to spare."
+    },
+    {
+      "expression": "to hang in the balance",
+      "translation": "залишатися невизначеним",
+      "meaning": "to depend on an uncertain outcome",
+      "example": "Our plans seemed to hang in the balance until the email arrived."
+    },
+    {
+      "expression": "to go the distance",
+      "translation": "витримати до кінця",
+      "meaning": "to keep going until a demanding task is finished",
+      "example": "It takes discipline to go the distance on a long project."
+    },
+    {
+      "expression": "a bittersweet moment",
+      "translation": "момент радості й смутку водночас",
+      "meaning": "a time of mixed happiness and sadness",
+      "example": "Saying goodbye was a bittersweet moment."
+    },
+    {
+      "expression": "in a nutshell",
+      "meaning": "in a short summary",
+      "translation": "у двох словах",
+      "example": "In a nutshell, the bus was already ten minutes late."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      18,
+      0,
+      11,
+      7,
+      12,
+      14,
+      1,
+      3,
+      22,
+      17,
+      4,
+      2,
+      5,
+      16,
+      9,
+      21,
+      6,
+      8,
+      13,
+      19
+    ],
+    "5.5": [
+      15,
+      39,
+      32,
+      20,
+      29,
+      38,
+      3,
+      30,
+      10,
+      16,
+      4,
+      5,
+      23,
+      2,
+      25,
+      17,
+      26,
+      31,
+      33,
+      28
+    ],
+    "6.0": [
+      18,
+      8,
+      29,
+      24,
+      15,
+      43,
+      9,
+      7,
+      30,
+      35,
+      23,
+      34,
+      42,
+      28,
+      31,
+      6,
+      27,
+      19,
+      41,
+      40
+    ],
+    "6.5": [
+      11,
+      40,
+      38,
+      14,
+      32,
+      42,
+      33,
+      43,
+      27,
+      12,
+      13,
+      21,
+      26,
+      37,
+      24,
+      20,
+      39,
+      22,
+      36,
+      41
+    ],
+    "7.0": [
+      52,
+      22,
+      21,
+      47,
+      45,
+      23,
+      49,
+      16,
+      25,
+      53,
+      19,
+      50,
+      54,
+      55,
+      27,
+      17,
+      26,
+      44,
+      18,
+      48
+    ],
+    "7.5": [
+      33,
+      37,
+      40,
+      57,
+      49,
+      29,
+      41,
+      48,
+      58,
+      59,
+      36,
+      30,
+      32,
+      31,
+      44,
+      51,
+      28,
+      45,
+      56,
+      46
+    ],
+    "8.0": [
+      52,
+      42,
+      35,
+      39,
+      28,
+      53,
+      61,
+      64,
+      29,
+      60,
+      46,
+      34,
+      38,
+      63,
+      43,
+      50,
+      32,
+      33,
+      62,
+      44
+    ],
+    "8.5": [
+      41,
+      45,
+      42,
+      51,
+      31,
+      39,
+      66,
+      54,
+      40,
+      30,
+      50,
+      65,
+      60,
+      67,
+      55,
+      47,
+      43,
+      69,
+      38,
+      68
+    ],
+    "9.0": [
+      52,
+      55,
+      61,
+      57,
+      54,
+      71,
+      53,
+      62,
+      66,
+      58,
+      67,
+      69,
+      49,
+      68,
+      48,
+      64,
+      59,
+      56,
+      63,
+      70
+    ]
+  }
+}

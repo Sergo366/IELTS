@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a news report",
+      "translation": "новинний репортаж",
+      "meaning": "an account of a recent event",
+      "example": "I watched a news report about the opening."
+    },
+    {
+      "expression": "a small firm",
+      "translation": "невелика компанія",
+      "meaning": "a business with few employees",
+      "example": "My cousin runs a small firm with two friends."
+    },
+    {
+      "expression": "a famous face",
+      "translation": "відоме обличчя",
+      "meaning": "a person many people recognise",
+      "example": "I spotted a famous face in the crowd."
+    },
+    {
+      "expression": "a regular viewer",
+      "translation": "постійний глядач",
+      "meaning": "someone who often watches a programme",
+      "example": "I've been a regular viewer since the first series."
+    },
+    {
+      "expression": "to attract customers",
+      "translation": "залучати клієнтів",
+      "meaning": "to get people interested in buying",
+      "example": "They offer samples to attract customers."
+    },
+    {
+      "expression": "to identify paid content",
+      "meaning": "to recognise content someone was paid to promote",
+      "translation": "розпізнавати спонсоровану публікацію",
+      "example": "I identify paid content by looking for the sponsorship label."
+    },
+    {
+      "expression": "a fan base",
+      "translation": "коло шанувальників",
+      "meaning": "a group of loyal followers",
+      "example": "She built a fan base through local concerts."
+    },
+    {
+      "expression": "a camera crew",
+      "translation": "знімальна група",
+      "meaning": "people who work together to film something",
+      "example": "We saw a camera crew outside the theatre."
+    },
+    {
+      "expression": "a short clip",
+      "translation": "короткий відеофрагмент",
+      "meaning": "a brief section of video",
+      "example": "My friend sent me a short clip from the show."
+    },
+    {
+      "expression": "to compare a claim with the actual product",
+      "meaning": "to compare a seller's promise with what the product actually does",
+      "translation": "порівнювати рекламну обіцянку з реальним товаром",
+      "example": "I compare a claim with the actual product before recommending anything."
+    },
+    {
+      "expression": "a live audience",
+      "translation": "присутні в залі глядачі",
+      "meaning": "people watching a performance in person",
+      "example": "He prefers talking to a live audience."
+    },
+    {
+      "expression": "to see adverts on the bus",
+      "meaning": "to come across advertising while travelling by bus",
+      "translation": "бачити рекламу в автобусі",
+      "example": "I see adverts on the bus on every journey to work."
+    },
+    {
+      "expression": "a headline",
+      "translation": "заголовок новини",
+      "meaning": "the title of a news story",
+      "example": "I noticed a headline about our town."
+    },
+    {
+      "expression": "to recognise a brand by its logo",
+      "meaning": "to know which company a visual symbol represents",
+      "translation": "впізнавати бренд за логотипом",
+      "example": "I can recognise a brand by its logo without reading the company name."
+    },
+    {
+      "expression": "to double-check a claim before sharing it",
+      "meaning": "to confirm that a statement is accurate before passing it on",
+      "translation": "перевіряти твердження перед поширенням",
+      "example": "I double-check a claim before sharing it if the headline seems unlikely."
+    },
+    {
+      "expression": "to see an advert online",
+      "meaning": "to encounter an advertisement on the internet",
+      "translation": "бачити рекламу в інтернеті",
+      "example": "I often see an advert online before a video starts."
+    },
+    {
+      "expression": "to recognise an inflated claim",
+      "meaning": "to recognise when an advert claims too much",
+      "translation": "бачити перебільшення в рекламній обіцянці",
+      "example": "I recognise an inflated claim when an advert promises instant results."
+    },
+    {
+      "expression": "to make a profit",
+      "translation": "отримати прибуток",
+      "meaning": "to earn more than you spend",
+      "example": "It took a year to make a profit."
+    },
+    {
+      "expression": "public attention",
+      "translation": "увага громадськості",
+      "meaning": "interest from many people",
+      "example": "He finds public attention uncomfortable."
+    },
+    {
+      "expression": "to remember a campaign because it made me laugh",
+      "meaning": "to remember an advertisement because it was funny",
+      "translation": "пам’ятати кампанію, бо вона розсмішила",
+      "example": "I still remember a campaign because it made me laugh years after it aired."
+    },
+    {
+      "expression": "to choose a product based on reviews",
+      "meaning": "to use buyers' experiences to guide a purchase",
+      "translation": "обирати товар за відгуками",
+      "example": "I choose a product based on reviews when two adverts sound equally convincing."
+    },
+    {
+      "expression": "to share news with family",
+      "meaning": "to let family members know what has happened",
+      "translation": "ділитися новинами з родиною",
+      "example": "I share news with family when I'm away travelling."
+    },
+    {
+      "expression": "a business partner",
+      "translation": "діловий партнер",
+      "meaning": "someone who shares ownership or management",
+      "example": "He needed a business partner with marketing experience."
+    },
+    {
+      "expression": "to identify a sales pitch immediately",
+      "meaning": "to quickly realise that someone is trying to sell something",
+      "translation": "одразу розпізнавати спробу щось продати",
+      "example": "I can identify a sales pitch immediately if the speaker keeps repeating a discount code."
+    },
+    {
+      "expression": "a live broadcast",
+      "translation": "прямий ефір",
+      "meaning": "a programme shown as events happen",
+      "example": "We followed a live broadcast from the square."
+    },
+    {
+      "expression": "to notice when an advert is aimed at me",
+      "meaning": "to notice that an advert is designed for someone like you",
+      "translation": "помічати, коли реклама націлена на мене",
+      "example": "It's easy to notice when an advert is aimed at me. The same trainers follow me from site to site."
+    },
+    {
+      "expression": "to notice the line between information and persuasion",
+      "meaning": "to recognise when an explanation becomes an attempt to influence you",
+      "translation": "помічати межу між інформуванням і переконуванням",
+      "example": "I try to notice the line between information and persuasion when an influencer reviews a product."
+    },
+    {
+      "expression": "to recognise when an account is selling something",
+      "meaning": "to realise that an account has a sales purpose",
+      "translation": "розуміти, коли акаунт щось продає",
+      "example": "I recognise when an account is selling something by the discount code under the photo."
+    },
+    {
+      "expression": "sponsored posts",
+      "meaning": "content someone has been paid to publish",
+      "translation": "спонсоровані дописи",
+      "example": "I realised how little I knew about sponsored posts while following a travel account."
+    },
+    {
+      "expression": "product claims",
+      "meaning": "statements about what an item can do",
+      "translation": "твердження про товари",
+      "example": "I finally gave some thought to product claims when comparing two phone adverts."
+    },
+    {
+      "expression": "to notice which posts make me stay on the app",
+      "meaning": "to identify content that holds your attention on a platform",
+      "translation": "помічати, які дописи затримують мене в застосунку",
+      "example": "I notice which posts make me stay on the app by noticing when I lose track of time."
+    },
+    {
+      "expression": "a behind-the-scenes look",
+      "translation": "погляд за лаштунки",
+      "meaning": "a view of what normally happens out of sight",
+      "example": "The video gives us a behind-the-scenes look at rehearsals."
+    },
+    {
+      "expression": "a public figure",
+      "translation": "публічна особа",
+      "meaning": "someone widely known in society",
+      "example": "Life as a public figure can be stressful."
+    },
+    {
+      "expression": "start-up costs",
+      "translation": "початкові витрати",
+      "meaning": "expenses involved in launching a business",
+      "example": "Rent was the biggest item in our start-up costs."
+    },
+    {
+      "expression": "to recall a brand's catchphrase",
+      "meaning": "to remember a short phrase used to advertise a brand",
+      "translation": "запам’ятовувати слоган",
+      "example": "I can recall a brand's catchphrase more easily if it rhymes."
+    },
+    {
+      "expression": "to see a commercial on television",
+      "meaning": "to watch a short advertising film on television",
+      "translation": "дивитися телевізійний рекламний ролик",
+      "example": "I usually see a commercial on television during a sports break."
+    },
+    {
+      "expression": "word of mouth",
+      "translation": "усні рекомендації",
+      "meaning": "information shared through personal recommendations",
+      "example": "Most of their orders come through word of mouth."
+    },
+    {
+      "expression": "a target audience",
+      "translation": "цільова аудиторія",
+      "meaning": "the people a programme aims to reach",
+      "example": "The producers have a target audience of young adults."
+    },
+    {
+      "expression": "a memorable quote",
+      "translation": "цитата, що запам’ятовується",
+      "meaning": "a line worth remembering",
+      "example": "The interviewer opened with a memorable quote."
+    },
+    {
+      "expression": "to spot a roadside advert",
+      "meaning": "to see a large advertising sign beside a road",
+      "translation": "помічати рекламний щит",
+      "example": "I spot a roadside advert on the bus into town."
+    },
+    {
+      "expression": "to jump past a commercial",
+      "meaning": "to move past an advert before it finishes",
+      "translation": "пропускати рекламу",
+      "example": "I jump past a commercial if I'm in a hurry."
+    },
+    {
+      "expression": "a household name",
+      "translation": "ім’я, відоме кожному",
+      "meaning": "a person known by almost everyone",
+      "example": "The show made her a household name."
+    },
+    {
+      "expression": "social media feeds",
+      "meaning": "streams of posts shown to users",
+      "translation": "стрічки соцмереж",
+      "example": "I realised how little I knew about social media feeds after changing who I follow."
+    },
+    {
+      "expression": "online adverts",
+      "meaning": "paid promotions on the internet",
+      "translation": "інтернет-реклама",
+      "example": "I started thinking about online adverts after searching for trainers online."
+    },
+    {
+      "expression": "to hold my attention",
+      "translation": "утримувати мою увагу",
+      "meaning": "to keep me interested",
+      "example": "The presenter managed to hold my attention for an hour."
+    },
+    {
+      "expression": "to grow weary of repetitive advertising",
+      "meaning": "to become bored or irritated by repeated advertising",
+      "translation": "втомлюватися від тієї самої реклами",
+      "example": "I grow weary of repetitive advertising when the same jingle plays all week."
+    },
+    {
+      "expression": "to draw attention to something",
+      "translation": "привернути увагу до чогось",
+      "meaning": "to make people notice an issue",
+      "example": "I posted the clip to draw attention to something people usually ignore."
+    },
+    {
+      "expression": "in the spotlight",
+      "translation": "у центрі уваги",
+      "meaning": "receiving a lot of public attention",
+      "example": "He grew up in the spotlight."
+    },
+    {
+      "expression": "to break even",
+      "translation": "вийти в нуль",
+      "meaning": "to cover expenses without making a profit",
+      "example": "We sold just enough to break even."
+    },
+    {
+      "expression": "an edited version",
+      "translation": "змонтована версія",
+      "meaning": "a recording changed after filming",
+      "example": "I saw an edited version online the next day."
+    },
+    {
+      "expression": "a sales pitch",
+      "meaning": "a speech meant to persuade you to buy",
+      "translation": "рекламна промова",
+      "example": "The review sounded like a sales pitch."
+    },
+    {
+      "expression": "media coverage",
+      "translation": "висвітлення в медіа",
+      "meaning": "reporting about a particular subject",
+      "example": "The festival attracted national media coverage."
+    },
+    {
+      "expression": "a catchy jingle",
+      "meaning": "a short advertising tune that stays in your head",
+      "translation": "рекламна мелодія, що запам’ятовується",
+      "example": "I still remember that catchy jingle from childhood."
+    },
+    {
+      "expression": "to keep a low profile",
+      "translation": "не привертати до себе уваги",
+      "meaning": "to avoid publicity",
+      "example": "She prefers to keep a low profile outside work."
+    },
+    {
+      "expression": "a competitive edge",
+      "translation": "конкурентна перевага",
+      "meaning": "something that helps a business outperform rivals",
+      "example": "Fast delivery gives them a competitive edge."
+    },
+    {
+      "expression": "a celebrity endorsement",
+      "translation": "реклама за участю знаменитості",
+      "meaning": "public support for a product from a famous person",
+      "example": "The brand paid for a celebrity endorsement from a tennis player."
+    },
+    {
+      "expression": "the small print",
+      "meaning": "details that are easy to miss in an offer",
+      "translation": "умови дрібним шрифтом",
+      "example": "I check the small print before I sign up."
+    },
+    {
+      "expression": "a misleading headline",
+      "translation": "оманливий заголовок",
+      "meaning": "a title that creates a false impression",
+      "example": "I shared an article with a misleading headline by mistake."
+    },
+    {
+      "expression": "to go viral",
+      "meaning": "to be shared very widely in a short time",
+      "translation": "стрімко поширитися в інтернеті",
+      "example": "I never expected my cat video to go viral."
+    },
+    {
+      "expression": "a sensitive topic",
+      "translation": "делікатна тема",
+      "meaning": "a subject that may upset people",
+      "example": "The guest handled a sensitive topic with care."
+    },
+    {
+      "expression": "to live up to the hype",
+      "meaning": "to be as good as publicity suggests",
+      "translation": "виправдати гучні очікування",
+      "example": "The new phone didn't live up to the hype about its camera."
+    },
+    {
+      "expression": "a gap in the market",
+      "translation": "незаповнена ніша на ринку",
+      "meaning": "a customer need that few businesses meet",
+      "example": "She spotted a gap in the market for affordable repairs."
+    },
+    {
+      "expression": "a hard sell",
+      "meaning": "an aggressive attempt to persuade someone to buy",
+      "translation": "нав’язливе переконування купити",
+      "example": "I switch off as soon as an advert turns into a hard sell."
+    },
+    {
+      "expression": "to tune out a sales pitch",
+      "meaning": "to stop paying attention when someone is trying to persuade you to buy something",
+      "translation": "переставати слухати рекламні вмовляння",
+      "example": "I tune out a sales pitch the moment the presenter starts promising instant results."
+    },
+    {
+      "expression": "to spread like wildfire",
+      "translation": "поширюватися блискавично",
+      "meaning": "to reach many people very quickly",
+      "example": "The news began to spread like wildfire online."
+    },
+    {
+      "expression": "overnight fame",
+      "translation": "раптова популярність",
+      "meaning": "recognition gained very quickly",
+      "example": "One performance brought him overnight fame."
+    },
+    {
+      "expression": "to stay afloat",
+      "translation": "утриматися на плаву",
+      "meaning": "to keep operating despite financial difficulty",
+      "example": "The shop relied on local orders to stay afloat."
+    },
+    {
+      "expression": "to take a comment out of context",
+      "translation": "вирвати коментар із контексту",
+      "meaning": "to quote words without the surrounding explanation",
+      "example": "It's easy to take a comment out of context in a short clip."
+    },
+    {
+      "expression": "public scrutiny",
+      "translation": "пильна увага громадськості",
+      "meaning": "close examination of someone's actions by the public",
+      "example": "Constant public scrutiny can affect family life."
+    },
+    {
+      "expression": "a sound bite",
+      "translation": "коротка яскрава цитата для медіа",
+      "meaning": "a short extract chosen for broadcast",
+      "example": "The interview was reduced to a sound bite on the news."
+    },
+    {
+      "expression": "a viable business",
+      "translation": "життєздатний бізнес",
+      "meaning": "a company able to survive economically",
+      "example": "She turned a weekend hobby into a viable business."
+    },
+    {
+      "expression": "a biased account",
+      "translation": "упереджений виклад подій",
+      "meaning": "a description favouring one side unfairly",
+      "example": "It struck me as a biased account of the dispute."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      3,
+      22,
+      18,
+      1,
+      4,
+      7,
+      9,
+      12,
+      8,
+      2,
+      17,
+      19,
+      5,
+      21,
+      16,
+      14,
+      11,
+      13,
+      0,
+      6
+    ],
+    "5.5": [
+      16,
+      33,
+      3,
+      25,
+      38,
+      29,
+      31,
+      39,
+      10,
+      23,
+      32,
+      20,
+      15,
+      4,
+      2,
+      28,
+      30,
+      26,
+      5,
+      17
+    ],
+    "6.0": [
+      7,
+      19,
+      29,
+      42,
+      18,
+      8,
+      27,
+      6,
+      35,
+      15,
+      23,
+      30,
+      31,
+      9,
+      34,
+      43,
+      40,
+      41,
+      24,
+      28
+    ],
+    "6.5": [
+      24,
+      40,
+      33,
+      37,
+      41,
+      36,
+      32,
+      21,
+      38,
+      26,
+      42,
+      43,
+      27,
+      11,
+      14,
+      20,
+      12,
+      22,
+      39,
+      13
+    ],
+    "7.0": [
+      55,
+      23,
+      17,
+      21,
+      45,
+      26,
+      22,
+      48,
+      50,
+      19,
+      52,
+      16,
+      49,
+      25,
+      47,
+      18,
+      44,
+      27,
+      53,
+      54
+    ],
+    "7.5": [
+      59,
+      30,
+      29,
+      33,
+      56,
+      41,
+      32,
+      40,
+      58,
+      46,
+      37,
+      51,
+      57,
+      49,
+      31,
+      45,
+      44,
+      48,
+      28,
+      36
+    ],
+    "8.0": [
+      28,
+      39,
+      46,
+      42,
+      52,
+      50,
+      62,
+      34,
+      53,
+      29,
+      35,
+      44,
+      38,
+      61,
+      63,
+      33,
+      32,
+      64,
+      60,
+      43
+    ],
+    "8.5": [
+      55,
+      41,
+      40,
+      54,
+      45,
+      67,
+      65,
+      69,
+      50,
+      31,
+      51,
+      30,
+      42,
+      47,
+      43,
+      60,
+      68,
+      38,
+      39,
+      66
+    ],
+    "9.0": [
+      55,
+      62,
+      48,
+      66,
+      52,
+      64,
+      71,
+      56,
+      70,
+      61,
+      59,
+      54,
+      58,
+      49,
+      67,
+      57,
+      53,
+      63,
+      69,
+      68
+    ]
+  }
+}

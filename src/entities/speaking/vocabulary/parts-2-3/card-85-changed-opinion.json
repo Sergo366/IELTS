@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a clear reason",
+      "translation": "чітка причина",
+      "meaning": "an explanation that is easy to understand",
+      "example": "She gave me a clear reason for changing her mind."
+    },
+    {
+      "expression": "a practice session",
+      "translation": "практичне заняття",
+      "meaning": "time spent training a skill",
+      "example": "We have a practice session every Tuesday."
+    },
+    {
+      "expression": "a simple solution",
+      "translation": "просте рішення",
+      "meaning": "an easy way to resolve a problem",
+      "example": "She found a simple solution within minutes."
+    },
+    {
+      "expression": "a friendly chat",
+      "translation": "дружня розмова",
+      "meaning": "a relaxed informal conversation",
+      "example": "We had a friendly chat over coffee."
+    },
+    {
+      "expression": "a patient teaching style",
+      "meaning": "a way of teaching that gives learners time",
+      "translation": "терплячий стиль викладання",
+      "example": "I brought up a patient teaching style while learning to drive."
+    },
+    {
+      "expression": "a good listener",
+      "translation": "уважний слухач",
+      "meaning": "someone who gives others their full attention",
+      "example": "She's a good listener even when she's tired."
+    },
+    {
+      "expression": "to prepare for a test",
+      "meaning": "to study for an upcoming assessment",
+      "translation": "готуватися до контрольної",
+      "example": "I prepare for a test with the teacher's practice sheets."
+    },
+    {
+      "expression": "to learn by doing",
+      "translation": "навчатися на практиці",
+      "meaning": "to gain skills through direct experience",
+      "example": "I prefer to learn by doing rather than watching."
+    },
+    {
+      "expression": "to listen carefully",
+      "translation": "слухати уважно",
+      "meaning": "to pay close attention to what is said",
+      "example": "I tried to listen carefully despite the noise."
+    },
+    {
+      "expression": "a warm smile",
+      "translation": "привітна усмішка",
+      "meaning": "a friendly expression that puts others at ease",
+      "example": "He greeted me with a warm smile."
+    },
+    {
+      "expression": "a new approach",
+      "translation": "новий підхід",
+      "meaning": "a different method of handling something",
+      "example": "Our team tried a new approach after lunch."
+    },
+    {
+      "expression": "the main benefit",
+      "translation": "головна перевага",
+      "meaning": "the most important advantage",
+      "example": "For me, the main benefit was having more free time."
+    },
+    {
+      "expression": "to help someone with their phone",
+      "meaning": "to show someone how to use a feature on their mobile",
+      "translation": "допомагати комусь розібратися з телефоном",
+      "example": "I often help my grandfather with his phone after an update moves the icons."
+    },
+    {
+      "expression": "to explain an answer out loud",
+      "meaning": "to say how you reached an answer",
+      "translation": "пояснювати відповідь уголос",
+      "example": "I explain an answer out loud so the teacher can spot a mistake."
+    },
+    {
+      "expression": "to copy a technique",
+      "translation": "повторити прийом",
+      "meaning": "to imitate a way of doing something",
+      "example": "It's easier to copy a technique when someone shows you slowly."
+    },
+    {
+      "expression": "a possible drawback",
+      "translation": "можливий недолік",
+      "meaning": "something that could make an option less attractive",
+      "example": "Cost is a possible drawback for students."
+    },
+    {
+      "expression": "to visit an older neighbour",
+      "meaning": "to go to see an older person who lives nearby",
+      "translation": "відвідувати літнього сусіда",
+      "example": "I visit an older neighbour on my way back from the shops."
+    },
+    {
+      "expression": "to stay calm",
+      "translation": "зберігати спокій",
+      "meaning": "to avoid becoming upset under pressure",
+      "example": "She manages to stay calm when everyone else panics."
+    },
+    {
+      "expression": "to change the subject",
+      "translation": "змінити тему",
+      "meaning": "to start talking about something different",
+      "example": "I decided to change the subject when he looked uncomfortable."
+    },
+    {
+      "expression": "at my own pace",
+      "translation": "у власному темпі",
+      "meaning": "as fast or slowly as suits me",
+      "example": "Recorded lessons let me work at my own pace."
+    },
+    {
+      "expression": "to respect my teachers",
+      "meaning": "to think highly of the people who teach you",
+      "translation": "поважати вчителів",
+      "example": "I respect my teachers because they make time for questions."
+    },
+    {
+      "expression": "to test an idea",
+      "translation": "перевірити ідею",
+      "meaning": "to find out whether a suggestion works",
+      "example": "I built a small model to test an idea."
+    },
+    {
+      "expression": "to pay attention in class",
+      "meaning": "to listen and focus during a lesson",
+      "translation": "уважно слухати на занятті",
+      "example": "I pay attention in class when a teacher explains the reason behind a rule."
+    },
+    {
+      "expression": "a personal preference",
+      "translation": "особисте вподобання",
+      "meaning": "a choice based on individual taste",
+      "example": "For me it's a personal preference rather than a rule."
+    },
+    {
+      "expression": "to take turns",
+      "translation": "говорити по черзі",
+      "meaning": "to let each person speak in order",
+      "example": "We agreed to take turns during the discussion."
+    },
+    {
+      "expression": "good company",
+      "translation": "приємний співрозмовник",
+      "meaning": "someone enjoyable to spend time with",
+      "example": "He's good company on long journeys."
+    },
+    {
+      "expression": "to take responsibility for my learning",
+      "meaning": "to manage your own progress as a learner",
+      "translation": "брати відповідальність за своє навчання",
+      "example": "My tutor encouraged me to take responsibility for my learning between lessons."
+    },
+    {
+      "expression": "to appreciate a teacher who makes time for people",
+      "meaning": "to recognise the value of a teacher's personal support",
+      "translation": "цінувати вчителя, який знаходить час для людей",
+      "example": "I appreciate a teacher who makes time for people most when I am struggling."
+    },
+    {
+      "expression": "to spot a pattern",
+      "translation": "помітити закономірність",
+      "meaning": "to notice how events or details repeat",
+      "example": "Looking at the dates helped me to spot a pattern."
+    },
+    {
+      "expression": "down-to-earth",
+      "translation": "простий у спілкуванні",
+      "meaning": "practical and unpretentious",
+      "example": "Despite her success she's remarkably down-to-earth."
+    },
+    {
+      "expression": "to hear a story from the family",
+      "meaning": "to listen to something that happened in your family",
+      "translation": "слухати родинну історію",
+      "example": "I hear a story from the family whenever we look at old photos."
+    },
+    {
+      "expression": "to make steady progress",
+      "translation": "стабільно просуватися",
+      "meaning": "to improve gradually and consistently",
+      "example": "Short lessons helped me to make steady progress."
+    },
+    {
+      "expression": "a convincing argument",
+      "translation": "переконливий аргумент",
+      "meaning": "a reason strong enough to change a view",
+      "example": "My friend made a convincing argument for waiting."
+    },
+    {
+      "expression": "to stay behind for extra help",
+      "meaning": "to receive extra support once a lesson is over",
+      "translation": "отримувати допомогу після заняття",
+      "example": "I stay behind for extra help when a lesson moves too quickly."
+    },
+    {
+      "expression": "an awkward pause",
+      "translation": "незручна пауза",
+      "meaning": "an uncomfortable silence in conversation",
+      "example": "There was an awkward pause after my question."
+    },
+    {
+      "expression": "to act on clear directions",
+      "meaning": "to do what clearly explained instructions ask",
+      "translation": "дотримуватися чітких вказівок",
+      "example": "I can act on clear directions more easily if the teacher demonstrates first."
+    },
+    {
+      "expression": "a practical demonstration",
+      "translation": "показ на практиці",
+      "meaning": "an example performed in front of learners",
+      "example": "We started with a practical demonstration before trying it ourselves."
+    },
+    {
+      "expression": "to look at both sides",
+      "translation": "розглянути обидві сторони",
+      "meaning": "to consider opposing views",
+      "example": "I tried to look at both sides before answering."
+    },
+    {
+      "expression": "to think on my feet",
+      "translation": "швидко знаходити рішення",
+      "meaning": "to respond quickly without preparation",
+      "example": "The unexpected question forced me to think on my feet."
+    },
+    {
+      "expression": "independent learning",
+      "meaning": "studying without constant help from a teacher",
+      "translation": "самостійне навчання",
+      "example": "I finally gave some thought to independent learning during my first term at university."
+    },
+    {
+      "expression": "considerate",
+      "translation": "уважний до інших",
+      "meaning": "careful about other people's needs",
+      "example": "He's considerate enough to ask before giving advice."
+    },
+    {
+      "expression": "to find common ground",
+      "translation": "знайти щось спільне",
+      "meaning": "to discover shared interests or views",
+      "example": "Sport helped us to find common ground."
+    },
+    {
+      "expression": "to build on the basics",
+      "translation": "спиратися на базові знання",
+      "meaning": "to develop skills using what you already know",
+      "example": "You need to build on the basics before trying advanced techniques."
+    },
+    {
+      "expression": "a practical alternative",
+      "translation": "практична альтернатива",
+      "meaning": "another option that works in real life",
+      "example": "My colleague suggested a practical alternative."
+    },
+    {
+      "expression": "to bring out the best in people",
+      "translation": "допомагати людям розкритися",
+      "meaning": "to help others show their strongest qualities",
+      "example": "She seems to bring out the best in people without even trying."
+    },
+    {
+      "expression": "to get a word in",
+      "translation": "вставити слово",
+      "meaning": "to find a chance to speak",
+      "example": "It was hard to get a word in because he talked so quickly."
+    },
+    {
+      "expression": "to keep an open mind",
+      "translation": "залишатися відкритим до інших думок",
+      "meaning": "to consider new ideas without prejudice",
+      "example": "I try to keep an open mind when someone disagrees."
+    },
+    {
+      "expression": "to break it down",
+      "translation": "розкласти це на частини",
+      "meaning": "to divide a difficult task into simpler steps",
+      "example": "My tutor knew how to break it down for beginners."
+    },
+    {
+      "expression": "quiet confidence",
+      "translation": "спокійна впевненість",
+      "meaning": "self-belief without showing off",
+      "example": "I admire his quiet confidence in unfamiliar situations."
+    },
+    {
+      "expression": "to jump to conclusions",
+      "translation": "робити поспішні висновки",
+      "meaning": "to form a judgement without enough evidence",
+      "example": "It's tempting to jump to conclusions after one bad experience."
+    },
+    {
+      "expression": "to learn from scratch",
+      "translation": "навчитися з нуля",
+      "meaning": "to begin with no previous knowledge",
+      "example": "I had to learn from scratch because nobody at home could teach me."
+    },
+    {
+      "expression": "my preconceived ideas",
+      "translation": "мої упереджені уявлення",
+      "meaning": "opinions formed before learning the facts",
+      "example": "Her experience challenged my preconceived ideas about remote work."
+    },
+    {
+      "expression": "to single someone out",
+      "meaning": "to choose one person for special attention",
+      "translation": "виокремити когось",
+      "example": "Our teacher never singled anyone out for making mistakes."
+    },
+    {
+      "expression": "to put people at ease",
+      "translation": "допомагати людям почуватися невимушено",
+      "meaning": "to help others relax",
+      "example": "He uses gentle humour to put people at ease."
+    },
+    {
+      "expression": "to get to the root of a problem",
+      "translation": "дістатися суті проблеми",
+      "meaning": "to identify the underlying cause of a difficulty",
+      "example": "It takes patience to get to the root of a problem."
+    },
+    {
+      "expression": "a deciding factor",
+      "translation": "вирішальний чинник",
+      "meaning": "something that determines the final choice",
+      "example": "The distance was a deciding factor for us."
+    },
+    {
+      "expression": "to hear someone out",
+      "translation": "вислухати когось до кінця",
+      "meaning": "to listen until someone has finished",
+      "example": "It's polite to hear someone out before disagreeing."
+    },
+    {
+      "expression": "to go over my head",
+      "meaning": "to be too difficult for me to understand",
+      "translation": "бути надто складним для мого розуміння",
+      "example": "The first explanation went over my head, so she drew a diagram."
+    },
+    {
+      "expression": "a gap in my knowledge",
+      "translation": "прогалина в моїх знаннях",
+      "meaning": "something relevant I have yet to learn",
+      "example": "The first exercise revealed a gap in my knowledge."
+    },
+    {
+      "expression": "a wealth of experience",
+      "meaning": "a large amount of practical knowledge gained over time",
+      "translation": "величезний досвід",
+      "example": "My older colleagues have a wealth of experience dealing with difficult customers."
+    },
+    {
+      "expression": "a stroke of genius",
+      "translation": "блискуча ідея",
+      "meaning": "a remarkably clever idea",
+      "example": "Using the empty classroom was a stroke of genius."
+    },
+    {
+      "expression": "to read between the lines",
+      "translation": "читати між рядками",
+      "meaning": "to understand what is implied indirectly",
+      "example": "Sometimes you need to read between the lines to understand a reply."
+    },
+    {
+      "expression": "to sink in",
+      "translation": "вкластися в голові",
+      "meaning": "to become fully understood",
+      "example": "I needed a day for the lesson to sink in."
+    },
+    {
+      "expression": "to pass something down",
+      "meaning": "to give a skill, story or tradition to a younger generation",
+      "translation": "передавати щось наступному поколінню",
+      "example": "My grandfather passed down his bread recipe by teaching us in his kitchen."
+    },
+    {
+      "expression": "to outweigh the risks",
+      "translation": "переважати ризики",
+      "meaning": "to matter more than possible harm",
+      "example": "The benefits seemed to outweigh the risks."
+    },
+    {
+      "expression": "unassuming",
+      "translation": "скромний",
+      "meaning": "not drawing attention to your achievements",
+      "example": "She's so unassuming that few people know what she's achieved."
+    },
+    {
+      "expression": "to strike a chord",
+      "translation": "знайти відгук",
+      "meaning": "to connect with someone's own experience",
+      "example": "Her story seemed to strike a chord with the audience."
+    },
+    {
+      "expression": "to bring a subject to life",
+      "meaning": "to make a subject vivid and engaging",
+      "translation": "жваво й захопливо подавати предмет",
+      "example": "My history teacher brought the subject to life by reading letters written by local people."
+    },
+    {
+      "expression": "to challenge assumptions",
+      "translation": "ставити під сумнів припущення",
+      "meaning": "to question beliefs people take for granted",
+      "example": "Students should be encouraged to challenge assumptions."
+    },
+    {
+      "expression": "to unlearn a habit",
+      "translation": "позбутися засвоєної звички",
+      "meaning": "to stop doing something previously learnt",
+      "example": "It's hard to unlearn a habit you've had for years."
+    },
+    {
+      "expression": "to put things in perspective",
+      "translation": "подивитися на ситуацію в ширшому контексті",
+      "meaning": "to judge importance by considering the wider situation",
+      "example": "A conversation with my sister helped me to put things in perspective."
+    },
+    {
+      "expression": "to have a way with people",
+      "translation": "уміти знаходити підхід до людей",
+      "meaning": "to connect with others naturally",
+      "example": "He seems to have a way with people even in awkward situations."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      9,
+      12,
+      14,
+      16,
+      4,
+      0,
+      18,
+      21,
+      5,
+      19,
+      6,
+      13,
+      1,
+      2,
+      11,
+      17,
+      8,
+      22,
+      3,
+      7
+    ],
+    "5.5": [
+      5,
+      10,
+      2,
+      15,
+      3,
+      25,
+      33,
+      23,
+      16,
+      38,
+      4,
+      26,
+      32,
+      30,
+      20,
+      31,
+      39,
+      17,
+      28,
+      29
+    ],
+    "6.0": [
+      40,
+      9,
+      6,
+      24,
+      18,
+      7,
+      43,
+      34,
+      8,
+      28,
+      19,
+      41,
+      31,
+      27,
+      15,
+      35,
+      30,
+      42,
+      29,
+      23
+    ],
+    "6.5": [
+      26,
+      24,
+      41,
+      22,
+      33,
+      43,
+      36,
+      20,
+      32,
+      14,
+      27,
+      40,
+      37,
+      38,
+      12,
+      13,
+      42,
+      21,
+      39,
+      11
+    ],
+    "7.0": [
+      23,
+      45,
+      22,
+      17,
+      19,
+      55,
+      48,
+      49,
+      18,
+      54,
+      44,
+      25,
+      47,
+      50,
+      21,
+      16,
+      53,
+      27,
+      52,
+      26
+    ],
+    "7.5": [
+      51,
+      36,
+      58,
+      37,
+      57,
+      48,
+      56,
+      49,
+      28,
+      44,
+      30,
+      33,
+      40,
+      31,
+      29,
+      59,
+      32,
+      46,
+      41,
+      45
+    ],
+    "8.0": [
+      53,
+      42,
+      64,
+      46,
+      35,
+      61,
+      34,
+      63,
+      28,
+      32,
+      62,
+      52,
+      38,
+      60,
+      43,
+      50,
+      29,
+      39,
+      44,
+      33
+    ],
+    "8.5": [
+      51,
+      38,
+      30,
+      69,
+      65,
+      55,
+      66,
+      31,
+      47,
+      60,
+      42,
+      45,
+      50,
+      68,
+      54,
+      67,
+      41,
+      43,
+      40,
+      39
+    ],
+    "9.0": [
+      68,
+      71,
+      54,
+      52,
+      57,
+      63,
+      49,
+      53,
+      59,
+      55,
+      70,
+      67,
+      56,
+      62,
+      48,
+      69,
+      64,
+      66,
+      61,
+      58
+    ]
+  }
+}

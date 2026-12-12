@@ -4,7 +4,7 @@ import './styles.css';
 
 const tabSteps = { ArrowLeft: -1, ArrowRight: 1 };
 
-export function TargetBandVocabulary({ topicId }) {
+export function TargetBandVocabulary({ vocabularyKey }) {
   const [band, setBand] = useState('6.5');
   const id = useId();
   const [result, setResult] = useState(null);
@@ -12,14 +12,14 @@ export function TargetBandVocabulary({ topicId }) {
 
   useEffect(() => {
     let current = true;
-    loadTopicVocabulary(topicId).then(
-      data => { if (current) setResult({ topicId, data }); },
-      () => { if (current) setResult({ topicId, error: true }); },
+    loadTopicVocabulary(vocabularyKey).then(
+      data => { if (current) setResult({ vocabularyKey, data }); },
+      () => { if (current) setResult({ vocabularyKey, error: true }); },
     );
     return () => { current = false; };
-  }, [topicId, attempt]);
+  }, [vocabularyKey, attempt]);
 
-  const active = result?.topicId === topicId ? result : null;
+  const active = result?.vocabularyKey === vocabularyKey ? result : null;
   const cards = active?.data?.bands?.[band]?.map(index => active.data.entries[index]) ?? [];
 
   function handleTabKeys(event, index) {
@@ -78,7 +78,7 @@ export function TargetBandVocabulary({ topicId }) {
           {target === band && active?.data && (
             <ul>
               {cards.map(({ expression, meaning, translation, example }) => (
-                <li key={`${topicId}-${expression}`}>
+                <li key={`${vocabularyKey}-${expression}`}>
                   <details>
                     <summary>{expression}</summary>
                     <dl className="band-vocabulary__definition">
