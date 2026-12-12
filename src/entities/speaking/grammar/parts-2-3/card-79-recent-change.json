@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to replace a bus ride with a walk once.",
+      "translation": "Мені якось випала нагода замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to try a new routine.",
+      "translation": "Я часто замислювався, як це — спробувати новий розпорядок."
+    },
+    {
+      "example": "I’ve always wanted to know how to make exercise a habit.",
+      "translation": "Я завжди хотів знати, як зробити фізичну активність звичкою."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "I started walking to work.",
+      "translation": "Я почав ходити на роботу пішки."
+    },
+    {
+      "example": "My bus pass expired.",
+      "translation": "Термін дії мого проїзного закінчився."
+    },
+    {
+      "example": "That day I learnt how to change one habit at a time.",
+      "translation": "Того дня я дізнався, як змінювати по одній звичці."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think small changes are easier to keep up.",
+      "translation": "Я думаю, що невеликі зміни легше підтримувати."
+    },
+    {
+      "example": "I believe routines can be difficult to change.",
+      "translation": "Я вважаю, що звичний розпорядок буває важко змінити."
+    },
+    {
+      "example": "I think it helps to change one habit at a time.",
+      "translation": "Думаю, корисно змінювати по одній звичці."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to make exercise a habit.",
+      "translation": "Трохи попрактикувавшись, можна навчитися зробити фізичну активність звичкою."
+    },
+    {
+      "example": "You can always ask someone to help you replace a bus ride with a walk.",
+      "translation": "Завжди можна попросити когось допомогти замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "A good example can show people how to break a bad habit.",
+      "translation": "Вдалий приклад може показати людям, як позбутися шкідливої звички."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because I started walking to work.",
+      "translation": "Я пам’ятаю той день, бо я почав ходити на роботу пішки."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day my bus pass expired.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли термін дії мого проїзного закінчився."
+    },
+    {
+      "example": "I say that because small changes are easier to keep up.",
+      "translation": "Я кажу так, тому що невеликі зміни легше підтримувати."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time I started walking to work when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як я почав ходити на роботу пішки, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to change one habit at a time.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як змінювати по одній звичці."
+    },
+    {
+      "example": "I was trying to make exercise a habit when my friend called.",
+      "translation": "Я саме намагався зробити фізичну активність звичкою, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to replace a bus ride with a walk, I’ll take it.",
+      "translation": "Якщо мені випаде нагода замінити поїздку автобусом на прогулянку, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to make exercise a habit, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як зробити фізичну активність звичкою, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to make time for a break.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо знайти час для перерви."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind walking to work now and then.",
+      "translation": "Я не проти час від часу ходити на роботу пішки."
+    },
+    {
+      "example": "I don’t mind helping a friend change one habit at a time.",
+      "translation": "Я не проти допомогти другові змінювати по одній звичці."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to make exercise a habit.",
+      "translation": "Я не проти, коли мене запитують, як я навчився зробити фізичну активність звичкою."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to make exercise a habit.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як зробити фізичну активність звичкою."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to replace a bus ride with a walk.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "We asked around to find out how to change one habit at a time.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як змінювати по одній звичці."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to break a bad habit first.",
+      "translation": "Думаю, початківцям слід спершу навчитися позбутися шкідливої звички."
+    },
+    {
+      "example": "People should have a chance to walk to work.",
+      "translation": "Люди повинні мати можливість ходити на роботу пішки."
+    },
+    {
+      "example": "I think people should be encouraged to change one habit at a time.",
+      "translation": "Я вважаю, що варто заохочувати людей змінювати по одній звичці."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about replacing a bus ride with a walk for a while.",
+      "translation": "Я вже певний час подумую про те, щоб замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "We’ve been learning how to make exercise a habit together.",
+      "translation": "Останнім часом ми разом учимося зробити фізичну активність звичкою."
+    },
+    {
+      "example": "People have been asking how to change one habit at a time.",
+      "translation": "Останнім часом люди запитують, як змінювати по одній звичці."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to make exercise a habit.",
+      "translation": "Вона показала мені, як зробити фізичну активність звичкою."
+    },
+    {
+      "example": "I’m still figuring out how to break a bad habit.",
+      "translation": "Я досі з’ясовую, як позбутися шкідливої звички."
+    },
+    {
+      "example": "I asked a friend how to change one habit at a time.",
+      "translation": "Я запитав друга, як змінювати по одній звичці."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d replace a bus ride with a walk.",
+      "translation": "Якби мені випала нагода, я б спробував замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "I’d find it easier to make exercise a habit if I had some guidance.",
+      "translation": "Мені було б легше зробити фізичну активність звичкою, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to change one habit at a time.",
+      "translation": "На їхньому місці я б спробував змінювати по одній звичці."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Walking to work takes time.",
+      "translation": "Щоб ходити на роботу пішки, потрібен час."
+    },
+    {
+      "example": "Changing one habit at a time is a good starting point.",
+      "translation": "Для початку добре було б змінювати по одній звичці."
+    },
+    {
+      "example": "Learning to make exercise a habit can make a real difference.",
+      "translation": "Уміння зробити фізичну активність звичкою може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When I started walking to work, I was genuinely surprised.",
+      "translation": "Коли я почав ходити на роботу пішки, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when my bus pass expired.",
+      "translation": "Я пам’ятаю свої відчуття, коли термін дії мого проїзного закінчився."
+    },
+    {
+      "example": "When I got the chance to replace a bus ride with a walk, I took it.",
+      "translation": "Коли мені випала нагода замінити поїздку автобусом на прогулянку, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Walking routes are usually marked on the map.",
+      "translation": "Пішохідні маршрути зазвичай позначають на карті."
+    },
+    {
+      "example": "In some places, people are encouraged to change one habit at a time.",
+      "translation": "Подекуди людей заохочують змінювати по одній звичці."
+    },
+    {
+      "example": "In our group, time is set aside to change one habit at a time.",
+      "translation": "У нашій групі виділяють час на те, щоб змінювати по одній звичці."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to replace a bus ride with a walk before that day.",
+      "translation": "До того дня я ніколи не пробував замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "By then, we’d already decided to make time for a break.",
+      "translation": "На той час ми вже вирішили знайти час для перерви."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to break a bad habit.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко позбутися шкідливої звички."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to replace a bus ride with a walk.",
+      "translation": "Я знаю людину, якій вдалося замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "The person who taught me to make exercise a habit was incredibly patient.",
+      "translation": "Людина, яка навчила мене зробити фізичну активність звичкою, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to change one habit at a time.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння змінювати по одній звичці."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "I started walking to work, which took me by surprise.",
+      "translation": "Я почав ходити на роботу пішки, що мене здивувало."
+    },
+    {
+      "example": "My bus pass expired, which I still remember clearly.",
+      "translation": "Термін дії мого проїзного закінчився, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to try a new routine, which was new to me.",
+      "translation": "Мені випала нагода спробувати новий розпорядок, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to make exercise a habit.",
+      "translation": "Я надто хвилювався, щоб запитати, як зробити фізичну активність звичкою."
+    },
+    {
+      "example": "We were lucky enough to replace a bus ride with a walk.",
+      "translation": "Нам пощастило замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "Some people are too busy to walk to work regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно ходити на роботу пішки."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to replace a bus ride with a walk.",
+      "translation": "Якби я мав більше часу, то спробував би замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to break a bad habit.",
+      "translation": "Я почувався б упевненіше, якби знав, як позбутися шкідливої звички."
+    },
+    {
+      "example": "If someone had offered to show me how to change one habit at a time, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як змінювати по одній звичці, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to make exercise a habit earlier.",
+      "translation": "Шкода, що я раніше не навчився зробити фізичну активність звичкою."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to try a new routine.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою спробувати новий розпорядок."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to walk to work.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб ходити на роботу пішки."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment I started walking to work.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли я почав ходити на роботу пішки."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to replace a bus ride with a walk.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "Even though it takes effort to break a bad habit, I think it’s worth it.",
+      "translation": "Хоча для того, щоб позбутися шкідливої звички, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to make time for a break.",
+      "translation": "Друг заохотив мене знайти час для перерви."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to change one habit at a time.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися змінювати по одній звичці."
+    },
+    {
+      "example": "I’d encourage others to learn how to make exercise a habit.",
+      "translation": "Я б заохотив інших навчитися зробити фізичну активність звичкою."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that small changes are easier to keep up.",
+      "translation": "Мені здається, що невеликі зміни легше підтримувати."
+    },
+    {
+      "example": "From what I’ve seen, it appears that routines can be difficult to change.",
+      "translation": "З того, що я бачив, здається, що звичний розпорядок буває важко змінити."
+    },
+    {
+      "example": "It seems that more people are starting to walk to work.",
+      "translation": "Схоже, дедалі більше людей починають ходити на роботу пішки."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you walk to work, the easier it gets to make exercise a habit.",
+      "translation": "Що частіше вдається ходити на роботу пішки, то легше зробити фізичну активність звичкою."
+    },
+    {
+      "example": "The more time I spend learning to break a bad habit, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися позбутися шкідливої звички, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to break a bad habit, the more independent they become.",
+      "translation": "Що раніше люди навчаються позбутися шкідливої звички, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me replace a bus ride with a walk.",
+      "translation": "Я міг би попросити когось допомогти мені замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "With more practice, I might have learnt to make exercise a habit sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б зробити фізичну активність звичкою."
+    },
+    {
+      "example": "We could have given people more time to change one habit at a time.",
+      "translation": "Ми могли б дати людям більше часу, щоб змінювати по одній звичці."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to replace a bus ride with a walk unless I felt ready.",
+      "translation": "Я б не пробував замінити поїздку автобусом на прогулянку, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to make exercise a habit unless you know the basics.",
+      "translation": "Важко зробити фізичну активність звичкою, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to walk to work regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно ходити на роботу пішки."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to make exercise a habit, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб зробити фізичну активність звичкою, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to replace a bus ride with a walk straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу замінити поїздку автобусом на прогулянку, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to break a bad habit by watching, whereas others need practice.",
+      "translation": "Дехто вчиться позбутися шкідливої звички зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to change one habit at a time, but my plans changed.",
+      "translation": "Я збирався змінювати по одній звичці, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to make time for a break, but we ran out of time.",
+      "translation": "Ми збиралися знайти час для перерви, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to change one habit at a time, but someone beat me to it.",
+      "translation": "Я збирався запитати, як змінювати по одній звичці, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to make exercise a habit, I’d still need help today.",
+      "translation": "Якби я не навчився зробити фізичну активність звичкою, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to change one habit at a time.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як змінювати по одній звичці."
+    },
+    {
+      "example": "If we’d spent more time learning to break a bad habit, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися позбутися шкідливої звички, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to replace a bus ride with a walk.",
+      "translation": "Пам’ятаю, що мені дали можливість замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "I don’t recall having been taught how to break a bad habit.",
+      "translation": "Не пригадую, щоб мене вчили позбутися шкідливої звички."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to make time for a break.",
+      "translation": "Я вдячний за те, що мав можливість знайти час для перерви."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to replace a bus ride with a walk.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "People shouldn’t be expected to make exercise a habit without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть зробити фізичну активність звичкою без допомоги."
+    },
+    {
+      "example": "People could be shown how to change one habit at a time instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як змінювати по одній звичці, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that I started walking to work.",
+      "translation": "Мене здивувало саме те, що я почав ходити на роботу пішки."
+    },
+    {
+      "example": "What I remember most clearly is that my bus pass expired.",
+      "translation": "Найчіткіше я пам’ятаю те, що термін дії мого проїзного закінчився."
+    },
+    {
+      "example": "What worries me is how difficult it can be to break a bad habit.",
+      "translation": "Мене турбує те, наскільки важко буває позбутися шкідливої звички."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to make exercise a habit, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було зробити фізичну активність звичкою, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to walk to work.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб ходити на роботу пішки."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to change one habit at a time.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб змінювати по одній звичці."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to replace a bus ride with a walk.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to break a bad habit.",
+      "translation": "Лише згодом я зрозумів, чому було так складно позбутися шкідливої звички."
+    },
+    {
+      "example": "Only later did it occur to me that small changes are easier to keep up.",
+      "translation": "Лише згодом мені спало на думку, що невеликі зміни легше підтримувати."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to make time for a break.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб знайти час для перерви."
+    },
+    {
+      "example": "Had someone shown me how to make exercise a habit, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як зробити фізичну активність звичкою, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to replace a bus ride with a walk, we’d have taken it.",
+      "translation": "Якби нам дали нагоду замінити поїздку автобусом на прогулянку, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say small changes are easier to keep up.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що невеликі зміни легше підтримувати."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to make exercise a habit at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися зробити фізичну активність звичкою у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say routines can be difficult to change.",
+      "translation": "Якби довелося відповісти, я б сказав, що звичний розпорядок буває важко змінити."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to replace a bus ride with a walk, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу замінити поїздку автобусом на прогулянку, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy walking to work, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається ходити на роботу пішки, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to make time for a break, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу знайти час для перерви, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to make exercise a habit.",
+      "translation": "Вражає, як швидко люди можуть навчитися зробити фізичну активність звичкою."
+    },
+    {
+      "example": "It became clear to me that routines can be difficult to change.",
+      "translation": "Мені стало зрозуміло, що звичний розпорядок буває важко змінити."
+    },
+    {
+      "example": "It’s clear from my experience that small changes are easier to keep up.",
+      "translation": "З мого досвіду очевидно, що невеликі зміни легше підтримувати."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when I started walking to work that I understood what was happening.",
+      "translation": "Лише коли я почав ходити на роботу пішки, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to replace a bus ride with a walk.",
+      "translation": "Саме того дня я вперше отримав нагоду замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to change one habit at a time.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було змінювати по одній звичці."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to make exercise a habit.",
+      "translation": "Схоже, я недооцінив, наскільки важко зробити фізичну активність звичкою."
+    },
+    {
+      "example": "More people appear to have started walking to work lately.",
+      "translation": "Здається, останнім часом більше людей почали ходити на роботу пішки."
+    },
+    {
+      "example": "We seem to have missed an opportunity to make time for a break.",
+      "translation": "Схоже, ми пропустили нагоду знайти час для перерви."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to break a bad habit.",
+      "translation": "Мені треба було лише запитати когось, як позбутися шкідливої звички."
+    },
+    {
+      "example": "All we had to do was find out whether we could replace a bus ride with a walk.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми замінити поїздку автобусом на прогулянку."
+    },
+    {
+      "example": "All they had to do was give us a chance to change one habit at a time.",
+      "translation": "Їм треба було лише дати нам можливість змінювати по одній звичці."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to make exercise a habit myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував зробити фізичну активність звичкою, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that my bus pass expired.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що термін дії мого проїзного закінчився."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to change one habit at a time.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо змінювати по одній звичці."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether walking routes are still marked on the map.",
+      "translation": "Не можу сказати напевно, чи пішохідні маршрути досі позначають на карті."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to try a new routine sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати спробувати новий розпорядок."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to walk to work regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно ходити на роботу пішки."
+    }
+  ]
+}

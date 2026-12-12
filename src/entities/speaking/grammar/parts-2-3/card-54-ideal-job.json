@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to work as a wildlife photographer once.",
+      "translation": "Мені якось випала нагода працювати фотографом дикої природи."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to apply for a new job.",
+      "translation": "Я часто замислювався, як це — подати заявку на нову роботу."
+    },
+    {
+      "example": "I’ve always wanted to know how to anticipate their movements.",
+      "translation": "Я завжди хотів знати, як передбачати рухи тварин."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "I spent a day with a wildlife photographer.",
+      "translation": "Я провів день із фотографом дикої природи."
+    },
+    {
+      "example": "We waited hours for a fox to appear.",
+      "translation": "Ми годинами чекали на появу лисиці."
+    },
+    {
+      "example": "That day I learnt how to build a professional portfolio.",
+      "translation": "Того дня я дізнався, як створити професійне портфоліо."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think job satisfaction matters as much as pay.",
+      "translation": "Я думаю, що задоволення від роботи таке ж важливе, як і зарплата."
+    },
+    {
+      "example": "I believe creative work can be unpredictable.",
+      "translation": "Я вважаю, що творча робота буває непередбачуваною."
+    },
+    {
+      "example": "I think it helps to build a professional portfolio.",
+      "translation": "Думаю, корисно створити професійне портфоліо."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to anticipate their movements.",
+      "translation": "Трохи попрактикувавшись, можна навчитися передбачати рухи тварин."
+    },
+    {
+      "example": "You can always ask someone to help you work as a wildlife photographer.",
+      "translation": "Завжди можна попросити когось допомогти працювати фотографом дикої природи."
+    },
+    {
+      "example": "A good example can show people how to gain practical experience.",
+      "translation": "Вдалий приклад може показати людям, як здобути практичний досвід."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because I spent a day with a wildlife photographer.",
+      "translation": "Я пам’ятаю той день, бо я провів день із фотографом дикої природи."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day we waited hours for a fox to appear.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли ми годинами чекали на появу лисиці."
+    },
+    {
+      "example": "I say that because job satisfaction matters as much as pay.",
+      "translation": "Я кажу так, тому що задоволення від роботи таке ж важливе, як і зарплата."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time I spent a day with a wildlife photographer when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як я провів день із фотографом дикої природи, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to build a professional portfolio.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як створити професійне портфоліо."
+    },
+    {
+      "example": "I was trying to anticipate their movements when my friend called.",
+      "translation": "Я саме намагався передбачати рухи тварин, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to work as a wildlife photographer, I’ll take it.",
+      "translation": "Якщо мені випаде нагода працювати фотографом дикої природи, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to anticipate their movements, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як передбачати рухи тварин, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to negotiate better working hours.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо домовитися про зручніший графік."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind photographing animals outdoors now and then.",
+      "translation": "Я не проти час від часу фотографувати тварин на природі."
+    },
+    {
+      "example": "I don’t mind helping a friend build a professional portfolio.",
+      "translation": "Я не проти допомогти другові створити професійне портфоліо."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to anticipate their movements.",
+      "translation": "Я не проти, коли мене запитують, як я навчився передбачати рухи тварин."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to anticipate their movements.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як передбачати рухи тварин."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to work as a wildlife photographer.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби працювати фотографом дикої природи."
+    },
+    {
+      "example": "We asked around to find out how to build a professional portfolio.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як створити професійне портфоліо."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to gain practical experience first.",
+      "translation": "Думаю, початківцям слід спершу навчитися здобути практичний досвід."
+    },
+    {
+      "example": "People should have a chance to photograph animals outdoors.",
+      "translation": "Люди повинні мати можливість фотографувати тварин на природі."
+    },
+    {
+      "example": "I think people should be encouraged to build a professional portfolio.",
+      "translation": "Я вважаю, що варто заохочувати людей створити професійне портфоліо."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about working as a wildlife photographer for a while.",
+      "translation": "Я вже певний час подумую про те, щоб працювати фотографом дикої природи."
+    },
+    {
+      "example": "We’ve been learning how to anticipate their movements together.",
+      "translation": "Останнім часом ми разом учимося передбачати рухи тварин."
+    },
+    {
+      "example": "People have been asking how to build a professional portfolio.",
+      "translation": "Останнім часом люди запитують, як створити професійне портфоліо."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to anticipate their movements.",
+      "translation": "Вона показала мені, як передбачати рухи тварин."
+    },
+    {
+      "example": "I’m still figuring out how to gain practical experience.",
+      "translation": "Я досі з’ясовую, як здобути практичний досвід."
+    },
+    {
+      "example": "I asked a friend how to build a professional portfolio.",
+      "translation": "Я запитав друга, як створити професійне портфоліо."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d work as a wildlife photographer.",
+      "translation": "Якби мені випала нагода, я б спробував працювати фотографом дикої природи."
+    },
+    {
+      "example": "I’d find it easier to anticipate their movements if I had some guidance.",
+      "translation": "Мені було б легше передбачати рухи тварин, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to build a professional portfolio.",
+      "translation": "На їхньому місці я б спробував створити професійне портфоліо."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Photographing animals outdoors takes time.",
+      "translation": "Щоб фотографувати тварин на природі, потрібен час."
+    },
+    {
+      "example": "Building a professional portfolio is a good starting point.",
+      "translation": "Для початку добре було б створити професійне портфоліо."
+    },
+    {
+      "example": "Learning to anticipate their movements can make a real difference.",
+      "translation": "Уміння передбачати рухи тварин може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When I spent a day with a wildlife photographer, I was genuinely surprised.",
+      "translation": "Коли я провів день із фотографом дикої природи, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when we waited hours for a fox to appear.",
+      "translation": "Я пам’ятаю свої відчуття, коли ми годинами чекали на появу лисиці."
+    },
+    {
+      "example": "When I got the chance to work as a wildlife photographer, I took it.",
+      "translation": "Коли мені випала нагода працювати фотографом дикої природи, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Wildlife photos are usually published with location details removed.",
+      "translation": "Фото диких тварин зазвичай публікують без даних про місце зйомки."
+    },
+    {
+      "example": "In some places, people are encouraged to build a professional portfolio.",
+      "translation": "Подекуди людей заохочують створити професійне портфоліо."
+    },
+    {
+      "example": "In our group, time is set aside to build a professional portfolio.",
+      "translation": "У нашій групі виділяють час на те, щоб створити професійне портфоліо."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to work as a wildlife photographer before that day.",
+      "translation": "До того дня я ніколи не пробував працювати фотографом дикої природи."
+    },
+    {
+      "example": "By then, we’d already decided to negotiate better working hours.",
+      "translation": "На той час ми вже вирішили домовитися про зручніший графік."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to gain practical experience.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко здобути практичний досвід."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to work as a wildlife photographer.",
+      "translation": "Я знаю людину, якій вдалося працювати фотографом дикої природи."
+    },
+    {
+      "example": "The person who taught me to anticipate their movements was incredibly patient.",
+      "translation": "Людина, яка навчила мене передбачати рухи тварин, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to build a professional portfolio.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння створити професійне портфоліо."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "I spent a day with a wildlife photographer, which took me by surprise.",
+      "translation": "Я провів день із фотографом дикої природи, що мене здивувало."
+    },
+    {
+      "example": "We waited hours for a fox to appear, which I still remember clearly.",
+      "translation": "Ми годинами чекали на появу лисиці, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to apply for a new job, which was new to me.",
+      "translation": "Мені випала нагода подати заявку на нову роботу, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to anticipate their movements.",
+      "translation": "Я надто хвилювався, щоб запитати, як передбачати рухи тварин."
+    },
+    {
+      "example": "We were lucky enough to work as a wildlife photographer.",
+      "translation": "Нам пощастило працювати фотографом дикої природи."
+    },
+    {
+      "example": "Some people are too busy to photograph animals outdoors regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно фотографувати тварин на природі."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to work as a wildlife photographer.",
+      "translation": "Якби я мав більше часу, то спробував би працювати фотографом дикої природи."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to gain practical experience.",
+      "translation": "Я почувався б упевненіше, якби знав, як здобути практичний досвід."
+    },
+    {
+      "example": "If someone had offered to show me how to build a professional portfolio, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як створити професійне портфоліо, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to anticipate their movements earlier.",
+      "translation": "Шкода, що я раніше не навчився передбачати рухи тварин."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to apply for a new job.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою подати заявку на нову роботу."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to photograph animals outdoors.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб фотографувати тварин на природі."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment I spent a day with a wildlife photographer.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли я провів день із фотографом дикої природи."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to work as a wildlife photographer.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося працювати фотографом дикої природи."
+    },
+    {
+      "example": "Even though it takes effort to gain practical experience, I think it’s worth it.",
+      "translation": "Хоча для того, щоб здобути практичний досвід, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to negotiate better working hours.",
+      "translation": "Друг заохотив мене домовитися про зручніший графік."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to build a professional portfolio.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися створити професійне портфоліо."
+    },
+    {
+      "example": "I’d encourage others to learn how to anticipate their movements.",
+      "translation": "Я б заохотив інших навчитися передбачати рухи тварин."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that job satisfaction matters as much as pay.",
+      "translation": "Мені здається, що задоволення від роботи таке ж важливе, як і зарплата."
+    },
+    {
+      "example": "From what I’ve seen, it appears that creative work can be unpredictable.",
+      "translation": "З того, що я бачив, здається, що творча робота буває непередбачуваною."
+    },
+    {
+      "example": "It seems that more people are starting to photograph animals outdoors.",
+      "translation": "Схоже, дедалі більше людей починають фотографувати тварин на природі."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you photograph animals outdoors, the easier it gets to anticipate their movements.",
+      "translation": "Що частіше вдається фотографувати тварин на природі, то легше передбачати рухи тварин."
+    },
+    {
+      "example": "The more time I spend learning to gain practical experience, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися здобути практичний досвід, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to gain practical experience, the more independent they become.",
+      "translation": "Що раніше люди навчаються здобути практичний досвід, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me work as a wildlife photographer.",
+      "translation": "Я міг би попросити когось допомогти мені працювати фотографом дикої природи."
+    },
+    {
+      "example": "With more practice, I might have learnt to anticipate their movements sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б передбачати рухи тварин."
+    },
+    {
+      "example": "We could have given people more time to build a professional portfolio.",
+      "translation": "Ми могли б дати людям більше часу, щоб створити професійне портфоліо."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to work as a wildlife photographer unless I felt ready.",
+      "translation": "Я б не пробував працювати фотографом дикої природи, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to anticipate their movements unless you know the basics.",
+      "translation": "Важко передбачати рухи тварин, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to photograph animals outdoors regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно фотографувати тварин на природі."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to anticipate their movements, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб передбачати рухи тварин, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to work as a wildlife photographer straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу працювати фотографом дикої природи, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to gain practical experience by watching, whereas others need practice.",
+      "translation": "Дехто вчиться здобути практичний досвід зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to build a professional portfolio, but my plans changed.",
+      "translation": "Я збирався створити професійне портфоліо, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to negotiate better working hours, but we ran out of time.",
+      "translation": "Ми збиралися домовитися про зручніший графік, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to build a professional portfolio, but someone beat me to it.",
+      "translation": "Я збирався запитати, як створити професійне портфоліо, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to anticipate their movements, I’d still need help today.",
+      "translation": "Якби я не навчився передбачати рухи тварин, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to build a professional portfolio.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як створити професійне портфоліо."
+    },
+    {
+      "example": "If we’d spent more time learning to gain practical experience, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися здобути практичний досвід, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to work as a wildlife photographer.",
+      "translation": "Пам’ятаю, що мені дали можливість працювати фотографом дикої природи."
+    },
+    {
+      "example": "I don’t recall having been taught how to gain practical experience.",
+      "translation": "Не пригадую, щоб мене вчили здобути практичний досвід."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to negotiate better working hours.",
+      "translation": "Я вдячний за те, що мав можливість домовитися про зручніший графік."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to work as a wildlife photographer.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість працювати фотографом дикої природи."
+    },
+    {
+      "example": "People shouldn’t be expected to anticipate their movements without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть передбачати рухи тварин без допомоги."
+    },
+    {
+      "example": "People could be shown how to build a professional portfolio instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як створити професійне портфоліо, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that I spent a day with a wildlife photographer.",
+      "translation": "Мене здивувало саме те, що я провів день із фотографом дикої природи."
+    },
+    {
+      "example": "What I remember most clearly is that we waited hours for a fox to appear.",
+      "translation": "Найчіткіше я пам’ятаю те, що ми годинами чекали на появу лисиці."
+    },
+    {
+      "example": "What worries me is how difficult it can be to gain practical experience.",
+      "translation": "Мене турбує те, наскільки важко буває здобути практичний досвід."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to anticipate their movements, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було передбачати рухи тварин, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to photograph animals outdoors.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб фотографувати тварин на природі."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to build a professional portfolio.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб створити професійне портфоліо."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to work as a wildlife photographer.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість працювати фотографом дикої природи."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to gain practical experience.",
+      "translation": "Лише згодом я зрозумів, чому було так складно здобути практичний досвід."
+    },
+    {
+      "example": "Only later did it occur to me that job satisfaction matters as much as pay.",
+      "translation": "Лише згодом мені спало на думку, що задоволення від роботи таке ж важливе, як і зарплата."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to negotiate better working hours.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб домовитися про зручніший графік."
+    },
+    {
+      "example": "Had someone shown me how to anticipate their movements, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як передбачати рухи тварин, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to work as a wildlife photographer, we’d have taken it.",
+      "translation": "Якби нам дали нагоду працювати фотографом дикої природи, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say job satisfaction matters as much as pay.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що задоволення від роботи таке ж важливе, як і зарплата."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to anticipate their movements at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися передбачати рухи тварин у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say creative work can be unpredictable.",
+      "translation": "Якби довелося відповісти, я б сказав, що творча робота буває непередбачуваною."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to work as a wildlife photographer, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу працювати фотографом дикої природи, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy photographing animals outdoors, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається фотографувати тварин на природі, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to negotiate better working hours, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу домовитися про зручніший графік, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to anticipate their movements.",
+      "translation": "Вражає, як швидко люди можуть навчитися передбачати рухи тварин."
+    },
+    {
+      "example": "It became clear to me that creative work can be unpredictable.",
+      "translation": "Мені стало зрозуміло, що творча робота буває непередбачуваною."
+    },
+    {
+      "example": "It’s clear from my experience that job satisfaction matters as much as pay.",
+      "translation": "З мого досвіду очевидно, що задоволення від роботи таке ж важливе, як і зарплата."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when I spent a day with a wildlife photographer that I understood what was happening.",
+      "translation": "Лише коли я провів день із фотографом дикої природи, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to work as a wildlife photographer.",
+      "translation": "Саме того дня я вперше отримав нагоду працювати фотографом дикої природи."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to build a professional portfolio.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було створити професійне портфоліо."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to anticipate their movements.",
+      "translation": "Схоже, я недооцінив, наскільки важко передбачати рухи тварин."
+    },
+    {
+      "example": "More people appear to have started photographing animals outdoors lately.",
+      "translation": "Здається, останнім часом більше людей почали фотографувати тварин на природі."
+    },
+    {
+      "example": "We seem to have missed an opportunity to negotiate better working hours.",
+      "translation": "Схоже, ми пропустили нагоду домовитися про зручніший графік."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to gain practical experience.",
+      "translation": "Мені треба було лише запитати когось, як здобути практичний досвід."
+    },
+    {
+      "example": "All we had to do was find out whether we could work as a wildlife photographer.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми працювати фотографом дикої природи."
+    },
+    {
+      "example": "All they had to do was give us a chance to build a professional portfolio.",
+      "translation": "Їм треба було лише дати нам можливість створити професійне портфоліо."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to anticipate their movements myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував передбачати рухи тварин, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that we waited hours for a fox to appear.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що ми годинами чекали на появу лисиці."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to build a professional portfolio.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо створити професійне портфоліо."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether wildlife photos are still published with location details removed.",
+      "translation": "Не можу сказати напевно, чи фото диких тварин досі публікують без даних про місце зйомки."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to apply for a new job sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати подати заявку на нову роботу."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to photograph animals outdoors regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно фотографувати тварин на природі."
+    }
+  ]
+}

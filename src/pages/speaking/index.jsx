@@ -63,7 +63,7 @@ export function SpeakingPage() {
               <Practice key={`${part}-${entry.id}`} part={part} entry={entry} />
               <div className="speaking-study-cards">
                 <TargetBandVocabulary vocabularyKey={entry.vocabularyKey} />
-                {part === 1 && <TargetBandGrammar topicId={entry.id} />}
+                <TargetBandGrammar topicKey={entry.vocabularyKey} />
               </div>
             </div>
           ) : <p id="selection-hint">{hint}</p>}

@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to replace a faulty door seal once.",
+      "translation": "Мені якось випала нагода замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to get a repair estimate.",
+      "translation": "Я часто замислювався, як це — дізнатися орієнтовну вартість ремонту."
+    },
+    {
+      "example": "I’ve always wanted to know how to spot a minor fault.",
+      "translation": "Я завжди хотів знати, як виявити дрібну несправність."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "The washing machine stopped halfway through a cycle.",
+      "translation": "Пральна машина зупинилася посеред циклу."
+    },
+    {
+      "example": "The repair took less than an hour.",
+      "translation": "Ремонт зайняв менше години."
+    },
+    {
+      "example": "That day I learnt how to compare repair prices.",
+      "translation": "Того дня я дізнався, як порівняти ціни на ремонт."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think repairs can cost less than replacements.",
+      "translation": "Я думаю, що ремонт може коштувати дешевше за заміну."
+    },
+    {
+      "example": "I believe some parts are difficult to find.",
+      "translation": "Я вважаю, що деякі деталі важко знайти."
+    },
+    {
+      "example": "I think it helps to compare repair prices.",
+      "translation": "Думаю, корисно порівняти ціни на ремонт."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to spot a minor fault.",
+      "translation": "Трохи попрактикувавшись, можна навчитися виявити дрібну несправність."
+    },
+    {
+      "example": "You can always ask someone to help you replace a faulty door seal.",
+      "translation": "Завжди можна попросити когось допомогти замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "A good example can show people how to identify a fault.",
+      "translation": "Вдалий приклад може показати людям, як виявити несправність."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because the washing machine stopped halfway through a cycle.",
+      "translation": "Я пам’ятаю той день, бо пральна машина зупинилася посеред циклу."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day the repair took less than an hour.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли ремонт зайняв менше години."
+    },
+    {
+      "example": "I say that because repairs can cost less than replacements.",
+      "translation": "Я кажу так, тому що ремонт може коштувати дешевше за заміну."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time the washing machine stopped halfway through a cycle when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як пральна машина зупинилася посеред циклу, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to compare repair prices.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як порівняти ціни на ремонт."
+    },
+    {
+      "example": "I was trying to spot a minor fault when my friend called.",
+      "translation": "Я саме намагався виявити дрібну несправність, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to replace a faulty door seal, I’ll take it.",
+      "translation": "Якщо мені випаде нагода замінити несправний ущільнювач дверцят, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to spot a minor fault, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як виявити дрібну несправність, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to find a replacement part.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо знайти запасну деталь."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind repairing household items now and then.",
+      "translation": "Я не проти час від часу ремонтувати побутові речі."
+    },
+    {
+      "example": "I don’t mind helping a friend compare repair prices.",
+      "translation": "Я не проти допомогти другові порівняти ціни на ремонт."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to spot a minor fault.",
+      "translation": "Я не проти, коли мене запитують, як я навчився виявити дрібну несправність."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to spot a minor fault.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як виявити дрібну несправність."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to replace a faulty door seal.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "We asked around to find out how to compare repair prices.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як порівняти ціни на ремонт."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to identify a fault first.",
+      "translation": "Думаю, початківцям слід спершу навчитися виявити несправність."
+    },
+    {
+      "example": "People should have a chance to repair household items.",
+      "translation": "Люди повинні мати можливість ремонтувати побутові речі."
+    },
+    {
+      "example": "I think people should be encouraged to compare repair prices.",
+      "translation": "Я вважаю, що варто заохочувати людей порівняти ціни на ремонт."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about replacing a faulty door seal for a while.",
+      "translation": "Я вже певний час подумую про те, щоб замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "We’ve been learning how to spot a minor fault together.",
+      "translation": "Останнім часом ми разом учимося виявити дрібну несправність."
+    },
+    {
+      "example": "People have been asking how to compare repair prices.",
+      "translation": "Останнім часом люди запитують, як порівняти ціни на ремонт."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to spot a minor fault.",
+      "translation": "Вона показала мені, як виявити дрібну несправність."
+    },
+    {
+      "example": "I’m still figuring out how to identify a fault.",
+      "translation": "Я досі з’ясовую, як виявити несправність."
+    },
+    {
+      "example": "I asked a friend how to compare repair prices.",
+      "translation": "Я запитав друга, як порівняти ціни на ремонт."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d replace a faulty door seal.",
+      "translation": "Якби мені випала нагода, я б спробував замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "I’d find it easier to spot a minor fault if I had some guidance.",
+      "translation": "Мені було б легше виявити дрібну несправність, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to compare repair prices.",
+      "translation": "На їхньому місці я б спробував порівняти ціни на ремонт."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Repairing household items takes time.",
+      "translation": "Щоб ремонтувати побутові речі, потрібен час."
+    },
+    {
+      "example": "Comparing repair prices is a good starting point.",
+      "translation": "Для початку добре було б порівняти ціни на ремонт."
+    },
+    {
+      "example": "Learning to spot a minor fault can make a real difference.",
+      "translation": "Уміння виявити дрібну несправність може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When the washing machine stopped halfway through a cycle, I was genuinely surprised.",
+      "translation": "Коли пральна машина зупинилася посеред циклу, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when the repair took less than an hour.",
+      "translation": "Я пам’ятаю свої відчуття, коли ремонт зайняв менше години."
+    },
+    {
+      "example": "When I got the chance to replace a faulty door seal, I took it.",
+      "translation": "Коли мені випала нагода замінити несправний ущільнювач дверцят, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Spare parts are usually ordered from the manufacturer.",
+      "translation": "Запчастини зазвичай замовляють у виробника."
+    },
+    {
+      "example": "In some places, people are encouraged to compare repair prices.",
+      "translation": "Подекуди людей заохочують порівняти ціни на ремонт."
+    },
+    {
+      "example": "In our group, time is set aside to compare repair prices.",
+      "translation": "У нашій групі виділяють час на те, щоб порівняти ціни на ремонт."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to replace a faulty door seal before that day.",
+      "translation": "До того дня я ніколи не пробував замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "By then, we’d already decided to find a replacement part.",
+      "translation": "На той час ми вже вирішили знайти запасну деталь."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to identify a fault.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко виявити несправність."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to replace a faulty door seal.",
+      "translation": "Я знаю людину, якій вдалося замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "The person who taught me to spot a minor fault was incredibly patient.",
+      "translation": "Людина, яка навчила мене виявити дрібну несправність, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to compare repair prices.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння порівняти ціни на ремонт."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "The washing machine stopped halfway through a cycle, which took me by surprise.",
+      "translation": "Пральна машина зупинилася посеред циклу, що мене здивувало."
+    },
+    {
+      "example": "The repair took less than an hour, which I still remember clearly.",
+      "translation": "Ремонт зайняв менше години, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to get a repair estimate, which was new to me.",
+      "translation": "Мені випала нагода дізнатися орієнтовну вартість ремонту, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to spot a minor fault.",
+      "translation": "Я надто хвилювався, щоб запитати, як виявити дрібну несправність."
+    },
+    {
+      "example": "We were lucky enough to replace a faulty door seal.",
+      "translation": "Нам пощастило замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "Some people are too busy to repair household items regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно ремонтувати побутові речі."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to replace a faulty door seal.",
+      "translation": "Якби я мав більше часу, то спробував би замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to identify a fault.",
+      "translation": "Я почувався б упевненіше, якби знав, як виявити несправність."
+    },
+    {
+      "example": "If someone had offered to show me how to compare repair prices, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як порівняти ціни на ремонт, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to spot a minor fault earlier.",
+      "translation": "Шкода, що я раніше не навчився виявити дрібну несправність."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to get a repair estimate.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою дізнатися орієнтовну вартість ремонту."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to repair household items.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб ремонтувати побутові речі."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment the washing machine stopped halfway through a cycle.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли пральна машина зупинилася посеред циклу."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to replace a faulty door seal.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "Even though it takes effort to identify a fault, I think it’s worth it.",
+      "translation": "Хоча для того, щоб виявити несправність, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to find a replacement part.",
+      "translation": "Друг заохотив мене знайти запасну деталь."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to compare repair prices.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися порівняти ціни на ремонт."
+    },
+    {
+      "example": "I’d encourage others to learn how to spot a minor fault.",
+      "translation": "Я б заохотив інших навчитися виявити дрібну несправність."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that repairs can cost less than replacements.",
+      "translation": "Мені здається, що ремонт може коштувати дешевше за заміну."
+    },
+    {
+      "example": "From what I’ve seen, it appears that some parts are difficult to find.",
+      "translation": "З того, що я бачив, здається, що деякі деталі важко знайти."
+    },
+    {
+      "example": "It seems that more people are starting to repair household items.",
+      "translation": "Схоже, дедалі більше людей починають ремонтувати побутові речі."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you repair household items, the easier it gets to spot a minor fault.",
+      "translation": "Що частіше вдається ремонтувати побутові речі, то легше виявити дрібну несправність."
+    },
+    {
+      "example": "The more time I spend learning to identify a fault, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися виявити несправність, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to identify a fault, the more independent they become.",
+      "translation": "Що раніше люди навчаються виявити несправність, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me replace a faulty door seal.",
+      "translation": "Я міг би попросити когось допомогти мені замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "With more practice, I might have learnt to spot a minor fault sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б виявити дрібну несправність."
+    },
+    {
+      "example": "We could have given people more time to compare repair prices.",
+      "translation": "Ми могли б дати людям більше часу, щоб порівняти ціни на ремонт."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to replace a faulty door seal unless I felt ready.",
+      "translation": "Я б не пробував замінити несправний ущільнювач дверцят, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to spot a minor fault unless you know the basics.",
+      "translation": "Важко виявити дрібну несправність, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to repair household items regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно ремонтувати побутові речі."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to spot a minor fault, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб виявити дрібну несправність, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to replace a faulty door seal straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу замінити несправний ущільнювач дверцят, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to identify a fault by watching, whereas others need practice.",
+      "translation": "Дехто вчиться виявити несправність зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to compare repair prices, but my plans changed.",
+      "translation": "Я збирався порівняти ціни на ремонт, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to find a replacement part, but we ran out of time.",
+      "translation": "Ми збиралися знайти запасну деталь, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to compare repair prices, but someone beat me to it.",
+      "translation": "Я збирався запитати, як порівняти ціни на ремонт, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to spot a minor fault, I’d still need help today.",
+      "translation": "Якби я не навчився виявити дрібну несправність, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to compare repair prices.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як порівняти ціни на ремонт."
+    },
+    {
+      "example": "If we’d spent more time learning to identify a fault, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися виявити несправність, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to replace a faulty door seal.",
+      "translation": "Пам’ятаю, що мені дали можливість замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "I don’t recall having been taught how to identify a fault.",
+      "translation": "Не пригадую, щоб мене вчили виявити несправність."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to find a replacement part.",
+      "translation": "Я вдячний за те, що мав можливість знайти запасну деталь."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to replace a faulty door seal.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "People shouldn’t be expected to spot a minor fault without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть виявити дрібну несправність без допомоги."
+    },
+    {
+      "example": "People could be shown how to compare repair prices instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як порівняти ціни на ремонт, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that the washing machine stopped halfway through a cycle.",
+      "translation": "Мене здивувало саме те, що пральна машина зупинилася посеред циклу."
+    },
+    {
+      "example": "What I remember most clearly is that the repair took less than an hour.",
+      "translation": "Найчіткіше я пам’ятаю те, що ремонт зайняв менше години."
+    },
+    {
+      "example": "What worries me is how difficult it can be to identify a fault.",
+      "translation": "Мене турбує те, наскільки важко буває виявити несправність."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to spot a minor fault, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було виявити дрібну несправність, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to repair household items.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб ремонтувати побутові речі."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to compare repair prices.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб порівняти ціни на ремонт."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to replace a faulty door seal.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to identify a fault.",
+      "translation": "Лише згодом я зрозумів, чому було так складно виявити несправність."
+    },
+    {
+      "example": "Only later did it occur to me that repairs can cost less than replacements.",
+      "translation": "Лише згодом мені спало на думку, що ремонт може коштувати дешевше за заміну."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to find a replacement part.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб знайти запасну деталь."
+    },
+    {
+      "example": "Had someone shown me how to spot a minor fault, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як виявити дрібну несправність, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to replace a faulty door seal, we’d have taken it.",
+      "translation": "Якби нам дали нагоду замінити несправний ущільнювач дверцят, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say repairs can cost less than replacements.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що ремонт може коштувати дешевше за заміну."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to spot a minor fault at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися виявити дрібну несправність у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say some parts are difficult to find.",
+      "translation": "Якби довелося відповісти, я б сказав, що деякі деталі важко знайти."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to replace a faulty door seal, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу замінити несправний ущільнювач дверцят, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy repairing household items, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається ремонтувати побутові речі, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to find a replacement part, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу знайти запасну деталь, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to spot a minor fault.",
+      "translation": "Вражає, як швидко люди можуть навчитися виявити дрібну несправність."
+    },
+    {
+      "example": "It became clear to me that some parts are difficult to find.",
+      "translation": "Мені стало зрозуміло, що деякі деталі важко знайти."
+    },
+    {
+      "example": "It’s clear from my experience that repairs can cost less than replacements.",
+      "translation": "З мого досвіду очевидно, що ремонт може коштувати дешевше за заміну."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when the washing machine stopped halfway through a cycle that I understood what was happening.",
+      "translation": "Лише коли пральна машина зупинилася посеред циклу, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to replace a faulty door seal.",
+      "translation": "Саме того дня я вперше отримав нагоду замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to compare repair prices.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було порівняти ціни на ремонт."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to spot a minor fault.",
+      "translation": "Схоже, я недооцінив, наскільки важко виявити дрібну несправність."
+    },
+    {
+      "example": "More people appear to have started repairing household items lately.",
+      "translation": "Здається, останнім часом більше людей почали ремонтувати побутові речі."
+    },
+    {
+      "example": "We seem to have missed an opportunity to find a replacement part.",
+      "translation": "Схоже, ми пропустили нагоду знайти запасну деталь."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to identify a fault.",
+      "translation": "Мені треба було лише запитати когось, як виявити несправність."
+    },
+    {
+      "example": "All we had to do was find out whether we could replace a faulty door seal.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми замінити несправний ущільнювач дверцят."
+    },
+    {
+      "example": "All they had to do was give us a chance to compare repair prices.",
+      "translation": "Їм треба було лише дати нам можливість порівняти ціни на ремонт."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to spot a minor fault myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував виявити дрібну несправність, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that the repair took less than an hour.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що ремонт зайняв менше години."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to compare repair prices.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо порівняти ціни на ремонт."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether spare parts are still ordered from the manufacturer.",
+      "translation": "Не можу сказати напевно, чи запчастини досі замовляють у виробника."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to get a repair estimate sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати дізнатися орієнтовну вартість ремонту."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to repair household items regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно ремонтувати побутові речі."
+    }
+  ]
+}

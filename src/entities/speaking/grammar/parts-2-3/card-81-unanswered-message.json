@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to follow up on an unanswered email once.",
+      "translation": "Мені якось випала нагода нагадати про лист без відповіді."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to send a voice message.",
+      "translation": "Я часто замислювався, як це — надіслати голосове повідомлення."
+    },
+    {
+      "example": "I’ve always wanted to know how to get a quick response.",
+      "translation": "Я завжди хотів знати, як отримати швидку відповідь."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "My message went unanswered for a week.",
+      "translation": "Моє повідомлення тиждень залишалося без відповіді."
+    },
+    {
+      "example": "I found the reply in my spam folder.",
+      "translation": "Я знайшов відповідь у папці зі спамом."
+    },
+    {
+      "example": "That day I learnt how to check the spam folder.",
+      "translation": "Того дня я дізнався, як перевірити папку зі спамом."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think a slow reply doesn’t always mean a lack of interest.",
+      "translation": "Я думаю, що повільна відповідь не завжди означає брак інтересу."
+    },
+    {
+      "example": "I believe people sometimes need time to think.",
+      "translation": "Я вважаю, що людям іноді потрібен час подумати."
+    },
+    {
+      "example": "I think it helps to check the spam folder.",
+      "translation": "Думаю, корисно перевірити папку зі спамом."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to get a quick response.",
+      "translation": "Трохи попрактикувавшись, можна навчитися отримати швидку відповідь."
+    },
+    {
+      "example": "You can always ask someone to help you follow up on an unanswered email.",
+      "translation": "Завжди можна попросити когось допомогти нагадати про лист без відповіді."
+    },
+    {
+      "example": "A good example can show people how to explain something in writing.",
+      "translation": "Вдалий приклад може показати людям, як пояснити щось письмово."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because my message went unanswered for a week.",
+      "translation": "Я пам’ятаю той день, бо моє повідомлення тиждень залишалося без відповіді."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day I found the reply in my spam folder.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли я знайшов відповідь у папці зі спамом."
+    },
+    {
+      "example": "I say that because a slow reply doesn’t always mean a lack of interest.",
+      "translation": "Я кажу так, тому що повільна відповідь не завжди означає брак інтересу."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time my message went unanswered for a week when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як моє повідомлення тиждень залишалося без відповіді, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to check the spam folder.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як перевірити папку зі спамом."
+    },
+    {
+      "example": "I was trying to get a quick response when my friend called.",
+      "translation": "Я саме намагався отримати швидку відповідь, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to follow up on an unanswered email, I’ll take it.",
+      "translation": "Якщо мені випаде нагода нагадати про лист без відповіді, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to get a quick response, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як отримати швидку відповідь, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to clear up a misunderstanding.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо з’ясувати непорозуміння."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind writing short emails now and then.",
+      "translation": "Я не проти час від часу писати короткі листи."
+    },
+    {
+      "example": "I don’t mind helping a friend check the spam folder.",
+      "translation": "Я не проти допомогти другові перевірити папку зі спамом."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to get a quick response.",
+      "translation": "Я не проти, коли мене запитують, як я навчився отримати швидку відповідь."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to get a quick response.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як отримати швидку відповідь."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to follow up on an unanswered email.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби нагадати про лист без відповіді."
+    },
+    {
+      "example": "We asked around to find out how to check the spam folder.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як перевірити папку зі спамом."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to explain something in writing first.",
+      "translation": "Думаю, початківцям слід спершу навчитися пояснити щось письмово."
+    },
+    {
+      "example": "People should have a chance to write short emails.",
+      "translation": "Люди повинні мати можливість писати короткі листи."
+    },
+    {
+      "example": "I think people should be encouraged to check the spam folder.",
+      "translation": "Я вважаю, що варто заохочувати людей перевірити папку зі спамом."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about following up on an unanswered email for a while.",
+      "translation": "Я вже певний час подумую про те, щоб нагадати про лист без відповіді."
+    },
+    {
+      "example": "We’ve been learning how to get a quick response together.",
+      "translation": "Останнім часом ми разом учимося отримати швидку відповідь."
+    },
+    {
+      "example": "People have been asking how to check the spam folder.",
+      "translation": "Останнім часом люди запитують, як перевірити папку зі спамом."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to get a quick response.",
+      "translation": "Вона показала мені, як отримати швидку відповідь."
+    },
+    {
+      "example": "I’m still figuring out how to explain something in writing.",
+      "translation": "Я досі з’ясовую, як пояснити щось письмово."
+    },
+    {
+      "example": "I asked a friend how to check the spam folder.",
+      "translation": "Я запитав друга, як перевірити папку зі спамом."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d follow up on an unanswered email.",
+      "translation": "Якби мені випала нагода, я б спробував нагадати про лист без відповіді."
+    },
+    {
+      "example": "I’d find it easier to get a quick response if I had some guidance.",
+      "translation": "Мені було б легше отримати швидку відповідь, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to check the spam folder.",
+      "translation": "На їхньому місці я б спробував перевірити папку зі спамом."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Writing short emails takes time.",
+      "translation": "Щоб писати короткі листи, потрібен час."
+    },
+    {
+      "example": "Checking the spam folder is a good starting point.",
+      "translation": "Для початку добре було б перевірити папку зі спамом."
+    },
+    {
+      "example": "Learning to get a quick response can make a real difference.",
+      "translation": "Уміння отримати швидку відповідь може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When my message went unanswered for a week, I was genuinely surprised.",
+      "translation": "Коли моє повідомлення тиждень залишалося без відповіді, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when I found the reply in my spam folder.",
+      "translation": "Я пам’ятаю свої відчуття, коли я знайшов відповідь у папці зі спамом."
+    },
+    {
+      "example": "When I got the chance to follow up on an unanswered email, I took it.",
+      "translation": "Коли мені випала нагода нагадати про лист без відповіді, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Urgent messages are usually flagged automatically.",
+      "translation": "Термінові повідомлення зазвичай позначають автоматично."
+    },
+    {
+      "example": "In some places, people are encouraged to check the spam folder.",
+      "translation": "Подекуди людей заохочують перевірити папку зі спамом."
+    },
+    {
+      "example": "In our group, time is set aside to check the spam folder.",
+      "translation": "У нашій групі виділяють час на те, щоб перевірити папку зі спамом."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to follow up on an unanswered email before that day.",
+      "translation": "До того дня я ніколи не пробував нагадати про лист без відповіді."
+    },
+    {
+      "example": "By then, we’d already decided to clear up a misunderstanding.",
+      "translation": "На той час ми вже вирішили з’ясувати непорозуміння."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to explain something in writing.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко пояснити щось письмово."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to follow up on an unanswered email.",
+      "translation": "Я знаю людину, якій вдалося нагадати про лист без відповіді."
+    },
+    {
+      "example": "The person who taught me to get a quick response was incredibly patient.",
+      "translation": "Людина, яка навчила мене отримати швидку відповідь, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to check the spam folder.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння перевірити папку зі спамом."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "My message went unanswered for a week, which took me by surprise.",
+      "translation": "Моє повідомлення тиждень залишалося без відповіді, що мене здивувало."
+    },
+    {
+      "example": "I found the reply in my spam folder, which I still remember clearly.",
+      "translation": "Я знайшов відповідь у папці зі спамом, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to send a voice message, which was new to me.",
+      "translation": "Мені випала нагода надіслати голосове повідомлення, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to get a quick response.",
+      "translation": "Я надто хвилювався, щоб запитати, як отримати швидку відповідь."
+    },
+    {
+      "example": "We were lucky enough to follow up on an unanswered email.",
+      "translation": "Нам пощастило нагадати про лист без відповіді."
+    },
+    {
+      "example": "Some people are too busy to write short emails regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно писати короткі листи."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to follow up on an unanswered email.",
+      "translation": "Якби я мав більше часу, то спробував би нагадати про лист без відповіді."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to explain something in writing.",
+      "translation": "Я почувався б упевненіше, якби знав, як пояснити щось письмово."
+    },
+    {
+      "example": "If someone had offered to show me how to check the spam folder, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як перевірити папку зі спамом, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to get a quick response earlier.",
+      "translation": "Шкода, що я раніше не навчився отримати швидку відповідь."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to send a voice message.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою надіслати голосове повідомлення."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to write short emails.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб писати короткі листи."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment my message went unanswered for a week.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли моє повідомлення тиждень залишалося без відповіді."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to follow up on an unanswered email.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося нагадати про лист без відповіді."
+    },
+    {
+      "example": "Even though it takes effort to explain something in writing, I think it’s worth it.",
+      "translation": "Хоча для того, щоб пояснити щось письмово, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to clear up a misunderstanding.",
+      "translation": "Друг заохотив мене з’ясувати непорозуміння."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to check the spam folder.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися перевірити папку зі спамом."
+    },
+    {
+      "example": "I’d encourage others to learn how to get a quick response.",
+      "translation": "Я б заохотив інших навчитися отримати швидку відповідь."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that a slow reply doesn’t always mean a lack of interest.",
+      "translation": "Мені здається, що повільна відповідь не завжди означає брак інтересу."
+    },
+    {
+      "example": "From what I’ve seen, it appears that people sometimes need time to think.",
+      "translation": "З того, що я бачив, здається, що людям іноді потрібен час подумати."
+    },
+    {
+      "example": "It seems that more people are starting to write short emails.",
+      "translation": "Схоже, дедалі більше людей починають писати короткі листи."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you write short emails, the easier it gets to get a quick response.",
+      "translation": "Що частіше вдається писати короткі листи, то легше отримати швидку відповідь."
+    },
+    {
+      "example": "The more time I spend learning to explain something in writing, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися пояснити щось письмово, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to explain something in writing, the more independent they become.",
+      "translation": "Що раніше люди навчаються пояснити щось письмово, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me follow up on an unanswered email.",
+      "translation": "Я міг би попросити когось допомогти мені нагадати про лист без відповіді."
+    },
+    {
+      "example": "With more practice, I might have learnt to get a quick response sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б отримати швидку відповідь."
+    },
+    {
+      "example": "We could have given people more time to check the spam folder.",
+      "translation": "Ми могли б дати людям більше часу, щоб перевірити папку зі спамом."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to follow up on an unanswered email unless I felt ready.",
+      "translation": "Я б не пробував нагадати про лист без відповіді, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to get a quick response unless you know the basics.",
+      "translation": "Важко отримати швидку відповідь, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to write short emails regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно писати короткі листи."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to get a quick response, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб отримати швидку відповідь, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to follow up on an unanswered email straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу нагадати про лист без відповіді, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to explain something in writing by watching, whereas others need practice.",
+      "translation": "Дехто вчиться пояснити щось письмово зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to check the spam folder, but my plans changed.",
+      "translation": "Я збирався перевірити папку зі спамом, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to clear up a misunderstanding, but we ran out of time.",
+      "translation": "Ми збиралися з’ясувати непорозуміння, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to check the spam folder, but someone beat me to it.",
+      "translation": "Я збирався запитати, як перевірити папку зі спамом, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to get a quick response, I’d still need help today.",
+      "translation": "Якби я не навчився отримати швидку відповідь, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to check the spam folder.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як перевірити папку зі спамом."
+    },
+    {
+      "example": "If we’d spent more time learning to explain something in writing, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися пояснити щось письмово, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to follow up on an unanswered email.",
+      "translation": "Пам’ятаю, що мені дали можливість нагадати про лист без відповіді."
+    },
+    {
+      "example": "I don’t recall having been taught how to explain something in writing.",
+      "translation": "Не пригадую, щоб мене вчили пояснити щось письмово."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to clear up a misunderstanding.",
+      "translation": "Я вдячний за те, що мав можливість з’ясувати непорозуміння."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to follow up on an unanswered email.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість нагадати про лист без відповіді."
+    },
+    {
+      "example": "People shouldn’t be expected to get a quick response without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть отримати швидку відповідь без допомоги."
+    },
+    {
+      "example": "People could be shown how to check the spam folder instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як перевірити папку зі спамом, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that my message went unanswered for a week.",
+      "translation": "Мене здивувало саме те, що моє повідомлення тиждень залишалося без відповіді."
+    },
+    {
+      "example": "What I remember most clearly is that I found the reply in my spam folder.",
+      "translation": "Найчіткіше я пам’ятаю те, що я знайшов відповідь у папці зі спамом."
+    },
+    {
+      "example": "What worries me is how difficult it can be to explain something in writing.",
+      "translation": "Мене турбує те, наскільки важко буває пояснити щось письмово."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to get a quick response, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було отримати швидку відповідь, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to write short emails.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб писати короткі листи."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to check the spam folder.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб перевірити папку зі спамом."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to follow up on an unanswered email.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість нагадати про лист без відповіді."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to explain something in writing.",
+      "translation": "Лише згодом я зрозумів, чому було так складно пояснити щось письмово."
+    },
+    {
+      "example": "Only later did it occur to me that a slow reply doesn’t always mean a lack of interest.",
+      "translation": "Лише згодом мені спало на думку, що повільна відповідь не завжди означає брак інтересу."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to clear up a misunderstanding.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб з’ясувати непорозуміння."
+    },
+    {
+      "example": "Had someone shown me how to get a quick response, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як отримати швидку відповідь, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to follow up on an unanswered email, we’d have taken it.",
+      "translation": "Якби нам дали нагоду нагадати про лист без відповіді, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say a slow reply doesn’t always mean a lack of interest.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що повільна відповідь не завжди означає брак інтересу."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to get a quick response at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися отримати швидку відповідь у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say people sometimes need time to think.",
+      "translation": "Якби довелося відповісти, я б сказав, що людям іноді потрібен час подумати."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to follow up on an unanswered email, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу нагадати про лист без відповіді, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy writing short emails, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається писати короткі листи, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to clear up a misunderstanding, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу з’ясувати непорозуміння, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to get a quick response.",
+      "translation": "Вражає, як швидко люди можуть навчитися отримати швидку відповідь."
+    },
+    {
+      "example": "It became clear to me that people sometimes need time to think.",
+      "translation": "Мені стало зрозуміло, що людям іноді потрібен час подумати."
+    },
+    {
+      "example": "It’s clear from my experience that a slow reply doesn’t always mean a lack of interest.",
+      "translation": "З мого досвіду очевидно, що повільна відповідь не завжди означає брак інтересу."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when my message went unanswered for a week that I understood what was happening.",
+      "translation": "Лише коли моє повідомлення тиждень залишалося без відповіді, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to follow up on an unanswered email.",
+      "translation": "Саме того дня я вперше отримав нагоду нагадати про лист без відповіді."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to check the spam folder.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було перевірити папку зі спамом."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to get a quick response.",
+      "translation": "Схоже, я недооцінив, наскільки важко отримати швидку відповідь."
+    },
+    {
+      "example": "More people appear to have started writing short emails lately.",
+      "translation": "Здається, останнім часом більше людей почали писати короткі листи."
+    },
+    {
+      "example": "We seem to have missed an opportunity to clear up a misunderstanding.",
+      "translation": "Схоже, ми пропустили нагоду з’ясувати непорозуміння."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to explain something in writing.",
+      "translation": "Мені треба було лише запитати когось, як пояснити щось письмово."
+    },
+    {
+      "example": "All we had to do was find out whether we could follow up on an unanswered email.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми нагадати про лист без відповіді."
+    },
+    {
+      "example": "All they had to do was give us a chance to check the spam folder.",
+      "translation": "Їм треба було лише дати нам можливість перевірити папку зі спамом."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to get a quick response myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував отримати швидку відповідь, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that I found the reply in my spam folder.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що я знайшов відповідь у папці зі спамом."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to check the spam folder.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо перевірити папку зі спамом."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether urgent messages are still flagged automatically.",
+      "translation": "Не можу сказати напевно, чи термінові повідомлення досі позначають автоматично."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to send a voice message sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати надіслати голосове повідомлення."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to write short emails regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно писати короткі листи."
+    }
+  ]
+}

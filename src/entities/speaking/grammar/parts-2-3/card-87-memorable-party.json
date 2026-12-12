@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to throw a surprise party once.",
+      "translation": "Мені якось випала нагода влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to organise a small gathering.",
+      "translation": "Я часто замислювався, як це — організувати невелику зустріч."
+    },
+    {
+      "example": "I’ve always wanted to know how to make guests feel welcome.",
+      "translation": "Я завжди хотів знати, як допомагати гостям почуватися бажаними."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "The lights came on and everyone started singing.",
+      "translation": "Увімкнулося світло, і всі заспівали."
+    },
+    {
+      "example": "My brother played our favourite song.",
+      "translation": "Мій брат зіграв нашу улюблену пісню."
+    },
+    {
+      "example": "That day I learnt how to choose a suitable venue.",
+      "translation": "Того дня я дізнався, як вибрати відповідне місце."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think small parties can feel more personal.",
+      "translation": "Я думаю, що невеликі вечірки можуть бути душевнішими."
+    },
+    {
+      "example": "I believe large celebrations take time to organise.",
+      "translation": "Я вважаю, що організація великих свят потребує часу."
+    },
+    {
+      "example": "I think it helps to choose a suitable venue.",
+      "translation": "Думаю, корисно вибрати відповідне місце."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to make guests feel welcome.",
+      "translation": "Трохи попрактикувавшись, можна навчитися допомагати гостям почуватися бажаними."
+    },
+    {
+      "example": "You can always ask someone to help you throw a surprise party.",
+      "translation": "Завжди можна попросити когось допомогти влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "A good example can show people how to make guests feel comfortable.",
+      "translation": "Вдалий приклад може показати людям, як допомогти гостям почуватися комфортно."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because the lights came on and everyone started singing.",
+      "translation": "Я пам’ятаю той день, бо увімкнулося світло, і всі заспівали."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day my brother played our favourite song.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли мій брат зіграв нашу улюблену пісню."
+    },
+    {
+      "example": "I say that because small parties can feel more personal.",
+      "translation": "Я кажу так, тому що невеликі вечірки можуть бути душевнішими."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time the lights came on and everyone started singing when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як увімкнулося світло, і всі заспівали, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to choose a suitable venue.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як вибрати відповідне місце."
+    },
+    {
+      "example": "I was trying to make guests feel welcome when my friend called.",
+      "translation": "Я саме намагався допомагати гостям почуватися бажаними, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to throw a surprise party, I’ll take it.",
+      "translation": "Якщо мені випаде нагода влаштувати вечірку-сюрприз, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to make guests feel welcome, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як допомагати гостям почуватися бажаними, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to bring relatives together.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо зібрати родичів разом."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind hosting small parties now and then.",
+      "translation": "Я не проти час від часу влаштовувати невеликі вечірки."
+    },
+    {
+      "example": "I don’t mind helping a friend choose a suitable venue.",
+      "translation": "Я не проти допомогти другові вибрати відповідне місце."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to make guests feel welcome.",
+      "translation": "Я не проти, коли мене запитують, як я навчився допомагати гостям почуватися бажаними."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to make guests feel welcome.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як допомагати гостям почуватися бажаними."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to throw a surprise party.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "We asked around to find out how to choose a suitable venue.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як вибрати відповідне місце."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to make guests feel comfortable first.",
+      "translation": "Думаю, початківцям слід спершу навчитися допомогти гостям почуватися комфортно."
+    },
+    {
+      "example": "People should have a chance to host small parties.",
+      "translation": "Люди повинні мати можливість влаштовувати невеликі вечірки."
+    },
+    {
+      "example": "I think people should be encouraged to choose a suitable venue.",
+      "translation": "Я вважаю, що варто заохочувати людей вибрати відповідне місце."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about throwing a surprise party for a while.",
+      "translation": "Я вже певний час подумую про те, щоб влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "We’ve been learning how to make guests feel welcome together.",
+      "translation": "Останнім часом ми разом учимося допомагати гостям почуватися бажаними."
+    },
+    {
+      "example": "People have been asking how to choose a suitable venue.",
+      "translation": "Останнім часом люди запитують, як вибрати відповідне місце."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to make guests feel welcome.",
+      "translation": "Вона показала мені, як допомагати гостям почуватися бажаними."
+    },
+    {
+      "example": "I’m still figuring out how to make guests feel comfortable.",
+      "translation": "Я досі з’ясовую, як допомогти гостям почуватися комфортно."
+    },
+    {
+      "example": "I asked a friend how to choose a suitable venue.",
+      "translation": "Я запитав друга, як вибрати відповідне місце."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d throw a surprise party.",
+      "translation": "Якби мені випала нагода, я б спробував влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "I’d find it easier to make guests feel welcome if I had some guidance.",
+      "translation": "Мені було б легше допомагати гостям почуватися бажаними, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to choose a suitable venue.",
+      "translation": "На їхньому місці я б спробував вибрати відповідне місце."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Hosting small parties takes time.",
+      "translation": "Щоб влаштовувати невеликі вечірки, потрібен час."
+    },
+    {
+      "example": "Choosing a suitable venue is a good starting point.",
+      "translation": "Для початку добре було б вибрати відповідне місце."
+    },
+    {
+      "example": "Learning to make guests feel welcome can make a real difference.",
+      "translation": "Уміння допомагати гостям почуватися бажаними може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When the lights came on and everyone started singing, I was genuinely surprised.",
+      "translation": "Коли увімкнулося світло, і всі заспівали, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when my brother played our favourite song.",
+      "translation": "Я пам’ятаю свої відчуття, коли мій брат зіграв нашу улюблену пісню."
+    },
+    {
+      "example": "When I got the chance to throw a surprise party, I took it.",
+      "translation": "Коли мені випала нагода влаштувати вечірку-сюрприз, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Party invitations are usually sent in advance.",
+      "translation": "Запрошення на вечірку зазвичай надсилають заздалегідь."
+    },
+    {
+      "example": "In some places, people are encouraged to choose a suitable venue.",
+      "translation": "Подекуди людей заохочують вибрати відповідне місце."
+    },
+    {
+      "example": "In our group, time is set aside to choose a suitable venue.",
+      "translation": "У нашій групі виділяють час на те, щоб вибрати відповідне місце."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to throw a surprise party before that day.",
+      "translation": "До того дня я ніколи не пробував влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "By then, we’d already decided to bring relatives together.",
+      "translation": "На той час ми вже вирішили зібрати родичів разом."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to make guests feel comfortable.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко допомогти гостям почуватися комфортно."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to throw a surprise party.",
+      "translation": "Я знаю людину, якій вдалося влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "The person who taught me to make guests feel welcome was incredibly patient.",
+      "translation": "Людина, яка навчила мене допомагати гостям почуватися бажаними, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to choose a suitable venue.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння вибрати відповідне місце."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "The lights came on and everyone started singing, which took me by surprise.",
+      "translation": "Увімкнулося світло, і всі заспівали, що мене здивувало."
+    },
+    {
+      "example": "My brother played our favourite song, which I still remember clearly.",
+      "translation": "Мій брат зіграв нашу улюблену пісню, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to organise a small gathering, which was new to me.",
+      "translation": "Мені випала нагода організувати невелику зустріч, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to make guests feel welcome.",
+      "translation": "Я надто хвилювався, щоб запитати, як допомагати гостям почуватися бажаними."
+    },
+    {
+      "example": "We were lucky enough to throw a surprise party.",
+      "translation": "Нам пощастило влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "Some people are too busy to host small parties regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно влаштовувати невеликі вечірки."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to throw a surprise party.",
+      "translation": "Якби я мав більше часу, то спробував би влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to make guests feel comfortable.",
+      "translation": "Я почувався б упевненіше, якби знав, як допомогти гостям почуватися комфортно."
+    },
+    {
+      "example": "If someone had offered to show me how to choose a suitable venue, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як вибрати відповідне місце, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to make guests feel welcome earlier.",
+      "translation": "Шкода, що я раніше не навчився допомагати гостям почуватися бажаними."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to organise a small gathering.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою організувати невелику зустріч."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to host small parties.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб влаштовувати невеликі вечірки."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment the lights came on and everyone started singing.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли увімкнулося світло, і всі заспівали."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to throw a surprise party.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "Even though it takes effort to make guests feel comfortable, I think it’s worth it.",
+      "translation": "Хоча для того, щоб допомогти гостям почуватися комфортно, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to bring relatives together.",
+      "translation": "Друг заохотив мене зібрати родичів разом."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to choose a suitable venue.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися вибрати відповідне місце."
+    },
+    {
+      "example": "I’d encourage others to learn how to make guests feel welcome.",
+      "translation": "Я б заохотив інших навчитися допомагати гостям почуватися бажаними."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that small parties can feel more personal.",
+      "translation": "Мені здається, що невеликі вечірки можуть бути душевнішими."
+    },
+    {
+      "example": "From what I’ve seen, it appears that large celebrations take time to organise.",
+      "translation": "З того, що я бачив, здається, що організація великих свят потребує часу."
+    },
+    {
+      "example": "It seems that more people are starting to host small parties.",
+      "translation": "Схоже, дедалі більше людей починають влаштовувати невеликі вечірки."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you host small parties, the easier it gets to make guests feel welcome.",
+      "translation": "Що частіше вдається влаштовувати невеликі вечірки, то легше допомагати гостям почуватися бажаними."
+    },
+    {
+      "example": "The more time I spend learning to make guests feel comfortable, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися допомогти гостям почуватися комфортно, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to make guests feel comfortable, the more independent they become.",
+      "translation": "Що раніше люди навчаються допомогти гостям почуватися комфортно, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me throw a surprise party.",
+      "translation": "Я міг би попросити когось допомогти мені влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "With more practice, I might have learnt to make guests feel welcome sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б допомагати гостям почуватися бажаними."
+    },
+    {
+      "example": "We could have given people more time to choose a suitable venue.",
+      "translation": "Ми могли б дати людям більше часу, щоб вибрати відповідне місце."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to throw a surprise party unless I felt ready.",
+      "translation": "Я б не пробував влаштувати вечірку-сюрприз, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to make guests feel welcome unless you know the basics.",
+      "translation": "Важко допомагати гостям почуватися бажаними, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to host small parties regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно влаштовувати невеликі вечірки."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to make guests feel welcome, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб допомагати гостям почуватися бажаними, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to throw a surprise party straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу влаштувати вечірку-сюрприз, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to make guests feel comfortable by watching, whereas others need practice.",
+      "translation": "Дехто вчиться допомогти гостям почуватися комфортно зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to choose a suitable venue, but my plans changed.",
+      "translation": "Я збирався вибрати відповідне місце, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to bring relatives together, but we ran out of time.",
+      "translation": "Ми збиралися зібрати родичів разом, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to choose a suitable venue, but someone beat me to it.",
+      "translation": "Я збирався запитати, як вибрати відповідне місце, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to make guests feel welcome, I’d still need help today.",
+      "translation": "Якби я не навчився допомагати гостям почуватися бажаними, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to choose a suitable venue.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як вибрати відповідне місце."
+    },
+    {
+      "example": "If we’d spent more time learning to make guests feel comfortable, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися допомогти гостям почуватися комфортно, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to throw a surprise party.",
+      "translation": "Пам’ятаю, що мені дали можливість влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "I don’t recall having been taught how to make guests feel comfortable.",
+      "translation": "Не пригадую, щоб мене вчили допомогти гостям почуватися комфортно."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to bring relatives together.",
+      "translation": "Я вдячний за те, що мав можливість зібрати родичів разом."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to throw a surprise party.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "People shouldn’t be expected to make guests feel welcome without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть допомагати гостям почуватися бажаними без допомоги."
+    },
+    {
+      "example": "People could be shown how to choose a suitable venue instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як вибрати відповідне місце, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that the lights came on and everyone started singing.",
+      "translation": "Мене здивувало саме те, що увімкнулося світло, і всі заспівали."
+    },
+    {
+      "example": "What I remember most clearly is that my brother played our favourite song.",
+      "translation": "Найчіткіше я пам’ятаю те, що мій брат зіграв нашу улюблену пісню."
+    },
+    {
+      "example": "What worries me is how difficult it can be to make guests feel comfortable.",
+      "translation": "Мене турбує те, наскільки важко буває допомогти гостям почуватися комфортно."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to make guests feel welcome, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було допомагати гостям почуватися бажаними, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to host small parties.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб влаштовувати невеликі вечірки."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to choose a suitable venue.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб вибрати відповідне місце."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to throw a surprise party.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to make guests feel comfortable.",
+      "translation": "Лише згодом я зрозумів, чому було так складно допомогти гостям почуватися комфортно."
+    },
+    {
+      "example": "Only later did it occur to me that small parties can feel more personal.",
+      "translation": "Лише згодом мені спало на думку, що невеликі вечірки можуть бути душевнішими."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to bring relatives together.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб зібрати родичів разом."
+    },
+    {
+      "example": "Had someone shown me how to make guests feel welcome, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як допомагати гостям почуватися бажаними, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to throw a surprise party, we’d have taken it.",
+      "translation": "Якби нам дали нагоду влаштувати вечірку-сюрприз, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say small parties can feel more personal.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що невеликі вечірки можуть бути душевнішими."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to make guests feel welcome at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися допомагати гостям почуватися бажаними у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say large celebrations take time to organise.",
+      "translation": "Якби довелося відповісти, я б сказав, що організація великих свят потребує часу."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to throw a surprise party, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу влаштувати вечірку-сюрприз, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy hosting small parties, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається влаштовувати невеликі вечірки, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to bring relatives together, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу зібрати родичів разом, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to make guests feel welcome.",
+      "translation": "Вражає, як швидко люди можуть навчитися допомагати гостям почуватися бажаними."
+    },
+    {
+      "example": "It became clear to me that large celebrations take time to organise.",
+      "translation": "Мені стало зрозуміло, що організація великих свят потребує часу."
+    },
+    {
+      "example": "It’s clear from my experience that small parties can feel more personal.",
+      "translation": "З мого досвіду очевидно, що невеликі вечірки можуть бути душевнішими."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when the lights came on and everyone started singing that I understood what was happening.",
+      "translation": "Лише коли увімкнулося світло, і всі заспівали, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to throw a surprise party.",
+      "translation": "Саме того дня я вперше отримав нагоду влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to choose a suitable venue.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було вибрати відповідне місце."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to make guests feel welcome.",
+      "translation": "Схоже, я недооцінив, наскільки важко допомагати гостям почуватися бажаними."
+    },
+    {
+      "example": "More people appear to have started hosting small parties lately.",
+      "translation": "Здається, останнім часом більше людей почали влаштовувати невеликі вечірки."
+    },
+    {
+      "example": "We seem to have missed an opportunity to bring relatives together.",
+      "translation": "Схоже, ми пропустили нагоду зібрати родичів разом."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to make guests feel comfortable.",
+      "translation": "Мені треба було лише запитати когось, як допомогти гостям почуватися комфортно."
+    },
+    {
+      "example": "All we had to do was find out whether we could throw a surprise party.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми влаштувати вечірку-сюрприз."
+    },
+    {
+      "example": "All they had to do was give us a chance to choose a suitable venue.",
+      "translation": "Їм треба було лише дати нам можливість вибрати відповідне місце."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to make guests feel welcome myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував допомагати гостям почуватися бажаними, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that my brother played our favourite song.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що мій брат зіграв нашу улюблену пісню."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to choose a suitable venue.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо вибрати відповідне місце."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether party invitations are still sent in advance.",
+      "translation": "Не можу сказати напевно, чи запрошення на вечірку досі надсилають заздалегідь."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to organise a small gathering sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати організувати невелику зустріч."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to host small parties regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно влаштовувати невеликі вечірки."
+    }
+  ]
+}

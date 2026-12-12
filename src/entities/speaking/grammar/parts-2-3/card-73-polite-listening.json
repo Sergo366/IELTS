@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to follow a conversation about cricket once.",
+      "translation": "Мені якось випала нагода стежити за розмовою про крикет."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to share a personal story.",
+      "translation": "Я часто замислювався, як це — поділитися особистою історією."
+    },
+    {
+      "example": "I’ve always wanted to know how to understand another viewpoint.",
+      "translation": "Я завжди хотів знати, як зрозуміти чужу точку зору."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "He started explaining the rules of cricket.",
+      "translation": "Він почав пояснювати правила крикету."
+    },
+    {
+      "example": "I asked a question to keep him talking.",
+      "translation": "Я поставив запитання, щоб підтримати розмову."
+    },
+    {
+      "example": "That day I learnt how to change the subject politely.",
+      "translation": "Того дня я дізнався, як ввічливо змінити тему."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think listening politely can protect a friendship.",
+      "translation": "Я думаю, що ввічливе слухання може зберегти дружбу."
+    },
+    {
+      "example": "I believe pretending to listen can backfire.",
+      "translation": "Я вважаю, що удаване слухання може мати неприємні наслідки."
+    },
+    {
+      "example": "I think it helps to change the subject politely.",
+      "translation": "Думаю, корисно ввічливо змінити тему."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to understand another viewpoint.",
+      "translation": "Трохи попрактикувавшись, можна навчитися зрозуміти чужу точку зору."
+    },
+    {
+      "example": "You can always ask someone to help you follow a conversation about cricket.",
+      "translation": "Завжди можна попросити когось допомогти стежити за розмовою про крикет."
+    },
+    {
+      "example": "A good example can show people how to listen without interrupting.",
+      "translation": "Вдалий приклад може показати людям, як слухати не перебиваючи."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because he started explaining the rules of cricket.",
+      "translation": "Я пам’ятаю той день, бо він почав пояснювати правила крикету."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day I asked a question to keep him talking.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли я поставив запитання, щоб підтримати розмову."
+    },
+    {
+      "example": "I say that because listening politely can protect a friendship.",
+      "translation": "Я кажу так, тому що ввічливе слухання може зберегти дружбу."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time he started explaining the rules of cricket when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як він почав пояснювати правила крикету, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to change the subject politely.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як ввічливо змінити тему."
+    },
+    {
+      "example": "I was trying to understand another viewpoint when my friend called.",
+      "translation": "Я саме намагався зрозуміти чужу точку зору, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to follow a conversation about cricket, I’ll take it.",
+      "translation": "Якщо мені випаде нагода стежити за розмовою про крикет, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to understand another viewpoint, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як зрозуміти чужу точку зору, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to find common ground.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо знайти спільну мову."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind listening without interrupting now and then.",
+      "translation": "Я не проти час від часу слухати не перебиваючи."
+    },
+    {
+      "example": "I don’t mind helping a friend change the subject politely.",
+      "translation": "Я не проти допомогти другові ввічливо змінити тему."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to understand another viewpoint.",
+      "translation": "Я не проти, коли мене запитують, як я навчився зрозуміти чужу точку зору."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to understand another viewpoint.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як зрозуміти чужу точку зору."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to follow a conversation about cricket.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби стежити за розмовою про крикет."
+    },
+    {
+      "example": "We asked around to find out how to change the subject politely.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як ввічливо змінити тему."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to listen without interrupting first.",
+      "translation": "Думаю, початківцям слід спершу навчитися слухати не перебиваючи."
+    },
+    {
+      "example": "People should have a chance to listen without interrupting.",
+      "translation": "Люди повинні мати можливість слухати не перебиваючи."
+    },
+    {
+      "example": "I think people should be encouraged to change the subject politely.",
+      "translation": "Я вважаю, що варто заохочувати людей ввічливо змінити тему."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about following a conversation about cricket for a while.",
+      "translation": "Я вже певний час подумую про те, щоб стежити за розмовою про крикет."
+    },
+    {
+      "example": "We’ve been learning how to understand another viewpoint together.",
+      "translation": "Останнім часом ми разом учимося зрозуміти чужу точку зору."
+    },
+    {
+      "example": "People have been asking how to change the subject politely.",
+      "translation": "Останнім часом люди запитують, як ввічливо змінити тему."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to understand another viewpoint.",
+      "translation": "Вона показала мені, як зрозуміти чужу точку зору."
+    },
+    {
+      "example": "I’m still figuring out how to listen without interrupting.",
+      "translation": "Я досі з’ясовую, як слухати не перебиваючи."
+    },
+    {
+      "example": "I asked a friend how to change the subject politely.",
+      "translation": "Я запитав друга, як ввічливо змінити тему."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d follow a conversation about cricket.",
+      "translation": "Якби мені випала нагода, я б спробував стежити за розмовою про крикет."
+    },
+    {
+      "example": "I’d find it easier to understand another viewpoint if I had some guidance.",
+      "translation": "Мені було б легше зрозуміти чужу точку зору, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to change the subject politely.",
+      "translation": "На їхньому місці я б спробував ввічливо змінити тему."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Listening without interrupting takes time.",
+      "translation": "Щоб слухати не перебиваючи, потрібен час."
+    },
+    {
+      "example": "Changing the subject politely is a good starting point.",
+      "translation": "Для початку добре було б ввічливо змінити тему."
+    },
+    {
+      "example": "Learning to understand another viewpoint can make a real difference.",
+      "translation": "Уміння зрозуміти чужу точку зору може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When he started explaining the rules of cricket, I was genuinely surprised.",
+      "translation": "Коли він почав пояснювати правила крикету, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when I asked a question to keep him talking.",
+      "translation": "Я пам’ятаю свої відчуття, коли я поставив запитання, щоб підтримати розмову."
+    },
+    {
+      "example": "When I got the chance to follow a conversation about cricket, I took it.",
+      "translation": "Коли мені випала нагода стежити за розмовою про крикет, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Different opinions are usually respected in our group.",
+      "translation": "Різні думки зазвичай поважають у нашій групі."
+    },
+    {
+      "example": "In some places, people are encouraged to change the subject politely.",
+      "translation": "Подекуди людей заохочують ввічливо змінити тему."
+    },
+    {
+      "example": "In our group, time is set aside to change the subject politely.",
+      "translation": "У нашій групі виділяють час на те, щоб ввічливо змінити тему."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to follow a conversation about cricket before that day.",
+      "translation": "До того дня я ніколи не пробував стежити за розмовою про крикет."
+    },
+    {
+      "example": "By then, we’d already decided to find common ground.",
+      "translation": "На той час ми вже вирішили знайти спільну мову."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to listen without interrupting.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко слухати не перебиваючи."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to follow a conversation about cricket.",
+      "translation": "Я знаю людину, якій вдалося стежити за розмовою про крикет."
+    },
+    {
+      "example": "The person who taught me to understand another viewpoint was incredibly patient.",
+      "translation": "Людина, яка навчила мене зрозуміти чужу точку зору, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to change the subject politely.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння ввічливо змінити тему."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "He started explaining the rules of cricket, which took me by surprise.",
+      "translation": "Він почав пояснювати правила крикету, що мене здивувало."
+    },
+    {
+      "example": "I asked a question to keep him talking, which I still remember clearly.",
+      "translation": "Я поставив запитання, щоб підтримати розмову, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to share a personal story, which was new to me.",
+      "translation": "Мені випала нагода поділитися особистою історією, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to understand another viewpoint.",
+      "translation": "Я надто хвилювався, щоб запитати, як зрозуміти чужу точку зору."
+    },
+    {
+      "example": "We were lucky enough to follow a conversation about cricket.",
+      "translation": "Нам пощастило стежити за розмовою про крикет."
+    },
+    {
+      "example": "Some people are too busy to listen without interrupting regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно слухати не перебиваючи."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to follow a conversation about cricket.",
+      "translation": "Якби я мав більше часу, то спробував би стежити за розмовою про крикет."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to listen without interrupting.",
+      "translation": "Я почувався б упевненіше, якби знав, як слухати не перебиваючи."
+    },
+    {
+      "example": "If someone had offered to show me how to change the subject politely, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як ввічливо змінити тему, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to understand another viewpoint earlier.",
+      "translation": "Шкода, що я раніше не навчився зрозуміти чужу точку зору."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to share a personal story.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою поділитися особистою історією."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to listen without interrupting.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб слухати не перебиваючи."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment he started explaining the rules of cricket.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли він почав пояснювати правила крикету."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to follow a conversation about cricket.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося стежити за розмовою про крикет."
+    },
+    {
+      "example": "Even though it takes effort to listen without interrupting, I think it’s worth it.",
+      "translation": "Хоча для того, щоб слухати не перебиваючи, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to find common ground.",
+      "translation": "Друг заохотив мене знайти спільну мову."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to change the subject politely.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися ввічливо змінити тему."
+    },
+    {
+      "example": "I’d encourage others to learn how to understand another viewpoint.",
+      "translation": "Я б заохотив інших навчитися зрозуміти чужу точку зору."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that listening politely can protect a friendship.",
+      "translation": "Мені здається, що ввічливе слухання може зберегти дружбу."
+    },
+    {
+      "example": "From what I’ve seen, it appears that pretending to listen can backfire.",
+      "translation": "З того, що я бачив, здається, що удаване слухання може мати неприємні наслідки."
+    },
+    {
+      "example": "It seems that more people are starting to listen without interrupting.",
+      "translation": "Схоже, дедалі більше людей починають слухати не перебиваючи."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you listen without interrupting, the easier it gets to understand another viewpoint.",
+      "translation": "Що частіше вдається слухати не перебиваючи, то легше зрозуміти чужу точку зору."
+    },
+    {
+      "example": "The more time I spend learning to listen without interrupting, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися слухати не перебиваючи, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to listen without interrupting, the more independent they become.",
+      "translation": "Що раніше люди навчаються слухати не перебиваючи, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me follow a conversation about cricket.",
+      "translation": "Я міг би попросити когось допомогти мені стежити за розмовою про крикет."
+    },
+    {
+      "example": "With more practice, I might have learnt to understand another viewpoint sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б зрозуміти чужу точку зору."
+    },
+    {
+      "example": "We could have given people more time to change the subject politely.",
+      "translation": "Ми могли б дати людям більше часу, щоб ввічливо змінити тему."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to follow a conversation about cricket unless I felt ready.",
+      "translation": "Я б не пробував стежити за розмовою про крикет, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to understand another viewpoint unless you know the basics.",
+      "translation": "Важко зрозуміти чужу точку зору, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to listen without interrupting regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно слухати не перебиваючи."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to understand another viewpoint, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб зрозуміти чужу точку зору, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to follow a conversation about cricket straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу стежити за розмовою про крикет, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to listen without interrupting by watching, whereas others need practice.",
+      "translation": "Дехто вчиться слухати не перебиваючи зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to change the subject politely, but my plans changed.",
+      "translation": "Я збирався ввічливо змінити тему, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to find common ground, but we ran out of time.",
+      "translation": "Ми збиралися знайти спільну мову, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to change the subject politely, but someone beat me to it.",
+      "translation": "Я збирався запитати, як ввічливо змінити тему, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to understand another viewpoint, I’d still need help today.",
+      "translation": "Якби я не навчився зрозуміти чужу точку зору, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to change the subject politely.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як ввічливо змінити тему."
+    },
+    {
+      "example": "If we’d spent more time learning to listen without interrupting, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися слухати не перебиваючи, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to follow a conversation about cricket.",
+      "translation": "Пам’ятаю, що мені дали можливість стежити за розмовою про крикет."
+    },
+    {
+      "example": "I don’t recall having been taught how to listen without interrupting.",
+      "translation": "Не пригадую, щоб мене вчили слухати не перебиваючи."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to find common ground.",
+      "translation": "Я вдячний за те, що мав можливість знайти спільну мову."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to follow a conversation about cricket.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість стежити за розмовою про крикет."
+    },
+    {
+      "example": "People shouldn’t be expected to understand another viewpoint without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть зрозуміти чужу точку зору без допомоги."
+    },
+    {
+      "example": "People could be shown how to change the subject politely instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як ввічливо змінити тему, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that he started explaining the rules of cricket.",
+      "translation": "Мене здивувало саме те, що він почав пояснювати правила крикету."
+    },
+    {
+      "example": "What I remember most clearly is that I asked a question to keep him talking.",
+      "translation": "Найчіткіше я пам’ятаю те, що я поставив запитання, щоб підтримати розмову."
+    },
+    {
+      "example": "What worries me is how difficult it can be to listen without interrupting.",
+      "translation": "Мене турбує те, наскільки важко буває слухати не перебиваючи."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to understand another viewpoint, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було зрозуміти чужу точку зору, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to listen without interrupting.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб слухати не перебиваючи."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to change the subject politely.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб ввічливо змінити тему."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to follow a conversation about cricket.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість стежити за розмовою про крикет."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to listen without interrupting.",
+      "translation": "Лише згодом я зрозумів, чому було так складно слухати не перебиваючи."
+    },
+    {
+      "example": "Only later did it occur to me that listening politely can protect a friendship.",
+      "translation": "Лише згодом мені спало на думку, що ввічливе слухання може зберегти дружбу."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to find common ground.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб знайти спільну мову."
+    },
+    {
+      "example": "Had someone shown me how to understand another viewpoint, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як зрозуміти чужу точку зору, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to follow a conversation about cricket, we’d have taken it.",
+      "translation": "Якби нам дали нагоду стежити за розмовою про крикет, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say listening politely can protect a friendship.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що ввічливе слухання може зберегти дружбу."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to understand another viewpoint at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися зрозуміти чужу точку зору у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say pretending to listen can backfire.",
+      "translation": "Якби довелося відповісти, я б сказав, що удаване слухання може мати неприємні наслідки."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to follow a conversation about cricket, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу стежити за розмовою про крикет, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy listening without interrupting, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається слухати не перебиваючи, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to find common ground, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу знайти спільну мову, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to understand another viewpoint.",
+      "translation": "Вражає, як швидко люди можуть навчитися зрозуміти чужу точку зору."
+    },
+    {
+      "example": "It became clear to me that pretending to listen can backfire.",
+      "translation": "Мені стало зрозуміло, що удаване слухання може мати неприємні наслідки."
+    },
+    {
+      "example": "It’s clear from my experience that listening politely can protect a friendship.",
+      "translation": "З мого досвіду очевидно, що ввічливе слухання може зберегти дружбу."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when he started explaining the rules of cricket that I understood what was happening.",
+      "translation": "Лише коли він почав пояснювати правила крикету, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to follow a conversation about cricket.",
+      "translation": "Саме того дня я вперше отримав нагоду стежити за розмовою про крикет."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to change the subject politely.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було ввічливо змінити тему."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to understand another viewpoint.",
+      "translation": "Схоже, я недооцінив, наскільки важко зрозуміти чужу точку зору."
+    },
+    {
+      "example": "More people appear to have started listening without interrupting lately.",
+      "translation": "Здається, останнім часом більше людей почали слухати не перебиваючи."
+    },
+    {
+      "example": "We seem to have missed an opportunity to find common ground.",
+      "translation": "Схоже, ми пропустили нагоду знайти спільну мову."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to listen without interrupting.",
+      "translation": "Мені треба було лише запитати когось, як слухати не перебиваючи."
+    },
+    {
+      "example": "All we had to do was find out whether we could follow a conversation about cricket.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми стежити за розмовою про крикет."
+    },
+    {
+      "example": "All they had to do was give us a chance to change the subject politely.",
+      "translation": "Їм треба було лише дати нам можливість ввічливо змінити тему."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to understand another viewpoint myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував зрозуміти чужу точку зору, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that I asked a question to keep him talking.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що я поставив запитання, щоб підтримати розмову."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to change the subject politely.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо ввічливо змінити тему."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether different opinions are still respected in our group.",
+      "translation": "Не можу сказати напевно, чи різні думки досі поважають у нашій групі."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to share a personal story sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати поділитися особистою історією."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to listen without interrupting regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно слухати не перебиваючи."
+    }
+  ]
+}

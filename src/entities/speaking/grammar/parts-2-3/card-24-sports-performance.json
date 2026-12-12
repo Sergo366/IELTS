@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to race in front of a large crowd once.",
+      "translation": "Мені якось випала нагода взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to watch the team warm up.",
+      "translation": "Я часто замислювався, як це — подивитися на розминку команди."
+    },
+    {
+      "example": "I’ve always wanted to know how to judge the right moment to accelerate.",
+      "translation": "Я завжди хотів знати, як вибрати мить для прискорення."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "She overtook two runners on the final bend.",
+      "translation": "На останньому повороті вона обігнала двох бігунок."
+    },
+    {
+      "example": "The crowd rose to its feet.",
+      "translation": "Глядачі підвелися з місць."
+    },
+    {
+      "example": "That day I learnt how to analyse a race recording.",
+      "translation": "Того дня я дізнався, як аналізувати запис забігу."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think technology has changed the way athletes train.",
+      "translation": "Я думаю, що технології змінили підхід спортсменів до тренувань."
+    },
+    {
+      "example": "I believe expensive equipment can give athletes an advantage.",
+      "translation": "Я вважаю, що дороге спорядження може давати спортсменам перевагу."
+    },
+    {
+      "example": "I think it helps to analyse a race recording.",
+      "translation": "Думаю, корисно аналізувати запис забігу."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to judge the right moment to accelerate.",
+      "translation": "Трохи попрактикувавшись, можна навчитися вибрати мить для прискорення."
+    },
+    {
+      "example": "You can always ask someone to help you race in front of a large crowd.",
+      "translation": "Завжди можна попросити когось допомогти взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "A good example can show people how to understand the tactics.",
+      "translation": "Вдалий приклад може показати людям, як зрозуміти тактику."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because she overtook two runners on the final bend.",
+      "translation": "Я пам’ятаю той день, бо на останньому повороті вона обігнала двох бігунок."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day the crowd rose to its feet.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли глядачі підвелися з місць."
+    },
+    {
+      "example": "I say that because technology has changed the way athletes train.",
+      "translation": "Я кажу так, тому що технології змінили підхід спортсменів до тренувань."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time she overtook two runners on the final bend when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як на останньому повороті вона обігнала двох бігунок, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to analyse a race recording.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як аналізувати запис забігу."
+    },
+    {
+      "example": "I was trying to judge the right moment to accelerate when my friend called.",
+      "translation": "Я саме намагався вибрати мить для прискорення, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to race in front of a large crowd, I’ll take it.",
+      "translation": "Якщо мені випаде нагода взяти участь у забігу перед великою публікою, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to judge the right moment to accelerate, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як вибрати мить для прискорення, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to see the action up close.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо побачити змагання зблизька."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind practising finishing sprints now and then.",
+      "translation": "Я не проти час від часу відпрацьовувати фінішні ривки."
+    },
+    {
+      "example": "I don’t mind helping a friend analyse a race recording.",
+      "translation": "Я не проти допомогти другові аналізувати запис забігу."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to judge the right moment to accelerate.",
+      "translation": "Я не проти, коли мене запитують, як я навчився вибрати мить для прискорення."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to judge the right moment to accelerate.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як вибрати мить для прискорення."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to race in front of a large crowd.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "We asked around to find out how to analyse a race recording.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як аналізувати запис забігу."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to understand the tactics first.",
+      "translation": "Думаю, початківцям слід спершу навчитися зрозуміти тактику."
+    },
+    {
+      "example": "People should have a chance to practise finishing sprints.",
+      "translation": "Люди повинні мати можливість відпрацьовувати фінішні ривки."
+    },
+    {
+      "example": "I think people should be encouraged to analyse a race recording.",
+      "translation": "Я вважаю, що варто заохочувати людей аналізувати запис забігу."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about racing in front of a large crowd for a while.",
+      "translation": "Я вже певний час подумую про те, щоб взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "We’ve been learning how to judge the right moment to accelerate together.",
+      "translation": "Останнім часом ми разом учимося вибрати мить для прискорення."
+    },
+    {
+      "example": "People have been asking how to analyse a race recording.",
+      "translation": "Останнім часом люди запитують, як аналізувати запис забігу."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to judge the right moment to accelerate.",
+      "translation": "Вона показала мені, як вибрати мить для прискорення."
+    },
+    {
+      "example": "I’m still figuring out how to understand the tactics.",
+      "translation": "Я досі з’ясовую, як зрозуміти тактику."
+    },
+    {
+      "example": "I asked a friend how to analyse a race recording.",
+      "translation": "Я запитав друга, як аналізувати запис забігу."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d race in front of a large crowd.",
+      "translation": "Якби мені випала нагода, я б спробував взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "I’d find it easier to judge the right moment to accelerate if I had some guidance.",
+      "translation": "Мені було б легше вибрати мить для прискорення, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to analyse a race recording.",
+      "translation": "На їхньому місці я б спробував аналізувати запис забігу."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Practising finishing sprints takes time.",
+      "translation": "Щоб відпрацьовувати фінішні ривки, потрібен час."
+    },
+    {
+      "example": "Analysing a race recording is a good starting point.",
+      "translation": "Для початку добре було б аналізувати запис забігу."
+    },
+    {
+      "example": "Learning to judge the right moment to accelerate can make a real difference.",
+      "translation": "Уміння вибрати мить для прискорення може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When she overtook two runners on the final bend, I was genuinely surprised.",
+      "translation": "Коли на останньому повороті вона обігнала двох бігунок, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when the crowd rose to its feet.",
+      "translation": "Я пам’ятаю свої відчуття, коли глядачі підвелися з місць."
+    },
+    {
+      "example": "When I got the chance to race in front of a large crowd, I took it.",
+      "translation": "Коли мені випала нагода взяти участь у забігу перед великою публікою, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Race times are usually recorded electronically.",
+      "translation": "Час забігу зазвичай фіксують електронно."
+    },
+    {
+      "example": "In some places, people are encouraged to analyse a race recording.",
+      "translation": "Подекуди людей заохочують аналізувати запис забігу."
+    },
+    {
+      "example": "In our group, time is set aside to analyse a race recording.",
+      "translation": "У нашій групі виділяють час на те, щоб аналізувати запис забігу."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to race in front of a large crowd before that day.",
+      "translation": "До того дня я ніколи не пробував взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "By then, we’d already decided to see the action up close.",
+      "translation": "На той час ми вже вирішили побачити змагання зблизька."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to understand the tactics.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко зрозуміти тактику."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to race in front of a large crowd.",
+      "translation": "Я знаю людину, якій вдалося взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "The person who taught me to judge the right moment to accelerate was incredibly patient.",
+      "translation": "Людина, яка навчила мене вибрати мить для прискорення, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to analyse a race recording.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння аналізувати запис забігу."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "She overtook two runners on the final bend, which took me by surprise.",
+      "translation": "На останньому повороті вона обігнала двох бігунок, що мене здивувало."
+    },
+    {
+      "example": "The crowd rose to its feet, which I still remember clearly.",
+      "translation": "Глядачі підвелися з місць, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to watch the team warm up, which was new to me.",
+      "translation": "Мені випала нагода подивитися на розминку команди, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to judge the right moment to accelerate.",
+      "translation": "Я надто хвилювався, щоб запитати, як вибрати мить для прискорення."
+    },
+    {
+      "example": "We were lucky enough to race in front of a large crowd.",
+      "translation": "Нам пощастило взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "Some people are too busy to practise finishing sprints regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно відпрацьовувати фінішні ривки."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to race in front of a large crowd.",
+      "translation": "Якби я мав більше часу, то спробував би взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to understand the tactics.",
+      "translation": "Я почувався б упевненіше, якби знав, як зрозуміти тактику."
+    },
+    {
+      "example": "If someone had offered to show me how to analyse a race recording, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як аналізувати запис забігу, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to judge the right moment to accelerate earlier.",
+      "translation": "Шкода, що я раніше не навчився вибрати мить для прискорення."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to watch the team warm up.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою подивитися на розминку команди."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to practise finishing sprints.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб відпрацьовувати фінішні ривки."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment she overtook two runners on the final bend.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли на останньому повороті вона обігнала двох бігунок."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to race in front of a large crowd.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "Even though it takes effort to understand the tactics, I think it’s worth it.",
+      "translation": "Хоча для того, щоб зрозуміти тактику, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to see the action up close.",
+      "translation": "Друг заохотив мене побачити змагання зблизька."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to analyse a race recording.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися аналізувати запис забігу."
+    },
+    {
+      "example": "I’d encourage others to learn how to judge the right moment to accelerate.",
+      "translation": "Я б заохотив інших навчитися вибрати мить для прискорення."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that technology has changed the way athletes train.",
+      "translation": "Мені здається, що технології змінили підхід спортсменів до тренувань."
+    },
+    {
+      "example": "From what I’ve seen, it appears that expensive equipment can give athletes an advantage.",
+      "translation": "З того, що я бачив, здається, що дороге спорядження може давати спортсменам перевагу."
+    },
+    {
+      "example": "It seems that more people are starting to practise finishing sprints.",
+      "translation": "Схоже, дедалі більше людей починають відпрацьовувати фінішні ривки."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you practise finishing sprints, the easier it gets to judge the right moment to accelerate.",
+      "translation": "Що частіше вдається відпрацьовувати фінішні ривки, то легше вибрати мить для прискорення."
+    },
+    {
+      "example": "The more time I spend learning to understand the tactics, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися зрозуміти тактику, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to understand the tactics, the more independent they become.",
+      "translation": "Що раніше люди навчаються зрозуміти тактику, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me race in front of a large crowd.",
+      "translation": "Я міг би попросити когось допомогти мені взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "With more practice, I might have learnt to judge the right moment to accelerate sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б вибрати мить для прискорення."
+    },
+    {
+      "example": "We could have given people more time to analyse a race recording.",
+      "translation": "Ми могли б дати людям більше часу, щоб аналізувати запис забігу."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to race in front of a large crowd unless I felt ready.",
+      "translation": "Я б не пробував взяти участь у забігу перед великою публікою, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to judge the right moment to accelerate unless you know the basics.",
+      "translation": "Важко вибрати мить для прискорення, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to practise finishing sprints regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно відпрацьовувати фінішні ривки."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to judge the right moment to accelerate, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб вибрати мить для прискорення, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to race in front of a large crowd straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу взяти участь у забігу перед великою публікою, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to understand the tactics by watching, whereas others need practice.",
+      "translation": "Дехто вчиться зрозуміти тактику зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to analyse a race recording, but my plans changed.",
+      "translation": "Я збирався аналізувати запис забігу, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to see the action up close, but we ran out of time.",
+      "translation": "Ми збиралися побачити змагання зблизька, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to analyse a race recording, but someone beat me to it.",
+      "translation": "Я збирався запитати, як аналізувати запис забігу, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to judge the right moment to accelerate, I’d still need help today.",
+      "translation": "Якби я не навчився вибрати мить для прискорення, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to analyse a race recording.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як аналізувати запис забігу."
+    },
+    {
+      "example": "If we’d spent more time learning to understand the tactics, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися зрозуміти тактику, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to race in front of a large crowd.",
+      "translation": "Пам’ятаю, що мені дали можливість взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "I don’t recall having been taught how to understand the tactics.",
+      "translation": "Не пригадую, щоб мене вчили зрозуміти тактику."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to see the action up close.",
+      "translation": "Я вдячний за те, що мав можливість побачити змагання зблизька."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to race in front of a large crowd.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "People shouldn’t be expected to judge the right moment to accelerate without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть вибрати мить для прискорення без допомоги."
+    },
+    {
+      "example": "People could be shown how to analyse a race recording instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як аналізувати запис забігу, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that she overtook two runners on the final bend.",
+      "translation": "Мене здивувало саме те, що на останньому повороті вона обігнала двох бігунок."
+    },
+    {
+      "example": "What I remember most clearly is that the crowd rose to its feet.",
+      "translation": "Найчіткіше я пам’ятаю те, що глядачі підвелися з місць."
+    },
+    {
+      "example": "What worries me is how difficult it can be to understand the tactics.",
+      "translation": "Мене турбує те, наскільки важко буває зрозуміти тактику."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to judge the right moment to accelerate, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було вибрати мить для прискорення, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to practise finishing sprints.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб відпрацьовувати фінішні ривки."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to analyse a race recording.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб аналізувати запис забігу."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to race in front of a large crowd.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to understand the tactics.",
+      "translation": "Лише згодом я зрозумів, чому було так складно зрозуміти тактику."
+    },
+    {
+      "example": "Only later did it occur to me that technology has changed the way athletes train.",
+      "translation": "Лише згодом мені спало на думку, що технології змінили підхід спортсменів до тренувань."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to see the action up close.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб побачити змагання зблизька."
+    },
+    {
+      "example": "Had someone shown me how to judge the right moment to accelerate, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як вибрати мить для прискорення, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to race in front of a large crowd, we’d have taken it.",
+      "translation": "Якби нам дали нагоду взяти участь у забігу перед великою публікою, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say technology has changed the way athletes train.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що технології змінили підхід спортсменів до тренувань."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to judge the right moment to accelerate at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися вибрати мить для прискорення у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say expensive equipment can give athletes an advantage.",
+      "translation": "Якби довелося відповісти, я б сказав, що дороге спорядження може давати спортсменам перевагу."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to race in front of a large crowd, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу взяти участь у забігу перед великою публікою, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy practising finishing sprints, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається відпрацьовувати фінішні ривки, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to see the action up close, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу побачити змагання зблизька, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to judge the right moment to accelerate.",
+      "translation": "Вражає, як швидко люди можуть навчитися вибрати мить для прискорення."
+    },
+    {
+      "example": "It became clear to me that expensive equipment can give athletes an advantage.",
+      "translation": "Мені стало зрозуміло, що дороге спорядження може давати спортсменам перевагу."
+    },
+    {
+      "example": "It’s clear from my experience that technology has changed the way athletes train.",
+      "translation": "З мого досвіду очевидно, що технології змінили підхід спортсменів до тренувань."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when she overtook two runners on the final bend that I understood what was happening.",
+      "translation": "Лише коли на останньому повороті вона обігнала двох бігунок, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to race in front of a large crowd.",
+      "translation": "Саме того дня я вперше отримав нагоду взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to analyse a race recording.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було аналізувати запис забігу."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to judge the right moment to accelerate.",
+      "translation": "Схоже, я недооцінив, наскільки важко вибрати мить для прискорення."
+    },
+    {
+      "example": "More people appear to have started practising finishing sprints lately.",
+      "translation": "Здається, останнім часом більше людей почали відпрацьовувати фінішні ривки."
+    },
+    {
+      "example": "We seem to have missed an opportunity to see the action up close.",
+      "translation": "Схоже, ми пропустили нагоду побачити змагання зблизька."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to understand the tactics.",
+      "translation": "Мені треба було лише запитати когось, як зрозуміти тактику."
+    },
+    {
+      "example": "All we had to do was find out whether we could race in front of a large crowd.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми взяти участь у забігу перед великою публікою."
+    },
+    {
+      "example": "All they had to do was give us a chance to analyse a race recording.",
+      "translation": "Їм треба було лише дати нам можливість аналізувати запис забігу."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to judge the right moment to accelerate myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував вибрати мить для прискорення, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that the crowd rose to its feet.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що глядачі підвелися з місць."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to analyse a race recording.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо аналізувати запис забігу."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether race times are still recorded electronically.",
+      "translation": "Не можу сказати напевно, чи час забігу досі фіксують електронно."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to watch the team warm up sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати подивитися на розминку команди."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to practise finishing sprints regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно відпрацьовувати фінішні ривки."
+    }
+  ]
+}

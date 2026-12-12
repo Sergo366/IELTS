@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to explore a city without a car once.",
+      "translation": "Мені якось випала нагода оглянути місто без автомобіля."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to explore a new neighbourhood.",
+      "translation": "Я часто замислювався, як це — оглянути новий район."
+    },
+    {
+      "example": "I’ve always wanted to know how to navigate an unfamiliar city.",
+      "translation": "Я завжди хотів знати, як орієнтуватися в незнайомому місті."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "We crossed the city by tram in twenty minutes.",
+      "translation": "Ми перетнули місто трамваєм за двадцять хвилин."
+    },
+    {
+      "example": "We barely needed a taxi.",
+      "translation": "Нам майже не знадобилося таксі."
+    },
+    {
+      "example": "That day I learnt how to compare living costs.",
+      "translation": "Того дня я дізнався, як порівнювати вартість життя."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think good public transport improves everyday life.",
+      "translation": "Я думаю, що якісний громадський транспорт поліпшує повсякденне життя."
+    },
+    {
+      "example": "I believe housing costs keep rising.",
+      "translation": "Я вважаю, що вартість житла продовжує зростати."
+    },
+    {
+      "example": "I think it helps to compare living costs.",
+      "translation": "Думаю, корисно порівнювати вартість життя."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to navigate an unfamiliar city.",
+      "translation": "Трохи попрактикувавшись, можна навчитися орієнтуватися в незнайомому місті."
+    },
+    {
+      "example": "You can always ask someone to help you explore a city without a car.",
+      "translation": "Завжди можна попросити когось допомогти оглянути місто без автомобіля."
+    },
+    {
+      "example": "A good example can show people how to find a quiet street.",
+      "translation": "Вдалий приклад може показати людям, як знайти тиху вулицю."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because we crossed the city by tram in twenty minutes.",
+      "translation": "Я пам’ятаю той день, бо ми перетнули місто трамваєм за двадцять хвилин."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day we barely needed a taxi.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли нам майже не знадобилося таксі."
+    },
+    {
+      "example": "I say that because good public transport improves everyday life.",
+      "translation": "Я кажу так, тому що якісний громадський транспорт поліпшує повсякденне життя."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time we crossed the city by tram in twenty minutes when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як ми перетнули місто трамваєм за двадцять хвилин, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to compare living costs.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як порівнювати вартість життя."
+    },
+    {
+      "example": "I was trying to navigate an unfamiliar city when my friend called.",
+      "translation": "Я саме намагався орієнтуватися в незнайомому місті, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to explore a city without a car, I’ll take it.",
+      "translation": "Якщо мені випаде нагода оглянути місто без автомобіля, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to navigate an unfamiliar city, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як орієнтуватися в незнайомому місті, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to get around by tram.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо пересуватися трамваєм."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind using public transport now and then.",
+      "translation": "Я не проти час від часу користуватися громадським транспортом."
+    },
+    {
+      "example": "I don’t mind helping a friend compare living costs.",
+      "translation": "Я не проти допомогти другові порівнювати вартість життя."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to navigate an unfamiliar city.",
+      "translation": "Я не проти, коли мене запитують, як я навчився орієнтуватися в незнайомому місті."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to navigate an unfamiliar city.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як орієнтуватися в незнайомому місті."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to explore a city without a car.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби оглянути місто без автомобіля."
+    },
+    {
+      "example": "We asked around to find out how to compare living costs.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як порівнювати вартість життя."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to find a quiet street first.",
+      "translation": "Думаю, початківцям слід спершу навчитися знайти тиху вулицю."
+    },
+    {
+      "example": "People should have a chance to use public transport.",
+      "translation": "Люди повинні мати можливість користуватися громадським транспортом."
+    },
+    {
+      "example": "I think people should be encouraged to compare living costs.",
+      "translation": "Я вважаю, що варто заохочувати людей порівнювати вартість життя."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about exploring a city without a car for a while.",
+      "translation": "Я вже певний час подумую про те, щоб оглянути місто без автомобіля."
+    },
+    {
+      "example": "We’ve been learning how to navigate an unfamiliar city together.",
+      "translation": "Останнім часом ми разом учимося орієнтуватися в незнайомому місті."
+    },
+    {
+      "example": "People have been asking how to compare living costs.",
+      "translation": "Останнім часом люди запитують, як порівнювати вартість життя."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to navigate an unfamiliar city.",
+      "translation": "Вона показала мені, як орієнтуватися в незнайомому місті."
+    },
+    {
+      "example": "I’m still figuring out how to find a quiet street.",
+      "translation": "Я досі з’ясовую, як знайти тиху вулицю."
+    },
+    {
+      "example": "I asked a friend how to compare living costs.",
+      "translation": "Я запитав друга, як порівнювати вартість життя."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d explore a city without a car.",
+      "translation": "Якби мені випала нагода, я б спробував оглянути місто без автомобіля."
+    },
+    {
+      "example": "I’d find it easier to navigate an unfamiliar city if I had some guidance.",
+      "translation": "Мені було б легше орієнтуватися в незнайомому місті, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to compare living costs.",
+      "translation": "На їхньому місці я б спробував порівнювати вартість життя."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Using public transport takes time.",
+      "translation": "Щоб користуватися громадським транспортом, потрібен час."
+    },
+    {
+      "example": "Comparing living costs is a good starting point.",
+      "translation": "Для початку добре було б порівнювати вартість життя."
+    },
+    {
+      "example": "Learning to navigate an unfamiliar city can make a real difference.",
+      "translation": "Уміння орієнтуватися в незнайомому місті може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When we crossed the city by tram in twenty minutes, I was genuinely surprised.",
+      "translation": "Коли ми перетнули місто трамваєм за двадцять хвилин, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when we barely needed a taxi.",
+      "translation": "Я пам’ятаю свої відчуття, коли нам майже не знадобилося таксі."
+    },
+    {
+      "example": "When I got the chance to explore a city without a car, I took it.",
+      "translation": "Коли мені випала нагода оглянути місто без автомобіля, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Tram stops are usually announced in two languages.",
+      "translation": "Трамвайні зупинки зазвичай оголошують двома мовами."
+    },
+    {
+      "example": "In some places, people are encouraged to compare living costs.",
+      "translation": "Подекуди людей заохочують порівнювати вартість життя."
+    },
+    {
+      "example": "In our group, time is set aside to compare living costs.",
+      "translation": "У нашій групі виділяють час на те, щоб порівнювати вартість життя."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to explore a city without a car before that day.",
+      "translation": "До того дня я ніколи не пробував оглянути місто без автомобіля."
+    },
+    {
+      "example": "By then, we’d already decided to get around by tram.",
+      "translation": "На той час ми вже вирішили пересуватися трамваєм."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to find a quiet street.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко знайти тиху вулицю."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to explore a city without a car.",
+      "translation": "Я знаю людину, якій вдалося оглянути місто без автомобіля."
+    },
+    {
+      "example": "The person who taught me to navigate an unfamiliar city was incredibly patient.",
+      "translation": "Людина, яка навчила мене орієнтуватися в незнайомому місті, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to compare living costs.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння порівнювати вартість життя."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "We crossed the city by tram in twenty minutes, which took me by surprise.",
+      "translation": "Ми перетнули місто трамваєм за двадцять хвилин, що мене здивувало."
+    },
+    {
+      "example": "We barely needed a taxi, which I still remember clearly.",
+      "translation": "Нам майже не знадобилося таксі, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to explore a new neighbourhood, which was new to me.",
+      "translation": "Мені випала нагода оглянути новий район, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to navigate an unfamiliar city.",
+      "translation": "Я надто хвилювався, щоб запитати, як орієнтуватися в незнайомому місті."
+    },
+    {
+      "example": "We were lucky enough to explore a city without a car.",
+      "translation": "Нам пощастило оглянути місто без автомобіля."
+    },
+    {
+      "example": "Some people are too busy to use public transport regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно користуватися громадським транспортом."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to explore a city without a car.",
+      "translation": "Якби я мав більше часу, то спробував би оглянути місто без автомобіля."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to find a quiet street.",
+      "translation": "Я почувався б упевненіше, якби знав, як знайти тиху вулицю."
+    },
+    {
+      "example": "If someone had offered to show me how to compare living costs, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як порівнювати вартість життя, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to navigate an unfamiliar city earlier.",
+      "translation": "Шкода, що я раніше не навчився орієнтуватися в незнайомому місті."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to explore a new neighbourhood.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою оглянути новий район."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to use public transport.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб користуватися громадським транспортом."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment we crossed the city by tram in twenty minutes.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли ми перетнули місто трамваєм за двадцять хвилин."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to explore a city without a car.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося оглянути місто без автомобіля."
+    },
+    {
+      "example": "Even though it takes effort to find a quiet street, I think it’s worth it.",
+      "translation": "Хоча для того, щоб знайти тиху вулицю, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to get around by tram.",
+      "translation": "Друг заохотив мене пересуватися трамваєм."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to compare living costs.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися порівнювати вартість життя."
+    },
+    {
+      "example": "I’d encourage others to learn how to navigate an unfamiliar city.",
+      "translation": "Я б заохотив інших навчитися орієнтуватися в незнайомому місті."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that good public transport improves everyday life.",
+      "translation": "Мені здається, що якісний громадський транспорт поліпшує повсякденне життя."
+    },
+    {
+      "example": "From what I’ve seen, it appears that housing costs keep rising.",
+      "translation": "З того, що я бачив, здається, що вартість житла продовжує зростати."
+    },
+    {
+      "example": "It seems that more people are starting to use public transport.",
+      "translation": "Схоже, дедалі більше людей починають користуватися громадським транспортом."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you use public transport, the easier it gets to navigate an unfamiliar city.",
+      "translation": "Що частіше вдається користуватися громадським транспортом, то легше орієнтуватися в незнайомому місті."
+    },
+    {
+      "example": "The more time I spend learning to find a quiet street, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися знайти тиху вулицю, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to find a quiet street, the more independent they become.",
+      "translation": "Що раніше люди навчаються знайти тиху вулицю, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me explore a city without a car.",
+      "translation": "Я міг би попросити когось допомогти мені оглянути місто без автомобіля."
+    },
+    {
+      "example": "With more practice, I might have learnt to navigate an unfamiliar city sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б орієнтуватися в незнайомому місті."
+    },
+    {
+      "example": "We could have given people more time to compare living costs.",
+      "translation": "Ми могли б дати людям більше часу, щоб порівнювати вартість життя."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to explore a city without a car unless I felt ready.",
+      "translation": "Я б не пробував оглянути місто без автомобіля, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to navigate an unfamiliar city unless you know the basics.",
+      "translation": "Важко орієнтуватися в незнайомому місті, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to use public transport regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно користуватися громадським транспортом."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to navigate an unfamiliar city, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб орієнтуватися в незнайомому місті, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to explore a city without a car straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу оглянути місто без автомобіля, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to find a quiet street by watching, whereas others need practice.",
+      "translation": "Дехто вчиться знайти тиху вулицю зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to compare living costs, but my plans changed.",
+      "translation": "Я збирався порівнювати вартість життя, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to get around by tram, but we ran out of time.",
+      "translation": "Ми збиралися пересуватися трамваєм, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to compare living costs, but someone beat me to it.",
+      "translation": "Я збирався запитати, як порівнювати вартість життя, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to navigate an unfamiliar city, I’d still need help today.",
+      "translation": "Якби я не навчився орієнтуватися в незнайомому місті, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to compare living costs.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як порівнювати вартість життя."
+    },
+    {
+      "example": "If we’d spent more time learning to find a quiet street, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися знайти тиху вулицю, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to explore a city without a car.",
+      "translation": "Пам’ятаю, що мені дали можливість оглянути місто без автомобіля."
+    },
+    {
+      "example": "I don’t recall having been taught how to find a quiet street.",
+      "translation": "Не пригадую, щоб мене вчили знайти тиху вулицю."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to get around by tram.",
+      "translation": "Я вдячний за те, що мав можливість пересуватися трамваєм."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to explore a city without a car.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість оглянути місто без автомобіля."
+    },
+    {
+      "example": "People shouldn’t be expected to navigate an unfamiliar city without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть орієнтуватися в незнайомому місті без допомоги."
+    },
+    {
+      "example": "People could be shown how to compare living costs instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як порівнювати вартість життя, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that we crossed the city by tram in twenty minutes.",
+      "translation": "Мене здивувало саме те, що ми перетнули місто трамваєм за двадцять хвилин."
+    },
+    {
+      "example": "What I remember most clearly is that we barely needed a taxi.",
+      "translation": "Найчіткіше я пам’ятаю те, що нам майже не знадобилося таксі."
+    },
+    {
+      "example": "What worries me is how difficult it can be to find a quiet street.",
+      "translation": "Мене турбує те, наскільки важко буває знайти тиху вулицю."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to navigate an unfamiliar city, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було орієнтуватися в незнайомому місті, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to use public transport.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб користуватися громадським транспортом."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to compare living costs.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб порівнювати вартість життя."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to explore a city without a car.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість оглянути місто без автомобіля."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to find a quiet street.",
+      "translation": "Лише згодом я зрозумів, чому було так складно знайти тиху вулицю."
+    },
+    {
+      "example": "Only later did it occur to me that good public transport improves everyday life.",
+      "translation": "Лише згодом мені спало на думку, що якісний громадський транспорт поліпшує повсякденне життя."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to get around by tram.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб пересуватися трамваєм."
+    },
+    {
+      "example": "Had someone shown me how to navigate an unfamiliar city, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як орієнтуватися в незнайомому місті, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to explore a city without a car, we’d have taken it.",
+      "translation": "Якби нам дали нагоду оглянути місто без автомобіля, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say good public transport improves everyday life.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що якісний громадський транспорт поліпшує повсякденне життя."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to navigate an unfamiliar city at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися орієнтуватися в незнайомому місті у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say housing costs keep rising.",
+      "translation": "Якби довелося відповісти, я б сказав, що вартість житла продовжує зростати."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to explore a city without a car, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу оглянути місто без автомобіля, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy using public transport, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається користуватися громадським транспортом, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to get around by tram, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу пересуватися трамваєм, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to navigate an unfamiliar city.",
+      "translation": "Вражає, як швидко люди можуть навчитися орієнтуватися в незнайомому місті."
+    },
+    {
+      "example": "It became clear to me that housing costs keep rising.",
+      "translation": "Мені стало зрозуміло, що вартість житла продовжує зростати."
+    },
+    {
+      "example": "It’s clear from my experience that good public transport improves everyday life.",
+      "translation": "З мого досвіду очевидно, що якісний громадський транспорт поліпшує повсякденне життя."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when we crossed the city by tram in twenty minutes that I understood what was happening.",
+      "translation": "Лише коли ми перетнули місто трамваєм за двадцять хвилин, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to explore a city without a car.",
+      "translation": "Саме того дня я вперше отримав нагоду оглянути місто без автомобіля."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to compare living costs.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було порівнювати вартість життя."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to navigate an unfamiliar city.",
+      "translation": "Схоже, я недооцінив, наскільки важко орієнтуватися в незнайомому місті."
+    },
+    {
+      "example": "More people appear to have started using public transport lately.",
+      "translation": "Здається, останнім часом більше людей почали користуватися громадським транспортом."
+    },
+    {
+      "example": "We seem to have missed an opportunity to get around by tram.",
+      "translation": "Схоже, ми пропустили нагоду пересуватися трамваєм."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to find a quiet street.",
+      "translation": "Мені треба було лише запитати когось, як знайти тиху вулицю."
+    },
+    {
+      "example": "All we had to do was find out whether we could explore a city without a car.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми оглянути місто без автомобіля."
+    },
+    {
+      "example": "All they had to do was give us a chance to compare living costs.",
+      "translation": "Їм треба було лише дати нам можливість порівнювати вартість життя."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to navigate an unfamiliar city myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував орієнтуватися в незнайомому місті, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that we barely needed a taxi.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що нам майже не знадобилося таксі."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to compare living costs.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо порівнювати вартість життя."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether tram stops are still announced in two languages.",
+      "translation": "Не можу сказати напевно, чи трамвайні зупинки досі оголошують двома мовами."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to explore a new neighbourhood sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати оглянути новий район."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to use public transport regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно користуватися громадським транспортом."
+    }
+  ]
+}

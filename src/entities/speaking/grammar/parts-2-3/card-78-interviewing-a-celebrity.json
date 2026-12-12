@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to interview a well-known actor once.",
+      "translation": "Мені якось випала нагода взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to meet a presenter.",
+      "translation": "Я часто замислювався, як це — познайомитися з ведучим."
+    },
+    {
+      "example": "I’ve always wanted to know how to ask good follow-up questions.",
+      "translation": "Я завжди хотів знати, як ставити вдалі уточнювальні запитання."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "The actor asked me a question in return.",
+      "translation": "Актор поставив мені зустрічне запитання."
+    },
+    {
+      "example": "We ended up talking about school.",
+      "translation": "Зрештою ми почали говорити про школу."
+    },
+    {
+      "example": "That day I learnt how to respect personal boundaries.",
+      "translation": "Того дня я дізнався, як поважати особисті межі."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think even famous people need privacy.",
+      "translation": "Я думаю, що навіть відомим людям потрібен особистий простір."
+    },
+    {
+      "example": "I believe good interviewers know when to listen.",
+      "translation": "Я вважаю, що хороші інтерв’юери знають, коли треба слухати."
+    },
+    {
+      "example": "I think it helps to respect personal boundaries.",
+      "translation": "Думаю, корисно поважати особисті межі."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to ask good follow-up questions.",
+      "translation": "Трохи попрактикувавшись, можна навчитися ставити вдалі уточнювальні запитання."
+    },
+    {
+      "example": "You can always ask someone to help you interview a well-known actor.",
+      "translation": "Завжди можна попросити когось допомогти взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "A good example can show people how to ask a follow-up question.",
+      "translation": "Вдалий приклад може показати людям, як поставити уточнювальне запитання."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because the actor asked me a question in return.",
+      "translation": "Я пам’ятаю той день, бо актор поставив мені зустрічне запитання."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day we ended up talking about school.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли зрештою ми почали говорити про школу."
+    },
+    {
+      "example": "I say that because even famous people need privacy.",
+      "translation": "Я кажу так, тому що навіть відомим людям потрібен особистий простір."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time the actor asked me a question in return when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як актор поставив мені зустрічне запитання, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to respect personal boundaries.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як поважати особисті межі."
+    },
+    {
+      "example": "I was trying to ask good follow-up questions when my friend called.",
+      "translation": "Я саме намагався ставити вдалі уточнювальні запитання, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to interview a well-known actor, I’ll take it.",
+      "translation": "Якщо мені випаде нагода взяти інтерв’ю у відомого актора, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to ask good follow-up questions, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як ставити вдалі уточнювальні запитання, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to speak in front of a camera.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо говорити перед камерою."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind interviewing different people now and then.",
+      "translation": "Я не проти час від часу брати інтерв’ю в різних людей."
+    },
+    {
+      "example": "I don’t mind helping a friend respect personal boundaries.",
+      "translation": "Я не проти допомогти другові поважати особисті межі."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to ask good follow-up questions.",
+      "translation": "Я не проти, коли мене запитують, як я навчився ставити вдалі уточнювальні запитання."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to ask good follow-up questions.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як ставити вдалі уточнювальні запитання."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to interview a well-known actor.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "We asked around to find out how to respect personal boundaries.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як поважати особисті межі."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to ask a follow-up question first.",
+      "translation": "Думаю, початківцям слід спершу навчитися поставити уточнювальне запитання."
+    },
+    {
+      "example": "People should have a chance to interview different people.",
+      "translation": "Люди повинні мати можливість брати інтерв’ю в різних людей."
+    },
+    {
+      "example": "I think people should be encouraged to respect personal boundaries.",
+      "translation": "Я вважаю, що варто заохочувати людей поважати особисті межі."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about interviewing a well-known actor for a while.",
+      "translation": "Я вже певний час подумую про те, щоб взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "We’ve been learning how to ask good follow-up questions together.",
+      "translation": "Останнім часом ми разом учимося ставити вдалі уточнювальні запитання."
+    },
+    {
+      "example": "People have been asking how to respect personal boundaries.",
+      "translation": "Останнім часом люди запитують, як поважати особисті межі."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to ask good follow-up questions.",
+      "translation": "Вона показала мені, як ставити вдалі уточнювальні запитання."
+    },
+    {
+      "example": "I’m still figuring out how to ask a follow-up question.",
+      "translation": "Я досі з’ясовую, як поставити уточнювальне запитання."
+    },
+    {
+      "example": "I asked a friend how to respect personal boundaries.",
+      "translation": "Я запитав друга, як поважати особисті межі."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d interview a well-known actor.",
+      "translation": "Якби мені випала нагода, я б спробував взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "I’d find it easier to ask good follow-up questions if I had some guidance.",
+      "translation": "Мені було б легше ставити вдалі уточнювальні запитання, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to respect personal boundaries.",
+      "translation": "На їхньому місці я б спробував поважати особисті межі."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Interviewing different people takes time.",
+      "translation": "Щоб брати інтерв’ю в різних людей, потрібен час."
+    },
+    {
+      "example": "Respecting personal boundaries is a good starting point.",
+      "translation": "Для початку добре було б поважати особисті межі."
+    },
+    {
+      "example": "Learning to ask good follow-up questions can make a real difference.",
+      "translation": "Уміння ставити вдалі уточнювальні запитання може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When the actor asked me a question in return, I was genuinely surprised.",
+      "translation": "Коли актор поставив мені зустрічне запитання, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when we ended up talking about school.",
+      "translation": "Я пам’ятаю свої відчуття, коли зрештою ми почали говорити про школу."
+    },
+    {
+      "example": "When I got the chance to interview a well-known actor, I took it.",
+      "translation": "Коли мені випала нагода взяти інтерв’ю у відомого актора, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Personal questions are usually agreed in advance.",
+      "translation": "Особисті запитання зазвичай узгоджують заздалегідь."
+    },
+    {
+      "example": "In some places, people are encouraged to respect personal boundaries.",
+      "translation": "Подекуди людей заохочують поважати особисті межі."
+    },
+    {
+      "example": "In our group, time is set aside to respect personal boundaries.",
+      "translation": "У нашій групі виділяють час на те, щоб поважати особисті межі."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to interview a well-known actor before that day.",
+      "translation": "До того дня я ніколи не пробував взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "By then, we’d already decided to speak in front of a camera.",
+      "translation": "На той час ми вже вирішили говорити перед камерою."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to ask a follow-up question.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко поставити уточнювальне запитання."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to interview a well-known actor.",
+      "translation": "Я знаю людину, якій вдалося взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "The person who taught me to ask good follow-up questions was incredibly patient.",
+      "translation": "Людина, яка навчила мене ставити вдалі уточнювальні запитання, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to respect personal boundaries.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння поважати особисті межі."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "The actor asked me a question in return, which took me by surprise.",
+      "translation": "Актор поставив мені зустрічне запитання, що мене здивувало."
+    },
+    {
+      "example": "We ended up talking about school, which I still remember clearly.",
+      "translation": "Зрештою ми почали говорити про школу, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to meet a presenter, which was new to me.",
+      "translation": "Мені випала нагода познайомитися з ведучим, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to ask good follow-up questions.",
+      "translation": "Я надто хвилювався, щоб запитати, як ставити вдалі уточнювальні запитання."
+    },
+    {
+      "example": "We were lucky enough to interview a well-known actor.",
+      "translation": "Нам пощастило взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "Some people are too busy to interview different people regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно брати інтерв’ю в різних людей."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to interview a well-known actor.",
+      "translation": "Якби я мав більше часу, то спробував би взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to ask a follow-up question.",
+      "translation": "Я почувався б упевненіше, якби знав, як поставити уточнювальне запитання."
+    },
+    {
+      "example": "If someone had offered to show me how to respect personal boundaries, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як поважати особисті межі, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to ask good follow-up questions earlier.",
+      "translation": "Шкода, що я раніше не навчився ставити вдалі уточнювальні запитання."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to meet a presenter.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою познайомитися з ведучим."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to interview different people.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб брати інтерв’ю в різних людей."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment the actor asked me a question in return.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли актор поставив мені зустрічне запитання."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to interview a well-known actor.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "Even though it takes effort to ask a follow-up question, I think it’s worth it.",
+      "translation": "Хоча для того, щоб поставити уточнювальне запитання, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to speak in front of a camera.",
+      "translation": "Друг заохотив мене говорити перед камерою."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to respect personal boundaries.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися поважати особисті межі."
+    },
+    {
+      "example": "I’d encourage others to learn how to ask good follow-up questions.",
+      "translation": "Я б заохотив інших навчитися ставити вдалі уточнювальні запитання."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that even famous people need privacy.",
+      "translation": "Мені здається, що навіть відомим людям потрібен особистий простір."
+    },
+    {
+      "example": "From what I’ve seen, it appears that good interviewers know when to listen.",
+      "translation": "З того, що я бачив, здається, що хороші інтерв’юери знають, коли треба слухати."
+    },
+    {
+      "example": "It seems that more people are starting to interview different people.",
+      "translation": "Схоже, дедалі більше людей починають брати інтерв’ю в різних людей."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you interview different people, the easier it gets to ask good follow-up questions.",
+      "translation": "Що частіше вдається брати інтерв’ю в різних людей, то легше ставити вдалі уточнювальні запитання."
+    },
+    {
+      "example": "The more time I spend learning to ask a follow-up question, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися поставити уточнювальне запитання, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to ask a follow-up question, the more independent they become.",
+      "translation": "Що раніше люди навчаються поставити уточнювальне запитання, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me interview a well-known actor.",
+      "translation": "Я міг би попросити когось допомогти мені взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "With more practice, I might have learnt to ask good follow-up questions sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б ставити вдалі уточнювальні запитання."
+    },
+    {
+      "example": "We could have given people more time to respect personal boundaries.",
+      "translation": "Ми могли б дати людям більше часу, щоб поважати особисті межі."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to interview a well-known actor unless I felt ready.",
+      "translation": "Я б не пробував взяти інтерв’ю у відомого актора, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to ask good follow-up questions unless you know the basics.",
+      "translation": "Важко ставити вдалі уточнювальні запитання, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to interview different people regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно брати інтерв’ю в різних людей."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to ask good follow-up questions, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб ставити вдалі уточнювальні запитання, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to interview a well-known actor straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу взяти інтерв’ю у відомого актора, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to ask a follow-up question by watching, whereas others need practice.",
+      "translation": "Дехто вчиться поставити уточнювальне запитання зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to respect personal boundaries, but my plans changed.",
+      "translation": "Я збирався поважати особисті межі, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to speak in front of a camera, but we ran out of time.",
+      "translation": "Ми збиралися говорити перед камерою, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to respect personal boundaries, but someone beat me to it.",
+      "translation": "Я збирався запитати, як поважати особисті межі, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to ask good follow-up questions, I’d still need help today.",
+      "translation": "Якби я не навчився ставити вдалі уточнювальні запитання, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to respect personal boundaries.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як поважати особисті межі."
+    },
+    {
+      "example": "If we’d spent more time learning to ask a follow-up question, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися поставити уточнювальне запитання, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to interview a well-known actor.",
+      "translation": "Пам’ятаю, що мені дали можливість взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "I don’t recall having been taught how to ask a follow-up question.",
+      "translation": "Не пригадую, щоб мене вчили поставити уточнювальне запитання."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to speak in front of a camera.",
+      "translation": "Я вдячний за те, що мав можливість говорити перед камерою."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to interview a well-known actor.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "People shouldn’t be expected to ask good follow-up questions without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть ставити вдалі уточнювальні запитання без допомоги."
+    },
+    {
+      "example": "People could be shown how to respect personal boundaries instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як поважати особисті межі, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that the actor asked me a question in return.",
+      "translation": "Мене здивувало саме те, що актор поставив мені зустрічне запитання."
+    },
+    {
+      "example": "What I remember most clearly is that we ended up talking about school.",
+      "translation": "Найчіткіше я пам’ятаю те, що зрештою ми почали говорити про школу."
+    },
+    {
+      "example": "What worries me is how difficult it can be to ask a follow-up question.",
+      "translation": "Мене турбує те, наскільки важко буває поставити уточнювальне запитання."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to ask good follow-up questions, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було ставити вдалі уточнювальні запитання, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to interview different people.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб брати інтерв’ю в різних людей."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to respect personal boundaries.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб поважати особисті межі."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to interview a well-known actor.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to ask a follow-up question.",
+      "translation": "Лише згодом я зрозумів, чому було так складно поставити уточнювальне запитання."
+    },
+    {
+      "example": "Only later did it occur to me that even famous people need privacy.",
+      "translation": "Лише згодом мені спало на думку, що навіть відомим людям потрібен особистий простір."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to speak in front of a camera.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб говорити перед камерою."
+    },
+    {
+      "example": "Had someone shown me how to ask good follow-up questions, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як ставити вдалі уточнювальні запитання, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to interview a well-known actor, we’d have taken it.",
+      "translation": "Якби нам дали нагоду взяти інтерв’ю у відомого актора, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say even famous people need privacy.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що навіть відомим людям потрібен особистий простір."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to ask good follow-up questions at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися ставити вдалі уточнювальні запитання у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say good interviewers know when to listen.",
+      "translation": "Якби довелося відповісти, я б сказав, що хороші інтерв’юери знають, коли треба слухати."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to interview a well-known actor, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу взяти інтерв’ю у відомого актора, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy interviewing different people, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається брати інтерв’ю в різних людей, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to speak in front of a camera, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу говорити перед камерою, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to ask good follow-up questions.",
+      "translation": "Вражає, як швидко люди можуть навчитися ставити вдалі уточнювальні запитання."
+    },
+    {
+      "example": "It became clear to me that good interviewers know when to listen.",
+      "translation": "Мені стало зрозуміло, що хороші інтерв’юери знають, коли треба слухати."
+    },
+    {
+      "example": "It’s clear from my experience that even famous people need privacy.",
+      "translation": "З мого досвіду очевидно, що навіть відомим людям потрібен особистий простір."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when the actor asked me a question in return that I understood what was happening.",
+      "translation": "Лише коли актор поставив мені зустрічне запитання, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to interview a well-known actor.",
+      "translation": "Саме того дня я вперше отримав нагоду взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to respect personal boundaries.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було поважати особисті межі."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to ask good follow-up questions.",
+      "translation": "Схоже, я недооцінив, наскільки важко ставити вдалі уточнювальні запитання."
+    },
+    {
+      "example": "More people appear to have started interviewing different people lately.",
+      "translation": "Здається, останнім часом більше людей почали брати інтерв’ю в різних людей."
+    },
+    {
+      "example": "We seem to have missed an opportunity to speak in front of a camera.",
+      "translation": "Схоже, ми пропустили нагоду говорити перед камерою."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to ask a follow-up question.",
+      "translation": "Мені треба було лише запитати когось, як поставити уточнювальне запитання."
+    },
+    {
+      "example": "All we had to do was find out whether we could interview a well-known actor.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми взяти інтерв’ю у відомого актора."
+    },
+    {
+      "example": "All they had to do was give us a chance to respect personal boundaries.",
+      "translation": "Їм треба було лише дати нам можливість поважати особисті межі."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to ask good follow-up questions myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував ставити вдалі уточнювальні запитання, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that we ended up talking about school.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що зрештою ми почали говорити про школу."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to respect personal boundaries.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо поважати особисті межі."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether personal questions are still agreed in advance.",
+      "translation": "Не можу сказати напевно, чи особисті запитання досі узгоджують заздалегідь."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to meet a presenter sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати познайомитися з ведучим."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to interview different people regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно брати інтерв’ю в різних людей."
+    }
+  ]
+}

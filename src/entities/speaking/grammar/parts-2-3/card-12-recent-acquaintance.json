@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to start a conversation with a stranger once.",
+      "translation": "Мені якось випала нагода завести розмову з незнайомцем."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to put people at ease.",
+      "translation": "Я часто замислювався, як це — допомагати людям почуватися невимушено."
+    },
+    {
+      "example": "I’ve always wanted to know how to break the ice.",
+      "translation": "Я завжди хотів знати, як розпочати невимушену розмову."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "We got talking while waiting for a train.",
+      "translation": "Ми розговорилися, поки чекали на потяг."
+    },
+    {
+      "example": "We exchanged numbers at the station.",
+      "translation": "На вокзалі ми обмінялися номерами."
+    },
+    {
+      "example": "That day I learnt how to find a shared interest.",
+      "translation": "Того дня я дізнався, як знайти спільний інтерес."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think a first impression can be misleading.",
+      "translation": "Я думаю, що перше враження може бути оманливим."
+    },
+    {
+      "example": "I believe personal questions can make people uncomfortable.",
+      "translation": "Я вважаю, що особисті запитання можуть викликати дискомфорт."
+    },
+    {
+      "example": "I think it helps to find a shared interest.",
+      "translation": "Думаю, корисно знайти спільний інтерес."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to break the ice.",
+      "translation": "Трохи попрактикувавшись, можна навчитися розпочати невимушену розмову."
+    },
+    {
+      "example": "You can always ask someone to help you start a conversation with a stranger.",
+      "translation": "Завжди можна попросити когось допомогти завести розмову з незнайомцем."
+    },
+    {
+      "example": "A good example can show people how to get to know someone better.",
+      "translation": "Вдалий приклад може показати людям, як пізнати людину ближче."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because we got talking while waiting for a train.",
+      "translation": "Я пам’ятаю той день, бо ми розговорилися, поки чекали на потяг."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day we exchanged numbers at the station.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли на вокзалі ми обмінялися номерами."
+    },
+    {
+      "example": "I say that because a first impression can be misleading.",
+      "translation": "Я кажу так, тому що перше враження може бути оманливим."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time we got talking while waiting for a train when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як ми розговорилися, поки чекали на потяг, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to find a shared interest.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як знайти спільний інтерес."
+    },
+    {
+      "example": "I was trying to break the ice when my friend called.",
+      "translation": "Я саме намагався розпочати невимушену розмову, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to start a conversation with a stranger, I’ll take it.",
+      "translation": "Якщо мені випаде нагода завести розмову з незнайомцем, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to break the ice, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як розпочати невимушену розмову, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to make a good first impression.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо справити гарне перше враження."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind meeting new people now and then.",
+      "translation": "Я не проти час від часу знайомитися з людьми."
+    },
+    {
+      "example": "I don’t mind helping a friend find a shared interest.",
+      "translation": "Я не проти допомогти другові знайти спільний інтерес."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to break the ice.",
+      "translation": "Я не проти, коли мене запитують, як я навчився розпочати невимушену розмову."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to break the ice.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як розпочати невимушену розмову."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to start a conversation with a stranger.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби завести розмову з незнайомцем."
+    },
+    {
+      "example": "We asked around to find out how to find a shared interest.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як знайти спільний інтерес."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to get to know someone better first.",
+      "translation": "Думаю, початківцям слід спершу навчитися пізнати людину ближче."
+    },
+    {
+      "example": "People should have a chance to meet new people.",
+      "translation": "Люди повинні мати можливість знайомитися з людьми."
+    },
+    {
+      "example": "I think people should be encouraged to find a shared interest.",
+      "translation": "Я вважаю, що варто заохочувати людей знайти спільний інтерес."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about starting a conversation with a stranger for a while.",
+      "translation": "Я вже певний час подумую про те, щоб завести розмову з незнайомцем."
+    },
+    {
+      "example": "We’ve been learning how to break the ice together.",
+      "translation": "Останнім часом ми разом учимося розпочати невимушену розмову."
+    },
+    {
+      "example": "People have been asking how to find a shared interest.",
+      "translation": "Останнім часом люди запитують, як знайти спільний інтерес."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to break the ice.",
+      "translation": "Вона показала мені, як розпочати невимушену розмову."
+    },
+    {
+      "example": "I’m still figuring out how to get to know someone better.",
+      "translation": "Я досі з’ясовую, як пізнати людину ближче."
+    },
+    {
+      "example": "I asked a friend how to find a shared interest.",
+      "translation": "Я запитав друга, як знайти спільний інтерес."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d start a conversation with a stranger.",
+      "translation": "Якби мені випала нагода, я б спробував завести розмову з незнайомцем."
+    },
+    {
+      "example": "I’d find it easier to break the ice if I had some guidance.",
+      "translation": "Мені було б легше розпочати невимушену розмову, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to find a shared interest.",
+      "translation": "На їхньому місці я б спробував знайти спільний інтерес."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Meeting new people takes time.",
+      "translation": "Щоб знайомитися з людьми, потрібен час."
+    },
+    {
+      "example": "Finding a shared interest is a good starting point.",
+      "translation": "Для початку добре було б знайти спільний інтерес."
+    },
+    {
+      "example": "Learning to break the ice can make a real difference.",
+      "translation": "Уміння розпочати невимушену розмову може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When we got talking while waiting for a train, I was genuinely surprised.",
+      "translation": "Коли ми розговорилися, поки чекали на потяг, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when we exchanged numbers at the station.",
+      "translation": "Я пам’ятаю свої відчуття, коли на вокзалі ми обмінялися номерами."
+    },
+    {
+      "example": "When I got the chance to start a conversation with a stranger, I took it.",
+      "translation": "Коли мені випала нагода завести розмову з незнайомцем, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "New members are usually introduced over coffee.",
+      "translation": "Нових учасників зазвичай представляють за кавою."
+    },
+    {
+      "example": "In some places, people are encouraged to find a shared interest.",
+      "translation": "Подекуди людей заохочують знайти спільний інтерес."
+    },
+    {
+      "example": "In our group, time is set aside to find a shared interest.",
+      "translation": "У нашій групі виділяють час на те, щоб знайти спільний інтерес."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to start a conversation with a stranger before that day.",
+      "translation": "До того дня я ніколи не пробував завести розмову з незнайомцем."
+    },
+    {
+      "example": "By then, we’d already decided to make a good first impression.",
+      "translation": "На той час ми вже вирішили справити гарне перше враження."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to get to know someone better.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко пізнати людину ближче."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to start a conversation with a stranger.",
+      "translation": "Я знаю людину, якій вдалося завести розмову з незнайомцем."
+    },
+    {
+      "example": "The person who taught me to break the ice was incredibly patient.",
+      "translation": "Людина, яка навчила мене розпочати невимушену розмову, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to find a shared interest.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння знайти спільний інтерес."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "We got talking while waiting for a train, which took me by surprise.",
+      "translation": "Ми розговорилися, поки чекали на потяг, що мене здивувало."
+    },
+    {
+      "example": "We exchanged numbers at the station, which I still remember clearly.",
+      "translation": "На вокзалі ми обмінялися номерами, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to put people at ease, which was new to me.",
+      "translation": "Мені випала нагода допомагати людям почуватися невимушено, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to break the ice.",
+      "translation": "Я надто хвилювався, щоб запитати, як розпочати невимушену розмову."
+    },
+    {
+      "example": "We were lucky enough to start a conversation with a stranger.",
+      "translation": "Нам пощастило завести розмову з незнайомцем."
+    },
+    {
+      "example": "Some people are too busy to meet new people regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно знайомитися з людьми."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to start a conversation with a stranger.",
+      "translation": "Якби я мав більше часу, то спробував би завести розмову з незнайомцем."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to get to know someone better.",
+      "translation": "Я почувався б упевненіше, якби знав, як пізнати людину ближче."
+    },
+    {
+      "example": "If someone had offered to show me how to find a shared interest, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як знайти спільний інтерес, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to break the ice earlier.",
+      "translation": "Шкода, що я раніше не навчився розпочати невимушену розмову."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to put people at ease.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою допомагати людям почуватися невимушено."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to meet new people.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб знайомитися з людьми."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment we got talking while waiting for a train.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли ми розговорилися, поки чекали на потяг."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to start a conversation with a stranger.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося завести розмову з незнайомцем."
+    },
+    {
+      "example": "Even though it takes effort to get to know someone better, I think it’s worth it.",
+      "translation": "Хоча для того, щоб пізнати людину ближче, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to make a good first impression.",
+      "translation": "Друг заохотив мене справити гарне перше враження."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to find a shared interest.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися знайти спільний інтерес."
+    },
+    {
+      "example": "I’d encourage others to learn how to break the ice.",
+      "translation": "Я б заохотив інших навчитися розпочати невимушену розмову."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that a first impression can be misleading.",
+      "translation": "Мені здається, що перше враження може бути оманливим."
+    },
+    {
+      "example": "From what I’ve seen, it appears that personal questions can make people uncomfortable.",
+      "translation": "З того, що я бачив, здається, що особисті запитання можуть викликати дискомфорт."
+    },
+    {
+      "example": "It seems that more people are starting to meet new people.",
+      "translation": "Схоже, дедалі більше людей починають знайомитися з людьми."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you meet new people, the easier it gets to break the ice.",
+      "translation": "Що частіше вдається знайомитися з людьми, то легше розпочати невимушену розмову."
+    },
+    {
+      "example": "The more time I spend learning to get to know someone better, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися пізнати людину ближче, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to get to know someone better, the more independent they become.",
+      "translation": "Що раніше люди навчаються пізнати людину ближче, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me start a conversation with a stranger.",
+      "translation": "Я міг би попросити когось допомогти мені завести розмову з незнайомцем."
+    },
+    {
+      "example": "With more practice, I might have learnt to break the ice sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б розпочати невимушену розмову."
+    },
+    {
+      "example": "We could have given people more time to find a shared interest.",
+      "translation": "Ми могли б дати людям більше часу, щоб знайти спільний інтерес."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to start a conversation with a stranger unless I felt ready.",
+      "translation": "Я б не пробував завести розмову з незнайомцем, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to break the ice unless you know the basics.",
+      "translation": "Важко розпочати невимушену розмову, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to meet new people regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно знайомитися з людьми."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to break the ice, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб розпочати невимушену розмову, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to start a conversation with a stranger straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу завести розмову з незнайомцем, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to get to know someone better by watching, whereas others need practice.",
+      "translation": "Дехто вчиться пізнати людину ближче зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to find a shared interest, but my plans changed.",
+      "translation": "Я збирався знайти спільний інтерес, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to make a good first impression, but we ran out of time.",
+      "translation": "Ми збиралися справити гарне перше враження, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to find a shared interest, but someone beat me to it.",
+      "translation": "Я збирався запитати, як знайти спільний інтерес, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to break the ice, I’d still need help today.",
+      "translation": "Якби я не навчився розпочати невимушену розмову, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to find a shared interest.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як знайти спільний інтерес."
+    },
+    {
+      "example": "If we’d spent more time learning to get to know someone better, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися пізнати людину ближче, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to start a conversation with a stranger.",
+      "translation": "Пам’ятаю, що мені дали можливість завести розмову з незнайомцем."
+    },
+    {
+      "example": "I don’t recall having been taught how to get to know someone better.",
+      "translation": "Не пригадую, щоб мене вчили пізнати людину ближче."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to make a good first impression.",
+      "translation": "Я вдячний за те, що мав можливість справити гарне перше враження."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to start a conversation with a stranger.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість завести розмову з незнайомцем."
+    },
+    {
+      "example": "People shouldn’t be expected to break the ice without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть розпочати невимушену розмову без допомоги."
+    },
+    {
+      "example": "People could be shown how to find a shared interest instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як знайти спільний інтерес, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that we got talking while waiting for a train.",
+      "translation": "Мене здивувало саме те, що ми розговорилися, поки чекали на потяг."
+    },
+    {
+      "example": "What I remember most clearly is that we exchanged numbers at the station.",
+      "translation": "Найчіткіше я пам’ятаю те, що на вокзалі ми обмінялися номерами."
+    },
+    {
+      "example": "What worries me is how difficult it can be to get to know someone better.",
+      "translation": "Мене турбує те, наскільки важко буває пізнати людину ближче."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to break the ice, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було розпочати невимушену розмову, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to meet new people.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб знайомитися з людьми."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to find a shared interest.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб знайти спільний інтерес."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to start a conversation with a stranger.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість завести розмову з незнайомцем."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to get to know someone better.",
+      "translation": "Лише згодом я зрозумів, чому було так складно пізнати людину ближче."
+    },
+    {
+      "example": "Only later did it occur to me that a first impression can be misleading.",
+      "translation": "Лише згодом мені спало на думку, що перше враження може бути оманливим."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to make a good first impression.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб справити гарне перше враження."
+    },
+    {
+      "example": "Had someone shown me how to break the ice, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як розпочати невимушену розмову, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to start a conversation with a stranger, we’d have taken it.",
+      "translation": "Якби нам дали нагоду завести розмову з незнайомцем, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say a first impression can be misleading.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що перше враження може бути оманливим."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to break the ice at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися розпочати невимушену розмову у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say personal questions can make people uncomfortable.",
+      "translation": "Якби довелося відповісти, я б сказав, що особисті запитання можуть викликати дискомфорт."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to start a conversation with a stranger, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу завести розмову з незнайомцем, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy meeting new people, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається знайомитися з людьми, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to make a good first impression, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу справити гарне перше враження, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to break the ice.",
+      "translation": "Вражає, як швидко люди можуть навчитися розпочати невимушену розмову."
+    },
+    {
+      "example": "It became clear to me that personal questions can make people uncomfortable.",
+      "translation": "Мені стало зрозуміло, що особисті запитання можуть викликати дискомфорт."
+    },
+    {
+      "example": "It’s clear from my experience that a first impression can be misleading.",
+      "translation": "З мого досвіду очевидно, що перше враження може бути оманливим."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when we got talking while waiting for a train that I understood what was happening.",
+      "translation": "Лише коли ми розговорилися, поки чекали на потяг, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to start a conversation with a stranger.",
+      "translation": "Саме того дня я вперше отримав нагоду завести розмову з незнайомцем."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to find a shared interest.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було знайти спільний інтерес."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to break the ice.",
+      "translation": "Схоже, я недооцінив, наскільки важко розпочати невимушену розмову."
+    },
+    {
+      "example": "More people appear to have started meeting new people lately.",
+      "translation": "Здається, останнім часом більше людей почали знайомитися з людьми."
+    },
+    {
+      "example": "We seem to have missed an opportunity to make a good first impression.",
+      "translation": "Схоже, ми пропустили нагоду справити гарне перше враження."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to get to know someone better.",
+      "translation": "Мені треба було лише запитати когось, як пізнати людину ближче."
+    },
+    {
+      "example": "All we had to do was find out whether we could start a conversation with a stranger.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми завести розмову з незнайомцем."
+    },
+    {
+      "example": "All they had to do was give us a chance to find a shared interest.",
+      "translation": "Їм треба було лише дати нам можливість знайти спільний інтерес."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to break the ice myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував розпочати невимушену розмову, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that we exchanged numbers at the station.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що на вокзалі ми обмінялися номерами."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to find a shared interest.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо знайти спільний інтерес."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether new members are still introduced over coffee.",
+      "translation": "Не можу сказати напевно, чи нових учасників досі представляють за кавою."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to put people at ease sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати допомагати людям почуватися невимушено."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to meet new people regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно знайомитися з людьми."
+    }
+  ]
+}

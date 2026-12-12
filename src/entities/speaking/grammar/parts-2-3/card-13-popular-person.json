@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to make a newcomer feel welcome once.",
+      "translation": "Мені якось випала нагода допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to put people at ease.",
+      "translation": "Я часто замислювався, як це — допомагати людям почуватися невимушено."
+    },
+    {
+      "example": "I’ve always wanted to know how to build trust.",
+      "translation": "Я завжди хотів знати, як будувати довіру."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "She invited the new boy to sit with us.",
+      "translation": "Вона запросила новенького сісти з нами."
+    },
+    {
+      "example": "Everyone remembered her birthday.",
+      "translation": "Усі пам’ятали про її день народження."
+    },
+    {
+      "example": "That day I learnt how to make time for classmates.",
+      "translation": "Того дня я дізнався, як знаходити час для однокласників."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think being popular takes more than good looks.",
+      "translation": "Я думаю, що для популярності одного привабливого вигляду замало."
+    },
+    {
+      "example": "I believe online popularity can be short-lived.",
+      "translation": "Я вважаю, що популярність у мережі може швидко минути."
+    },
+    {
+      "example": "I think it helps to make time for classmates.",
+      "translation": "Думаю, корисно знаходити час для однокласників."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to build trust.",
+      "translation": "Трохи попрактикувавшись, можна навчитися будувати довіру."
+    },
+    {
+      "example": "You can always ask someone to help you make a newcomer feel welcome.",
+      "translation": "Завжди можна попросити когось допомогти допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "A good example can show people how to get to know someone better.",
+      "translation": "Вдалий приклад може показати людям, як пізнати людину ближче."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because she invited the new boy to sit with us.",
+      "translation": "Я пам’ятаю той день, бо вона запросила новенького сісти з нами."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day everyone remembered her birthday.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли усі пам’ятали про її день народження."
+    },
+    {
+      "example": "I say that because being popular takes more than good looks.",
+      "translation": "Я кажу так, тому що для популярності одного привабливого вигляду замало."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time she invited the new boy to sit with us when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як вона запросила новенького сісти з нами, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to make time for classmates.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як знаходити час для однокласників."
+    },
+    {
+      "example": "I was trying to build trust when my friend called.",
+      "translation": "Я саме намагався будувати довіру, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to make a newcomer feel welcome, I’ll take it.",
+      "translation": "Якщо мені випаде нагода допомогти новачкові відчути себе бажаним, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to build trust, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як будувати довіру, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to make a good first impression.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо справити гарне перше враження."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind including quieter classmates now and then.",
+      "translation": "Я не проти час від часу залучати менш говірких однокласників."
+    },
+    {
+      "example": "I don’t mind helping a friend make time for classmates.",
+      "translation": "Я не проти допомогти другові знаходити час для однокласників."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to build trust.",
+      "translation": "Я не проти, коли мене запитують, як я навчився будувати довіру."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to build trust.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як будувати довіру."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to make a newcomer feel welcome.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "We asked around to find out how to make time for classmates.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як знаходити час для однокласників."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to get to know someone better first.",
+      "translation": "Думаю, початківцям слід спершу навчитися пізнати людину ближче."
+    },
+    {
+      "example": "People should have a chance to include quieter classmates.",
+      "translation": "Люди повинні мати можливість залучати менш говірких однокласників."
+    },
+    {
+      "example": "I think people should be encouraged to make time for classmates.",
+      "translation": "Я вважаю, що варто заохочувати людей знаходити час для однокласників."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about making a newcomer feel welcome for a while.",
+      "translation": "Я вже певний час подумую про те, щоб допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "We’ve been learning how to build trust together.",
+      "translation": "Останнім часом ми разом учимося будувати довіру."
+    },
+    {
+      "example": "People have been asking how to make time for classmates.",
+      "translation": "Останнім часом люди запитують, як знаходити час для однокласників."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to build trust.",
+      "translation": "Вона показала мені, як будувати довіру."
+    },
+    {
+      "example": "I’m still figuring out how to get to know someone better.",
+      "translation": "Я досі з’ясовую, як пізнати людину ближче."
+    },
+    {
+      "example": "I asked a friend how to make time for classmates.",
+      "translation": "Я запитав друга, як знаходити час для однокласників."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d make a newcomer feel welcome.",
+      "translation": "Якби мені випала нагода, я б спробував допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "I’d find it easier to build trust if I had some guidance.",
+      "translation": "Мені було б легше будувати довіру, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to make time for classmates.",
+      "translation": "На їхньому місці я б спробував знаходити час для однокласників."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Including quieter classmates takes time.",
+      "translation": "Щоб залучати менш говірких однокласників, потрібен час."
+    },
+    {
+      "example": "Making time for classmates is a good starting point.",
+      "translation": "Для початку добре було б знаходити час для однокласників."
+    },
+    {
+      "example": "Learning to build trust can make a real difference.",
+      "translation": "Уміння будувати довіру може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When she invited the new boy to sit with us, I was genuinely surprised.",
+      "translation": "Коли вона запросила новенького сісти з нами, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when everyone remembered her birthday.",
+      "translation": "Я пам’ятаю свої відчуття, коли усі пам’ятали про її день народження."
+    },
+    {
+      "example": "When I got the chance to make a newcomer feel welcome, I took it.",
+      "translation": "Коли мені випала нагода допомогти новачкові відчути себе бажаним, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Class representatives are usually elected by students.",
+      "translation": "Представників класу зазвичай обирають учні."
+    },
+    {
+      "example": "In some places, people are encouraged to make time for classmates.",
+      "translation": "Подекуди людей заохочують знаходити час для однокласників."
+    },
+    {
+      "example": "In our group, time is set aside to make time for classmates.",
+      "translation": "У нашій групі виділяють час на те, щоб знаходити час для однокласників."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to make a newcomer feel welcome before that day.",
+      "translation": "До того дня я ніколи не пробував допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "By then, we’d already decided to make a good first impression.",
+      "translation": "На той час ми вже вирішили справити гарне перше враження."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to get to know someone better.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко пізнати людину ближче."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to make a newcomer feel welcome.",
+      "translation": "Я знаю людину, якій вдалося допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "The person who taught me to build trust was incredibly patient.",
+      "translation": "Людина, яка навчила мене будувати довіру, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to make time for classmates.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння знаходити час для однокласників."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "She invited the new boy to sit with us, which took me by surprise.",
+      "translation": "Вона запросила новенького сісти з нами, що мене здивувало."
+    },
+    {
+      "example": "Everyone remembered her birthday, which I still remember clearly.",
+      "translation": "Усі пам’ятали про її день народження, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to put people at ease, which was new to me.",
+      "translation": "Мені випала нагода допомагати людям почуватися невимушено, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to build trust.",
+      "translation": "Я надто хвилювався, щоб запитати, як будувати довіру."
+    },
+    {
+      "example": "We were lucky enough to make a newcomer feel welcome.",
+      "translation": "Нам пощастило допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "Some people are too busy to include quieter classmates regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно залучати менш говірких однокласників."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to make a newcomer feel welcome.",
+      "translation": "Якби я мав більше часу, то спробував би допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to get to know someone better.",
+      "translation": "Я почувався б упевненіше, якби знав, як пізнати людину ближче."
+    },
+    {
+      "example": "If someone had offered to show me how to make time for classmates, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як знаходити час для однокласників, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to build trust earlier.",
+      "translation": "Шкода, що я раніше не навчився будувати довіру."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to put people at ease.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою допомагати людям почуватися невимушено."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to include quieter classmates.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб залучати менш говірких однокласників."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment she invited the new boy to sit with us.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли вона запросила новенького сісти з нами."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to make a newcomer feel welcome.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "Even though it takes effort to get to know someone better, I think it’s worth it.",
+      "translation": "Хоча для того, щоб пізнати людину ближче, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to make a good first impression.",
+      "translation": "Друг заохотив мене справити гарне перше враження."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to make time for classmates.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися знаходити час для однокласників."
+    },
+    {
+      "example": "I’d encourage others to learn how to build trust.",
+      "translation": "Я б заохотив інших навчитися будувати довіру."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that being popular takes more than good looks.",
+      "translation": "Мені здається, що для популярності одного привабливого вигляду замало."
+    },
+    {
+      "example": "From what I’ve seen, it appears that online popularity can be short-lived.",
+      "translation": "З того, що я бачив, здається, що популярність у мережі може швидко минути."
+    },
+    {
+      "example": "It seems that more people are starting to include quieter classmates.",
+      "translation": "Схоже, дедалі більше людей починають залучати менш говірких однокласників."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you include quieter classmates, the easier it gets to build trust.",
+      "translation": "Що частіше вдається залучати менш говірких однокласників, то легше будувати довіру."
+    },
+    {
+      "example": "The more time I spend learning to get to know someone better, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися пізнати людину ближче, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to get to know someone better, the more independent they become.",
+      "translation": "Що раніше люди навчаються пізнати людину ближче, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me make a newcomer feel welcome.",
+      "translation": "Я міг би попросити когось допомогти мені допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "With more practice, I might have learnt to build trust sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б будувати довіру."
+    },
+    {
+      "example": "We could have given people more time to make time for classmates.",
+      "translation": "Ми могли б дати людям більше часу, щоб знаходити час для однокласників."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to make a newcomer feel welcome unless I felt ready.",
+      "translation": "Я б не пробував допомогти новачкові відчути себе бажаним, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to build trust unless you know the basics.",
+      "translation": "Важко будувати довіру, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to include quieter classmates regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно залучати менш говірких однокласників."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to build trust, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб будувати довіру, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to make a newcomer feel welcome straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу допомогти новачкові відчути себе бажаним, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to get to know someone better by watching, whereas others need practice.",
+      "translation": "Дехто вчиться пізнати людину ближче зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to make time for classmates, but my plans changed.",
+      "translation": "Я збирався знаходити час для однокласників, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to make a good first impression, but we ran out of time.",
+      "translation": "Ми збиралися справити гарне перше враження, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to make time for classmates, but someone beat me to it.",
+      "translation": "Я збирався запитати, як знаходити час для однокласників, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to build trust, I’d still need help today.",
+      "translation": "Якби я не навчився будувати довіру, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to make time for classmates.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як знаходити час для однокласників."
+    },
+    {
+      "example": "If we’d spent more time learning to get to know someone better, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися пізнати людину ближче, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to make a newcomer feel welcome.",
+      "translation": "Пам’ятаю, що мені дали можливість допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "I don’t recall having been taught how to get to know someone better.",
+      "translation": "Не пригадую, щоб мене вчили пізнати людину ближче."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to make a good first impression.",
+      "translation": "Я вдячний за те, що мав можливість справити гарне перше враження."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to make a newcomer feel welcome.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "People shouldn’t be expected to build trust without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть будувати довіру без допомоги."
+    },
+    {
+      "example": "People could be shown how to make time for classmates instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як знаходити час для однокласників, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that she invited the new boy to sit with us.",
+      "translation": "Мене здивувало саме те, що вона запросила новенького сісти з нами."
+    },
+    {
+      "example": "What I remember most clearly is that everyone remembered her birthday.",
+      "translation": "Найчіткіше я пам’ятаю те, що усі пам’ятали про її день народження."
+    },
+    {
+      "example": "What worries me is how difficult it can be to get to know someone better.",
+      "translation": "Мене турбує те, наскільки важко буває пізнати людину ближче."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to build trust, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було будувати довіру, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to include quieter classmates.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб залучати менш говірких однокласників."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to make time for classmates.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб знаходити час для однокласників."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to make a newcomer feel welcome.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to get to know someone better.",
+      "translation": "Лише згодом я зрозумів, чому було так складно пізнати людину ближче."
+    },
+    {
+      "example": "Only later did it occur to me that being popular takes more than good looks.",
+      "translation": "Лише згодом мені спало на думку, що для популярності одного привабливого вигляду замало."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to make a good first impression.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб справити гарне перше враження."
+    },
+    {
+      "example": "Had someone shown me how to build trust, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як будувати довіру, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to make a newcomer feel welcome, we’d have taken it.",
+      "translation": "Якби нам дали нагоду допомогти новачкові відчути себе бажаним, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say being popular takes more than good looks.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що для популярності одного привабливого вигляду замало."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to build trust at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися будувати довіру у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say online popularity can be short-lived.",
+      "translation": "Якби довелося відповісти, я б сказав, що популярність у мережі може швидко минути."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to make a newcomer feel welcome, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу допомогти новачкові відчути себе бажаним, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy including quieter classmates, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається залучати менш говірких однокласників, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to make a good first impression, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу справити гарне перше враження, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to build trust.",
+      "translation": "Вражає, як швидко люди можуть навчитися будувати довіру."
+    },
+    {
+      "example": "It became clear to me that online popularity can be short-lived.",
+      "translation": "Мені стало зрозуміло, що популярність у мережі може швидко минути."
+    },
+    {
+      "example": "It’s clear from my experience that being popular takes more than good looks.",
+      "translation": "З мого досвіду очевидно, що для популярності одного привабливого вигляду замало."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when she invited the new boy to sit with us that I understood what was happening.",
+      "translation": "Лише коли вона запросила новенького сісти з нами, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to make a newcomer feel welcome.",
+      "translation": "Саме того дня я вперше отримав нагоду допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to make time for classmates.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було знаходити час для однокласників."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to build trust.",
+      "translation": "Схоже, я недооцінив, наскільки важко будувати довіру."
+    },
+    {
+      "example": "More people appear to have started including quieter classmates lately.",
+      "translation": "Здається, останнім часом більше людей почали залучати менш говірких однокласників."
+    },
+    {
+      "example": "We seem to have missed an opportunity to make a good first impression.",
+      "translation": "Схоже, ми пропустили нагоду справити гарне перше враження."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to get to know someone better.",
+      "translation": "Мені треба було лише запитати когось, як пізнати людину ближче."
+    },
+    {
+      "example": "All we had to do was find out whether we could make a newcomer feel welcome.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми допомогти новачкові відчути себе бажаним."
+    },
+    {
+      "example": "All they had to do was give us a chance to make time for classmates.",
+      "translation": "Їм треба було лише дати нам можливість знаходити час для однокласників."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to build trust myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував будувати довіру, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that everyone remembered her birthday.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що усі пам’ятали про її день народження."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to make time for classmates.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо знаходити час для однокласників."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether class representatives are still elected by students.",
+      "translation": "Не можу сказати напевно, чи представників класу досі обирають учні."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to put people at ease sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати допомагати людям почуватися невимушено."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to include quieter classmates regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно залучати менш говірких однокласників."
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to help a neighbour with repairs once.",
+      "translation": "Мені якось випала нагода допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to lend a hand.",
+      "translation": "Я часто замислювався, як це — допомогти."
+    },
+    {
+      "example": "I’ve always wanted to know how to notice what needs doing.",
+      "translation": "Я завжди хотів знати, як помічати, що треба зробити."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "He fixed our neighbour’s bike for free.",
+      "translation": "Він безкоштовно полагодив велосипед нашого сусіда."
+    },
+    {
+      "example": "The neighbour brought him a cake.",
+      "translation": "Сусідка принесла йому торт."
+    },
+    {
+      "example": "That day I learnt how to share chores fairly.",
+      "translation": "Того дня я дізнався, як справедливо розподіляти хатні справи."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think children can help with chores from an early age.",
+      "translation": "Я думаю, що діти можуть змалку допомагати з хатніми справами."
+    },
+    {
+      "example": "I believe helping others takes time.",
+      "translation": "Я вважаю, що допомога іншим потребує часу."
+    },
+    {
+      "example": "I think it helps to share chores fairly.",
+      "translation": "Думаю, корисно справедливо розподіляти хатні справи."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to notice what needs doing.",
+      "translation": "Трохи попрактикувавшись, можна навчитися помічати, що треба зробити."
+    },
+    {
+      "example": "You can always ask someone to help you help a neighbour with repairs.",
+      "translation": "Завжди можна попросити когось допомогти допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "A good example can show people how to recognise when help is needed.",
+      "translation": "Вдалий приклад може показати людям, як помічати, коли потрібна допомога."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because he fixed our neighbour’s bike for free.",
+      "translation": "Я пам’ятаю той день, бо він безкоштовно полагодив велосипед нашого сусіда."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day the neighbour brought him a cake.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли сусідка принесла йому торт."
+    },
+    {
+      "example": "I say that because children can help with chores from an early age.",
+      "translation": "Я кажу так, тому що діти можуть змалку допомагати з хатніми справами."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time he fixed our neighbour’s bike for free when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як він безкоштовно полагодив велосипед нашого сусіда, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to share chores fairly.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як справедливо розподіляти хатні справи."
+    },
+    {
+      "example": "I was trying to notice what needs doing when my friend called.",
+      "translation": "Я саме намагався помічати, що треба зробити, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to help a neighbour with repairs, I’ll take it.",
+      "translation": "Якщо мені випаде нагода допомогти сусідові з ремонтом, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to notice what needs doing, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як помічати, що треба зробити, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to share the workload.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо поділити навантаження."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind helping around the house now and then.",
+      "translation": "Я не проти час від часу допомагати вдома."
+    },
+    {
+      "example": "I don’t mind helping a friend share chores fairly.",
+      "translation": "Я не проти допомогти другові справедливо розподіляти хатні справи."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to notice what needs doing.",
+      "translation": "Я не проти, коли мене запитують, як я навчився помічати, що треба зробити."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to notice what needs doing.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як помічати, що треба зробити."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to help a neighbour with repairs.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "We asked around to find out how to share chores fairly.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як справедливо розподіляти хатні справи."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to recognise when help is needed first.",
+      "translation": "Думаю, початківцям слід спершу навчитися помічати, коли потрібна допомога."
+    },
+    {
+      "example": "People should have a chance to help around the house.",
+      "translation": "Люди повинні мати можливість допомагати вдома."
+    },
+    {
+      "example": "I think people should be encouraged to share chores fairly.",
+      "translation": "Я вважаю, що варто заохочувати людей справедливо розподіляти хатні справи."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about helping a neighbour with repairs for a while.",
+      "translation": "Я вже певний час подумую про те, щоб допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "We’ve been learning how to notice what needs doing together.",
+      "translation": "Останнім часом ми разом учимося помічати, що треба зробити."
+    },
+    {
+      "example": "People have been asking how to share chores fairly.",
+      "translation": "Останнім часом люди запитують, як справедливо розподіляти хатні справи."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to notice what needs doing.",
+      "translation": "Вона показала мені, як помічати, що треба зробити."
+    },
+    {
+      "example": "I’m still figuring out how to recognise when help is needed.",
+      "translation": "Я досі з’ясовую, як помічати, коли потрібна допомога."
+    },
+    {
+      "example": "I asked a friend how to share chores fairly.",
+      "translation": "Я запитав друга, як справедливо розподіляти хатні справи."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d help a neighbour with repairs.",
+      "translation": "Якби мені випала нагода, я б спробував допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "I’d find it easier to notice what needs doing if I had some guidance.",
+      "translation": "Мені було б легше помічати, що треба зробити, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to share chores fairly.",
+      "translation": "На їхньому місці я б спробував справедливо розподіляти хатні справи."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Helping around the house takes time.",
+      "translation": "Щоб допомагати вдома, потрібен час."
+    },
+    {
+      "example": "Sharing chores fairly is a good starting point.",
+      "translation": "Для початку добре було б справедливо розподіляти хатні справи."
+    },
+    {
+      "example": "Learning to notice what needs doing can make a real difference.",
+      "translation": "Уміння помічати, що треба зробити може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When he fixed our neighbour’s bike for free, I was genuinely surprised.",
+      "translation": "Коли він безкоштовно полагодив велосипед нашого сусіда, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when the neighbour brought him a cake.",
+      "translation": "Я пам’ятаю свої відчуття, коли сусідка принесла йому торт."
+    },
+    {
+      "example": "When I got the chance to help a neighbour with repairs, I took it.",
+      "translation": "Коли мені випала нагода допомогти сусідові з ремонтом, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Household chores are usually divided among family members.",
+      "translation": "Хатні справи зазвичай розподіляють між членами родини."
+    },
+    {
+      "example": "In some places, people are encouraged to share chores fairly.",
+      "translation": "Подекуди людей заохочують справедливо розподіляти хатні справи."
+    },
+    {
+      "example": "In our group, time is set aside to share chores fairly.",
+      "translation": "У нашій групі виділяють час на те, щоб справедливо розподіляти хатні справи."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to help a neighbour with repairs before that day.",
+      "translation": "До того дня я ніколи не пробував допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "By then, we’d already decided to share the workload.",
+      "translation": "На той час ми вже вирішили поділити навантаження."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to recognise when help is needed.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко помічати, коли потрібна допомога."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to help a neighbour with repairs.",
+      "translation": "Я знаю людину, якій вдалося допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "The person who taught me to notice what needs doing was incredibly patient.",
+      "translation": "Людина, яка навчила мене помічати, що треба зробити, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to share chores fairly.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння справедливо розподіляти хатні справи."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "He fixed our neighbour’s bike for free, which took me by surprise.",
+      "translation": "Він безкоштовно полагодив велосипед нашого сусіда, що мене здивувало."
+    },
+    {
+      "example": "The neighbour brought him a cake, which I still remember clearly.",
+      "translation": "Сусідка принесла йому торт, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to lend a hand, which was new to me.",
+      "translation": "Мені випала нагода допомогти, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to notice what needs doing.",
+      "translation": "Я надто хвилювався, щоб запитати, як помічати, що треба зробити."
+    },
+    {
+      "example": "We were lucky enough to help a neighbour with repairs.",
+      "translation": "Нам пощастило допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "Some people are too busy to help around the house regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно допомагати вдома."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to help a neighbour with repairs.",
+      "translation": "Якби я мав більше часу, то спробував би допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to recognise when help is needed.",
+      "translation": "Я почувався б упевненіше, якби знав, як помічати, коли потрібна допомога."
+    },
+    {
+      "example": "If someone had offered to show me how to share chores fairly, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як справедливо розподіляти хатні справи, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to notice what needs doing earlier.",
+      "translation": "Шкода, що я раніше не навчився помічати, що треба зробити."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to lend a hand.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою допомогти."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to help around the house.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб допомагати вдома."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment he fixed our neighbour’s bike for free.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли він безкоштовно полагодив велосипед нашого сусіда."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to help a neighbour with repairs.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "Even though it takes effort to recognise when help is needed, I think it’s worth it.",
+      "translation": "Хоча для того, щоб помічати, коли потрібна допомога, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to share the workload.",
+      "translation": "Друг заохотив мене поділити навантаження."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to share chores fairly.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися справедливо розподіляти хатні справи."
+    },
+    {
+      "example": "I’d encourage others to learn how to notice what needs doing.",
+      "translation": "Я б заохотив інших навчитися помічати, що треба зробити."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that children can help with chores from an early age.",
+      "translation": "Мені здається, що діти можуть змалку допомагати з хатніми справами."
+    },
+    {
+      "example": "From what I’ve seen, it appears that helping others takes time.",
+      "translation": "З того, що я бачив, здається, що допомога іншим потребує часу."
+    },
+    {
+      "example": "It seems that more people are starting to help around the house.",
+      "translation": "Схоже, дедалі більше людей починають допомагати вдома."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you help around the house, the easier it gets to notice what needs doing.",
+      "translation": "Що частіше вдається допомагати вдома, то легше помічати, що треба зробити."
+    },
+    {
+      "example": "The more time I spend learning to recognise when help is needed, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися помічати, коли потрібна допомога, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to recognise when help is needed, the more independent they become.",
+      "translation": "Що раніше люди навчаються помічати, коли потрібна допомога, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me help a neighbour with repairs.",
+      "translation": "Я міг би попросити когось допомогти мені допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "With more practice, I might have learnt to notice what needs doing sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б помічати, що треба зробити."
+    },
+    {
+      "example": "We could have given people more time to share chores fairly.",
+      "translation": "Ми могли б дати людям більше часу, щоб справедливо розподіляти хатні справи."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to help a neighbour with repairs unless I felt ready.",
+      "translation": "Я б не пробував допомогти сусідові з ремонтом, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to notice what needs doing unless you know the basics.",
+      "translation": "Важко помічати, що треба зробити, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to help around the house regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно допомагати вдома."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to notice what needs doing, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб помічати, що треба зробити, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to help a neighbour with repairs straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу допомогти сусідові з ремонтом, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to recognise when help is needed by watching, whereas others need practice.",
+      "translation": "Дехто вчиться помічати, коли потрібна допомога зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to share chores fairly, but my plans changed.",
+      "translation": "Я збирався справедливо розподіляти хатні справи, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to share the workload, but we ran out of time.",
+      "translation": "Ми збиралися поділити навантаження, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to share chores fairly, but someone beat me to it.",
+      "translation": "Я збирався запитати, як справедливо розподіляти хатні справи, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to notice what needs doing, I’d still need help today.",
+      "translation": "Якби я не навчився помічати, що треба зробити, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to share chores fairly.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як справедливо розподіляти хатні справи."
+    },
+    {
+      "example": "If we’d spent more time learning to recognise when help is needed, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися помічати, коли потрібна допомога, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to help a neighbour with repairs.",
+      "translation": "Пам’ятаю, що мені дали можливість допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "I don’t recall having been taught how to recognise when help is needed.",
+      "translation": "Не пригадую, щоб мене вчили помічати, коли потрібна допомога."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to share the workload.",
+      "translation": "Я вдячний за те, що мав можливість поділити навантаження."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to help a neighbour with repairs.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "People shouldn’t be expected to notice what needs doing without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть помічати, що треба зробити без допомоги."
+    },
+    {
+      "example": "People could be shown how to share chores fairly instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як справедливо розподіляти хатні справи, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that he fixed our neighbour’s bike for free.",
+      "translation": "Мене здивувало саме те, що він безкоштовно полагодив велосипед нашого сусіда."
+    },
+    {
+      "example": "What I remember most clearly is that the neighbour brought him a cake.",
+      "translation": "Найчіткіше я пам’ятаю те, що сусідка принесла йому торт."
+    },
+    {
+      "example": "What worries me is how difficult it can be to recognise when help is needed.",
+      "translation": "Мене турбує те, наскільки важко буває помічати, коли потрібна допомога."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to notice what needs doing, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було помічати, що треба зробити, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to help around the house.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб допомагати вдома."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to share chores fairly.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб справедливо розподіляти хатні справи."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to help a neighbour with repairs.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to recognise when help is needed.",
+      "translation": "Лише згодом я зрозумів, чому було так складно помічати, коли потрібна допомога."
+    },
+    {
+      "example": "Only later did it occur to me that children can help with chores from an early age.",
+      "translation": "Лише згодом мені спало на думку, що діти можуть змалку допомагати з хатніми справами."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to share the workload.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб поділити навантаження."
+    },
+    {
+      "example": "Had someone shown me how to notice what needs doing, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як помічати, що треба зробити, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to help a neighbour with repairs, we’d have taken it.",
+      "translation": "Якби нам дали нагоду допомогти сусідові з ремонтом, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say children can help with chores from an early age.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що діти можуть змалку допомагати з хатніми справами."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to notice what needs doing at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися помічати, що треба зробити у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say helping others takes time.",
+      "translation": "Якби довелося відповісти, я б сказав, що допомога іншим потребує часу."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to help a neighbour with repairs, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу допомогти сусідові з ремонтом, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy helping around the house, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається допомагати вдома, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to share the workload, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу поділити навантаження, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to notice what needs doing.",
+      "translation": "Вражає, як швидко люди можуть навчитися помічати, що треба зробити."
+    },
+    {
+      "example": "It became clear to me that helping others takes time.",
+      "translation": "Мені стало зрозуміло, що допомога іншим потребує часу."
+    },
+    {
+      "example": "It’s clear from my experience that children can help with chores from an early age.",
+      "translation": "З мого досвіду очевидно, що діти можуть змалку допомагати з хатніми справами."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when he fixed our neighbour’s bike for free that I understood what was happening.",
+      "translation": "Лише коли він безкоштовно полагодив велосипед нашого сусіда, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to help a neighbour with repairs.",
+      "translation": "Саме того дня я вперше отримав нагоду допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to share chores fairly.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було справедливо розподіляти хатні справи."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to notice what needs doing.",
+      "translation": "Схоже, я недооцінив, наскільки важко помічати, що треба зробити."
+    },
+    {
+      "example": "More people appear to have started helping around the house lately.",
+      "translation": "Здається, останнім часом більше людей почали допомагати вдома."
+    },
+    {
+      "example": "We seem to have missed an opportunity to share the workload.",
+      "translation": "Схоже, ми пропустили нагоду поділити навантаження."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to recognise when help is needed.",
+      "translation": "Мені треба було лише запитати когось, як помічати, коли потрібна допомога."
+    },
+    {
+      "example": "All we had to do was find out whether we could help a neighbour with repairs.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми допомогти сусідові з ремонтом."
+    },
+    {
+      "example": "All they had to do was give us a chance to share chores fairly.",
+      "translation": "Їм треба було лише дати нам можливість справедливо розподіляти хатні справи."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to notice what needs doing myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував помічати, що треба зробити, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that the neighbour brought him a cake.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що сусідка принесла йому торт."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to share chores fairly.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо справедливо розподіляти хатні справи."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether household chores are still divided among family members.",
+      "translation": "Не можу сказати напевно, чи хатні справи досі розподіляють між членами родини."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to lend a hand sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати допомогти."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to help around the house regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно допомагати вдома."
+    }
+  ]
+}

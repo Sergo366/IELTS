@@ -2,17 +2,17 @@ import { Fragment } from 'react';
 import { targetBands, loadTopicGrammar } from '../../entities/speaking';
 import { BandPractice } from '../../shared/ui/band-practice';
 
-export function TargetBandGrammar({ topicId }) {
+export function TargetBandGrammar({ topicKey }) {
   return (
     <BandPractice
       targetBands={targetBands}
       title="Grammar"
       intro="Choose a target band and try the structures in your answers."
       load={loadTopicGrammar}
-      topicKey={topicId}
+      topicKey={topicKey}
     >
       {(band, { bands, patterns, examples }) => bands[band].map(id => (
-        <li key={`${topicId}-${id}`}>
+        <li key={`${topicKey}-${id}`}>
           <details>
             <summary>{patterns[id].title}</summary>
             <dl className="band-practice__definition">

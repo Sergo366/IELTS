@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to prepare a week’s lunches in advance once.",
+      "translation": "Мені якось випала нагода приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to plan the week ahead.",
+      "translation": "Я часто замислювався, як це — планувати тиждень наперед."
+    },
+    {
+      "example": "I’ve always wanted to know how to save time on weekdays.",
+      "translation": "Я завжди хотів знати, як заощаджувати час у будні."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "I started cooking several meals at once.",
+      "translation": "Я почав готувати кілька страв за раз."
+    },
+    {
+      "example": "My mornings became less hectic.",
+      "translation": "Мої ранки стали спокійнішими."
+    },
+    {
+      "example": "That day I learnt how to plan a weekly menu.",
+      "translation": "Того дня я дізнався, як планувати меню на тиждень."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think planning ahead saves time on busy days.",
+      "translation": "Я думаю, що завчасне планування заощаджує час у напружені дні."
+    },
+    {
+      "example": "I believe children need time to play too.",
+      "translation": "Я вважаю, що дітям також потрібен час для ігор."
+    },
+    {
+      "example": "I think it helps to plan a weekly menu.",
+      "translation": "Думаю, корисно планувати меню на тиждень."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to save time on weekdays.",
+      "translation": "Трохи попрактикувавшись, можна навчитися заощаджувати час у будні."
+    },
+    {
+      "example": "You can always ask someone to help you prepare a week’s lunches in advance.",
+      "translation": "Завжди можна попросити когось допомогти приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "A good example can show people how to set clear priorities.",
+      "translation": "Вдалий приклад може показати людям, як визначати чіткі пріоритети."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because I started cooking several meals at once.",
+      "translation": "Я пам’ятаю той день, бо я почав готувати кілька страв за раз."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day my mornings became less hectic.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли мої ранки стали спокійнішими."
+    },
+    {
+      "example": "I say that because planning ahead saves time on busy days.",
+      "translation": "Я кажу так, тому що завчасне планування заощаджує час у напружені дні."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time I started cooking several meals at once when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як я почав готувати кілька страв за раз, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to plan a weekly menu.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як планувати меню на тиждень."
+    },
+    {
+      "example": "I was trying to save time on weekdays when my friend called.",
+      "translation": "Я саме намагався заощаджувати час у будні, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to prepare a week’s lunches in advance, I’ll take it.",
+      "translation": "Якщо мені випаде нагода приготувати обіди на тиждень наперед, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to save time on weekdays, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як заощаджувати час у будні, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to leave time for unexpected delays.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо залишати час на непередбачені затримки."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind cooking in batches now and then.",
+      "translation": "Я не проти час від часу готувати на кілька днів."
+    },
+    {
+      "example": "I don’t mind helping a friend plan a weekly menu.",
+      "translation": "Я не проти допомогти другові планувати меню на тиждень."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to save time on weekdays.",
+      "translation": "Я не проти, коли мене запитують, як я навчився заощаджувати час у будні."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to save time on weekdays.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як заощаджувати час у будні."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to prepare a week’s lunches in advance.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "We asked around to find out how to plan a weekly menu.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як планувати меню на тиждень."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to set clear priorities first.",
+      "translation": "Думаю, початківцям слід спершу навчитися визначати чіткі пріоритети."
+    },
+    {
+      "example": "People should have a chance to cook in batches.",
+      "translation": "Люди повинні мати можливість готувати на кілька днів."
+    },
+    {
+      "example": "I think people should be encouraged to plan a weekly menu.",
+      "translation": "Я вважаю, що варто заохочувати людей планувати меню на тиждень."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about preparing a week’s lunches in advance for a while.",
+      "translation": "Я вже певний час подумую про те, щоб приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "We’ve been learning how to save time on weekdays together.",
+      "translation": "Останнім часом ми разом учимося заощаджувати час у будні."
+    },
+    {
+      "example": "People have been asking how to plan a weekly menu.",
+      "translation": "Останнім часом люди запитують, як планувати меню на тиждень."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to save time on weekdays.",
+      "translation": "Вона показала мені, як заощаджувати час у будні."
+    },
+    {
+      "example": "I’m still figuring out how to set clear priorities.",
+      "translation": "Я досі з’ясовую, як визначати чіткі пріоритети."
+    },
+    {
+      "example": "I asked a friend how to plan a weekly menu.",
+      "translation": "Я запитав друга, як планувати меню на тиждень."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d prepare a week’s lunches in advance.",
+      "translation": "Якби мені випала нагода, я б спробував приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "I’d find it easier to save time on weekdays if I had some guidance.",
+      "translation": "Мені було б легше заощаджувати час у будні, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to plan a weekly menu.",
+      "translation": "На їхньому місці я б спробував планувати меню на тиждень."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Cooking in batches takes time.",
+      "translation": "Щоб готувати на кілька днів, потрібен час."
+    },
+    {
+      "example": "Planning a weekly menu is a good starting point.",
+      "translation": "Для початку добре було б планувати меню на тиждень."
+    },
+    {
+      "example": "Learning to save time on weekdays can make a real difference.",
+      "translation": "Уміння заощаджувати час у будні може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When I started cooking several meals at once, I was genuinely surprised.",
+      "translation": "Коли я почав готувати кілька страв за раз, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when my mornings became less hectic.",
+      "translation": "Я пам’ятаю свої відчуття, коли мої ранки стали спокійнішими."
+    },
+    {
+      "example": "When I got the chance to prepare a week’s lunches in advance, I took it.",
+      "translation": "Коли мені випала нагода приготувати обіди на тиждень наперед, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Weekly menus are usually planned on Sundays.",
+      "translation": "Меню на тиждень зазвичай планують щонеділі."
+    },
+    {
+      "example": "In some places, people are encouraged to plan a weekly menu.",
+      "translation": "Подекуди людей заохочують планувати меню на тиждень."
+    },
+    {
+      "example": "In our group, time is set aside to plan a weekly menu.",
+      "translation": "У нашій групі виділяють час на те, щоб планувати меню на тиждень."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to prepare a week’s lunches in advance before that day.",
+      "translation": "До того дня я ніколи не пробував приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "By then, we’d already decided to leave time for unexpected delays.",
+      "translation": "На той час ми вже вирішили залишати час на непередбачені затримки."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to set clear priorities.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко визначати чіткі пріоритети."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to prepare a week’s lunches in advance.",
+      "translation": "Я знаю людину, якій вдалося приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "The person who taught me to save time on weekdays was incredibly patient.",
+      "translation": "Людина, яка навчила мене заощаджувати час у будні, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to plan a weekly menu.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння планувати меню на тиждень."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "I started cooking several meals at once, which took me by surprise.",
+      "translation": "Я почав готувати кілька страв за раз, що мене здивувало."
+    },
+    {
+      "example": "My mornings became less hectic, which I still remember clearly.",
+      "translation": "Мої ранки стали спокійнішими, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to plan the week ahead, which was new to me.",
+      "translation": "Мені випала нагода планувати тиждень наперед, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to save time on weekdays.",
+      "translation": "Я надто хвилювався, щоб запитати, як заощаджувати час у будні."
+    },
+    {
+      "example": "We were lucky enough to prepare a week’s lunches in advance.",
+      "translation": "Нам пощастило приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "Some people are too busy to cook in batches regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно готувати на кілька днів."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to prepare a week’s lunches in advance.",
+      "translation": "Якби я мав більше часу, то спробував би приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to set clear priorities.",
+      "translation": "Я почувався б упевненіше, якби знав, як визначати чіткі пріоритети."
+    },
+    {
+      "example": "If someone had offered to show me how to plan a weekly menu, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як планувати меню на тиждень, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to save time on weekdays earlier.",
+      "translation": "Шкода, що я раніше не навчився заощаджувати час у будні."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to plan the week ahead.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою планувати тиждень наперед."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to cook in batches.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб готувати на кілька днів."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment I started cooking several meals at once.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли я почав готувати кілька страв за раз."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to prepare a week’s lunches in advance.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "Even though it takes effort to set clear priorities, I think it’s worth it.",
+      "translation": "Хоча для того, щоб визначати чіткі пріоритети, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to leave time for unexpected delays.",
+      "translation": "Друг заохотив мене залишати час на непередбачені затримки."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to plan a weekly menu.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися планувати меню на тиждень."
+    },
+    {
+      "example": "I’d encourage others to learn how to save time on weekdays.",
+      "translation": "Я б заохотив інших навчитися заощаджувати час у будні."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that planning ahead saves time on busy days.",
+      "translation": "Мені здається, що завчасне планування заощаджує час у напружені дні."
+    },
+    {
+      "example": "From what I’ve seen, it appears that children need time to play too.",
+      "translation": "З того, що я бачив, здається, що дітям також потрібен час для ігор."
+    },
+    {
+      "example": "It seems that more people are starting to cook in batches.",
+      "translation": "Схоже, дедалі більше людей починають готувати на кілька днів."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you cook in batches, the easier it gets to save time on weekdays.",
+      "translation": "Що частіше вдається готувати на кілька днів, то легше заощаджувати час у будні."
+    },
+    {
+      "example": "The more time I spend learning to set clear priorities, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися визначати чіткі пріоритети, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to set clear priorities, the more independent they become.",
+      "translation": "Що раніше люди навчаються визначати чіткі пріоритети, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me prepare a week’s lunches in advance.",
+      "translation": "Я міг би попросити когось допомогти мені приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "With more practice, I might have learnt to save time on weekdays sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б заощаджувати час у будні."
+    },
+    {
+      "example": "We could have given people more time to plan a weekly menu.",
+      "translation": "Ми могли б дати людям більше часу, щоб планувати меню на тиждень."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to prepare a week’s lunches in advance unless I felt ready.",
+      "translation": "Я б не пробував приготувати обіди на тиждень наперед, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to save time on weekdays unless you know the basics.",
+      "translation": "Важко заощаджувати час у будні, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to cook in batches regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно готувати на кілька днів."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to save time on weekdays, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб заощаджувати час у будні, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to prepare a week’s lunches in advance straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу приготувати обіди на тиждень наперед, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to set clear priorities by watching, whereas others need practice.",
+      "translation": "Дехто вчиться визначати чіткі пріоритети зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to plan a weekly menu, but my plans changed.",
+      "translation": "Я збирався планувати меню на тиждень, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to leave time for unexpected delays, but we ran out of time.",
+      "translation": "Ми збиралися залишати час на непередбачені затримки, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to plan a weekly menu, but someone beat me to it.",
+      "translation": "Я збирався запитати, як планувати меню на тиждень, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to save time on weekdays, I’d still need help today.",
+      "translation": "Якби я не навчився заощаджувати час у будні, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to plan a weekly menu.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як планувати меню на тиждень."
+    },
+    {
+      "example": "If we’d spent more time learning to set clear priorities, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися визначати чіткі пріоритети, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to prepare a week’s lunches in advance.",
+      "translation": "Пам’ятаю, що мені дали можливість приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "I don’t recall having been taught how to set clear priorities.",
+      "translation": "Не пригадую, щоб мене вчили визначати чіткі пріоритети."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to leave time for unexpected delays.",
+      "translation": "Я вдячний за те, що мав можливість залишати час на непередбачені затримки."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to prepare a week’s lunches in advance.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "People shouldn’t be expected to save time on weekdays without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть заощаджувати час у будні без допомоги."
+    },
+    {
+      "example": "People could be shown how to plan a weekly menu instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як планувати меню на тиждень, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that I started cooking several meals at once.",
+      "translation": "Мене здивувало саме те, що я почав готувати кілька страв за раз."
+    },
+    {
+      "example": "What I remember most clearly is that my mornings became less hectic.",
+      "translation": "Найчіткіше я пам’ятаю те, що мої ранки стали спокійнішими."
+    },
+    {
+      "example": "What worries me is how difficult it can be to set clear priorities.",
+      "translation": "Мене турбує те, наскільки важко буває визначати чіткі пріоритети."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to save time on weekdays, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було заощаджувати час у будні, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to cook in batches.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб готувати на кілька днів."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to plan a weekly menu.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб планувати меню на тиждень."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to prepare a week’s lunches in advance.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to set clear priorities.",
+      "translation": "Лише згодом я зрозумів, чому було так складно визначати чіткі пріоритети."
+    },
+    {
+      "example": "Only later did it occur to me that planning ahead saves time on busy days.",
+      "translation": "Лише згодом мені спало на думку, що завчасне планування заощаджує час у напружені дні."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to leave time for unexpected delays.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб залишати час на непередбачені затримки."
+    },
+    {
+      "example": "Had someone shown me how to save time on weekdays, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як заощаджувати час у будні, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to prepare a week’s lunches in advance, we’d have taken it.",
+      "translation": "Якби нам дали нагоду приготувати обіди на тиждень наперед, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say planning ahead saves time on busy days.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що завчасне планування заощаджує час у напружені дні."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to save time on weekdays at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися заощаджувати час у будні у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say children need time to play too.",
+      "translation": "Якби довелося відповісти, я б сказав, що дітям також потрібен час для ігор."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to prepare a week’s lunches in advance, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу приготувати обіди на тиждень наперед, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy cooking in batches, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається готувати на кілька днів, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to leave time for unexpected delays, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу залишати час на непередбачені затримки, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to save time on weekdays.",
+      "translation": "Вражає, як швидко люди можуть навчитися заощаджувати час у будні."
+    },
+    {
+      "example": "It became clear to me that children need time to play too.",
+      "translation": "Мені стало зрозуміло, що дітям також потрібен час для ігор."
+    },
+    {
+      "example": "It’s clear from my experience that planning ahead saves time on busy days.",
+      "translation": "З мого досвіду очевидно, що завчасне планування заощаджує час у напружені дні."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when I started cooking several meals at once that I understood what was happening.",
+      "translation": "Лише коли я почав готувати кілька страв за раз, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to prepare a week’s lunches in advance.",
+      "translation": "Саме того дня я вперше отримав нагоду приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to plan a weekly menu.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було планувати меню на тиждень."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to save time on weekdays.",
+      "translation": "Схоже, я недооцінив, наскільки важко заощаджувати час у будні."
+    },
+    {
+      "example": "More people appear to have started cooking in batches lately.",
+      "translation": "Здається, останнім часом більше людей почали готувати на кілька днів."
+    },
+    {
+      "example": "We seem to have missed an opportunity to leave time for unexpected delays.",
+      "translation": "Схоже, ми пропустили нагоду залишати час на непередбачені затримки."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to set clear priorities.",
+      "translation": "Мені треба було лише запитати когось, як визначати чіткі пріоритети."
+    },
+    {
+      "example": "All we had to do was find out whether we could prepare a week’s lunches in advance.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми приготувати обіди на тиждень наперед."
+    },
+    {
+      "example": "All they had to do was give us a chance to plan a weekly menu.",
+      "translation": "Їм треба було лише дати нам можливість планувати меню на тиждень."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to save time on weekdays myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував заощаджувати час у будні, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that my mornings became less hectic.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що мої ранки стали спокійнішими."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to plan a weekly menu.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо планувати меню на тиждень."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether weekly menus are still planned on Sundays.",
+      "translation": "Не можу сказати напевно, чи меню на тиждень досі планують щонеділі."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to plan the week ahead sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати планувати тиждень наперед."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to cook in batches regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно готувати на кілька днів."
+    }
+  ]
+}

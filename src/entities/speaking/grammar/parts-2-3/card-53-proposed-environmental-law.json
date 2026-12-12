@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to set up a bottle return scheme once.",
+      "translation": "Мені якось випала нагода запровадити систему повернення пляшок."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to propose a change to the law.",
+      "translation": "Я часто замислювався, як це — запропонувати зміну до закону."
+    },
+    {
+      "example": "I’ve always wanted to know how to recognise recyclable materials.",
+      "translation": "Я завжди хотів знати, як розпізнавати матеріали для переробки."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "I saw plastic bottles covering the riverbank.",
+      "translation": "Я побачив берег річки, вкритий пластиковими пляшками."
+    },
+    {
+      "example": "Volunteers filled ten bags with rubbish.",
+      "translation": "Волонтери наповнили сміттям десять мішків."
+    },
+    {
+      "example": "That day I learnt how to return bottles for a refund.",
+      "translation": "Того дня я дізнався, як повертати пляшки за винагороду."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think a deposit scheme could reduce litter.",
+      "translation": "Я думаю, що система застави за тару могла б зменшити кількість сміття."
+    },
+    {
+      "example": "I believe small shops may need extra support.",
+      "translation": "Я вважаю, що маленьким магазинам може знадобитися додаткова підтримка."
+    },
+    {
+      "example": "I think it helps to return bottles for a refund.",
+      "translation": "Думаю, корисно повертати пляшки за винагороду."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to recognise recyclable materials.",
+      "translation": "Трохи попрактикувавшись, можна навчитися розпізнавати матеріали для переробки."
+    },
+    {
+      "example": "You can always ask someone to help you set up a bottle return scheme.",
+      "translation": "Завжди можна попросити когось допомогти запровадити систему повернення пляшок."
+    },
+    {
+      "example": "A good example can show people how to enforce a new rule.",
+      "translation": "Вдалий приклад може показати людям, як забезпечити виконання нового правила."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because I saw plastic bottles covering the riverbank.",
+      "translation": "Я пам’ятаю той день, бо я побачив берег річки, вкритий пластиковими пляшками."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day volunteers filled ten bags with rubbish.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли волонтери наповнили сміттям десять мішків."
+    },
+    {
+      "example": "I say that because a deposit scheme could reduce litter.",
+      "translation": "Я кажу так, тому що система застави за тару могла б зменшити кількість сміття."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time I saw plastic bottles covering the riverbank when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як я побачив берег річки, вкритий пластиковими пляшками, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to return bottles for a refund.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як повертати пляшки за винагороду."
+    },
+    {
+      "example": "I was trying to recognise recyclable materials when my friend called.",
+      "translation": "Я саме намагався розпізнавати матеріали для переробки, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to set up a bottle return scheme, I’ll take it.",
+      "translation": "Якщо мені випаде нагода запровадити систему повернення пляшок, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to recognise recyclable materials, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як розпізнавати матеріали для переробки, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to explain the consequences.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо пояснити наслідки."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind sorting household waste now and then.",
+      "translation": "Я не проти час від часу сортувати побутові відходи."
+    },
+    {
+      "example": "I don’t mind helping a friend return bottles for a refund.",
+      "translation": "Я не проти допомогти другові повертати пляшки за винагороду."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to recognise recyclable materials.",
+      "translation": "Я не проти, коли мене запитують, як я навчився розпізнавати матеріали для переробки."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to recognise recyclable materials.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як розпізнавати матеріали для переробки."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to set up a bottle return scheme.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби запровадити систему повернення пляшок."
+    },
+    {
+      "example": "We asked around to find out how to return bottles for a refund.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як повертати пляшки за винагороду."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to enforce a new rule first.",
+      "translation": "Думаю, початківцям слід спершу навчитися забезпечити виконання нового правила."
+    },
+    {
+      "example": "People should have a chance to sort household waste.",
+      "translation": "Люди повинні мати можливість сортувати побутові відходи."
+    },
+    {
+      "example": "I think people should be encouraged to return bottles for a refund.",
+      "translation": "Я вважаю, що варто заохочувати людей повертати пляшки за винагороду."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about setting up a bottle return scheme for a while.",
+      "translation": "Я вже певний час подумую про те, щоб запровадити систему повернення пляшок."
+    },
+    {
+      "example": "We’ve been learning how to recognise recyclable materials together.",
+      "translation": "Останнім часом ми разом учимося розпізнавати матеріали для переробки."
+    },
+    {
+      "example": "People have been asking how to return bottles for a refund.",
+      "translation": "Останнім часом люди запитують, як повертати пляшки за винагороду."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to recognise recyclable materials.",
+      "translation": "Вона показала мені, як розпізнавати матеріали для переробки."
+    },
+    {
+      "example": "I’m still figuring out how to enforce a new rule.",
+      "translation": "Я досі з’ясовую, як забезпечити виконання нового правила."
+    },
+    {
+      "example": "I asked a friend how to return bottles for a refund.",
+      "translation": "Я запитав друга, як повертати пляшки за винагороду."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d set up a bottle return scheme.",
+      "translation": "Якби мені випала нагода, я б спробував запровадити систему повернення пляшок."
+    },
+    {
+      "example": "I’d find it easier to recognise recyclable materials if I had some guidance.",
+      "translation": "Мені було б легше розпізнавати матеріали для переробки, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to return bottles for a refund.",
+      "translation": "На їхньому місці я б спробував повертати пляшки за винагороду."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Sorting household waste takes time.",
+      "translation": "Щоб сортувати побутові відходи, потрібен час."
+    },
+    {
+      "example": "Returning bottles for a refund is a good starting point.",
+      "translation": "Для початку добре було б повертати пляшки за винагороду."
+    },
+    {
+      "example": "Learning to recognise recyclable materials can make a real difference.",
+      "translation": "Уміння розпізнавати матеріали для переробки може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When I saw plastic bottles covering the riverbank, I was genuinely surprised.",
+      "translation": "Коли я побачив берег річки, вкритий пластиковими пляшками, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when volunteers filled ten bags with rubbish.",
+      "translation": "Я пам’ятаю свої відчуття, коли волонтери наповнили сміттям десять мішків."
+    },
+    {
+      "example": "When I got the chance to set up a bottle return scheme, I took it.",
+      "translation": "Коли мені випала нагода запровадити систему повернення пляшок, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Empty bottles are usually returned to shops.",
+      "translation": "Порожні пляшки зазвичай повертають у магазини."
+    },
+    {
+      "example": "In some places, people are encouraged to return bottles for a refund.",
+      "translation": "Подекуди людей заохочують повертати пляшки за винагороду."
+    },
+    {
+      "example": "In our group, time is set aside to return bottles for a refund.",
+      "translation": "У нашій групі виділяють час на те, щоб повертати пляшки за винагороду."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to set up a bottle return scheme before that day.",
+      "translation": "До того дня я ніколи не пробував запровадити систему повернення пляшок."
+    },
+    {
+      "example": "By then, we’d already decided to explain the consequences.",
+      "translation": "На той час ми вже вирішили пояснити наслідки."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to enforce a new rule.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко забезпечити виконання нового правила."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to set up a bottle return scheme.",
+      "translation": "Я знаю людину, якій вдалося запровадити систему повернення пляшок."
+    },
+    {
+      "example": "The person who taught me to recognise recyclable materials was incredibly patient.",
+      "translation": "Людина, яка навчила мене розпізнавати матеріали для переробки, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to return bottles for a refund.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння повертати пляшки за винагороду."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "I saw plastic bottles covering the riverbank, which took me by surprise.",
+      "translation": "Я побачив берег річки, вкритий пластиковими пляшками, що мене здивувало."
+    },
+    {
+      "example": "Volunteers filled ten bags with rubbish, which I still remember clearly.",
+      "translation": "Волонтери наповнили сміттям десять мішків, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to propose a change to the law, which was new to me.",
+      "translation": "Мені випала нагода запропонувати зміну до закону, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to recognise recyclable materials.",
+      "translation": "Я надто хвилювався, щоб запитати, як розпізнавати матеріали для переробки."
+    },
+    {
+      "example": "We were lucky enough to set up a bottle return scheme.",
+      "translation": "Нам пощастило запровадити систему повернення пляшок."
+    },
+    {
+      "example": "Some people are too busy to sort household waste regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно сортувати побутові відходи."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to set up a bottle return scheme.",
+      "translation": "Якби я мав більше часу, то спробував би запровадити систему повернення пляшок."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to enforce a new rule.",
+      "translation": "Я почувався б упевненіше, якби знав, як забезпечити виконання нового правила."
+    },
+    {
+      "example": "If someone had offered to show me how to return bottles for a refund, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як повертати пляшки за винагороду, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to recognise recyclable materials earlier.",
+      "translation": "Шкода, що я раніше не навчився розпізнавати матеріали для переробки."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to propose a change to the law.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою запропонувати зміну до закону."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to sort household waste.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб сортувати побутові відходи."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment I saw plastic bottles covering the riverbank.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли я побачив берег річки, вкритий пластиковими пляшками."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to set up a bottle return scheme.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося запровадити систему повернення пляшок."
+    },
+    {
+      "example": "Even though it takes effort to enforce a new rule, I think it’s worth it.",
+      "translation": "Хоча для того, щоб забезпечити виконання нового правила, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to explain the consequences.",
+      "translation": "Друг заохотив мене пояснити наслідки."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to return bottles for a refund.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися повертати пляшки за винагороду."
+    },
+    {
+      "example": "I’d encourage others to learn how to recognise recyclable materials.",
+      "translation": "Я б заохотив інших навчитися розпізнавати матеріали для переробки."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that a deposit scheme could reduce litter.",
+      "translation": "Мені здається, що система застави за тару могла б зменшити кількість сміття."
+    },
+    {
+      "example": "From what I’ve seen, it appears that small shops may need extra support.",
+      "translation": "З того, що я бачив, здається, що маленьким магазинам може знадобитися додаткова підтримка."
+    },
+    {
+      "example": "It seems that more people are starting to sort household waste.",
+      "translation": "Схоже, дедалі більше людей починають сортувати побутові відходи."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you sort household waste, the easier it gets to recognise recyclable materials.",
+      "translation": "Що частіше вдається сортувати побутові відходи, то легше розпізнавати матеріали для переробки."
+    },
+    {
+      "example": "The more time I spend learning to enforce a new rule, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися забезпечити виконання нового правила, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to enforce a new rule, the more independent they become.",
+      "translation": "Що раніше люди навчаються забезпечити виконання нового правила, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me set up a bottle return scheme.",
+      "translation": "Я міг би попросити когось допомогти мені запровадити систему повернення пляшок."
+    },
+    {
+      "example": "With more practice, I might have learnt to recognise recyclable materials sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б розпізнавати матеріали для переробки."
+    },
+    {
+      "example": "We could have given people more time to return bottles for a refund.",
+      "translation": "Ми могли б дати людям більше часу, щоб повертати пляшки за винагороду."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to set up a bottle return scheme unless I felt ready.",
+      "translation": "Я б не пробував запровадити систему повернення пляшок, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to recognise recyclable materials unless you know the basics.",
+      "translation": "Важко розпізнавати матеріали для переробки, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to sort household waste regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно сортувати побутові відходи."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to recognise recyclable materials, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб розпізнавати матеріали для переробки, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to set up a bottle return scheme straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу запровадити систему повернення пляшок, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to enforce a new rule by watching, whereas others need practice.",
+      "translation": "Дехто вчиться забезпечити виконання нового правила зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to return bottles for a refund, but my plans changed.",
+      "translation": "Я збирався повертати пляшки за винагороду, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to explain the consequences, but we ran out of time.",
+      "translation": "Ми збиралися пояснити наслідки, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to return bottles for a refund, but someone beat me to it.",
+      "translation": "Я збирався запитати, як повертати пляшки за винагороду, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to recognise recyclable materials, I’d still need help today.",
+      "translation": "Якби я не навчився розпізнавати матеріали для переробки, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to return bottles for a refund.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як повертати пляшки за винагороду."
+    },
+    {
+      "example": "If we’d spent more time learning to enforce a new rule, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися забезпечити виконання нового правила, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to set up a bottle return scheme.",
+      "translation": "Пам’ятаю, що мені дали можливість запровадити систему повернення пляшок."
+    },
+    {
+      "example": "I don’t recall having been taught how to enforce a new rule.",
+      "translation": "Не пригадую, щоб мене вчили забезпечити виконання нового правила."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to explain the consequences.",
+      "translation": "Я вдячний за те, що мав можливість пояснити наслідки."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to set up a bottle return scheme.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість запровадити систему повернення пляшок."
+    },
+    {
+      "example": "People shouldn’t be expected to recognise recyclable materials without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть розпізнавати матеріали для переробки без допомоги."
+    },
+    {
+      "example": "People could be shown how to return bottles for a refund instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як повертати пляшки за винагороду, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that I saw plastic bottles covering the riverbank.",
+      "translation": "Мене здивувало саме те, що я побачив берег річки, вкритий пластиковими пляшками."
+    },
+    {
+      "example": "What I remember most clearly is that volunteers filled ten bags with rubbish.",
+      "translation": "Найчіткіше я пам’ятаю те, що волонтери наповнили сміттям десять мішків."
+    },
+    {
+      "example": "What worries me is how difficult it can be to enforce a new rule.",
+      "translation": "Мене турбує те, наскільки важко буває забезпечити виконання нового правила."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to recognise recyclable materials, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було розпізнавати матеріали для переробки, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to sort household waste.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб сортувати побутові відходи."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to return bottles for a refund.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб повертати пляшки за винагороду."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to set up a bottle return scheme.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість запровадити систему повернення пляшок."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to enforce a new rule.",
+      "translation": "Лише згодом я зрозумів, чому було так складно забезпечити виконання нового правила."
+    },
+    {
+      "example": "Only later did it occur to me that a deposit scheme could reduce litter.",
+      "translation": "Лише згодом мені спало на думку, що система застави за тару могла б зменшити кількість сміття."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to explain the consequences.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб пояснити наслідки."
+    },
+    {
+      "example": "Had someone shown me how to recognise recyclable materials, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як розпізнавати матеріали для переробки, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to set up a bottle return scheme, we’d have taken it.",
+      "translation": "Якби нам дали нагоду запровадити систему повернення пляшок, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say a deposit scheme could reduce litter.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що система застави за тару могла б зменшити кількість сміття."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to recognise recyclable materials at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися розпізнавати матеріали для переробки у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say small shops may need extra support.",
+      "translation": "Якби довелося відповісти, я б сказав, що маленьким магазинам може знадобитися додаткова підтримка."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to set up a bottle return scheme, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу запровадити систему повернення пляшок, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy sorting household waste, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається сортувати побутові відходи, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to explain the consequences, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу пояснити наслідки, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to recognise recyclable materials.",
+      "translation": "Вражає, як швидко люди можуть навчитися розпізнавати матеріали для переробки."
+    },
+    {
+      "example": "It became clear to me that small shops may need extra support.",
+      "translation": "Мені стало зрозуміло, що маленьким магазинам може знадобитися додаткова підтримка."
+    },
+    {
+      "example": "It’s clear from my experience that a deposit scheme could reduce litter.",
+      "translation": "З мого досвіду очевидно, що система застави за тару могла б зменшити кількість сміття."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when I saw plastic bottles covering the riverbank that I understood what was happening.",
+      "translation": "Лише коли я побачив берег річки, вкритий пластиковими пляшками, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to set up a bottle return scheme.",
+      "translation": "Саме того дня я вперше отримав нагоду запровадити систему повернення пляшок."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to return bottles for a refund.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було повертати пляшки за винагороду."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to recognise recyclable materials.",
+      "translation": "Схоже, я недооцінив, наскільки важко розпізнавати матеріали для переробки."
+    },
+    {
+      "example": "More people appear to have started sorting household waste lately.",
+      "translation": "Здається, останнім часом більше людей почали сортувати побутові відходи."
+    },
+    {
+      "example": "We seem to have missed an opportunity to explain the consequences.",
+      "translation": "Схоже, ми пропустили нагоду пояснити наслідки."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to enforce a new rule.",
+      "translation": "Мені треба було лише запитати когось, як забезпечити виконання нового правила."
+    },
+    {
+      "example": "All we had to do was find out whether we could set up a bottle return scheme.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми запровадити систему повернення пляшок."
+    },
+    {
+      "example": "All they had to do was give us a chance to return bottles for a refund.",
+      "translation": "Їм треба було лише дати нам можливість повертати пляшки за винагороду."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to recognise recyclable materials myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував розпізнавати матеріали для переробки, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that volunteers filled ten bags with rubbish.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що волонтери наповнили сміттям десять мішків."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to return bottles for a refund.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо повертати пляшки за винагороду."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether empty bottles are still returned to shops.",
+      "translation": "Не можу сказати напевно, чи порожні пляшки досі повертають у магазини."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to propose a change to the law sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати запропонувати зміну до закону."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to sort household waste regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно сортувати побутові відходи."
+    }
+  ]
+}

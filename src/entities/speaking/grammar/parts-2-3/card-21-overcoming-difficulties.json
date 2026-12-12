@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to retake a difficult exam once.",
+      "translation": "Мені якось випала нагода перескласти складний іспит."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to set a challenging goal.",
+      "translation": "Я часто замислювався, як це — поставити амбітну мету."
+    },
+    {
+      "example": "I’ve always wanted to know how to avoid repeating mistakes.",
+      "translation": "Я завжди хотів знати, як не повторювати помилок."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "He passed the exam on his third attempt.",
+      "translation": "Він склав іспит із третьої спроби."
+    },
+    {
+      "example": "His family paid for extra lessons.",
+      "translation": "Родина оплатила йому додаткові заняття."
+    },
+    {
+      "example": "That day I learnt how to ask for detailed feedback.",
+      "translation": "Того дня я дізнався, як попросити детальний відгук."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think people need support after a setback.",
+      "translation": "Я думаю, що після невдачі людям потрібна підтримка."
+    },
+    {
+      "example": "I believe luck plays a part in success.",
+      "translation": "Я вважаю, що удача відіграє роль в успіху."
+    },
+    {
+      "example": "I think it helps to ask for detailed feedback.",
+      "translation": "Думаю, корисно попросити детальний відгук."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to avoid repeating mistakes.",
+      "translation": "Трохи попрактикувавшись, можна навчитися не повторювати помилок."
+    },
+    {
+      "example": "You can always ask someone to help you retake a difficult exam.",
+      "translation": "Завжди можна попросити когось допомогти перескласти складний іспит."
+    },
+    {
+      "example": "A good example can show people how to overcome a setback.",
+      "translation": "Вдалий приклад може показати людям, як подолати наслідки невдачі."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because he passed the exam on his third attempt.",
+      "translation": "Я пам’ятаю той день, бо він склав іспит із третьої спроби."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day his family paid for extra lessons.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли родина оплатила йому додаткові заняття."
+    },
+    {
+      "example": "I say that because people need support after a setback.",
+      "translation": "Я кажу так, тому що після невдачі людям потрібна підтримка."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time he passed the exam on his third attempt when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як він склав іспит із третьої спроби, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to ask for detailed feedback.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як попросити детальний відгук."
+    },
+    {
+      "example": "I was trying to avoid repeating mistakes when my friend called.",
+      "translation": "Я саме намагався не повторювати помилок, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to retake a difficult exam, I’ll take it.",
+      "translation": "Якщо мені випаде нагода перескласти складний іспит, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to avoid repeating mistakes, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як не повторювати помилок, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to stay focused under pressure.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо зберігати зосередженість під тиском."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind reviewing past mistakes now and then.",
+      "translation": "Я не проти час від часу аналізувати попередні помилки."
+    },
+    {
+      "example": "I don’t mind helping a friend ask for detailed feedback.",
+      "translation": "Я не проти допомогти другові попросити детальний відгук."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to avoid repeating mistakes.",
+      "translation": "Я не проти, коли мене запитують, як я навчився не повторювати помилок."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to avoid repeating mistakes.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як не повторювати помилок."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to retake a difficult exam.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби перескласти складний іспит."
+    },
+    {
+      "example": "We asked around to find out how to ask for detailed feedback.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як попросити детальний відгук."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to overcome a setback first.",
+      "translation": "Думаю, початківцям слід спершу навчитися подолати наслідки невдачі."
+    },
+    {
+      "example": "People should have a chance to review past mistakes.",
+      "translation": "Люди повинні мати можливість аналізувати попередні помилки."
+    },
+    {
+      "example": "I think people should be encouraged to ask for detailed feedback.",
+      "translation": "Я вважаю, що варто заохочувати людей попросити детальний відгук."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about retaking a difficult exam for a while.",
+      "translation": "Я вже певний час подумую про те, щоб перескласти складний іспит."
+    },
+    {
+      "example": "We’ve been learning how to avoid repeating mistakes together.",
+      "translation": "Останнім часом ми разом учимося не повторювати помилок."
+    },
+    {
+      "example": "People have been asking how to ask for detailed feedback.",
+      "translation": "Останнім часом люди запитують, як попросити детальний відгук."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to avoid repeating mistakes.",
+      "translation": "Вона показала мені, як не повторювати помилок."
+    },
+    {
+      "example": "I’m still figuring out how to overcome a setback.",
+      "translation": "Я досі з’ясовую, як подолати наслідки невдачі."
+    },
+    {
+      "example": "I asked a friend how to ask for detailed feedback.",
+      "translation": "Я запитав друга, як попросити детальний відгук."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d retake a difficult exam.",
+      "translation": "Якби мені випала нагода, я б спробував перескласти складний іспит."
+    },
+    {
+      "example": "I’d find it easier to avoid repeating mistakes if I had some guidance.",
+      "translation": "Мені було б легше не повторювати помилок, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to ask for detailed feedback.",
+      "translation": "На їхньому місці я б спробував попросити детальний відгук."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Reviewing past mistakes takes time.",
+      "translation": "Щоб аналізувати попередні помилки, потрібен час."
+    },
+    {
+      "example": "Asking for detailed feedback is a good starting point.",
+      "translation": "Для початку добре було б попросити детальний відгук."
+    },
+    {
+      "example": "Learning to avoid repeating mistakes can make a real difference.",
+      "translation": "Уміння не повторювати помилок може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When he passed the exam on his third attempt, I was genuinely surprised.",
+      "translation": "Коли він склав іспит із третьої спроби, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when his family paid for extra lessons.",
+      "translation": "Я пам’ятаю свої відчуття, коли родина оплатила йому додаткові заняття."
+    },
+    {
+      "example": "When I got the chance to retake a difficult exam, I took it.",
+      "translation": "Коли мені випала нагода перескласти складний іспит, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Practice tests are usually marked online.",
+      "translation": "Тренувальні тести зазвичай перевіряють онлайн."
+    },
+    {
+      "example": "In some places, people are encouraged to ask for detailed feedback.",
+      "translation": "Подекуди людей заохочують попросити детальний відгук."
+    },
+    {
+      "example": "In our group, time is set aside to ask for detailed feedback.",
+      "translation": "У нашій групі виділяють час на те, щоб попросити детальний відгук."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to retake a difficult exam before that day.",
+      "translation": "До того дня я ніколи не пробував перескласти складний іспит."
+    },
+    {
+      "example": "By then, we’d already decided to stay focused under pressure.",
+      "translation": "На той час ми вже вирішили зберігати зосередженість під тиском."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to overcome a setback.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко подолати наслідки невдачі."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to retake a difficult exam.",
+      "translation": "Я знаю людину, якій вдалося перескласти складний іспит."
+    },
+    {
+      "example": "The person who taught me to avoid repeating mistakes was incredibly patient.",
+      "translation": "Людина, яка навчила мене не повторювати помилок, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to ask for detailed feedback.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння попросити детальний відгук."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "He passed the exam on his third attempt, which took me by surprise.",
+      "translation": "Він склав іспит із третьої спроби, що мене здивувало."
+    },
+    {
+      "example": "His family paid for extra lessons, which I still remember clearly.",
+      "translation": "Родина оплатила йому додаткові заняття, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to set a challenging goal, which was new to me.",
+      "translation": "Мені випала нагода поставити амбітну мету, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to avoid repeating mistakes.",
+      "translation": "Я надто хвилювався, щоб запитати, як не повторювати помилок."
+    },
+    {
+      "example": "We were lucky enough to retake a difficult exam.",
+      "translation": "Нам пощастило перескласти складний іспит."
+    },
+    {
+      "example": "Some people are too busy to review past mistakes regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно аналізувати попередні помилки."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to retake a difficult exam.",
+      "translation": "Якби я мав більше часу, то спробував би перескласти складний іспит."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to overcome a setback.",
+      "translation": "Я почувався б упевненіше, якби знав, як подолати наслідки невдачі."
+    },
+    {
+      "example": "If someone had offered to show me how to ask for detailed feedback, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як попросити детальний відгук, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to avoid repeating mistakes earlier.",
+      "translation": "Шкода, що я раніше не навчився не повторювати помилок."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to set a challenging goal.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою поставити амбітну мету."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to review past mistakes.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб аналізувати попередні помилки."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment he passed the exam on his third attempt.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли він склав іспит із третьої спроби."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to retake a difficult exam.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося перескласти складний іспит."
+    },
+    {
+      "example": "Even though it takes effort to overcome a setback, I think it’s worth it.",
+      "translation": "Хоча для того, щоб подолати наслідки невдачі, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to stay focused under pressure.",
+      "translation": "Друг заохотив мене зберігати зосередженість під тиском."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to ask for detailed feedback.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися попросити детальний відгук."
+    },
+    {
+      "example": "I’d encourage others to learn how to avoid repeating mistakes.",
+      "translation": "Я б заохотив інших навчитися не повторювати помилок."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that people need support after a setback.",
+      "translation": "Мені здається, що після невдачі людям потрібна підтримка."
+    },
+    {
+      "example": "From what I’ve seen, it appears that luck plays a part in success.",
+      "translation": "З того, що я бачив, здається, що удача відіграє роль в успіху."
+    },
+    {
+      "example": "It seems that more people are starting to review past mistakes.",
+      "translation": "Схоже, дедалі більше людей починають аналізувати попередні помилки."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you review past mistakes, the easier it gets to avoid repeating mistakes.",
+      "translation": "Що частіше вдається аналізувати попередні помилки, то легше не повторювати помилок."
+    },
+    {
+      "example": "The more time I spend learning to overcome a setback, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися подолати наслідки невдачі, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to overcome a setback, the more independent they become.",
+      "translation": "Що раніше люди навчаються подолати наслідки невдачі, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me retake a difficult exam.",
+      "translation": "Я міг би попросити когось допомогти мені перескласти складний іспит."
+    },
+    {
+      "example": "With more practice, I might have learnt to avoid repeating mistakes sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б не повторювати помилок."
+    },
+    {
+      "example": "We could have given people more time to ask for detailed feedback.",
+      "translation": "Ми могли б дати людям більше часу, щоб попросити детальний відгук."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to retake a difficult exam unless I felt ready.",
+      "translation": "Я б не пробував перескласти складний іспит, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to avoid repeating mistakes unless you know the basics.",
+      "translation": "Важко не повторювати помилок, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to review past mistakes regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно аналізувати попередні помилки."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to avoid repeating mistakes, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб не повторювати помилок, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to retake a difficult exam straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу перескласти складний іспит, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to overcome a setback by watching, whereas others need practice.",
+      "translation": "Дехто вчиться подолати наслідки невдачі зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to ask for detailed feedback, but my plans changed.",
+      "translation": "Я збирався попросити детальний відгук, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to stay focused under pressure, but we ran out of time.",
+      "translation": "Ми збиралися зберігати зосередженість під тиском, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to ask for detailed feedback, but someone beat me to it.",
+      "translation": "Я збирався запитати, як попросити детальний відгук, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to avoid repeating mistakes, I’d still need help today.",
+      "translation": "Якби я не навчився не повторювати помилок, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to ask for detailed feedback.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як попросити детальний відгук."
+    },
+    {
+      "example": "If we’d spent more time learning to overcome a setback, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися подолати наслідки невдачі, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to retake a difficult exam.",
+      "translation": "Пам’ятаю, що мені дали можливість перескласти складний іспит."
+    },
+    {
+      "example": "I don’t recall having been taught how to overcome a setback.",
+      "translation": "Не пригадую, щоб мене вчили подолати наслідки невдачі."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to stay focused under pressure.",
+      "translation": "Я вдячний за те, що мав можливість зберігати зосередженість під тиском."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to retake a difficult exam.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість перескласти складний іспит."
+    },
+    {
+      "example": "People shouldn’t be expected to avoid repeating mistakes without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть не повторювати помилок без допомоги."
+    },
+    {
+      "example": "People could be shown how to ask for detailed feedback instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як попросити детальний відгук, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that he passed the exam on his third attempt.",
+      "translation": "Мене здивувало саме те, що він склав іспит із третьої спроби."
+    },
+    {
+      "example": "What I remember most clearly is that his family paid for extra lessons.",
+      "translation": "Найчіткіше я пам’ятаю те, що родина оплатила йому додаткові заняття."
+    },
+    {
+      "example": "What worries me is how difficult it can be to overcome a setback.",
+      "translation": "Мене турбує те, наскільки важко буває подолати наслідки невдачі."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to avoid repeating mistakes, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було не повторювати помилок, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to review past mistakes.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб аналізувати попередні помилки."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to ask for detailed feedback.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб попросити детальний відгук."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to retake a difficult exam.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість перескласти складний іспит."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to overcome a setback.",
+      "translation": "Лише згодом я зрозумів, чому було так складно подолати наслідки невдачі."
+    },
+    {
+      "example": "Only later did it occur to me that people need support after a setback.",
+      "translation": "Лише згодом мені спало на думку, що після невдачі людям потрібна підтримка."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to stay focused under pressure.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб зберігати зосередженість під тиском."
+    },
+    {
+      "example": "Had someone shown me how to avoid repeating mistakes, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як не повторювати помилок, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to retake a difficult exam, we’d have taken it.",
+      "translation": "Якби нам дали нагоду перескласти складний іспит, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say people need support after a setback.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що після невдачі людям потрібна підтримка."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to avoid repeating mistakes at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися не повторювати помилок у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say luck plays a part in success.",
+      "translation": "Якби довелося відповісти, я б сказав, що удача відіграє роль в успіху."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to retake a difficult exam, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу перескласти складний іспит, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy reviewing past mistakes, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається аналізувати попередні помилки, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to stay focused under pressure, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу зберігати зосередженість під тиском, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to avoid repeating mistakes.",
+      "translation": "Вражає, як швидко люди можуть навчитися не повторювати помилок."
+    },
+    {
+      "example": "It became clear to me that luck plays a part in success.",
+      "translation": "Мені стало зрозуміло, що удача відіграє роль в успіху."
+    },
+    {
+      "example": "It’s clear from my experience that people need support after a setback.",
+      "translation": "З мого досвіду очевидно, що після невдачі людям потрібна підтримка."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when he passed the exam on his third attempt that I understood what was happening.",
+      "translation": "Лише коли він склав іспит із третьої спроби, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to retake a difficult exam.",
+      "translation": "Саме того дня я вперше отримав нагоду перескласти складний іспит."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to ask for detailed feedback.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було попросити детальний відгук."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to avoid repeating mistakes.",
+      "translation": "Схоже, я недооцінив, наскільки важко не повторювати помилок."
+    },
+    {
+      "example": "More people appear to have started reviewing past mistakes lately.",
+      "translation": "Здається, останнім часом більше людей почали аналізувати попередні помилки."
+    },
+    {
+      "example": "We seem to have missed an opportunity to stay focused under pressure.",
+      "translation": "Схоже, ми пропустили нагоду зберігати зосередженість під тиском."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to overcome a setback.",
+      "translation": "Мені треба було лише запитати когось, як подолати наслідки невдачі."
+    },
+    {
+      "example": "All we had to do was find out whether we could retake a difficult exam.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми перескласти складний іспит."
+    },
+    {
+      "example": "All they had to do was give us a chance to ask for detailed feedback.",
+      "translation": "Їм треба було лише дати нам можливість попросити детальний відгук."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to avoid repeating mistakes myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував не повторювати помилок, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that his family paid for extra lessons.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що родина оплатила йому додаткові заняття."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to ask for detailed feedback.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо попросити детальний відгук."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether practice tests are still marked online.",
+      "translation": "Не можу сказати напевно, чи тренувальні тести досі перевіряють онлайн."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to set a challenging goal sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати поставити амбітну мету."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to review past mistakes regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно аналізувати попередні помилки."
+    }
+  ]
+}

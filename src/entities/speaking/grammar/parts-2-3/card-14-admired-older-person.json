@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to teach a relative to edit videos once.",
+      "translation": "Мені якось випала нагода навчити родича монтувати відео."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to follow a demonstration.",
+      "translation": "Я часто замислювався, як це — повторити дії за зразком."
+    },
+    {
+      "example": "I’ve always wanted to know how to understand different perspectives.",
+      "translation": "Я завжди хотів знати, як розуміти різні погляди."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "My grandfather learnt to edit videos at seventy.",
+      "translation": "Мій дідусь навчився монтувати відео в сімдесят років."
+    },
+    {
+      "example": "He taught me a keyboard shortcut.",
+      "translation": "Він навчив мене користуватися комбінацією клавіш."
+    },
+    {
+      "example": "That day I learnt how to learn from an older relative.",
+      "translation": "Того дня я дізнався, як повчитися у старшого родича."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think different generations can teach each other useful skills.",
+      "translation": "Я думаю, що різні покоління можуть навчати одне одного корисних навичок."
+    },
+    {
+      "example": "I believe age is no barrier to learning.",
+      "translation": "Я вважаю, що вік не перешкоджає навчанню."
+    },
+    {
+      "example": "I think it helps to learn from an older relative.",
+      "translation": "Думаю, корисно повчитися у старшого родича."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to understand different perspectives.",
+      "translation": "Трохи попрактикувавшись, можна навчитися розуміти різні погляди."
+    },
+    {
+      "example": "You can always ask someone to help you teach a relative to edit videos.",
+      "translation": "Завжди можна попросити когось допомогти навчити родича монтувати відео."
+    },
+    {
+      "example": "A good example can show people how to learn from mistakes.",
+      "translation": "Вдалий приклад може показати людям, як вчитися на помилках."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because my grandfather learnt to edit videos at seventy.",
+      "translation": "Я пам’ятаю той день, бо мій дідусь навчився монтувати відео в сімдесят років."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day he taught me a keyboard shortcut.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли він навчив мене користуватися комбінацією клавіш."
+    },
+    {
+      "example": "I say that because different generations can teach each other useful skills.",
+      "translation": "Я кажу так, тому що різні покоління можуть навчати одне одного корисних навичок."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time my grandfather learnt to edit videos at seventy when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як мій дідусь навчився монтувати відео в сімдесят років, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to learn from an older relative.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як повчитися у старшого родича."
+    },
+    {
+      "example": "I was trying to understand different perspectives when my friend called.",
+      "translation": "Я саме намагався розуміти різні погляди, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to teach a relative to edit videos, I’ll take it.",
+      "translation": "Якщо мені випаде нагода навчити родича монтувати відео, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to understand different perspectives, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як розуміти різні погляди, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to practise without supervision.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо практикуватися без нагляду."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind sharing skills across generations now and then.",
+      "translation": "Я не проти час від часу обмінюватися навичками з людьми інших поколінь."
+    },
+    {
+      "example": "I don’t mind helping a friend learn from an older relative.",
+      "translation": "Я не проти допомогти другові повчитися у старшого родича."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to understand different perspectives.",
+      "translation": "Я не проти, коли мене запитують, як я навчився розуміти різні погляди."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to understand different perspectives.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як розуміти різні погляди."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to teach a relative to edit videos.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби навчити родича монтувати відео."
+    },
+    {
+      "example": "We asked around to find out how to learn from an older relative.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як повчитися у старшого родича."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to learn from mistakes first.",
+      "translation": "Думаю, початківцям слід спершу навчитися вчитися на помилках."
+    },
+    {
+      "example": "People should have a chance to share skills across generations.",
+      "translation": "Люди повинні мати можливість обмінюватися навичками з людьми інших поколінь."
+    },
+    {
+      "example": "I think people should be encouraged to learn from an older relative.",
+      "translation": "Я вважаю, що варто заохочувати людей повчитися у старшого родича."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about teaching a relative to edit videos for a while.",
+      "translation": "Я вже певний час подумую про те, щоб навчити родича монтувати відео."
+    },
+    {
+      "example": "We’ve been learning how to understand different perspectives together.",
+      "translation": "Останнім часом ми разом учимося розуміти різні погляди."
+    },
+    {
+      "example": "People have been asking how to learn from an older relative.",
+      "translation": "Останнім часом люди запитують, як повчитися у старшого родича."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to understand different perspectives.",
+      "translation": "Вона показала мені, як розуміти різні погляди."
+    },
+    {
+      "example": "I’m still figuring out how to learn from mistakes.",
+      "translation": "Я досі з’ясовую, як вчитися на помилках."
+    },
+    {
+      "example": "I asked a friend how to learn from an older relative.",
+      "translation": "Я запитав друга, як повчитися у старшого родича."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d teach a relative to edit videos.",
+      "translation": "Якби мені випала нагода, я б спробував навчити родича монтувати відео."
+    },
+    {
+      "example": "I’d find it easier to understand different perspectives if I had some guidance.",
+      "translation": "Мені було б легше розуміти різні погляди, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to learn from an older relative.",
+      "translation": "На їхньому місці я б спробував повчитися у старшого родича."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Sharing skills across generations takes time.",
+      "translation": "Щоб обмінюватися навичками з людьми інших поколінь, потрібен час."
+    },
+    {
+      "example": "Learning from an older relative is a good starting point.",
+      "translation": "Для початку добре було б повчитися у старшого родича."
+    },
+    {
+      "example": "Learning to understand different perspectives can make a real difference.",
+      "translation": "Уміння розуміти різні погляди може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When my grandfather learnt to edit videos at seventy, I was genuinely surprised.",
+      "translation": "Коли мій дідусь навчився монтувати відео в сімдесят років, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when he taught me a keyboard shortcut.",
+      "translation": "Я пам’ятаю свої відчуття, коли він навчив мене користуватися комбінацією клавіш."
+    },
+    {
+      "example": "When I got the chance to teach a relative to edit videos, I took it.",
+      "translation": "Коли мені випала нагода навчити родича монтувати відео, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Family videos are usually edited on a tablet.",
+      "translation": "Родинні відео зазвичай монтують на планшеті."
+    },
+    {
+      "example": "In some places, people are encouraged to learn from an older relative.",
+      "translation": "Подекуди людей заохочують повчитися у старшого родича."
+    },
+    {
+      "example": "In our group, time is set aside to learn from an older relative.",
+      "translation": "У нашій групі виділяють час на те, щоб повчитися у старшого родича."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to teach a relative to edit videos before that day.",
+      "translation": "До того дня я ніколи не пробував навчити родича монтувати відео."
+    },
+    {
+      "example": "By then, we’d already decided to practise without supervision.",
+      "translation": "На той час ми вже вирішили практикуватися без нагляду."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to learn from mistakes.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко вчитися на помилках."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to teach a relative to edit videos.",
+      "translation": "Я знаю людину, якій вдалося навчити родича монтувати відео."
+    },
+    {
+      "example": "The person who taught me to understand different perspectives was incredibly patient.",
+      "translation": "Людина, яка навчила мене розуміти різні погляди, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to learn from an older relative.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння повчитися у старшого родича."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "My grandfather learnt to edit videos at seventy, which took me by surprise.",
+      "translation": "Мій дідусь навчився монтувати відео в сімдесят років, що мене здивувало."
+    },
+    {
+      "example": "He taught me a keyboard shortcut, which I still remember clearly.",
+      "translation": "Він навчив мене користуватися комбінацією клавіш, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to follow a demonstration, which was new to me.",
+      "translation": "Мені випала нагода повторити дії за зразком, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to understand different perspectives.",
+      "translation": "Я надто хвилювався, щоб запитати, як розуміти різні погляди."
+    },
+    {
+      "example": "We were lucky enough to teach a relative to edit videos.",
+      "translation": "Нам пощастило навчити родича монтувати відео."
+    },
+    {
+      "example": "Some people are too busy to share skills across generations regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно обмінюватися навичками з людьми інших поколінь."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to teach a relative to edit videos.",
+      "translation": "Якби я мав більше часу, то спробував би навчити родича монтувати відео."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to learn from mistakes.",
+      "translation": "Я почувався б упевненіше, якби знав, як вчитися на помилках."
+    },
+    {
+      "example": "If someone had offered to show me how to learn from an older relative, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як повчитися у старшого родича, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to understand different perspectives earlier.",
+      "translation": "Шкода, що я раніше не навчився розуміти різні погляди."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to follow a demonstration.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою повторити дії за зразком."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to share skills across generations.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб обмінюватися навичками з людьми інших поколінь."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment my grandfather learnt to edit videos at seventy.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли мій дідусь навчився монтувати відео в сімдесят років."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to teach a relative to edit videos.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося навчити родича монтувати відео."
+    },
+    {
+      "example": "Even though it takes effort to learn from mistakes, I think it’s worth it.",
+      "translation": "Хоча для того, щоб вчитися на помилках, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to practise without supervision.",
+      "translation": "Друг заохотив мене практикуватися без нагляду."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to learn from an older relative.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися повчитися у старшого родича."
+    },
+    {
+      "example": "I’d encourage others to learn how to understand different perspectives.",
+      "translation": "Я б заохотив інших навчитися розуміти різні погляди."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that different generations can teach each other useful skills.",
+      "translation": "Мені здається, що різні покоління можуть навчати одне одного корисних навичок."
+    },
+    {
+      "example": "From what I’ve seen, it appears that age is no barrier to learning.",
+      "translation": "З того, що я бачив, здається, що вік не перешкоджає навчанню."
+    },
+    {
+      "example": "It seems that more people are starting to share skills across generations.",
+      "translation": "Схоже, дедалі більше людей починають обмінюватися навичками з людьми інших поколінь."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you share skills across generations, the easier it gets to understand different perspectives.",
+      "translation": "Що частіше вдається обмінюватися навичками з людьми інших поколінь, то легше розуміти різні погляди."
+    },
+    {
+      "example": "The more time I spend learning to learn from mistakes, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися вчитися на помилках, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to learn from mistakes, the more independent they become.",
+      "translation": "Що раніше люди навчаються вчитися на помилках, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me teach a relative to edit videos.",
+      "translation": "Я міг би попросити когось допомогти мені навчити родича монтувати відео."
+    },
+    {
+      "example": "With more practice, I might have learnt to understand different perspectives sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б розуміти різні погляди."
+    },
+    {
+      "example": "We could have given people more time to learn from an older relative.",
+      "translation": "Ми могли б дати людям більше часу, щоб повчитися у старшого родича."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to teach a relative to edit videos unless I felt ready.",
+      "translation": "Я б не пробував навчити родича монтувати відео, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to understand different perspectives unless you know the basics.",
+      "translation": "Важко розуміти різні погляди, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to share skills across generations regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно обмінюватися навичками з людьми інших поколінь."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to understand different perspectives, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб розуміти різні погляди, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to teach a relative to edit videos straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу навчити родича монтувати відео, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to learn from mistakes by watching, whereas others need practice.",
+      "translation": "Дехто вчиться вчитися на помилках зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to learn from an older relative, but my plans changed.",
+      "translation": "Я збирався повчитися у старшого родича, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to practise without supervision, but we ran out of time.",
+      "translation": "Ми збиралися практикуватися без нагляду, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to learn from an older relative, but someone beat me to it.",
+      "translation": "Я збирався запитати, як повчитися у старшого родича, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to understand different perspectives, I’d still need help today.",
+      "translation": "Якби я не навчився розуміти різні погляди, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to learn from an older relative.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як повчитися у старшого родича."
+    },
+    {
+      "example": "If we’d spent more time learning to learn from mistakes, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися вчитися на помилках, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to teach a relative to edit videos.",
+      "translation": "Пам’ятаю, що мені дали можливість навчити родича монтувати відео."
+    },
+    {
+      "example": "I don’t recall having been taught how to learn from mistakes.",
+      "translation": "Не пригадую, щоб мене вчили вчитися на помилках."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to practise without supervision.",
+      "translation": "Я вдячний за те, що мав можливість практикуватися без нагляду."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to teach a relative to edit videos.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість навчити родича монтувати відео."
+    },
+    {
+      "example": "People shouldn’t be expected to understand different perspectives without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть розуміти різні погляди без допомоги."
+    },
+    {
+      "example": "People could be shown how to learn from an older relative instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як повчитися у старшого родича, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that my grandfather learnt to edit videos at seventy.",
+      "translation": "Мене здивувало саме те, що мій дідусь навчився монтувати відео в сімдесят років."
+    },
+    {
+      "example": "What I remember most clearly is that he taught me a keyboard shortcut.",
+      "translation": "Найчіткіше я пам’ятаю те, що він навчив мене користуватися комбінацією клавіш."
+    },
+    {
+      "example": "What worries me is how difficult it can be to learn from mistakes.",
+      "translation": "Мене турбує те, наскільки важко буває вчитися на помилках."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to understand different perspectives, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було розуміти різні погляди, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to share skills across generations.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб обмінюватися навичками з людьми інших поколінь."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to learn from an older relative.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб повчитися у старшого родича."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to teach a relative to edit videos.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість навчити родича монтувати відео."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to learn from mistakes.",
+      "translation": "Лише згодом я зрозумів, чому було так складно вчитися на помилках."
+    },
+    {
+      "example": "Only later did it occur to me that different generations can teach each other useful skills.",
+      "translation": "Лише згодом мені спало на думку, що різні покоління можуть навчати одне одного корисних навичок."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to practise without supervision.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб практикуватися без нагляду."
+    },
+    {
+      "example": "Had someone shown me how to understand different perspectives, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як розуміти різні погляди, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to teach a relative to edit videos, we’d have taken it.",
+      "translation": "Якби нам дали нагоду навчити родича монтувати відео, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say different generations can teach each other useful skills.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що різні покоління можуть навчати одне одного корисних навичок."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to understand different perspectives at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися розуміти різні погляди у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say age is no barrier to learning.",
+      "translation": "Якби довелося відповісти, я б сказав, що вік не перешкоджає навчанню."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to teach a relative to edit videos, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу навчити родича монтувати відео, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy sharing skills across generations, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається обмінюватися навичками з людьми інших поколінь, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to practise without supervision, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу практикуватися без нагляду, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to understand different perspectives.",
+      "translation": "Вражає, як швидко люди можуть навчитися розуміти різні погляди."
+    },
+    {
+      "example": "It became clear to me that age is no barrier to learning.",
+      "translation": "Мені стало зрозуміло, що вік не перешкоджає навчанню."
+    },
+    {
+      "example": "It’s clear from my experience that different generations can teach each other useful skills.",
+      "translation": "З мого досвіду очевидно, що різні покоління можуть навчати одне одного корисних навичок."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when my grandfather learnt to edit videos at seventy that I understood what was happening.",
+      "translation": "Лише коли мій дідусь навчився монтувати відео в сімдесят років, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to teach a relative to edit videos.",
+      "translation": "Саме того дня я вперше отримав нагоду навчити родича монтувати відео."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to learn from an older relative.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було повчитися у старшого родича."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to understand different perspectives.",
+      "translation": "Схоже, я недооцінив, наскільки важко розуміти різні погляди."
+    },
+    {
+      "example": "More people appear to have started sharing skills across generations lately.",
+      "translation": "Здається, останнім часом більше людей почали обмінюватися навичками з людьми інших поколінь."
+    },
+    {
+      "example": "We seem to have missed an opportunity to practise without supervision.",
+      "translation": "Схоже, ми пропустили нагоду практикуватися без нагляду."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to learn from mistakes.",
+      "translation": "Мені треба було лише запитати когось, як вчитися на помилках."
+    },
+    {
+      "example": "All we had to do was find out whether we could teach a relative to edit videos.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми навчити родича монтувати відео."
+    },
+    {
+      "example": "All they had to do was give us a chance to learn from an older relative.",
+      "translation": "Їм треба було лише дати нам можливість повчитися у старшого родича."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to understand different perspectives myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував розуміти різні погляди, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that he taught me a keyboard shortcut.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що він навчив мене користуватися комбінацією клавіш."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to learn from an older relative.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо повчитися у старшого родича."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether family videos are still edited on a tablet.",
+      "translation": "Не можу сказати напевно, чи родинні відео досі монтують на планшеті."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to follow a demonstration sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати повторити дії за зразком."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to share skills across generations regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно обмінюватися навичками з людьми інших поколінь."
+    }
+  ]
+}

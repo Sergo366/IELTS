@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to learn a traditional dance once.",
+      "translation": "Мені якось випала нагода вивчити народний танець."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to organise a small gathering.",
+      "translation": "Я часто замислювався, як це — організувати невелику зустріч."
+    },
+    {
+      "example": "I’ve always wanted to know how to understand local customs.",
+      "translation": "Я завжди хотів знати, як розуміти місцеві звичаї."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "The whole village joined the dance.",
+      "translation": "Усе село долучилося до танцю."
+    },
+    {
+      "example": "Children handed out traditional sweets.",
+      "translation": "Діти роздавали традиційні солодощі."
+    },
+    {
+      "example": "That day I learnt how to teach children traditional songs.",
+      "translation": "Того дня я дізнався, як навчати дітей народних пісень."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think festivals connect different generations.",
+      "translation": "Я думаю, що свята об’єднують різні покоління."
+    },
+    {
+      "example": "I believe some customs are disappearing.",
+      "translation": "Я вважаю, що деякі звичаї зникають."
+    },
+    {
+      "example": "I think it helps to teach children traditional songs.",
+      "translation": "Думаю, корисно навчати дітей народних пісень."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to understand local customs.",
+      "translation": "Трохи попрактикувавшись, можна навчитися розуміти місцеві звичаї."
+    },
+    {
+      "example": "You can always ask someone to help you learn a traditional dance.",
+      "translation": "Завжди можна попросити когось допомогти вивчити народний танець."
+    },
+    {
+      "example": "A good example can show people how to make guests feel comfortable.",
+      "translation": "Вдалий приклад може показати людям, як допомогти гостям почуватися комфортно."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because the whole village joined the dance.",
+      "translation": "Я пам’ятаю той день, бо усе село долучилося до танцю."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day children handed out traditional sweets.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли діти роздавали традиційні солодощі."
+    },
+    {
+      "example": "I say that because festivals connect different generations.",
+      "translation": "Я кажу так, тому що свята об’єднують різні покоління."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time the whole village joined the dance when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як усе село долучилося до танцю, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to teach children traditional songs.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як навчати дітей народних пісень."
+    },
+    {
+      "example": "I was trying to understand local customs when my friend called.",
+      "translation": "Я саме намагався розуміти місцеві звичаї, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to learn a traditional dance, I’ll take it.",
+      "translation": "Якщо мені випаде нагода вивчити народний танець, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to understand local customs, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як розуміти місцеві звичаї, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to bring relatives together.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо зібрати родичів разом."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind joining local celebrations now and then.",
+      "translation": "Я не проти час від часу долучатися до місцевих свят."
+    },
+    {
+      "example": "I don’t mind helping a friend teach children traditional songs.",
+      "translation": "Я не проти допомогти другові навчати дітей народних пісень."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to understand local customs.",
+      "translation": "Я не проти, коли мене запитують, як я навчився розуміти місцеві звичаї."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to understand local customs.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як розуміти місцеві звичаї."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to learn a traditional dance.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби вивчити народний танець."
+    },
+    {
+      "example": "We asked around to find out how to teach children traditional songs.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як навчати дітей народних пісень."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to make guests feel comfortable first.",
+      "translation": "Думаю, початківцям слід спершу навчитися допомогти гостям почуватися комфортно."
+    },
+    {
+      "example": "People should have a chance to join local celebrations.",
+      "translation": "Люди повинні мати можливість долучатися до місцевих свят."
+    },
+    {
+      "example": "I think people should be encouraged to teach children traditional songs.",
+      "translation": "Я вважаю, що варто заохочувати людей навчати дітей народних пісень."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about learning a traditional dance for a while.",
+      "translation": "Я вже певний час подумую про те, щоб вивчити народний танець."
+    },
+    {
+      "example": "We’ve been learning how to understand local customs together.",
+      "translation": "Останнім часом ми разом учимося розуміти місцеві звичаї."
+    },
+    {
+      "example": "People have been asking how to teach children traditional songs.",
+      "translation": "Останнім часом люди запитують, як навчати дітей народних пісень."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to understand local customs.",
+      "translation": "Вона показала мені, як розуміти місцеві звичаї."
+    },
+    {
+      "example": "I’m still figuring out how to make guests feel comfortable.",
+      "translation": "Я досі з’ясовую, як допомогти гостям почуватися комфортно."
+    },
+    {
+      "example": "I asked a friend how to teach children traditional songs.",
+      "translation": "Я запитав друга, як навчати дітей народних пісень."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d learn a traditional dance.",
+      "translation": "Якби мені випала нагода, я б спробував вивчити народний танець."
+    },
+    {
+      "example": "I’d find it easier to understand local customs if I had some guidance.",
+      "translation": "Мені було б легше розуміти місцеві звичаї, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to teach children traditional songs.",
+      "translation": "На їхньому місці я б спробував навчати дітей народних пісень."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Joining local celebrations takes time.",
+      "translation": "Щоб долучатися до місцевих свят, потрібен час."
+    },
+    {
+      "example": "Teaching children traditional songs is a good starting point.",
+      "translation": "Для початку добре було б навчати дітей народних пісень."
+    },
+    {
+      "example": "Learning to understand local customs can make a real difference.",
+      "translation": "Уміння розуміти місцеві звичаї може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When the whole village joined the dance, I was genuinely surprised.",
+      "translation": "Коли усе село долучилося до танцю, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when children handed out traditional sweets.",
+      "translation": "Я пам’ятаю свої відчуття, коли діти роздавали традиційні солодощі."
+    },
+    {
+      "example": "When I got the chance to learn a traditional dance, I took it.",
+      "translation": "Коли мені випала нагода вивчити народний танець, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Folk songs are usually performed in the square.",
+      "translation": "Народні пісні зазвичай виконують на площі."
+    },
+    {
+      "example": "In some places, people are encouraged to teach children traditional songs.",
+      "translation": "Подекуди людей заохочують навчати дітей народних пісень."
+    },
+    {
+      "example": "In our group, time is set aside to teach children traditional songs.",
+      "translation": "У нашій групі виділяють час на те, щоб навчати дітей народних пісень."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to learn a traditional dance before that day.",
+      "translation": "До того дня я ніколи не пробував вивчити народний танець."
+    },
+    {
+      "example": "By then, we’d already decided to bring relatives together.",
+      "translation": "На той час ми вже вирішили зібрати родичів разом."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to make guests feel comfortable.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко допомогти гостям почуватися комфортно."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to learn a traditional dance.",
+      "translation": "Я знаю людину, якій вдалося вивчити народний танець."
+    },
+    {
+      "example": "The person who taught me to understand local customs was incredibly patient.",
+      "translation": "Людина, яка навчила мене розуміти місцеві звичаї, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to teach children traditional songs.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння навчати дітей народних пісень."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "The whole village joined the dance, which took me by surprise.",
+      "translation": "Усе село долучилося до танцю, що мене здивувало."
+    },
+    {
+      "example": "Children handed out traditional sweets, which I still remember clearly.",
+      "translation": "Діти роздавали традиційні солодощі, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to organise a small gathering, which was new to me.",
+      "translation": "Мені випала нагода організувати невелику зустріч, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to understand local customs.",
+      "translation": "Я надто хвилювався, щоб запитати, як розуміти місцеві звичаї."
+    },
+    {
+      "example": "We were lucky enough to learn a traditional dance.",
+      "translation": "Нам пощастило вивчити народний танець."
+    },
+    {
+      "example": "Some people are too busy to join local celebrations regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно долучатися до місцевих свят."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to learn a traditional dance.",
+      "translation": "Якби я мав більше часу, то спробував би вивчити народний танець."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to make guests feel comfortable.",
+      "translation": "Я почувався б упевненіше, якби знав, як допомогти гостям почуватися комфортно."
+    },
+    {
+      "example": "If someone had offered to show me how to teach children traditional songs, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як навчати дітей народних пісень, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to understand local customs earlier.",
+      "translation": "Шкода, що я раніше не навчився розуміти місцеві звичаї."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to organise a small gathering.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою організувати невелику зустріч."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to join local celebrations.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб долучатися до місцевих свят."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment the whole village joined the dance.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли усе село долучилося до танцю."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to learn a traditional dance.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося вивчити народний танець."
+    },
+    {
+      "example": "Even though it takes effort to make guests feel comfortable, I think it’s worth it.",
+      "translation": "Хоча для того, щоб допомогти гостям почуватися комфортно, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to bring relatives together.",
+      "translation": "Друг заохотив мене зібрати родичів разом."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to teach children traditional songs.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися навчати дітей народних пісень."
+    },
+    {
+      "example": "I’d encourage others to learn how to understand local customs.",
+      "translation": "Я б заохотив інших навчитися розуміти місцеві звичаї."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that festivals connect different generations.",
+      "translation": "Мені здається, що свята об’єднують різні покоління."
+    },
+    {
+      "example": "From what I’ve seen, it appears that some customs are disappearing.",
+      "translation": "З того, що я бачив, здається, що деякі звичаї зникають."
+    },
+    {
+      "example": "It seems that more people are starting to join local celebrations.",
+      "translation": "Схоже, дедалі більше людей починають долучатися до місцевих свят."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you join local celebrations, the easier it gets to understand local customs.",
+      "translation": "Що частіше вдається долучатися до місцевих свят, то легше розуміти місцеві звичаї."
+    },
+    {
+      "example": "The more time I spend learning to make guests feel comfortable, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися допомогти гостям почуватися комфортно, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to make guests feel comfortable, the more independent they become.",
+      "translation": "Що раніше люди навчаються допомогти гостям почуватися комфортно, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me learn a traditional dance.",
+      "translation": "Я міг би попросити когось допомогти мені вивчити народний танець."
+    },
+    {
+      "example": "With more practice, I might have learnt to understand local customs sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б розуміти місцеві звичаї."
+    },
+    {
+      "example": "We could have given people more time to teach children traditional songs.",
+      "translation": "Ми могли б дати людям більше часу, щоб навчати дітей народних пісень."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to learn a traditional dance unless I felt ready.",
+      "translation": "Я б не пробував вивчити народний танець, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to understand local customs unless you know the basics.",
+      "translation": "Важко розуміти місцеві звичаї, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to join local celebrations regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно долучатися до місцевих свят."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to understand local customs, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб розуміти місцеві звичаї, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to learn a traditional dance straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу вивчити народний танець, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to make guests feel comfortable by watching, whereas others need practice.",
+      "translation": "Дехто вчиться допомогти гостям почуватися комфортно зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to teach children traditional songs, but my plans changed.",
+      "translation": "Я збирався навчати дітей народних пісень, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to bring relatives together, but we ran out of time.",
+      "translation": "Ми збиралися зібрати родичів разом, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to teach children traditional songs, but someone beat me to it.",
+      "translation": "Я збирався запитати, як навчати дітей народних пісень, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to understand local customs, I’d still need help today.",
+      "translation": "Якби я не навчився розуміти місцеві звичаї, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to teach children traditional songs.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як навчати дітей народних пісень."
+    },
+    {
+      "example": "If we’d spent more time learning to make guests feel comfortable, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися допомогти гостям почуватися комфортно, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to learn a traditional dance.",
+      "translation": "Пам’ятаю, що мені дали можливість вивчити народний танець."
+    },
+    {
+      "example": "I don’t recall having been taught how to make guests feel comfortable.",
+      "translation": "Не пригадую, щоб мене вчили допомогти гостям почуватися комфортно."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to bring relatives together.",
+      "translation": "Я вдячний за те, що мав можливість зібрати родичів разом."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to learn a traditional dance.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість вивчити народний танець."
+    },
+    {
+      "example": "People shouldn’t be expected to understand local customs without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть розуміти місцеві звичаї без допомоги."
+    },
+    {
+      "example": "People could be shown how to teach children traditional songs instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як навчати дітей народних пісень, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that the whole village joined the dance.",
+      "translation": "Мене здивувало саме те, що усе село долучилося до танцю."
+    },
+    {
+      "example": "What I remember most clearly is that children handed out traditional sweets.",
+      "translation": "Найчіткіше я пам’ятаю те, що діти роздавали традиційні солодощі."
+    },
+    {
+      "example": "What worries me is how difficult it can be to make guests feel comfortable.",
+      "translation": "Мене турбує те, наскільки важко буває допомогти гостям почуватися комфортно."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to understand local customs, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було розуміти місцеві звичаї, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to join local celebrations.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб долучатися до місцевих свят."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to teach children traditional songs.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб навчати дітей народних пісень."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to learn a traditional dance.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість вивчити народний танець."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to make guests feel comfortable.",
+      "translation": "Лише згодом я зрозумів, чому було так складно допомогти гостям почуватися комфортно."
+    },
+    {
+      "example": "Only later did it occur to me that festivals connect different generations.",
+      "translation": "Лише згодом мені спало на думку, що свята об’єднують різні покоління."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to bring relatives together.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб зібрати родичів разом."
+    },
+    {
+      "example": "Had someone shown me how to understand local customs, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як розуміти місцеві звичаї, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to learn a traditional dance, we’d have taken it.",
+      "translation": "Якби нам дали нагоду вивчити народний танець, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say festivals connect different generations.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що свята об’єднують різні покоління."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to understand local customs at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися розуміти місцеві звичаї у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say some customs are disappearing.",
+      "translation": "Якби довелося відповісти, я б сказав, що деякі звичаї зникають."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to learn a traditional dance, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу вивчити народний танець, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy joining local celebrations, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається долучатися до місцевих свят, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to bring relatives together, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу зібрати родичів разом, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to understand local customs.",
+      "translation": "Вражає, як швидко люди можуть навчитися розуміти місцеві звичаї."
+    },
+    {
+      "example": "It became clear to me that some customs are disappearing.",
+      "translation": "Мені стало зрозуміло, що деякі звичаї зникають."
+    },
+    {
+      "example": "It’s clear from my experience that festivals connect different generations.",
+      "translation": "З мого досвіду очевидно, що свята об’єднують різні покоління."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when the whole village joined the dance that I understood what was happening.",
+      "translation": "Лише коли усе село долучилося до танцю, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to learn a traditional dance.",
+      "translation": "Саме того дня я вперше отримав нагоду вивчити народний танець."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to teach children traditional songs.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було навчати дітей народних пісень."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to understand local customs.",
+      "translation": "Схоже, я недооцінив, наскільки важко розуміти місцеві звичаї."
+    },
+    {
+      "example": "More people appear to have started joining local celebrations lately.",
+      "translation": "Здається, останнім часом більше людей почали долучатися до місцевих свят."
+    },
+    {
+      "example": "We seem to have missed an opportunity to bring relatives together.",
+      "translation": "Схоже, ми пропустили нагоду зібрати родичів разом."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to make guests feel comfortable.",
+      "translation": "Мені треба було лише запитати когось, як допомогти гостям почуватися комфортно."
+    },
+    {
+      "example": "All we had to do was find out whether we could learn a traditional dance.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми вивчити народний танець."
+    },
+    {
+      "example": "All they had to do was give us a chance to teach children traditional songs.",
+      "translation": "Їм треба було лише дати нам можливість навчати дітей народних пісень."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to understand local customs myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував розуміти місцеві звичаї, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that children handed out traditional sweets.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що діти роздавали традиційні солодощі."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to teach children traditional songs.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо навчати дітей народних пісень."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether folk songs are still performed in the square.",
+      "translation": "Не можу сказати напевно, чи народні пісні досі виконують на площі."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to organise a small gathering sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати організувати невелику зустріч."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to join local celebrations regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно долучатися до місцевих свят."
+    }
+  ]
+}

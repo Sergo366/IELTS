@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to trace the history of a street once.",
+      "translation": "Мені якось випала нагода простежити історію вулиці."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to visit a local museum.",
+      "translation": "Я часто замислювався, як це — відвідати місцевий музей."
+    },
+    {
+      "example": "I’ve always wanted to know how to picture life in the past.",
+      "translation": "Я завжди хотів знати, як уявляти життя в минулому."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "He showed me a map from 1890.",
+      "translation": "Він показав мені карту 1890 року."
+    },
+    {
+      "example": "We found our street on the map.",
+      "translation": "Ми знайшли нашу вулицю на карті."
+    },
+    {
+      "example": "That day I learnt how to compare old maps.",
+      "translation": "Того дня я дізнався, як порівнювати старі карти."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think local stories make history easier to remember.",
+      "translation": "Я думаю, що завдяки місцевим історіям легше запам’ятати минуле."
+    },
+    {
+      "example": "I believe school textbooks can miss important details.",
+      "translation": "Я вважаю, що шкільні підручники можуть оминати важливі деталі."
+    },
+    {
+      "example": "I think it helps to compare old maps.",
+      "translation": "Думаю, корисно порівнювати старі карти."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to picture life in the past.",
+      "translation": "Трохи попрактикувавшись, можна навчитися уявляти життя в минулому."
+    },
+    {
+      "example": "You can always ask someone to help you trace the history of a street.",
+      "translation": "Завжди можна попросити когось допомогти простежити історію вулиці."
+    },
+    {
+      "example": "A good example can show people how to check historical sources.",
+      "translation": "Вдалий приклад може показати людям, як перевіряти історичні джерела."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because he showed me a map from 1890.",
+      "translation": "Я пам’ятаю той день, бо він показав мені карту 1890 року."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day we found our street on the map.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли ми знайшли нашу вулицю на карті."
+    },
+    {
+      "example": "I say that because local stories make history easier to remember.",
+      "translation": "Я кажу так, тому що завдяки місцевим історіям легше запам’ятати минуле."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time he showed me a map from 1890 when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як він показав мені карту 1890 року, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to compare old maps.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як порівнювати старі карти."
+    },
+    {
+      "example": "I was trying to picture life in the past when my friend called.",
+      "translation": "Я саме намагався уявляти життя в минулому, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to trace the history of a street, I’ll take it.",
+      "translation": "Якщо мені випаде нагода простежити історію вулиці, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to picture life in the past, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як уявляти життя в минулому, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to research a family story.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо дослідити родинну історію."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind reading historical diaries now and then.",
+      "translation": "Я не проти час від часу читати історичні щоденники."
+    },
+    {
+      "example": "I don’t mind helping a friend compare old maps.",
+      "translation": "Я не проти допомогти другові порівнювати старі карти."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to picture life in the past.",
+      "translation": "Я не проти, коли мене запитують, як я навчився уявляти життя в минулому."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to picture life in the past.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як уявляти життя в минулому."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to trace the history of a street.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби простежити історію вулиці."
+    },
+    {
+      "example": "We asked around to find out how to compare old maps.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як порівнювати старі карти."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to check historical sources first.",
+      "translation": "Думаю, початківцям слід спершу навчитися перевіряти історичні джерела."
+    },
+    {
+      "example": "People should have a chance to read historical diaries.",
+      "translation": "Люди повинні мати можливість читати історичні щоденники."
+    },
+    {
+      "example": "I think people should be encouraged to compare old maps.",
+      "translation": "Я вважаю, що варто заохочувати людей порівнювати старі карти."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about tracing the history of a street for a while.",
+      "translation": "Я вже певний час подумую про те, щоб простежити історію вулиці."
+    },
+    {
+      "example": "We’ve been learning how to picture life in the past together.",
+      "translation": "Останнім часом ми разом учимося уявляти життя в минулому."
+    },
+    {
+      "example": "People have been asking how to compare old maps.",
+      "translation": "Останнім часом люди запитують, як порівнювати старі карти."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to picture life in the past.",
+      "translation": "Вона показала мені, як уявляти життя в минулому."
+    },
+    {
+      "example": "I’m still figuring out how to check historical sources.",
+      "translation": "Я досі з’ясовую, як перевіряти історичні джерела."
+    },
+    {
+      "example": "I asked a friend how to compare old maps.",
+      "translation": "Я запитав друга, як порівнювати старі карти."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d trace the history of a street.",
+      "translation": "Якби мені випала нагода, я б спробував простежити історію вулиці."
+    },
+    {
+      "example": "I’d find it easier to picture life in the past if I had some guidance.",
+      "translation": "Мені було б легше уявляти життя в минулому, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to compare old maps.",
+      "translation": "На їхньому місці я б спробував порівнювати старі карти."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Reading historical diaries takes time.",
+      "translation": "Щоб читати історичні щоденники, потрібен час."
+    },
+    {
+      "example": "Comparing old maps is a good starting point.",
+      "translation": "Для початку добре було б порівнювати старі карти."
+    },
+    {
+      "example": "Learning to picture life in the past can make a real difference.",
+      "translation": "Уміння уявляти життя в минулому може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When he showed me a map from 1890, I was genuinely surprised.",
+      "translation": "Коли він показав мені карту 1890 року, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when we found our street on the map.",
+      "translation": "Я пам’ятаю свої відчуття, коли ми знайшли нашу вулицю на карті."
+    },
+    {
+      "example": "When I got the chance to trace the history of a street, I took it.",
+      "translation": "Коли мені випала нагода простежити історію вулиці, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Old maps are usually kept in the town archives.",
+      "translation": "Старі карти зазвичай зберігають у міському архіві."
+    },
+    {
+      "example": "In some places, people are encouraged to compare old maps.",
+      "translation": "Подекуди людей заохочують порівнювати старі карти."
+    },
+    {
+      "example": "In our group, time is set aside to compare old maps.",
+      "translation": "У нашій групі виділяють час на те, щоб порівнювати старі карти."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to trace the history of a street before that day.",
+      "translation": "До того дня я ніколи не пробував простежити історію вулиці."
+    },
+    {
+      "example": "By then, we’d already decided to research a family story.",
+      "translation": "На той час ми вже вирішили дослідити родинну історію."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to check historical sources.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко перевіряти історичні джерела."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to trace the history of a street.",
+      "translation": "Я знаю людину, якій вдалося простежити історію вулиці."
+    },
+    {
+      "example": "The person who taught me to picture life in the past was incredibly patient.",
+      "translation": "Людина, яка навчила мене уявляти життя в минулому, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to compare old maps.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння порівнювати старі карти."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "He showed me a map from 1890, which took me by surprise.",
+      "translation": "Він показав мені карту 1890 року, що мене здивувало."
+    },
+    {
+      "example": "We found our street on the map, which I still remember clearly.",
+      "translation": "Ми знайшли нашу вулицю на карті, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to visit a local museum, which was new to me.",
+      "translation": "Мені випала нагода відвідати місцевий музей, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to picture life in the past.",
+      "translation": "Я надто хвилювався, щоб запитати, як уявляти життя в минулому."
+    },
+    {
+      "example": "We were lucky enough to trace the history of a street.",
+      "translation": "Нам пощастило простежити історію вулиці."
+    },
+    {
+      "example": "Some people are too busy to read historical diaries regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно читати історичні щоденники."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to trace the history of a street.",
+      "translation": "Якби я мав більше часу, то спробував би простежити історію вулиці."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to check historical sources.",
+      "translation": "Я почувався б упевненіше, якби знав, як перевіряти історичні джерела."
+    },
+    {
+      "example": "If someone had offered to show me how to compare old maps, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як порівнювати старі карти, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to picture life in the past earlier.",
+      "translation": "Шкода, що я раніше не навчився уявляти життя в минулому."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to visit a local museum.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою відвідати місцевий музей."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to read historical diaries.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб читати історичні щоденники."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment he showed me a map from 1890.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли він показав мені карту 1890 року."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to trace the history of a street.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося простежити історію вулиці."
+    },
+    {
+      "example": "Even though it takes effort to check historical sources, I think it’s worth it.",
+      "translation": "Хоча для того, щоб перевіряти історичні джерела, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to research a family story.",
+      "translation": "Друг заохотив мене дослідити родинну історію."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to compare old maps.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися порівнювати старі карти."
+    },
+    {
+      "example": "I’d encourage others to learn how to picture life in the past.",
+      "translation": "Я б заохотив інших навчитися уявляти життя в минулому."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that local stories make history easier to remember.",
+      "translation": "Мені здається, що завдяки місцевим історіям легше запам’ятати минуле."
+    },
+    {
+      "example": "From what I’ve seen, it appears that school textbooks can miss important details.",
+      "translation": "З того, що я бачив, здається, що шкільні підручники можуть оминати важливі деталі."
+    },
+    {
+      "example": "It seems that more people are starting to read historical diaries.",
+      "translation": "Схоже, дедалі більше людей починають читати історичні щоденники."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you read historical diaries, the easier it gets to picture life in the past.",
+      "translation": "Що частіше вдається читати історичні щоденники, то легше уявляти життя в минулому."
+    },
+    {
+      "example": "The more time I spend learning to check historical sources, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися перевіряти історичні джерела, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to check historical sources, the more independent they become.",
+      "translation": "Що раніше люди навчаються перевіряти історичні джерела, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me trace the history of a street.",
+      "translation": "Я міг би попросити когось допомогти мені простежити історію вулиці."
+    },
+    {
+      "example": "With more practice, I might have learnt to picture life in the past sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б уявляти життя в минулому."
+    },
+    {
+      "example": "We could have given people more time to compare old maps.",
+      "translation": "Ми могли б дати людям більше часу, щоб порівнювати старі карти."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to trace the history of a street unless I felt ready.",
+      "translation": "Я б не пробував простежити історію вулиці, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to picture life in the past unless you know the basics.",
+      "translation": "Важко уявляти життя в минулому, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to read historical diaries regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно читати історичні щоденники."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to picture life in the past, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб уявляти життя в минулому, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to trace the history of a street straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу простежити історію вулиці, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to check historical sources by watching, whereas others need practice.",
+      "translation": "Дехто вчиться перевіряти історичні джерела зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to compare old maps, but my plans changed.",
+      "translation": "Я збирався порівнювати старі карти, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to research a family story, but we ran out of time.",
+      "translation": "Ми збиралися дослідити родинну історію, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to compare old maps, but someone beat me to it.",
+      "translation": "Я збирався запитати, як порівнювати старі карти, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to picture life in the past, I’d still need help today.",
+      "translation": "Якби я не навчився уявляти життя в минулому, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to compare old maps.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як порівнювати старі карти."
+    },
+    {
+      "example": "If we’d spent more time learning to check historical sources, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися перевіряти історичні джерела, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to trace the history of a street.",
+      "translation": "Пам’ятаю, що мені дали можливість простежити історію вулиці."
+    },
+    {
+      "example": "I don’t recall having been taught how to check historical sources.",
+      "translation": "Не пригадую, щоб мене вчили перевіряти історичні джерела."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to research a family story.",
+      "translation": "Я вдячний за те, що мав можливість дослідити родинну історію."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to trace the history of a street.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість простежити історію вулиці."
+    },
+    {
+      "example": "People shouldn’t be expected to picture life in the past without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть уявляти життя в минулому без допомоги."
+    },
+    {
+      "example": "People could be shown how to compare old maps instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як порівнювати старі карти, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that he showed me a map from 1890.",
+      "translation": "Мене здивувало саме те, що він показав мені карту 1890 року."
+    },
+    {
+      "example": "What I remember most clearly is that we found our street on the map.",
+      "translation": "Найчіткіше я пам’ятаю те, що ми знайшли нашу вулицю на карті."
+    },
+    {
+      "example": "What worries me is how difficult it can be to check historical sources.",
+      "translation": "Мене турбує те, наскільки важко буває перевіряти історичні джерела."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to picture life in the past, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було уявляти життя в минулому, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to read historical diaries.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб читати історичні щоденники."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to compare old maps.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб порівнювати старі карти."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to trace the history of a street.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість простежити історію вулиці."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to check historical sources.",
+      "translation": "Лише згодом я зрозумів, чому було так складно перевіряти історичні джерела."
+    },
+    {
+      "example": "Only later did it occur to me that local stories make history easier to remember.",
+      "translation": "Лише згодом мені спало на думку, що завдяки місцевим історіям легше запам’ятати минуле."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to research a family story.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб дослідити родинну історію."
+    },
+    {
+      "example": "Had someone shown me how to picture life in the past, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як уявляти життя в минулому, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to trace the history of a street, we’d have taken it.",
+      "translation": "Якби нам дали нагоду простежити історію вулиці, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say local stories make history easier to remember.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що завдяки місцевим історіям легше запам’ятати минуле."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to picture life in the past at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися уявляти життя в минулому у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say school textbooks can miss important details.",
+      "translation": "Якби довелося відповісти, я б сказав, що шкільні підручники можуть оминати важливі деталі."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to trace the history of a street, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу простежити історію вулиці, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy reading historical diaries, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається читати історичні щоденники, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to research a family story, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу дослідити родинну історію, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to picture life in the past.",
+      "translation": "Вражає, як швидко люди можуть навчитися уявляти життя в минулому."
+    },
+    {
+      "example": "It became clear to me that school textbooks can miss important details.",
+      "translation": "Мені стало зрозуміло, що шкільні підручники можуть оминати важливі деталі."
+    },
+    {
+      "example": "It’s clear from my experience that local stories make history easier to remember.",
+      "translation": "З мого досвіду очевидно, що завдяки місцевим історіям легше запам’ятати минуле."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when he showed me a map from 1890 that I understood what was happening.",
+      "translation": "Лише коли він показав мені карту 1890 року, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to trace the history of a street.",
+      "translation": "Саме того дня я вперше отримав нагоду простежити історію вулиці."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to compare old maps.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було порівнювати старі карти."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to picture life in the past.",
+      "translation": "Схоже, я недооцінив, наскільки важко уявляти життя в минулому."
+    },
+    {
+      "example": "More people appear to have started reading historical diaries lately.",
+      "translation": "Здається, останнім часом більше людей почали читати історичні щоденники."
+    },
+    {
+      "example": "We seem to have missed an opportunity to research a family story.",
+      "translation": "Схоже, ми пропустили нагоду дослідити родинну історію."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to check historical sources.",
+      "translation": "Мені треба було лише запитати когось, як перевіряти історичні джерела."
+    },
+    {
+      "example": "All we had to do was find out whether we could trace the history of a street.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми простежити історію вулиці."
+    },
+    {
+      "example": "All they had to do was give us a chance to compare old maps.",
+      "translation": "Їм треба було лише дати нам можливість порівнювати старі карти."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to picture life in the past myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував уявляти життя в минулому, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that we found our street on the map.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що ми знайшли нашу вулицю на карті."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to compare old maps.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо порівнювати старі карти."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether old maps are still kept in the town archives.",
+      "translation": "Не можу сказати напевно, чи старі карти досі зберігають у міському архіві."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to visit a local museum sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати відвідати місцевий музей."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to read historical diaries regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно читати історичні щоденники."
+    }
+  ]
+}

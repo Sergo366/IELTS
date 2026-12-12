@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to avoid rush-hour traffic once.",
+      "translation": "Мені якось випала нагода уникнути заторів у годину пік."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to try a different route.",
+      "translation": "Я часто замислювався, як це — спробувати інший маршрут."
+    },
+    {
+      "example": "I’ve always wanted to know how to predict where traffic builds up.",
+      "translation": "Я завжди хотів знати, як передбачити, де виникнуть затори."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "Traffic stopped just outside the tunnel.",
+      "translation": "Рух зупинився перед самим тунелем."
+    },
+    {
+      "example": "We missed the start of the wedding.",
+      "translation": "Ми пропустили початок весілля."
+    },
+    {
+      "example": "That day I learnt how to check traffic before setting off.",
+      "translation": "Того дня я дізнався, як перевірити затори перед виїздом."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think better buses could reduce traffic jams.",
+      "translation": "Я думаю, що зручніше автобусне сполучення могло б зменшити затори."
+    },
+    {
+      "example": "I believe wider roads are not always the answer.",
+      "translation": "Я вважаю, що ширші дороги не завжди розв’язують проблему."
+    },
+    {
+      "example": "I think it helps to check traffic before setting off.",
+      "translation": "Думаю, корисно перевірити затори перед виїздом."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to predict where traffic builds up.",
+      "translation": "Трохи попрактикувавшись, можна навчитися передбачити, де виникнуть затори."
+    },
+    {
+      "example": "You can always ask someone to help you avoid rush-hour traffic.",
+      "translation": "Завжди можна попросити когось допомогти уникнути заторів у годину пік."
+    },
+    {
+      "example": "A good example can show people how to avoid the busiest junctions.",
+      "translation": "Вдалий приклад може показати людям, як оминати найзавантаженіші перехрестя."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because traffic stopped just outside the tunnel.",
+      "translation": "Я пам’ятаю той день, бо рух зупинився перед самим тунелем."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day we missed the start of the wedding.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли ми пропустили початок весілля."
+    },
+    {
+      "example": "I say that because better buses could reduce traffic jams.",
+      "translation": "Я кажу так, тому що зручніше автобусне сполучення могло б зменшити затори."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time traffic stopped just outside the tunnel when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як рух зупинився перед самим тунелем, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to check traffic before setting off.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як перевірити затори перед виїздом."
+    },
+    {
+      "example": "I was trying to predict where traffic builds up when my friend called.",
+      "translation": "Я саме намагався передбачити, де виникнуть затори, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to avoid rush-hour traffic, I’ll take it.",
+      "translation": "Якщо мені випаде нагода уникнути заторів у годину пік, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to predict where traffic builds up, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як передбачити, де виникнуть затори, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to use public transport instead.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо скористатися натомість громадським транспортом."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind driving through the city now and then.",
+      "translation": "Я не проти час від часу їздити містом."
+    },
+    {
+      "example": "I don’t mind helping a friend check traffic before setting off.",
+      "translation": "Я не проти допомогти другові перевірити затори перед виїздом."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to predict where traffic builds up.",
+      "translation": "Я не проти, коли мене запитують, як я навчився передбачити, де виникнуть затори."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to predict where traffic builds up.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як передбачити, де виникнуть затори."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to avoid rush-hour traffic.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби уникнути заторів у годину пік."
+    },
+    {
+      "example": "We asked around to find out how to check traffic before setting off.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як перевірити затори перед виїздом."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to avoid the busiest junctions first.",
+      "translation": "Думаю, початківцям слід спершу навчитися оминати найзавантаженіші перехрестя."
+    },
+    {
+      "example": "People should have a chance to drive through the city.",
+      "translation": "Люди повинні мати можливість їздити містом."
+    },
+    {
+      "example": "I think people should be encouraged to check traffic before setting off.",
+      "translation": "Я вважаю, що варто заохочувати людей перевірити затори перед виїздом."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about avoiding rush-hour traffic for a while.",
+      "translation": "Я вже певний час подумую про те, щоб уникнути заторів у годину пік."
+    },
+    {
+      "example": "We’ve been learning how to predict where traffic builds up together.",
+      "translation": "Останнім часом ми разом учимося передбачити, де виникнуть затори."
+    },
+    {
+      "example": "People have been asking how to check traffic before setting off.",
+      "translation": "Останнім часом люди запитують, як перевірити затори перед виїздом."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to predict where traffic builds up.",
+      "translation": "Вона показала мені, як передбачити, де виникнуть затори."
+    },
+    {
+      "example": "I’m still figuring out how to avoid the busiest junctions.",
+      "translation": "Я досі з’ясовую, як оминати найзавантаженіші перехрестя."
+    },
+    {
+      "example": "I asked a friend how to check traffic before setting off.",
+      "translation": "Я запитав друга, як перевірити затори перед виїздом."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d avoid rush-hour traffic.",
+      "translation": "Якби мені випала нагода, я б спробував уникнути заторів у годину пік."
+    },
+    {
+      "example": "I’d find it easier to predict where traffic builds up if I had some guidance.",
+      "translation": "Мені було б легше передбачити, де виникнуть затори, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to check traffic before setting off.",
+      "translation": "На їхньому місці я б спробував перевірити затори перед виїздом."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Driving through the city takes time.",
+      "translation": "Щоб їздити містом, потрібен час."
+    },
+    {
+      "example": "Checking traffic before setting off is a good starting point.",
+      "translation": "Для початку добре було б перевірити затори перед виїздом."
+    },
+    {
+      "example": "Learning to predict where traffic builds up can make a real difference.",
+      "translation": "Уміння передбачити, де виникнуть затори може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When traffic stopped just outside the tunnel, I was genuinely surprised.",
+      "translation": "Коли рух зупинився перед самим тунелем, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when we missed the start of the wedding.",
+      "translation": "Я пам’ятаю свої відчуття, коли ми пропустили початок весілля."
+    },
+    {
+      "example": "When I got the chance to avoid rush-hour traffic, I took it.",
+      "translation": "Коли мені випала нагода уникнути заторів у годину пік, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Traffic updates are usually broadcast every half hour.",
+      "translation": "Новини про рух транспорту зазвичай передають кожні пів години."
+    },
+    {
+      "example": "In some places, people are encouraged to check traffic before setting off.",
+      "translation": "Подекуди людей заохочують перевірити затори перед виїздом."
+    },
+    {
+      "example": "In our group, time is set aside to check traffic before setting off.",
+      "translation": "У нашій групі виділяють час на те, щоб перевірити затори перед виїздом."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to avoid rush-hour traffic before that day.",
+      "translation": "До того дня я ніколи не пробував уникнути заторів у годину пік."
+    },
+    {
+      "example": "By then, we’d already decided to use public transport instead.",
+      "translation": "На той час ми вже вирішили скористатися натомість громадським транспортом."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to avoid the busiest junctions.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко оминати найзавантаженіші перехрестя."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to avoid rush-hour traffic.",
+      "translation": "Я знаю людину, якій вдалося уникнути заторів у годину пік."
+    },
+    {
+      "example": "The person who taught me to predict where traffic builds up was incredibly patient.",
+      "translation": "Людина, яка навчила мене передбачити, де виникнуть затори, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to check traffic before setting off.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння перевірити затори перед виїздом."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "Traffic stopped just outside the tunnel, which took me by surprise.",
+      "translation": "Рух зупинився перед самим тунелем, що мене здивувало."
+    },
+    {
+      "example": "We missed the start of the wedding, which I still remember clearly.",
+      "translation": "Ми пропустили початок весілля, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to try a different route, which was new to me.",
+      "translation": "Мені випала нагода спробувати інший маршрут, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to predict where traffic builds up.",
+      "translation": "Я надто хвилювався, щоб запитати, як передбачити, де виникнуть затори."
+    },
+    {
+      "example": "We were lucky enough to avoid rush-hour traffic.",
+      "translation": "Нам пощастило уникнути заторів у годину пік."
+    },
+    {
+      "example": "Some people are too busy to drive through the city regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно їздити містом."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to avoid rush-hour traffic.",
+      "translation": "Якби я мав більше часу, то спробував би уникнути заторів у годину пік."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to avoid the busiest junctions.",
+      "translation": "Я почувався б упевненіше, якби знав, як оминати найзавантаженіші перехрестя."
+    },
+    {
+      "example": "If someone had offered to show me how to check traffic before setting off, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як перевірити затори перед виїздом, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to predict where traffic builds up earlier.",
+      "translation": "Шкода, що я раніше не навчився передбачити, де виникнуть затори."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to try a different route.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою спробувати інший маршрут."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to drive through the city.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб їздити містом."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment traffic stopped just outside the tunnel.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли рух зупинився перед самим тунелем."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to avoid rush-hour traffic.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося уникнути заторів у годину пік."
+    },
+    {
+      "example": "Even though it takes effort to avoid the busiest junctions, I think it’s worth it.",
+      "translation": "Хоча для того, щоб оминати найзавантаженіші перехрестя, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to use public transport instead.",
+      "translation": "Друг заохотив мене скористатися натомість громадським транспортом."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to check traffic before setting off.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися перевірити затори перед виїздом."
+    },
+    {
+      "example": "I’d encourage others to learn how to predict where traffic builds up.",
+      "translation": "Я б заохотив інших навчитися передбачити, де виникнуть затори."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that better buses could reduce traffic jams.",
+      "translation": "Мені здається, що зручніше автобусне сполучення могло б зменшити затори."
+    },
+    {
+      "example": "From what I’ve seen, it appears that wider roads are not always the answer.",
+      "translation": "З того, що я бачив, здається, що ширші дороги не завжди розв’язують проблему."
+    },
+    {
+      "example": "It seems that more people are starting to drive through the city.",
+      "translation": "Схоже, дедалі більше людей починають їздити містом."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you drive through the city, the easier it gets to predict where traffic builds up.",
+      "translation": "Що частіше вдається їздити містом, то легше передбачити, де виникнуть затори."
+    },
+    {
+      "example": "The more time I spend learning to avoid the busiest junctions, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися оминати найзавантаженіші перехрестя, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to avoid the busiest junctions, the more independent they become.",
+      "translation": "Що раніше люди навчаються оминати найзавантаженіші перехрестя, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me avoid rush-hour traffic.",
+      "translation": "Я міг би попросити когось допомогти мені уникнути заторів у годину пік."
+    },
+    {
+      "example": "With more practice, I might have learnt to predict where traffic builds up sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б передбачити, де виникнуть затори."
+    },
+    {
+      "example": "We could have given people more time to check traffic before setting off.",
+      "translation": "Ми могли б дати людям більше часу, щоб перевірити затори перед виїздом."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to avoid rush-hour traffic unless I felt ready.",
+      "translation": "Я б не пробував уникнути заторів у годину пік, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to predict where traffic builds up unless you know the basics.",
+      "translation": "Важко передбачити, де виникнуть затори, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to drive through the city regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно їздити містом."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to predict where traffic builds up, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб передбачити, де виникнуть затори, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to avoid rush-hour traffic straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу уникнути заторів у годину пік, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to avoid the busiest junctions by watching, whereas others need practice.",
+      "translation": "Дехто вчиться оминати найзавантаженіші перехрестя зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to check traffic before setting off, but my plans changed.",
+      "translation": "Я збирався перевірити затори перед виїздом, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to use public transport instead, but we ran out of time.",
+      "translation": "Ми збиралися скористатися натомість громадським транспортом, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to check traffic before setting off, but someone beat me to it.",
+      "translation": "Я збирався запитати, як перевірити затори перед виїздом, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to predict where traffic builds up, I’d still need help today.",
+      "translation": "Якби я не навчився передбачити, де виникнуть затори, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to check traffic before setting off.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як перевірити затори перед виїздом."
+    },
+    {
+      "example": "If we’d spent more time learning to avoid the busiest junctions, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися оминати найзавантаженіші перехрестя, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to avoid rush-hour traffic.",
+      "translation": "Пам’ятаю, що мені дали можливість уникнути заторів у годину пік."
+    },
+    {
+      "example": "I don’t recall having been taught how to avoid the busiest junctions.",
+      "translation": "Не пригадую, щоб мене вчили оминати найзавантаженіші перехрестя."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to use public transport instead.",
+      "translation": "Я вдячний за те, що мав можливість скористатися натомість громадським транспортом."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to avoid rush-hour traffic.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість уникнути заторів у годину пік."
+    },
+    {
+      "example": "People shouldn’t be expected to predict where traffic builds up without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть передбачити, де виникнуть затори без допомоги."
+    },
+    {
+      "example": "People could be shown how to check traffic before setting off instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як перевірити затори перед виїздом, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that traffic stopped just outside the tunnel.",
+      "translation": "Мене здивувало саме те, що рух зупинився перед самим тунелем."
+    },
+    {
+      "example": "What I remember most clearly is that we missed the start of the wedding.",
+      "translation": "Найчіткіше я пам’ятаю те, що ми пропустили початок весілля."
+    },
+    {
+      "example": "What worries me is how difficult it can be to avoid the busiest junctions.",
+      "translation": "Мене турбує те, наскільки важко буває оминати найзавантаженіші перехрестя."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to predict where traffic builds up, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було передбачити, де виникнуть затори, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to drive through the city.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб їздити містом."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to check traffic before setting off.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб перевірити затори перед виїздом."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to avoid rush-hour traffic.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість уникнути заторів у годину пік."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to avoid the busiest junctions.",
+      "translation": "Лише згодом я зрозумів, чому було так складно оминати найзавантаженіші перехрестя."
+    },
+    {
+      "example": "Only later did it occur to me that better buses could reduce traffic jams.",
+      "translation": "Лише згодом мені спало на думку, що зручніше автобусне сполучення могло б зменшити затори."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to use public transport instead.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб скористатися натомість громадським транспортом."
+    },
+    {
+      "example": "Had someone shown me how to predict where traffic builds up, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як передбачити, де виникнуть затори, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to avoid rush-hour traffic, we’d have taken it.",
+      "translation": "Якби нам дали нагоду уникнути заторів у годину пік, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say better buses could reduce traffic jams.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що зручніше автобусне сполучення могло б зменшити затори."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to predict where traffic builds up at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися передбачити, де виникнуть затори у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say wider roads are not always the answer.",
+      "translation": "Якби довелося відповісти, я б сказав, що ширші дороги не завжди розв’язують проблему."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to avoid rush-hour traffic, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу уникнути заторів у годину пік, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy driving through the city, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається їздити містом, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to use public transport instead, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу скористатися натомість громадським транспортом, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to predict where traffic builds up.",
+      "translation": "Вражає, як швидко люди можуть навчитися передбачити, де виникнуть затори."
+    },
+    {
+      "example": "It became clear to me that wider roads are not always the answer.",
+      "translation": "Мені стало зрозуміло, що ширші дороги не завжди розв’язують проблему."
+    },
+    {
+      "example": "It’s clear from my experience that better buses could reduce traffic jams.",
+      "translation": "З мого досвіду очевидно, що зручніше автобусне сполучення могло б зменшити затори."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when traffic stopped just outside the tunnel that I understood what was happening.",
+      "translation": "Лише коли рух зупинився перед самим тунелем, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to avoid rush-hour traffic.",
+      "translation": "Саме того дня я вперше отримав нагоду уникнути заторів у годину пік."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to check traffic before setting off.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було перевірити затори перед виїздом."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to predict where traffic builds up.",
+      "translation": "Схоже, я недооцінив, наскільки важко передбачити, де виникнуть затори."
+    },
+    {
+      "example": "More people appear to have started driving through the city lately.",
+      "translation": "Здається, останнім часом більше людей почали їздити містом."
+    },
+    {
+      "example": "We seem to have missed an opportunity to use public transport instead.",
+      "translation": "Схоже, ми пропустили нагоду скористатися натомість громадським транспортом."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to avoid the busiest junctions.",
+      "translation": "Мені треба було лише запитати когось, як оминати найзавантаженіші перехрестя."
+    },
+    {
+      "example": "All we had to do was find out whether we could avoid rush-hour traffic.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми уникнути заторів у годину пік."
+    },
+    {
+      "example": "All they had to do was give us a chance to check traffic before setting off.",
+      "translation": "Їм треба було лише дати нам можливість перевірити затори перед виїздом."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to predict where traffic builds up myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував передбачити, де виникнуть затори, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that we missed the start of the wedding.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що ми пропустили початок весілля."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to check traffic before setting off.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо перевірити затори перед виїздом."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether traffic updates are still broadcast every half hour.",
+      "translation": "Не можу сказати напевно, чи новини про рух транспорту досі передають кожні пів години."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to try a different route sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати спробувати інший маршрут."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to drive through the city regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно їздити містом."
+    }
+  ]
+}

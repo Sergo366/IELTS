@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to make a wooden bowl by hand once.",
+      "translation": "Мені якось випала нагода власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to work with natural materials.",
+      "translation": "Я часто замислювався, як це — працювати з природними матеріалами."
+    },
+    {
+      "example": "I’ve always wanted to know how to handle delicate tools.",
+      "translation": "Я завжди хотів знати, як користуватися тонкими інструментами."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "He carved a bowl from a fallen branch.",
+      "translation": "Він вирізьбив миску з поваленої гілки."
+    },
+    {
+      "example": "The bowl took him a week to finish.",
+      "translation": "Він цілий тиждень працював над мискою."
+    },
+    {
+      "example": "That day I learnt how to choose the right wood.",
+      "translation": "Того дня я дізнався, як вибрати відповідну деревину."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think children learn patience through crafts.",
+      "translation": "Я думаю, що діти вчаться терпіння завдяки рукоділлю."
+    },
+    {
+      "example": "I believe good tools make a difference.",
+      "translation": "Я вважаю, що якісні інструменти впливають на результат."
+    },
+    {
+      "example": "I think it helps to choose the right wood.",
+      "translation": "Думаю, корисно вибрати відповідну деревину."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to handle delicate tools.",
+      "translation": "Трохи попрактикувавшись, можна навчитися користуватися тонкими інструментами."
+    },
+    {
+      "example": "You can always ask someone to help you make a wooden bowl by hand.",
+      "translation": "Завжди можна попросити когось допомогти власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "A good example can show people how to follow a pattern.",
+      "translation": "Вдалий приклад може показати людям, як працювати за зразком."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because he carved a bowl from a fallen branch.",
+      "translation": "Я пам’ятаю той день, бо він вирізьбив миску з поваленої гілки."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day the bowl took him a week to finish.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли він цілий тиждень працював над мискою."
+    },
+    {
+      "example": "I say that because children learn patience through crafts.",
+      "translation": "Я кажу так, тому що діти вчаться терпіння завдяки рукоділлю."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time he carved a bowl from a fallen branch when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як він вирізьбив миску з поваленої гілки, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to choose the right wood.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як вибрати відповідну деревину."
+    },
+    {
+      "example": "I was trying to handle delicate tools when my friend called.",
+      "translation": "Я саме намагався користуватися тонкими інструментами, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to make a wooden bowl by hand, I’ll take it.",
+      "translation": "Якщо мені випаде нагода власноруч виготовити дерев’яну миску, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to handle delicate tools, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як користуватися тонкими інструментами, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to learn a traditional craft.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо опанувати традиційне ремесло."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind practising carving now and then.",
+      "translation": "Я не проти час від часу тренуватися в різьбленні."
+    },
+    {
+      "example": "I don’t mind helping a friend choose the right wood.",
+      "translation": "Я не проти допомогти другові вибрати відповідну деревину."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to handle delicate tools.",
+      "translation": "Я не проти, коли мене запитують, як я навчився користуватися тонкими інструментами."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to handle delicate tools.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як користуватися тонкими інструментами."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to make a wooden bowl by hand.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "We asked around to find out how to choose the right wood.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як вибрати відповідну деревину."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to follow a pattern first.",
+      "translation": "Думаю, початківцям слід спершу навчитися працювати за зразком."
+    },
+    {
+      "example": "People should have a chance to practise carving.",
+      "translation": "Люди повинні мати можливість тренуватися в різьбленні."
+    },
+    {
+      "example": "I think people should be encouraged to choose the right wood.",
+      "translation": "Я вважаю, що варто заохочувати людей вибрати відповідну деревину."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about making a wooden bowl by hand for a while.",
+      "translation": "Я вже певний час подумую про те, щоб власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "We’ve been learning how to handle delicate tools together.",
+      "translation": "Останнім часом ми разом учимося користуватися тонкими інструментами."
+    },
+    {
+      "example": "People have been asking how to choose the right wood.",
+      "translation": "Останнім часом люди запитують, як вибрати відповідну деревину."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to handle delicate tools.",
+      "translation": "Вона показала мені, як користуватися тонкими інструментами."
+    },
+    {
+      "example": "I’m still figuring out how to follow a pattern.",
+      "translation": "Я досі з’ясовую, як працювати за зразком."
+    },
+    {
+      "example": "I asked a friend how to choose the right wood.",
+      "translation": "Я запитав друга, як вибрати відповідну деревину."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d make a wooden bowl by hand.",
+      "translation": "Якби мені випала нагода, я б спробував власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "I’d find it easier to handle delicate tools if I had some guidance.",
+      "translation": "Мені було б легше користуватися тонкими інструментами, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to choose the right wood.",
+      "translation": "На їхньому місці я б спробував вибрати відповідну деревину."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Practising carving takes time.",
+      "translation": "Щоб тренуватися в різьбленні, потрібен час."
+    },
+    {
+      "example": "Choosing the right wood is a good starting point.",
+      "translation": "Для початку добре було б вибрати відповідну деревину."
+    },
+    {
+      "example": "Learning to handle delicate tools can make a real difference.",
+      "translation": "Уміння користуватися тонкими інструментами може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When he carved a bowl from a fallen branch, I was genuinely surprised.",
+      "translation": "Коли він вирізьбив миску з поваленої гілки, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when the bowl took him a week to finish.",
+      "translation": "Я пам’ятаю свої відчуття, коли він цілий тиждень працював над мискою."
+    },
+    {
+      "example": "When I got the chance to make a wooden bowl by hand, I took it.",
+      "translation": "Коли мені випала нагода власноруч виготовити дерев’яну миску, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Wooden toys are usually painted by hand.",
+      "translation": "Дерев’яні іграшки зазвичай розфарбовують вручну."
+    },
+    {
+      "example": "In some places, people are encouraged to choose the right wood.",
+      "translation": "Подекуди людей заохочують вибрати відповідну деревину."
+    },
+    {
+      "example": "In our group, time is set aside to choose the right wood.",
+      "translation": "У нашій групі виділяють час на те, щоб вибрати відповідну деревину."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to make a wooden bowl by hand before that day.",
+      "translation": "До того дня я ніколи не пробував власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "By then, we’d already decided to learn a traditional craft.",
+      "translation": "На той час ми вже вирішили опанувати традиційне ремесло."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to follow a pattern.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко працювати за зразком."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to make a wooden bowl by hand.",
+      "translation": "Я знаю людину, якій вдалося власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "The person who taught me to handle delicate tools was incredibly patient.",
+      "translation": "Людина, яка навчила мене користуватися тонкими інструментами, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to choose the right wood.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння вибрати відповідну деревину."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "He carved a bowl from a fallen branch, which took me by surprise.",
+      "translation": "Він вирізьбив миску з поваленої гілки, що мене здивувало."
+    },
+    {
+      "example": "The bowl took him a week to finish, which I still remember clearly.",
+      "translation": "Він цілий тиждень працював над мискою, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to work with natural materials, which was new to me.",
+      "translation": "Мені випала нагода працювати з природними матеріалами, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to handle delicate tools.",
+      "translation": "Я надто хвилювався, щоб запитати, як користуватися тонкими інструментами."
+    },
+    {
+      "example": "We were lucky enough to make a wooden bowl by hand.",
+      "translation": "Нам пощастило власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "Some people are too busy to practise carving regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно тренуватися в різьбленні."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to make a wooden bowl by hand.",
+      "translation": "Якби я мав більше часу, то спробував би власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to follow a pattern.",
+      "translation": "Я почувався б упевненіше, якби знав, як працювати за зразком."
+    },
+    {
+      "example": "If someone had offered to show me how to choose the right wood, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як вибрати відповідну деревину, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to handle delicate tools earlier.",
+      "translation": "Шкода, що я раніше не навчився користуватися тонкими інструментами."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to work with natural materials.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою працювати з природними матеріалами."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to practise carving.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб тренуватися в різьбленні."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment he carved a bowl from a fallen branch.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли він вирізьбив миску з поваленої гілки."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to make a wooden bowl by hand.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "Even though it takes effort to follow a pattern, I think it’s worth it.",
+      "translation": "Хоча для того, щоб працювати за зразком, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to learn a traditional craft.",
+      "translation": "Друг заохотив мене опанувати традиційне ремесло."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to choose the right wood.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися вибрати відповідну деревину."
+    },
+    {
+      "example": "I’d encourage others to learn how to handle delicate tools.",
+      "translation": "Я б заохотив інших навчитися користуватися тонкими інструментами."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that children learn patience through crafts.",
+      "translation": "Мені здається, що діти вчаться терпіння завдяки рукоділлю."
+    },
+    {
+      "example": "From what I’ve seen, it appears that good tools make a difference.",
+      "translation": "З того, що я бачив, здається, що якісні інструменти впливають на результат."
+    },
+    {
+      "example": "It seems that more people are starting to practise carving.",
+      "translation": "Схоже, дедалі більше людей починають тренуватися в різьбленні."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you practise carving, the easier it gets to handle delicate tools.",
+      "translation": "Що частіше вдається тренуватися в різьбленні, то легше користуватися тонкими інструментами."
+    },
+    {
+      "example": "The more time I spend learning to follow a pattern, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися працювати за зразком, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to follow a pattern, the more independent they become.",
+      "translation": "Що раніше люди навчаються працювати за зразком, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me make a wooden bowl by hand.",
+      "translation": "Я міг би попросити когось допомогти мені власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "With more practice, I might have learnt to handle delicate tools sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б користуватися тонкими інструментами."
+    },
+    {
+      "example": "We could have given people more time to choose the right wood.",
+      "translation": "Ми могли б дати людям більше часу, щоб вибрати відповідну деревину."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to make a wooden bowl by hand unless I felt ready.",
+      "translation": "Я б не пробував власноруч виготовити дерев’яну миску, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to handle delicate tools unless you know the basics.",
+      "translation": "Важко користуватися тонкими інструментами, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to practise carving regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно тренуватися в різьбленні."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to handle delicate tools, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб користуватися тонкими інструментами, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to make a wooden bowl by hand straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу власноруч виготовити дерев’яну миску, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to follow a pattern by watching, whereas others need practice.",
+      "translation": "Дехто вчиться працювати за зразком зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to choose the right wood, but my plans changed.",
+      "translation": "Я збирався вибрати відповідну деревину, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to learn a traditional craft, but we ran out of time.",
+      "translation": "Ми збиралися опанувати традиційне ремесло, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to choose the right wood, but someone beat me to it.",
+      "translation": "Я збирався запитати, як вибрати відповідну деревину, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to handle delicate tools, I’d still need help today.",
+      "translation": "Якби я не навчився користуватися тонкими інструментами, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to choose the right wood.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як вибрати відповідну деревину."
+    },
+    {
+      "example": "If we’d spent more time learning to follow a pattern, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися працювати за зразком, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to make a wooden bowl by hand.",
+      "translation": "Пам’ятаю, що мені дали можливість власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "I don’t recall having been taught how to follow a pattern.",
+      "translation": "Не пригадую, щоб мене вчили працювати за зразком."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to learn a traditional craft.",
+      "translation": "Я вдячний за те, що мав можливість опанувати традиційне ремесло."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to make a wooden bowl by hand.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "People shouldn’t be expected to handle delicate tools without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть користуватися тонкими інструментами без допомоги."
+    },
+    {
+      "example": "People could be shown how to choose the right wood instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як вибрати відповідну деревину, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that he carved a bowl from a fallen branch.",
+      "translation": "Мене здивувало саме те, що він вирізьбив миску з поваленої гілки."
+    },
+    {
+      "example": "What I remember most clearly is that the bowl took him a week to finish.",
+      "translation": "Найчіткіше я пам’ятаю те, що він цілий тиждень працював над мискою."
+    },
+    {
+      "example": "What worries me is how difficult it can be to follow a pattern.",
+      "translation": "Мене турбує те, наскільки важко буває працювати за зразком."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to handle delicate tools, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було користуватися тонкими інструментами, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to practise carving.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб тренуватися в різьбленні."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to choose the right wood.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб вибрати відповідну деревину."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to make a wooden bowl by hand.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to follow a pattern.",
+      "translation": "Лише згодом я зрозумів, чому було так складно працювати за зразком."
+    },
+    {
+      "example": "Only later did it occur to me that children learn patience through crafts.",
+      "translation": "Лише згодом мені спало на думку, що діти вчаться терпіння завдяки рукоділлю."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to learn a traditional craft.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб опанувати традиційне ремесло."
+    },
+    {
+      "example": "Had someone shown me how to handle delicate tools, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як користуватися тонкими інструментами, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to make a wooden bowl by hand, we’d have taken it.",
+      "translation": "Якби нам дали нагоду власноруч виготовити дерев’яну миску, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say children learn patience through crafts.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що діти вчаться терпіння завдяки рукоділлю."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to handle delicate tools at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися користуватися тонкими інструментами у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say good tools make a difference.",
+      "translation": "Якби довелося відповісти, я б сказав, що якісні інструменти впливають на результат."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to make a wooden bowl by hand, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу власноруч виготовити дерев’яну миску, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy practising carving, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається тренуватися в різьбленні, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to learn a traditional craft, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу опанувати традиційне ремесло, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to handle delicate tools.",
+      "translation": "Вражає, як швидко люди можуть навчитися користуватися тонкими інструментами."
+    },
+    {
+      "example": "It became clear to me that good tools make a difference.",
+      "translation": "Мені стало зрозуміло, що якісні інструменти впливають на результат."
+    },
+    {
+      "example": "It’s clear from my experience that children learn patience through crafts.",
+      "translation": "З мого досвіду очевидно, що діти вчаться терпіння завдяки рукоділлю."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when he carved a bowl from a fallen branch that I understood what was happening.",
+      "translation": "Лише коли він вирізьбив миску з поваленої гілки, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to make a wooden bowl by hand.",
+      "translation": "Саме того дня я вперше отримав нагоду власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to choose the right wood.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було вибрати відповідну деревину."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to handle delicate tools.",
+      "translation": "Схоже, я недооцінив, наскільки важко користуватися тонкими інструментами."
+    },
+    {
+      "example": "More people appear to have started practising carving lately.",
+      "translation": "Здається, останнім часом більше людей почали тренуватися в різьбленні."
+    },
+    {
+      "example": "We seem to have missed an opportunity to learn a traditional craft.",
+      "translation": "Схоже, ми пропустили нагоду опанувати традиційне ремесло."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to follow a pattern.",
+      "translation": "Мені треба було лише запитати когось, як працювати за зразком."
+    },
+    {
+      "example": "All we had to do was find out whether we could make a wooden bowl by hand.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми власноруч виготовити дерев’яну миску."
+    },
+    {
+      "example": "All they had to do was give us a chance to choose the right wood.",
+      "translation": "Їм треба було лише дати нам можливість вибрати відповідну деревину."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to handle delicate tools myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував користуватися тонкими інструментами, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that the bowl took him a week to finish.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що він цілий тиждень працював над мискою."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to choose the right wood.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо вибрати відповідну деревину."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether wooden toys are still painted by hand.",
+      "translation": "Не можу сказати напевно, чи дерев’яні іграшки досі розфарбовують вручну."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to work with natural materials sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати працювати з природними матеріалами."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to practise carving regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно тренуватися в різьбленні."
+    }
+  ]
+}

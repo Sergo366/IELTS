@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to compare celebrity ads with ordinary ones once.",
+      "translation": "Мені якось випала нагода порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to watch the full recording.",
+      "translation": "Я часто замислювався, як це — подивитися повний запис."
+    },
+    {
+      "example": "I’ve always wanted to know how to spot exaggerated claims.",
+      "translation": "Я завжди хотів знати, як помічати перебільшені обіцянки."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "The tennis player appeared in a cereal advert.",
+      "translation": "Тенісист знявся в рекламі пластівців."
+    },
+    {
+      "example": "I remembered the player but forgot the brand.",
+      "translation": "Я запам’ятав гравця, але забув бренд."
+    },
+    {
+      "example": "That day I learnt how to check advertising claims.",
+      "translation": "Того дня я дізнався, як перевіряти рекламні твердження."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think a familiar face can make a brand stand out.",
+      "translation": "Я думаю, що знайоме обличчя може виділити бренд серед інших."
+    },
+    {
+      "example": "I believe fame does not guarantee trust.",
+      "translation": "Я вважаю, що популярність не гарантує довіри."
+    },
+    {
+      "example": "I think it helps to check advertising claims.",
+      "translation": "Думаю, корисно перевіряти рекламні твердження."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to spot exaggerated claims.",
+      "translation": "Трохи попрактикувавшись, можна навчитися помічати перебільшені обіцянки."
+    },
+    {
+      "example": "You can always ask someone to help you compare celebrity ads with ordinary ones.",
+      "translation": "Завжди можна попросити когось допомогти порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "A good example can show people how to check the source.",
+      "translation": "Вдалий приклад може показати людям, як перевірити джерело."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because the tennis player appeared in a cereal advert.",
+      "translation": "Я пам’ятаю той день, бо тенісист знявся в рекламі пластівців."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day I remembered the player but forgot the brand.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли я запам’ятав гравця, але забув бренд."
+    },
+    {
+      "example": "I say that because a familiar face can make a brand stand out.",
+      "translation": "Я кажу так, тому що знайоме обличчя може виділити бренд серед інших."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time the tennis player appeared in a cereal advert when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як тенісист знявся в рекламі пластівців, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to check advertising claims.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як перевіряти рекламні твердження."
+    },
+    {
+      "example": "I was trying to spot exaggerated claims when my friend called.",
+      "translation": "Я саме намагався помічати перебільшені обіцянки, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to compare celebrity ads with ordinary ones, I’ll take it.",
+      "translation": "Якщо мені випаде нагода порівняти рекламу із зірками зі звичайною, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to spot exaggerated claims, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як помічати перебільшені обіцянки, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to compare different versions.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо порівняти різні версії."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind comparing product reviews now and then.",
+      "translation": "Я не проти час від часу порівнювати відгуки про товари."
+    },
+    {
+      "example": "I don’t mind helping a friend check advertising claims.",
+      "translation": "Я не проти допомогти другові перевіряти рекламні твердження."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to spot exaggerated claims.",
+      "translation": "Я не проти, коли мене запитують, як я навчився помічати перебільшені обіцянки."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to spot exaggerated claims.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як помічати перебільшені обіцянки."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to compare celebrity ads with ordinary ones.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "We asked around to find out how to check advertising claims.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як перевіряти рекламні твердження."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to check the source first.",
+      "translation": "Думаю, початківцям слід спершу навчитися перевірити джерело."
+    },
+    {
+      "example": "People should have a chance to compare product reviews.",
+      "translation": "Люди повинні мати можливість порівнювати відгуки про товари."
+    },
+    {
+      "example": "I think people should be encouraged to check advertising claims.",
+      "translation": "Я вважаю, що варто заохочувати людей перевіряти рекламні твердження."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about comparing celebrity ads with ordinary ones for a while.",
+      "translation": "Я вже певний час подумую про те, щоб порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "We’ve been learning how to spot exaggerated claims together.",
+      "translation": "Останнім часом ми разом учимося помічати перебільшені обіцянки."
+    },
+    {
+      "example": "People have been asking how to check advertising claims.",
+      "translation": "Останнім часом люди запитують, як перевіряти рекламні твердження."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to spot exaggerated claims.",
+      "translation": "Вона показала мені, як помічати перебільшені обіцянки."
+    },
+    {
+      "example": "I’m still figuring out how to check the source.",
+      "translation": "Я досі з’ясовую, як перевірити джерело."
+    },
+    {
+      "example": "I asked a friend how to check advertising claims.",
+      "translation": "Я запитав друга, як перевіряти рекламні твердження."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d compare celebrity ads with ordinary ones.",
+      "translation": "Якби мені випала нагода, я б спробував порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "I’d find it easier to spot exaggerated claims if I had some guidance.",
+      "translation": "Мені було б легше помічати перебільшені обіцянки, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to check advertising claims.",
+      "translation": "На їхньому місці я б спробував перевіряти рекламні твердження."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Comparing product reviews takes time.",
+      "translation": "Щоб порівнювати відгуки про товари, потрібен час."
+    },
+    {
+      "example": "Checking advertising claims is a good starting point.",
+      "translation": "Для початку добре було б перевіряти рекламні твердження."
+    },
+    {
+      "example": "Learning to spot exaggerated claims can make a real difference.",
+      "translation": "Уміння помічати перебільшені обіцянки може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When the tennis player appeared in a cereal advert, I was genuinely surprised.",
+      "translation": "Коли тенісист знявся в рекламі пластівців, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when I remembered the player but forgot the brand.",
+      "translation": "Я пам’ятаю свої відчуття, коли я запам’ятав гравця, але забув бренд."
+    },
+    {
+      "example": "When I got the chance to compare celebrity ads with ordinary ones, I took it.",
+      "translation": "Коли мені випала нагода порівняти рекламу із зірками зі звичайною, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Sponsored posts are usually labelled as ads.",
+      "translation": "Спонсоровані дописи зазвичай позначають як рекламу."
+    },
+    {
+      "example": "In some places, people are encouraged to check advertising claims.",
+      "translation": "Подекуди людей заохочують перевіряти рекламні твердження."
+    },
+    {
+      "example": "In our group, time is set aside to check advertising claims.",
+      "translation": "У нашій групі виділяють час на те, щоб перевіряти рекламні твердження."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to compare celebrity ads with ordinary ones before that day.",
+      "translation": "До того дня я ніколи не пробував порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "By then, we’d already decided to compare different versions.",
+      "translation": "На той час ми вже вирішили порівняти різні версії."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to check the source.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко перевірити джерело."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to compare celebrity ads with ordinary ones.",
+      "translation": "Я знаю людину, якій вдалося порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "The person who taught me to spot exaggerated claims was incredibly patient.",
+      "translation": "Людина, яка навчила мене помічати перебільшені обіцянки, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to check advertising claims.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння перевіряти рекламні твердження."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "The tennis player appeared in a cereal advert, which took me by surprise.",
+      "translation": "Тенісист знявся в рекламі пластівців, що мене здивувало."
+    },
+    {
+      "example": "I remembered the player but forgot the brand, which I still remember clearly.",
+      "translation": "Я запам’ятав гравця, але забув бренд, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to watch the full recording, which was new to me.",
+      "translation": "Мені випала нагода подивитися повний запис, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to spot exaggerated claims.",
+      "translation": "Я надто хвилювався, щоб запитати, як помічати перебільшені обіцянки."
+    },
+    {
+      "example": "We were lucky enough to compare celebrity ads with ordinary ones.",
+      "translation": "Нам пощастило порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "Some people are too busy to compare product reviews regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно порівнювати відгуки про товари."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to compare celebrity ads with ordinary ones.",
+      "translation": "Якби я мав більше часу, то спробував би порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to check the source.",
+      "translation": "Я почувався б упевненіше, якби знав, як перевірити джерело."
+    },
+    {
+      "example": "If someone had offered to show me how to check advertising claims, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як перевіряти рекламні твердження, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to spot exaggerated claims earlier.",
+      "translation": "Шкода, що я раніше не навчився помічати перебільшені обіцянки."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to watch the full recording.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою подивитися повний запис."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to compare product reviews.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб порівнювати відгуки про товари."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment the tennis player appeared in a cereal advert.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли тенісист знявся в рекламі пластівців."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to compare celebrity ads with ordinary ones.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "Even though it takes effort to check the source, I think it’s worth it.",
+      "translation": "Хоча для того, щоб перевірити джерело, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to compare different versions.",
+      "translation": "Друг заохотив мене порівняти різні версії."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to check advertising claims.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися перевіряти рекламні твердження."
+    },
+    {
+      "example": "I’d encourage others to learn how to spot exaggerated claims.",
+      "translation": "Я б заохотив інших навчитися помічати перебільшені обіцянки."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that a familiar face can make a brand stand out.",
+      "translation": "Мені здається, що знайоме обличчя може виділити бренд серед інших."
+    },
+    {
+      "example": "From what I’ve seen, it appears that fame does not guarantee trust.",
+      "translation": "З того, що я бачив, здається, що популярність не гарантує довіри."
+    },
+    {
+      "example": "It seems that more people are starting to compare product reviews.",
+      "translation": "Схоже, дедалі більше людей починають порівнювати відгуки про товари."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you compare product reviews, the easier it gets to spot exaggerated claims.",
+      "translation": "Що частіше вдається порівнювати відгуки про товари, то легше помічати перебільшені обіцянки."
+    },
+    {
+      "example": "The more time I spend learning to check the source, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися перевірити джерело, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to check the source, the more independent they become.",
+      "translation": "Що раніше люди навчаються перевірити джерело, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me compare celebrity ads with ordinary ones.",
+      "translation": "Я міг би попросити когось допомогти мені порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "With more practice, I might have learnt to spot exaggerated claims sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б помічати перебільшені обіцянки."
+    },
+    {
+      "example": "We could have given people more time to check advertising claims.",
+      "translation": "Ми могли б дати людям більше часу, щоб перевіряти рекламні твердження."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to compare celebrity ads with ordinary ones unless I felt ready.",
+      "translation": "Я б не пробував порівняти рекламу із зірками зі звичайною, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to spot exaggerated claims unless you know the basics.",
+      "translation": "Важко помічати перебільшені обіцянки, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to compare product reviews regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно порівнювати відгуки про товари."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to spot exaggerated claims, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб помічати перебільшені обіцянки, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to compare celebrity ads with ordinary ones straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу порівняти рекламу із зірками зі звичайною, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to check the source by watching, whereas others need practice.",
+      "translation": "Дехто вчиться перевірити джерело зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to check advertising claims, but my plans changed.",
+      "translation": "Я збирався перевіряти рекламні твердження, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to compare different versions, but we ran out of time.",
+      "translation": "Ми збиралися порівняти різні версії, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to check advertising claims, but someone beat me to it.",
+      "translation": "Я збирався запитати, як перевіряти рекламні твердження, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to spot exaggerated claims, I’d still need help today.",
+      "translation": "Якби я не навчився помічати перебільшені обіцянки, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to check advertising claims.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як перевіряти рекламні твердження."
+    },
+    {
+      "example": "If we’d spent more time learning to check the source, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися перевірити джерело, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to compare celebrity ads with ordinary ones.",
+      "translation": "Пам’ятаю, що мені дали можливість порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "I don’t recall having been taught how to check the source.",
+      "translation": "Не пригадую, щоб мене вчили перевірити джерело."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to compare different versions.",
+      "translation": "Я вдячний за те, що мав можливість порівняти різні версії."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to compare celebrity ads with ordinary ones.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "People shouldn’t be expected to spot exaggerated claims without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть помічати перебільшені обіцянки без допомоги."
+    },
+    {
+      "example": "People could be shown how to check advertising claims instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як перевіряти рекламні твердження, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that the tennis player appeared in a cereal advert.",
+      "translation": "Мене здивувало саме те, що тенісист знявся в рекламі пластівців."
+    },
+    {
+      "example": "What I remember most clearly is that I remembered the player but forgot the brand.",
+      "translation": "Найчіткіше я пам’ятаю те, що я запам’ятав гравця, але забув бренд."
+    },
+    {
+      "example": "What worries me is how difficult it can be to check the source.",
+      "translation": "Мене турбує те, наскільки важко буває перевірити джерело."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to spot exaggerated claims, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було помічати перебільшені обіцянки, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to compare product reviews.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб порівнювати відгуки про товари."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to check advertising claims.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб перевіряти рекламні твердження."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to compare celebrity ads with ordinary ones.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to check the source.",
+      "translation": "Лише згодом я зрозумів, чому було так складно перевірити джерело."
+    },
+    {
+      "example": "Only later did it occur to me that a familiar face can make a brand stand out.",
+      "translation": "Лише згодом мені спало на думку, що знайоме обличчя може виділити бренд серед інших."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to compare different versions.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб порівняти різні версії."
+    },
+    {
+      "example": "Had someone shown me how to spot exaggerated claims, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як помічати перебільшені обіцянки, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to compare celebrity ads with ordinary ones, we’d have taken it.",
+      "translation": "Якби нам дали нагоду порівняти рекламу із зірками зі звичайною, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say a familiar face can make a brand stand out.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що знайоме обличчя може виділити бренд серед інших."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to spot exaggerated claims at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися помічати перебільшені обіцянки у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say fame does not guarantee trust.",
+      "translation": "Якби довелося відповісти, я б сказав, що популярність не гарантує довіри."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to compare celebrity ads with ordinary ones, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу порівняти рекламу із зірками зі звичайною, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy comparing product reviews, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається порівнювати відгуки про товари, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to compare different versions, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу порівняти різні версії, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to spot exaggerated claims.",
+      "translation": "Вражає, як швидко люди можуть навчитися помічати перебільшені обіцянки."
+    },
+    {
+      "example": "It became clear to me that fame does not guarantee trust.",
+      "translation": "Мені стало зрозуміло, що популярність не гарантує довіри."
+    },
+    {
+      "example": "It’s clear from my experience that a familiar face can make a brand stand out.",
+      "translation": "З мого досвіду очевидно, що знайоме обличчя може виділити бренд серед інших."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when the tennis player appeared in a cereal advert that I understood what was happening.",
+      "translation": "Лише коли тенісист знявся в рекламі пластівців, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to compare celebrity ads with ordinary ones.",
+      "translation": "Саме того дня я вперше отримав нагоду порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to check advertising claims.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було перевіряти рекламні твердження."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to spot exaggerated claims.",
+      "translation": "Схоже, я недооцінив, наскільки важко помічати перебільшені обіцянки."
+    },
+    {
+      "example": "More people appear to have started comparing product reviews lately.",
+      "translation": "Здається, останнім часом більше людей почали порівнювати відгуки про товари."
+    },
+    {
+      "example": "We seem to have missed an opportunity to compare different versions.",
+      "translation": "Схоже, ми пропустили нагоду порівняти різні версії."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to check the source.",
+      "translation": "Мені треба було лише запитати когось, як перевірити джерело."
+    },
+    {
+      "example": "All we had to do was find out whether we could compare celebrity ads with ordinary ones.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми порівняти рекламу із зірками зі звичайною."
+    },
+    {
+      "example": "All they had to do was give us a chance to check advertising claims.",
+      "translation": "Їм треба було лише дати нам можливість перевіряти рекламні твердження."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to spot exaggerated claims myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував помічати перебільшені обіцянки, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that I remembered the player but forgot the brand.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що я запам’ятав гравця, але забув бренд."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to check advertising claims.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо перевіряти рекламні твердження."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether sponsored posts are still labelled as ads.",
+      "translation": "Не можу сказати напевно, чи спонсоровані дописи досі позначають як рекламу."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to watch the full recording sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати подивитися повний запис."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to compare product reviews regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно порівнювати відгуки про товари."
+    }
+  ]
+}

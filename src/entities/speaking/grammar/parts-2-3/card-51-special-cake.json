@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to decorate a birthday cake once.",
+      "translation": "Мені якось випала нагода прикрасити святковий торт."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to try a new recipe.",
+      "translation": "Я часто замислювався, як це — спробувати новий рецепт."
+    },
+    {
+      "example": "I’ve always wanted to know how to judge how much icing to use.",
+      "translation": "Я завжди хотів знати, як визначати потрібну кількість глазурі."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "My friends brought out a cake shaped like a camera.",
+      "translation": "Друзі винесли торт у формі фотоапарата."
+    },
+    {
+      "example": "The lens was made of chocolate.",
+      "translation": "Об’єктив зробили з шоколаду."
+    },
+    {
+      "example": "That day I learnt how to add a personal message.",
+      "translation": "Того дня я дізнався, як додати особисте побажання."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think homemade gifts often feel more personal.",
+      "translation": "Я думаю, що у власноруч зроблених подарунках часто відчувається більше уваги."
+    },
+    {
+      "example": "I believe family meals are a chance to talk.",
+      "translation": "Я вважаю, що родинні трапези дають нагоду поговорити."
+    },
+    {
+      "example": "I think it helps to add a personal message.",
+      "translation": "Думаю, корисно додати особисте побажання."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to judge how much icing to use.",
+      "translation": "Трохи попрактикувавшись, можна навчитися визначати потрібну кількість глазурі."
+    },
+    {
+      "example": "You can always ask someone to help you decorate a birthday cake.",
+      "translation": "Завжди можна попросити когось допомогти прикрасити святковий торт."
+    },
+    {
+      "example": "A good example can show people how to get the flavour right.",
+      "translation": "Вдалий приклад може показати людям, як досягти потрібного смаку."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because my friends brought out a cake shaped like a camera.",
+      "translation": "Я пам’ятаю той день, бо друзі винесли торт у формі фотоапарата."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day the lens was made of chocolate.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли об’єктив зробили з шоколаду."
+    },
+    {
+      "example": "I say that because homemade gifts often feel more personal.",
+      "translation": "Я кажу так, тому що у власноруч зроблених подарунках часто відчувається більше уваги."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time my friends brought out a cake shaped like a camera when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як друзі винесли торт у формі фотоапарата, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to add a personal message.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як додати особисте побажання."
+    },
+    {
+      "example": "I was trying to judge how much icing to use when my friend called.",
+      "translation": "Я саме намагався визначати потрібну кількість глазурі, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to decorate a birthday cake, I’ll take it.",
+      "translation": "Якщо мені випаде нагода прикрасити святковий торт, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to judge how much icing to use, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як визначати потрібну кількість глазурі, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to cook for a large group.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо готувати на велику компанію."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind baking for friends now and then.",
+      "translation": "Я не проти час від часу пекти для друзів."
+    },
+    {
+      "example": "I don’t mind helping a friend add a personal message.",
+      "translation": "Я не проти допомогти другові додати особисте побажання."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to judge how much icing to use.",
+      "translation": "Я не проти, коли мене запитують, як я навчився визначати потрібну кількість глазурі."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to judge how much icing to use.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як визначати потрібну кількість глазурі."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to decorate a birthday cake.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби прикрасити святковий торт."
+    },
+    {
+      "example": "We asked around to find out how to add a personal message.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як додати особисте побажання."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to get the flavour right first.",
+      "translation": "Думаю, початківцям слід спершу навчитися досягти потрібного смаку."
+    },
+    {
+      "example": "People should have a chance to bake for friends.",
+      "translation": "Люди повинні мати можливість пекти для друзів."
+    },
+    {
+      "example": "I think people should be encouraged to add a personal message.",
+      "translation": "Я вважаю, що варто заохочувати людей додати особисте побажання."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about decorating a birthday cake for a while.",
+      "translation": "Я вже певний час подумую про те, щоб прикрасити святковий торт."
+    },
+    {
+      "example": "We’ve been learning how to judge how much icing to use together.",
+      "translation": "Останнім часом ми разом учимося визначати потрібну кількість глазурі."
+    },
+    {
+      "example": "People have been asking how to add a personal message.",
+      "translation": "Останнім часом люди запитують, як додати особисте побажання."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to judge how much icing to use.",
+      "translation": "Вона показала мені, як визначати потрібну кількість глазурі."
+    },
+    {
+      "example": "I’m still figuring out how to get the flavour right.",
+      "translation": "Я досі з’ясовую, як досягти потрібного смаку."
+    },
+    {
+      "example": "I asked a friend how to add a personal message.",
+      "translation": "Я запитав друга, як додати особисте побажання."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d decorate a birthday cake.",
+      "translation": "Якби мені випала нагода, я б спробував прикрасити святковий торт."
+    },
+    {
+      "example": "I’d find it easier to judge how much icing to use if I had some guidance.",
+      "translation": "Мені було б легше визначати потрібну кількість глазурі, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to add a personal message.",
+      "translation": "На їхньому місці я б спробував додати особисте побажання."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Baking for friends takes time.",
+      "translation": "Щоб пекти для друзів, потрібен час."
+    },
+    {
+      "example": "Adding a personal message is a good starting point.",
+      "translation": "Для початку добре було б додати особисте побажання."
+    },
+    {
+      "example": "Learning to judge how much icing to use can make a real difference.",
+      "translation": "Уміння визначати потрібну кількість глазурі може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When my friends brought out a cake shaped like a camera, I was genuinely surprised.",
+      "translation": "Коли друзі винесли торт у формі фотоапарата, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when the lens was made of chocolate.",
+      "translation": "Я пам’ятаю свої відчуття, коли об’єктив зробили з шоколаду."
+    },
+    {
+      "example": "When I got the chance to decorate a birthday cake, I took it.",
+      "translation": "Коли мені випала нагода прикрасити святковий торт, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Birthday cakes are usually made to order.",
+      "translation": "Святкові торти зазвичай виготовляють на замовлення."
+    },
+    {
+      "example": "In some places, people are encouraged to add a personal message.",
+      "translation": "Подекуди людей заохочують додати особисте побажання."
+    },
+    {
+      "example": "In our group, time is set aside to add a personal message.",
+      "translation": "У нашій групі виділяють час на те, щоб додати особисте побажання."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to decorate a birthday cake before that day.",
+      "translation": "До того дня я ніколи не пробував прикрасити святковий торт."
+    },
+    {
+      "example": "By then, we’d already decided to cook for a large group.",
+      "translation": "На той час ми вже вирішили готувати на велику компанію."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to get the flavour right.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко досягти потрібного смаку."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to decorate a birthday cake.",
+      "translation": "Я знаю людину, якій вдалося прикрасити святковий торт."
+    },
+    {
+      "example": "The person who taught me to judge how much icing to use was incredibly patient.",
+      "translation": "Людина, яка навчила мене визначати потрібну кількість глазурі, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to add a personal message.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння додати особисте побажання."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "My friends brought out a cake shaped like a camera, which took me by surprise.",
+      "translation": "Друзі винесли торт у формі фотоапарата, що мене здивувало."
+    },
+    {
+      "example": "The lens was made of chocolate, which I still remember clearly.",
+      "translation": "Об’єктив зробили з шоколаду, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to try a new recipe, which was new to me.",
+      "translation": "Мені випала нагода спробувати новий рецепт, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to judge how much icing to use.",
+      "translation": "Я надто хвилювався, щоб запитати, як визначати потрібну кількість глазурі."
+    },
+    {
+      "example": "We were lucky enough to decorate a birthday cake.",
+      "translation": "Нам пощастило прикрасити святковий торт."
+    },
+    {
+      "example": "Some people are too busy to bake for friends regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно пекти для друзів."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to decorate a birthday cake.",
+      "translation": "Якби я мав більше часу, то спробував би прикрасити святковий торт."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to get the flavour right.",
+      "translation": "Я почувався б упевненіше, якби знав, як досягти потрібного смаку."
+    },
+    {
+      "example": "If someone had offered to show me how to add a personal message, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як додати особисте побажання, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to judge how much icing to use earlier.",
+      "translation": "Шкода, що я раніше не навчився визначати потрібну кількість глазурі."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to try a new recipe.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою спробувати новий рецепт."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to bake for friends.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб пекти для друзів."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment my friends brought out a cake shaped like a camera.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли друзі винесли торт у формі фотоапарата."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to decorate a birthday cake.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося прикрасити святковий торт."
+    },
+    {
+      "example": "Even though it takes effort to get the flavour right, I think it’s worth it.",
+      "translation": "Хоча для того, щоб досягти потрібного смаку, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to cook for a large group.",
+      "translation": "Друг заохотив мене готувати на велику компанію."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to add a personal message.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися додати особисте побажання."
+    },
+    {
+      "example": "I’d encourage others to learn how to judge how much icing to use.",
+      "translation": "Я б заохотив інших навчитися визначати потрібну кількість глазурі."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that homemade gifts often feel more personal.",
+      "translation": "Мені здається, що у власноруч зроблених подарунках часто відчувається більше уваги."
+    },
+    {
+      "example": "From what I’ve seen, it appears that family meals are a chance to talk.",
+      "translation": "З того, що я бачив, здається, що родинні трапези дають нагоду поговорити."
+    },
+    {
+      "example": "It seems that more people are starting to bake for friends.",
+      "translation": "Схоже, дедалі більше людей починають пекти для друзів."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you bake for friends, the easier it gets to judge how much icing to use.",
+      "translation": "Що частіше вдається пекти для друзів, то легше визначати потрібну кількість глазурі."
+    },
+    {
+      "example": "The more time I spend learning to get the flavour right, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися досягти потрібного смаку, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to get the flavour right, the more independent they become.",
+      "translation": "Що раніше люди навчаються досягти потрібного смаку, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me decorate a birthday cake.",
+      "translation": "Я міг би попросити когось допомогти мені прикрасити святковий торт."
+    },
+    {
+      "example": "With more practice, I might have learnt to judge how much icing to use sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б визначати потрібну кількість глазурі."
+    },
+    {
+      "example": "We could have given people more time to add a personal message.",
+      "translation": "Ми могли б дати людям більше часу, щоб додати особисте побажання."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to decorate a birthday cake unless I felt ready.",
+      "translation": "Я б не пробував прикрасити святковий торт, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to judge how much icing to use unless you know the basics.",
+      "translation": "Важко визначати потрібну кількість глазурі, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to bake for friends regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно пекти для друзів."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to judge how much icing to use, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб визначати потрібну кількість глазурі, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to decorate a birthday cake straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу прикрасити святковий торт, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to get the flavour right by watching, whereas others need practice.",
+      "translation": "Дехто вчиться досягти потрібного смаку зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to add a personal message, but my plans changed.",
+      "translation": "Я збирався додати особисте побажання, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to cook for a large group, but we ran out of time.",
+      "translation": "Ми збиралися готувати на велику компанію, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to add a personal message, but someone beat me to it.",
+      "translation": "Я збирався запитати, як додати особисте побажання, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to judge how much icing to use, I’d still need help today.",
+      "translation": "Якби я не навчився визначати потрібну кількість глазурі, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to add a personal message.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як додати особисте побажання."
+    },
+    {
+      "example": "If we’d spent more time learning to get the flavour right, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися досягти потрібного смаку, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to decorate a birthday cake.",
+      "translation": "Пам’ятаю, що мені дали можливість прикрасити святковий торт."
+    },
+    {
+      "example": "I don’t recall having been taught how to get the flavour right.",
+      "translation": "Не пригадую, щоб мене вчили досягти потрібного смаку."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to cook for a large group.",
+      "translation": "Я вдячний за те, що мав можливість готувати на велику компанію."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to decorate a birthday cake.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість прикрасити святковий торт."
+    },
+    {
+      "example": "People shouldn’t be expected to judge how much icing to use without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть визначати потрібну кількість глазурі без допомоги."
+    },
+    {
+      "example": "People could be shown how to add a personal message instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як додати особисте побажання, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that my friends brought out a cake shaped like a camera.",
+      "translation": "Мене здивувало саме те, що друзі винесли торт у формі фотоапарата."
+    },
+    {
+      "example": "What I remember most clearly is that the lens was made of chocolate.",
+      "translation": "Найчіткіше я пам’ятаю те, що об’єктив зробили з шоколаду."
+    },
+    {
+      "example": "What worries me is how difficult it can be to get the flavour right.",
+      "translation": "Мене турбує те, наскільки важко буває досягти потрібного смаку."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to judge how much icing to use, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було визначати потрібну кількість глазурі, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to bake for friends.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб пекти для друзів."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to add a personal message.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб додати особисте побажання."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to decorate a birthday cake.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість прикрасити святковий торт."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to get the flavour right.",
+      "translation": "Лише згодом я зрозумів, чому було так складно досягти потрібного смаку."
+    },
+    {
+      "example": "Only later did it occur to me that homemade gifts often feel more personal.",
+      "translation": "Лише згодом мені спало на думку, що у власноруч зроблених подарунках часто відчувається більше уваги."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to cook for a large group.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб готувати на велику компанію."
+    },
+    {
+      "example": "Had someone shown me how to judge how much icing to use, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як визначати потрібну кількість глазурі, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to decorate a birthday cake, we’d have taken it.",
+      "translation": "Якби нам дали нагоду прикрасити святковий торт, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say homemade gifts often feel more personal.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що у власноруч зроблених подарунках часто відчувається більше уваги."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to judge how much icing to use at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися визначати потрібну кількість глазурі у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say family meals are a chance to talk.",
+      "translation": "Якби довелося відповісти, я б сказав, що родинні трапези дають нагоду поговорити."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to decorate a birthday cake, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу прикрасити святковий торт, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy baking for friends, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається пекти для друзів, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to cook for a large group, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу готувати на велику компанію, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to judge how much icing to use.",
+      "translation": "Вражає, як швидко люди можуть навчитися визначати потрібну кількість глазурі."
+    },
+    {
+      "example": "It became clear to me that family meals are a chance to talk.",
+      "translation": "Мені стало зрозуміло, що родинні трапези дають нагоду поговорити."
+    },
+    {
+      "example": "It’s clear from my experience that homemade gifts often feel more personal.",
+      "translation": "З мого досвіду очевидно, що у власноруч зроблених подарунках часто відчувається більше уваги."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when my friends brought out a cake shaped like a camera that I understood what was happening.",
+      "translation": "Лише коли друзі винесли торт у формі фотоапарата, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to decorate a birthday cake.",
+      "translation": "Саме того дня я вперше отримав нагоду прикрасити святковий торт."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to add a personal message.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було додати особисте побажання."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to judge how much icing to use.",
+      "translation": "Схоже, я недооцінив, наскільки важко визначати потрібну кількість глазурі."
+    },
+    {
+      "example": "More people appear to have started baking for friends lately.",
+      "translation": "Здається, останнім часом більше людей почали пекти для друзів."
+    },
+    {
+      "example": "We seem to have missed an opportunity to cook for a large group.",
+      "translation": "Схоже, ми пропустили нагоду готувати на велику компанію."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to get the flavour right.",
+      "translation": "Мені треба було лише запитати когось, як досягти потрібного смаку."
+    },
+    {
+      "example": "All we had to do was find out whether we could decorate a birthday cake.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми прикрасити святковий торт."
+    },
+    {
+      "example": "All they had to do was give us a chance to add a personal message.",
+      "translation": "Їм треба було лише дати нам можливість додати особисте побажання."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to judge how much icing to use myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував визначати потрібну кількість глазурі, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that the lens was made of chocolate.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що об’єктив зробили з шоколаду."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to add a personal message.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо додати особисте побажання."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether birthday cakes are still made to order.",
+      "translation": "Не можу сказати напевно, чи святкові торти досі виготовляють на замовлення."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to try a new recipe sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати спробувати новий рецепт."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to bake for friends regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно пекти для друзів."
+    }
+  ]
+}

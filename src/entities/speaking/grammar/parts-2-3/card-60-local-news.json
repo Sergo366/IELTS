@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to report on a local transport project once.",
+      "translation": "Мені якось випала нагода підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to meet local residents.",
+      "translation": "Я часто замислювався, як це — познайомитися з місцевими мешканцями."
+    },
+    {
+      "example": "I’ve always wanted to know how to understand local issues.",
+      "translation": "Я завжди хотів знати, як розуміти місцеві проблеми."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "The council announced a new tram line.",
+      "translation": "Міська рада оголосила про нову трамвайну лінію."
+    },
+    {
+      "example": "Neighbours started discussing the route.",
+      "translation": "Сусіди почали обговорювати маршрут."
+    },
+    {
+      "example": "That day I learnt how to check local news sources.",
+      "translation": "Того дня я дізнався, як перевіряти місцеві джерела новин."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think local news affects everyday decisions.",
+      "translation": "Я думаю, що місцеві новини впливають на щоденні рішення."
+    },
+    {
+      "example": "I believe online rumours can spread quickly.",
+      "translation": "Я вважаю, що чутки в інтернеті можуть швидко поширюватися."
+    },
+    {
+      "example": "I think it helps to check local news sources.",
+      "translation": "Думаю, корисно перевіряти місцеві джерела новин."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to understand local issues.",
+      "translation": "Трохи попрактикувавшись, можна навчитися розуміти місцеві проблеми."
+    },
+    {
+      "example": "You can always ask someone to help you report on a local transport project.",
+      "translation": "Завжди можна попросити когось допомогти підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "A good example can show people how to understand community needs.",
+      "translation": "Вдалий приклад може показати людям, як зрозуміти потреби громади."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because the council announced a new tram line.",
+      "translation": "Я пам’ятаю той день, бо міська рада оголосила про нову трамвайну лінію."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day neighbours started discussing the route.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли сусіди почали обговорювати маршрут."
+    },
+    {
+      "example": "I say that because local news affects everyday decisions.",
+      "translation": "Я кажу так, тому що місцеві новини впливають на щоденні рішення."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time the council announced a new tram line when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як міська рада оголосила про нову трамвайну лінію, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to check local news sources.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як перевіряти місцеві джерела новин."
+    },
+    {
+      "example": "I was trying to understand local issues when my friend called.",
+      "translation": "Я саме намагався розуміти місцеві проблеми, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to report on a local transport project, I’ll take it.",
+      "translation": "Якщо мені випаде нагода підготувати репортаж про місцевий транспортний проєкт, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to understand local issues, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як розуміти місцеві проблеми, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to support a local initiative.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо підтримати місцеву ініціативу."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind following local news now and then.",
+      "translation": "Я не проти час від часу стежити за місцевими новинами."
+    },
+    {
+      "example": "I don’t mind helping a friend check local news sources.",
+      "translation": "Я не проти допомогти другові перевіряти місцеві джерела новин."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to understand local issues.",
+      "translation": "Я не проти, коли мене запитують, як я навчився розуміти місцеві проблеми."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to understand local issues.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як розуміти місцеві проблеми."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to report on a local transport project.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "We asked around to find out how to check local news sources.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як перевіряти місцеві джерела новин."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to understand community needs first.",
+      "translation": "Думаю, початківцям слід спершу навчитися зрозуміти потреби громади."
+    },
+    {
+      "example": "People should have a chance to follow local news.",
+      "translation": "Люди повинні мати можливість стежити за місцевими новинами."
+    },
+    {
+      "example": "I think people should be encouraged to check local news sources.",
+      "translation": "Я вважаю, що варто заохочувати людей перевіряти місцеві джерела новин."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about reporting on a local transport project for a while.",
+      "translation": "Я вже певний час подумую про те, щоб підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "We’ve been learning how to understand local issues together.",
+      "translation": "Останнім часом ми разом учимося розуміти місцеві проблеми."
+    },
+    {
+      "example": "People have been asking how to check local news sources.",
+      "translation": "Останнім часом люди запитують, як перевіряти місцеві джерела новин."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to understand local issues.",
+      "translation": "Вона показала мені, як розуміти місцеві проблеми."
+    },
+    {
+      "example": "I’m still figuring out how to understand community needs.",
+      "translation": "Я досі з’ясовую, як зрозуміти потреби громади."
+    },
+    {
+      "example": "I asked a friend how to check local news sources.",
+      "translation": "Я запитав друга, як перевіряти місцеві джерела новин."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d report on a local transport project.",
+      "translation": "Якби мені випала нагода, я б спробував підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "I’d find it easier to understand local issues if I had some guidance.",
+      "translation": "Мені було б легше розуміти місцеві проблеми, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to check local news sources.",
+      "translation": "На їхньому місці я б спробував перевіряти місцеві джерела новин."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Following local news takes time.",
+      "translation": "Щоб стежити за місцевими новинами, потрібен час."
+    },
+    {
+      "example": "Checking local news sources is a good starting point.",
+      "translation": "Для початку добре було б перевіряти місцеві джерела новин."
+    },
+    {
+      "example": "Learning to understand local issues can make a real difference.",
+      "translation": "Уміння розуміти місцеві проблеми може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When the council announced a new tram line, I was genuinely surprised.",
+      "translation": "Коли міська рада оголосила про нову трамвайну лінію, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when neighbours started discussing the route.",
+      "translation": "Я пам’ятаю свої відчуття, коли сусіди почали обговорювати маршрут."
+    },
+    {
+      "example": "When I got the chance to report on a local transport project, I took it.",
+      "translation": "Коли мені випала нагода підготувати репортаж про місцевий транспортний проєкт, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Transport plans are usually discussed at public meetings.",
+      "translation": "Транспортні плани зазвичай обговорюють на громадських зборах."
+    },
+    {
+      "example": "In some places, people are encouraged to check local news sources.",
+      "translation": "Подекуди людей заохочують перевіряти місцеві джерела новин."
+    },
+    {
+      "example": "In our group, time is set aside to check local news sources.",
+      "translation": "У нашій групі виділяють час на те, щоб перевіряти місцеві джерела новин."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to report on a local transport project before that day.",
+      "translation": "До того дня я ніколи не пробував підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "By then, we’d already decided to support a local initiative.",
+      "translation": "На той час ми вже вирішили підтримати місцеву ініціативу."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to understand community needs.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко зрозуміти потреби громади."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to report on a local transport project.",
+      "translation": "Я знаю людину, якій вдалося підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "The person who taught me to understand local issues was incredibly patient.",
+      "translation": "Людина, яка навчила мене розуміти місцеві проблеми, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to check local news sources.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння перевіряти місцеві джерела новин."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "The council announced a new tram line, which took me by surprise.",
+      "translation": "Міська рада оголосила про нову трамвайну лінію, що мене здивувало."
+    },
+    {
+      "example": "Neighbours started discussing the route, which I still remember clearly.",
+      "translation": "Сусіди почали обговорювати маршрут, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to meet local residents, which was new to me.",
+      "translation": "Мені випала нагода познайомитися з місцевими мешканцями, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to understand local issues.",
+      "translation": "Я надто хвилювався, щоб запитати, як розуміти місцеві проблеми."
+    },
+    {
+      "example": "We were lucky enough to report on a local transport project.",
+      "translation": "Нам пощастило підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "Some people are too busy to follow local news regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно стежити за місцевими новинами."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to report on a local transport project.",
+      "translation": "Якби я мав більше часу, то спробував би підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to understand community needs.",
+      "translation": "Я почувався б упевненіше, якби знав, як зрозуміти потреби громади."
+    },
+    {
+      "example": "If someone had offered to show me how to check local news sources, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як перевіряти місцеві джерела новин, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to understand local issues earlier.",
+      "translation": "Шкода, що я раніше не навчився розуміти місцеві проблеми."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to meet local residents.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою познайомитися з місцевими мешканцями."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to follow local news.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб стежити за місцевими новинами."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment the council announced a new tram line.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли міська рада оголосила про нову трамвайну лінію."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to report on a local transport project.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "Even though it takes effort to understand community needs, I think it’s worth it.",
+      "translation": "Хоча для того, щоб зрозуміти потреби громади, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to support a local initiative.",
+      "translation": "Друг заохотив мене підтримати місцеву ініціативу."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to check local news sources.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися перевіряти місцеві джерела новин."
+    },
+    {
+      "example": "I’d encourage others to learn how to understand local issues.",
+      "translation": "Я б заохотив інших навчитися розуміти місцеві проблеми."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that local news affects everyday decisions.",
+      "translation": "Мені здається, що місцеві новини впливають на щоденні рішення."
+    },
+    {
+      "example": "From what I’ve seen, it appears that online rumours can spread quickly.",
+      "translation": "З того, що я бачив, здається, що чутки в інтернеті можуть швидко поширюватися."
+    },
+    {
+      "example": "It seems that more people are starting to follow local news.",
+      "translation": "Схоже, дедалі більше людей починають стежити за місцевими новинами."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you follow local news, the easier it gets to understand local issues.",
+      "translation": "Що частіше вдається стежити за місцевими новинами, то легше розуміти місцеві проблеми."
+    },
+    {
+      "example": "The more time I spend learning to understand community needs, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися зрозуміти потреби громади, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to understand community needs, the more independent they become.",
+      "translation": "Що раніше люди навчаються зрозуміти потреби громади, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me report on a local transport project.",
+      "translation": "Я міг би попросити когось допомогти мені підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "With more practice, I might have learnt to understand local issues sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б розуміти місцеві проблеми."
+    },
+    {
+      "example": "We could have given people more time to check local news sources.",
+      "translation": "Ми могли б дати людям більше часу, щоб перевіряти місцеві джерела новин."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to report on a local transport project unless I felt ready.",
+      "translation": "Я б не пробував підготувати репортаж про місцевий транспортний проєкт, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to understand local issues unless you know the basics.",
+      "translation": "Важко розуміти місцеві проблеми, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to follow local news regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно стежити за місцевими новинами."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to understand local issues, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб розуміти місцеві проблеми, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to report on a local transport project straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу підготувати репортаж про місцевий транспортний проєкт, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to understand community needs by watching, whereas others need practice.",
+      "translation": "Дехто вчиться зрозуміти потреби громади зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to check local news sources, but my plans changed.",
+      "translation": "Я збирався перевіряти місцеві джерела новин, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to support a local initiative, but we ran out of time.",
+      "translation": "Ми збиралися підтримати місцеву ініціативу, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to check local news sources, but someone beat me to it.",
+      "translation": "Я збирався запитати, як перевіряти місцеві джерела новин, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to understand local issues, I’d still need help today.",
+      "translation": "Якби я не навчився розуміти місцеві проблеми, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to check local news sources.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як перевіряти місцеві джерела новин."
+    },
+    {
+      "example": "If we’d spent more time learning to understand community needs, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися зрозуміти потреби громади, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to report on a local transport project.",
+      "translation": "Пам’ятаю, що мені дали можливість підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "I don’t recall having been taught how to understand community needs.",
+      "translation": "Не пригадую, щоб мене вчили зрозуміти потреби громади."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to support a local initiative.",
+      "translation": "Я вдячний за те, що мав можливість підтримати місцеву ініціативу."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to report on a local transport project.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "People shouldn’t be expected to understand local issues without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть розуміти місцеві проблеми без допомоги."
+    },
+    {
+      "example": "People could be shown how to check local news sources instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як перевіряти місцеві джерела новин, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that the council announced a new tram line.",
+      "translation": "Мене здивувало саме те, що міська рада оголосила про нову трамвайну лінію."
+    },
+    {
+      "example": "What I remember most clearly is that neighbours started discussing the route.",
+      "translation": "Найчіткіше я пам’ятаю те, що сусіди почали обговорювати маршрут."
+    },
+    {
+      "example": "What worries me is how difficult it can be to understand community needs.",
+      "translation": "Мене турбує те, наскільки важко буває зрозуміти потреби громади."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to understand local issues, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було розуміти місцеві проблеми, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to follow local news.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб стежити за місцевими новинами."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to check local news sources.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб перевіряти місцеві джерела новин."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to report on a local transport project.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to understand community needs.",
+      "translation": "Лише згодом я зрозумів, чому було так складно зрозуміти потреби громади."
+    },
+    {
+      "example": "Only later did it occur to me that local news affects everyday decisions.",
+      "translation": "Лише згодом мені спало на думку, що місцеві новини впливають на щоденні рішення."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to support a local initiative.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб підтримати місцеву ініціативу."
+    },
+    {
+      "example": "Had someone shown me how to understand local issues, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як розуміти місцеві проблеми, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to report on a local transport project, we’d have taken it.",
+      "translation": "Якби нам дали нагоду підготувати репортаж про місцевий транспортний проєкт, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say local news affects everyday decisions.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що місцеві новини впливають на щоденні рішення."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to understand local issues at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися розуміти місцеві проблеми у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say online rumours can spread quickly.",
+      "translation": "Якби довелося відповісти, я б сказав, що чутки в інтернеті можуть швидко поширюватися."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to report on a local transport project, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу підготувати репортаж про місцевий транспортний проєкт, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy following local news, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається стежити за місцевими новинами, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to support a local initiative, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу підтримати місцеву ініціативу, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to understand local issues.",
+      "translation": "Вражає, як швидко люди можуть навчитися розуміти місцеві проблеми."
+    },
+    {
+      "example": "It became clear to me that online rumours can spread quickly.",
+      "translation": "Мені стало зрозуміло, що чутки в інтернеті можуть швидко поширюватися."
+    },
+    {
+      "example": "It’s clear from my experience that local news affects everyday decisions.",
+      "translation": "З мого досвіду очевидно, що місцеві новини впливають на щоденні рішення."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when the council announced a new tram line that I understood what was happening.",
+      "translation": "Лише коли міська рада оголосила про нову трамвайну лінію, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to report on a local transport project.",
+      "translation": "Саме того дня я вперше отримав нагоду підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to check local news sources.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було перевіряти місцеві джерела новин."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to understand local issues.",
+      "translation": "Схоже, я недооцінив, наскільки важко розуміти місцеві проблеми."
+    },
+    {
+      "example": "More people appear to have started following local news lately.",
+      "translation": "Здається, останнім часом більше людей почали стежити за місцевими новинами."
+    },
+    {
+      "example": "We seem to have missed an opportunity to support a local initiative.",
+      "translation": "Схоже, ми пропустили нагоду підтримати місцеву ініціативу."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to understand community needs.",
+      "translation": "Мені треба було лише запитати когось, як зрозуміти потреби громади."
+    },
+    {
+      "example": "All we had to do was find out whether we could report on a local transport project.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми підготувати репортаж про місцевий транспортний проєкт."
+    },
+    {
+      "example": "All they had to do was give us a chance to check local news sources.",
+      "translation": "Їм треба було лише дати нам можливість перевіряти місцеві джерела новин."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to understand local issues myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував розуміти місцеві проблеми, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that neighbours started discussing the route.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що сусіди почали обговорювати маршрут."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to check local news sources.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо перевіряти місцеві джерела новин."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether transport plans are still discussed at public meetings.",
+      "translation": "Не можу сказати напевно, чи транспортні плани досі обговорюють на громадських зборах."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to meet local residents sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати познайомитися з місцевими мешканцями."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to follow local news regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно стежити за місцевими новинами."
+    }
+  ]
+}

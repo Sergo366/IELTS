@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to save up for a musical instrument once.",
+      "translation": "Мені якось випала нагода накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to put money aside.",
+      "translation": "Я часто замислювався, як це — відкладати гроші."
+    },
+    {
+      "example": "I’ve always wanted to know how to stick to a budget.",
+      "translation": "Я завжди хотів знати, як дотримуватися бюджету."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "I finally bought the guitar in the window.",
+      "translation": "Я нарешті купив гітару з вітрини."
+    },
+    {
+      "example": "The shop gave me a discount.",
+      "translation": "Магазин надав мені знижку."
+    },
+    {
+      "example": "That day I learnt how to put money aside each month.",
+      "translation": "Того дня я дізнався, як відкладати гроші щомісяця."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think saving for something specific can motivate children.",
+      "translation": "Я думаю, що заощадження на конкретну річ може мотивувати дітей."
+    },
+    {
+      "example": "I believe children learn from small purchases.",
+      "translation": "Я вважаю, що діти вчаться на дрібних покупках."
+    },
+    {
+      "example": "I think it helps to put money aside each month.",
+      "translation": "Думаю, корисно відкладати гроші щомісяця."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to stick to a budget.",
+      "translation": "Трохи попрактикувавшись, можна навчитися дотримуватися бюджету."
+    },
+    {
+      "example": "You can always ask someone to help you save up for a musical instrument.",
+      "translation": "Завжди можна попросити когось допомогти накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "A good example can show people how to compare prices carefully.",
+      "translation": "Вдалий приклад може показати людям, як ретельно порівнювати ціни."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because I finally bought the guitar in the window.",
+      "translation": "Я пам’ятаю той день, бо я нарешті купив гітару з вітрини."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day the shop gave me a discount.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли магазин надав мені знижку."
+    },
+    {
+      "example": "I say that because saving for something specific can motivate children.",
+      "translation": "Я кажу так, тому що заощадження на конкретну річ може мотивувати дітей."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time I finally bought the guitar in the window when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як я нарешті купив гітару з вітрини, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to put money aside each month.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як відкладати гроші щомісяця."
+    },
+    {
+      "example": "I was trying to stick to a budget when my friend called.",
+      "translation": "Я саме намагався дотримуватися бюджету, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to save up for a musical instrument, I’ll take it.",
+      "translation": "Якщо мені випаде нагода накопичити гроші на музичний інструмент, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to stick to a budget, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як дотримуватися бюджету, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to avoid impulse purchases.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо уникати імпульсивних покупок."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind tracking small purchases now and then.",
+      "translation": "Я не проти час від часу відстежувати дрібні покупки."
+    },
+    {
+      "example": "I don’t mind helping a friend put money aside each month.",
+      "translation": "Я не проти допомогти другові відкладати гроші щомісяця."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to stick to a budget.",
+      "translation": "Я не проти, коли мене запитують, як я навчився дотримуватися бюджету."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to stick to a budget.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як дотримуватися бюджету."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to save up for a musical instrument.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "We asked around to find out how to put money aside each month.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як відкладати гроші щомісяця."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to compare prices carefully first.",
+      "translation": "Думаю, початківцям слід спершу навчитися ретельно порівнювати ціни."
+    },
+    {
+      "example": "People should have a chance to track small purchases.",
+      "translation": "Люди повинні мати можливість відстежувати дрібні покупки."
+    },
+    {
+      "example": "I think people should be encouraged to put money aside each month.",
+      "translation": "Я вважаю, що варто заохочувати людей відкладати гроші щомісяця."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about saving up for a musical instrument for a while.",
+      "translation": "Я вже певний час подумую про те, щоб накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "We’ve been learning how to stick to a budget together.",
+      "translation": "Останнім часом ми разом учимося дотримуватися бюджету."
+    },
+    {
+      "example": "People have been asking how to put money aside each month.",
+      "translation": "Останнім часом люди запитують, як відкладати гроші щомісяця."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to stick to a budget.",
+      "translation": "Вона показала мені, як дотримуватися бюджету."
+    },
+    {
+      "example": "I’m still figuring out how to compare prices carefully.",
+      "translation": "Я досі з’ясовую, як ретельно порівнювати ціни."
+    },
+    {
+      "example": "I asked a friend how to put money aside each month.",
+      "translation": "Я запитав друга, як відкладати гроші щомісяця."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d save up for a musical instrument.",
+      "translation": "Якби мені випала нагода, я б спробував накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "I’d find it easier to stick to a budget if I had some guidance.",
+      "translation": "Мені було б легше дотримуватися бюджету, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to put money aside each month.",
+      "translation": "На їхньому місці я б спробував відкладати гроші щомісяця."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Tracking small purchases takes time.",
+      "translation": "Щоб відстежувати дрібні покупки, потрібен час."
+    },
+    {
+      "example": "Puting money aside each month is a good starting point.",
+      "translation": "Для початку добре було б відкладати гроші щомісяця."
+    },
+    {
+      "example": "Learning to stick to a budget can make a real difference.",
+      "translation": "Уміння дотримуватися бюджету може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When I finally bought the guitar in the window, I was genuinely surprised.",
+      "translation": "Коли я нарешті купив гітару з вітрини, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when the shop gave me a discount.",
+      "translation": "Я пам’ятаю свої відчуття, коли магазин надав мені знижку."
+    },
+    {
+      "example": "When I got the chance to save up for a musical instrument, I took it.",
+      "translation": "Коли мені випала нагода накопичити гроші на музичний інструмент, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Savings are usually transferred automatically.",
+      "translation": "Заощадження зазвичай переказують автоматично."
+    },
+    {
+      "example": "In some places, people are encouraged to put money aside each month.",
+      "translation": "Подекуди людей заохочують відкладати гроші щомісяця."
+    },
+    {
+      "example": "In our group, time is set aside to put money aside each month.",
+      "translation": "У нашій групі виділяють час на те, щоб відкладати гроші щомісяця."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to save up for a musical instrument before that day.",
+      "translation": "До того дня я ніколи не пробував накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "By then, we’d already decided to avoid impulse purchases.",
+      "translation": "На той час ми вже вирішили уникати імпульсивних покупок."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to compare prices carefully.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко ретельно порівнювати ціни."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to save up for a musical instrument.",
+      "translation": "Я знаю людину, якій вдалося накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "The person who taught me to stick to a budget was incredibly patient.",
+      "translation": "Людина, яка навчила мене дотримуватися бюджету, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to put money aside each month.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння відкладати гроші щомісяця."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "I finally bought the guitar in the window, which took me by surprise.",
+      "translation": "Я нарешті купив гітару з вітрини, що мене здивувало."
+    },
+    {
+      "example": "The shop gave me a discount, which I still remember clearly.",
+      "translation": "Магазин надав мені знижку, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to put money aside, which was new to me.",
+      "translation": "Мені випала нагода відкладати гроші, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to stick to a budget.",
+      "translation": "Я надто хвилювався, щоб запитати, як дотримуватися бюджету."
+    },
+    {
+      "example": "We were lucky enough to save up for a musical instrument.",
+      "translation": "Нам пощастило накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "Some people are too busy to track small purchases regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно відстежувати дрібні покупки."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to save up for a musical instrument.",
+      "translation": "Якби я мав більше часу, то спробував би накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to compare prices carefully.",
+      "translation": "Я почувався б упевненіше, якби знав, як ретельно порівнювати ціни."
+    },
+    {
+      "example": "If someone had offered to show me how to put money aside each month, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як відкладати гроші щомісяця, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to stick to a budget earlier.",
+      "translation": "Шкода, що я раніше не навчився дотримуватися бюджету."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to put money aside.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою відкладати гроші."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to track small purchases.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб відстежувати дрібні покупки."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment I finally bought the guitar in the window.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли я нарешті купив гітару з вітрини."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to save up for a musical instrument.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "Even though it takes effort to compare prices carefully, I think it’s worth it.",
+      "translation": "Хоча для того, щоб ретельно порівнювати ціни, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to avoid impulse purchases.",
+      "translation": "Друг заохотив мене уникати імпульсивних покупок."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to put money aside each month.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися відкладати гроші щомісяця."
+    },
+    {
+      "example": "I’d encourage others to learn how to stick to a budget.",
+      "translation": "Я б заохотив інших навчитися дотримуватися бюджету."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that saving for something specific can motivate children.",
+      "translation": "Мені здається, що заощадження на конкретну річ може мотивувати дітей."
+    },
+    {
+      "example": "From what I’ve seen, it appears that children learn from small purchases.",
+      "translation": "З того, що я бачив, здається, що діти вчаться на дрібних покупках."
+    },
+    {
+      "example": "It seems that more people are starting to track small purchases.",
+      "translation": "Схоже, дедалі більше людей починають відстежувати дрібні покупки."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you track small purchases, the easier it gets to stick to a budget.",
+      "translation": "Що частіше вдається відстежувати дрібні покупки, то легше дотримуватися бюджету."
+    },
+    {
+      "example": "The more time I spend learning to compare prices carefully, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися ретельно порівнювати ціни, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to compare prices carefully, the more independent they become.",
+      "translation": "Що раніше люди навчаються ретельно порівнювати ціни, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me save up for a musical instrument.",
+      "translation": "Я міг би попросити когось допомогти мені накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "With more practice, I might have learnt to stick to a budget sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б дотримуватися бюджету."
+    },
+    {
+      "example": "We could have given people more time to put money aside each month.",
+      "translation": "Ми могли б дати людям більше часу, щоб відкладати гроші щомісяця."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to save up for a musical instrument unless I felt ready.",
+      "translation": "Я б не пробував накопичити гроші на музичний інструмент, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to stick to a budget unless you know the basics.",
+      "translation": "Важко дотримуватися бюджету, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to track small purchases regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно відстежувати дрібні покупки."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to stick to a budget, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб дотримуватися бюджету, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to save up for a musical instrument straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу накопичити гроші на музичний інструмент, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to compare prices carefully by watching, whereas others need practice.",
+      "translation": "Дехто вчиться ретельно порівнювати ціни зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to put money aside each month, but my plans changed.",
+      "translation": "Я збирався відкладати гроші щомісяця, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to avoid impulse purchases, but we ran out of time.",
+      "translation": "Ми збиралися уникати імпульсивних покупок, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to put money aside each month, but someone beat me to it.",
+      "translation": "Я збирався запитати, як відкладати гроші щомісяця, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to stick to a budget, I’d still need help today.",
+      "translation": "Якби я не навчився дотримуватися бюджету, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to put money aside each month.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як відкладати гроші щомісяця."
+    },
+    {
+      "example": "If we’d spent more time learning to compare prices carefully, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися ретельно порівнювати ціни, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to save up for a musical instrument.",
+      "translation": "Пам’ятаю, що мені дали можливість накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "I don’t recall having been taught how to compare prices carefully.",
+      "translation": "Не пригадую, щоб мене вчили ретельно порівнювати ціни."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to avoid impulse purchases.",
+      "translation": "Я вдячний за те, що мав можливість уникати імпульсивних покупок."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to save up for a musical instrument.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "People shouldn’t be expected to stick to a budget without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть дотримуватися бюджету без допомоги."
+    },
+    {
+      "example": "People could be shown how to put money aside each month instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як відкладати гроші щомісяця, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that I finally bought the guitar in the window.",
+      "translation": "Мене здивувало саме те, що я нарешті купив гітару з вітрини."
+    },
+    {
+      "example": "What I remember most clearly is that the shop gave me a discount.",
+      "translation": "Найчіткіше я пам’ятаю те, що магазин надав мені знижку."
+    },
+    {
+      "example": "What worries me is how difficult it can be to compare prices carefully.",
+      "translation": "Мене турбує те, наскільки важко буває ретельно порівнювати ціни."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to stick to a budget, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було дотримуватися бюджету, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to track small purchases.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб відстежувати дрібні покупки."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to put money aside each month.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб відкладати гроші щомісяця."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to save up for a musical instrument.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to compare prices carefully.",
+      "translation": "Лише згодом я зрозумів, чому було так складно ретельно порівнювати ціни."
+    },
+    {
+      "example": "Only later did it occur to me that saving for something specific can motivate children.",
+      "translation": "Лише згодом мені спало на думку, що заощадження на конкретну річ може мотивувати дітей."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to avoid impulse purchases.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб уникати імпульсивних покупок."
+    },
+    {
+      "example": "Had someone shown me how to stick to a budget, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як дотримуватися бюджету, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to save up for a musical instrument, we’d have taken it.",
+      "translation": "Якби нам дали нагоду накопичити гроші на музичний інструмент, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say saving for something specific can motivate children.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що заощадження на конкретну річ може мотивувати дітей."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to stick to a budget at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися дотримуватися бюджету у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say children learn from small purchases.",
+      "translation": "Якби довелося відповісти, я б сказав, що діти вчаться на дрібних покупках."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to save up for a musical instrument, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу накопичити гроші на музичний інструмент, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy tracking small purchases, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається відстежувати дрібні покупки, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to avoid impulse purchases, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу уникати імпульсивних покупок, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to stick to a budget.",
+      "translation": "Вражає, як швидко люди можуть навчитися дотримуватися бюджету."
+    },
+    {
+      "example": "It became clear to me that children learn from small purchases.",
+      "translation": "Мені стало зрозуміло, що діти вчаться на дрібних покупках."
+    },
+    {
+      "example": "It’s clear from my experience that saving for something specific can motivate children.",
+      "translation": "З мого досвіду очевидно, що заощадження на конкретну річ може мотивувати дітей."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when I finally bought the guitar in the window that I understood what was happening.",
+      "translation": "Лише коли я нарешті купив гітару з вітрини, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to save up for a musical instrument.",
+      "translation": "Саме того дня я вперше отримав нагоду накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to put money aside each month.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було відкладати гроші щомісяця."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to stick to a budget.",
+      "translation": "Схоже, я недооцінив, наскільки важко дотримуватися бюджету."
+    },
+    {
+      "example": "More people appear to have started tracking small purchases lately.",
+      "translation": "Здається, останнім часом більше людей почали відстежувати дрібні покупки."
+    },
+    {
+      "example": "We seem to have missed an opportunity to avoid impulse purchases.",
+      "translation": "Схоже, ми пропустили нагоду уникати імпульсивних покупок."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to compare prices carefully.",
+      "translation": "Мені треба було лише запитати когось, як ретельно порівнювати ціни."
+    },
+    {
+      "example": "All we had to do was find out whether we could save up for a musical instrument.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми накопичити гроші на музичний інструмент."
+    },
+    {
+      "example": "All they had to do was give us a chance to put money aside each month.",
+      "translation": "Їм треба було лише дати нам можливість відкладати гроші щомісяця."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to stick to a budget myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував дотримуватися бюджету, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that the shop gave me a discount.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що магазин надав мені знижку."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to put money aside each month.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо відкладати гроші щомісяця."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether savings are still transferred automatically.",
+      "translation": "Не можу сказати напевно, чи заощадження досі переказують автоматично."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to put money aside sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати відкладати гроші."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to track small purchases regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно відстежувати дрібні покупки."
+    }
+  ]
+}

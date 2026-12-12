@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to cheer up a colleague once.",
+      "translation": "Мені якось випала нагода підбадьорити колегу."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to put people at ease.",
+      "translation": "Я часто замислювався, як це — допомагати людям почуватися невимушено."
+    },
+    {
+      "example": "I’ve always wanted to know how to see the bright side.",
+      "translation": "Я завжди хотів знати, як бачити позитивний бік."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "She got everyone laughing on a rainy Monday.",
+      "translation": "Вона всіх розсмішила дощового понеділка."
+    },
+    {
+      "example": "He brought everyone coffee.",
+      "translation": "Він приніс усім каву."
+    },
+    {
+      "example": "That day I learnt how to notice the little things.",
+      "translation": "Того дня я дізнався, як помічати дрібниці."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think a good mood can spread through a whole team.",
+      "translation": "Я думаю, що гарний настрій може передатися всій команді."
+    },
+    {
+      "example": "I believe money cannot guarantee happiness.",
+      "translation": "Я вважаю, що гроші не гарантують щастя."
+    },
+    {
+      "example": "I think it helps to notice the little things.",
+      "translation": "Думаю, корисно помічати дрібниці."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to see the bright side.",
+      "translation": "Трохи попрактикувавшись, можна навчитися бачити позитивний бік."
+    },
+    {
+      "example": "You can always ask someone to help you cheer up a colleague.",
+      "translation": "Завжди можна попросити когось допомогти підбадьорити колегу."
+    },
+    {
+      "example": "A good example can show people how to get to know someone better.",
+      "translation": "Вдалий приклад може показати людям, як пізнати людину ближче."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because she got everyone laughing on a rainy Monday.",
+      "translation": "Я пам’ятаю той день, бо вона всіх розсмішила дощового понеділка."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day he brought everyone coffee.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли він приніс усім каву."
+    },
+    {
+      "example": "I say that because a good mood can spread through a whole team.",
+      "translation": "Я кажу так, тому що гарний настрій може передатися всій команді."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time she got everyone laughing on a rainy Monday when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як вона всіх розсмішила дощового понеділка, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to notice the little things.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як помічати дрібниці."
+    },
+    {
+      "example": "I was trying to see the bright side when my friend called.",
+      "translation": "Я саме намагався бачити позитивний бік, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to cheer up a colleague, I’ll take it.",
+      "translation": "Якщо мені випаде нагода підбадьорити колегу, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to see the bright side, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як бачити позитивний бік, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to make a good first impression.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо справити гарне перше враження."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind spending time with cheerful people now and then.",
+      "translation": "Я не проти час від часу проводити час із життєрадісними людьми."
+    },
+    {
+      "example": "I don’t mind helping a friend notice the little things.",
+      "translation": "Я не проти допомогти другові помічати дрібниці."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to see the bright side.",
+      "translation": "Я не проти, коли мене запитують, як я навчився бачити позитивний бік."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to see the bright side.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як бачити позитивний бік."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to cheer up a colleague.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби підбадьорити колегу."
+    },
+    {
+      "example": "We asked around to find out how to notice the little things.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як помічати дрібниці."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to get to know someone better first.",
+      "translation": "Думаю, початківцям слід спершу навчитися пізнати людину ближче."
+    },
+    {
+      "example": "People should have a chance to spend time with cheerful people.",
+      "translation": "Люди повинні мати можливість проводити час із життєрадісними людьми."
+    },
+    {
+      "example": "I think people should be encouraged to notice the little things.",
+      "translation": "Я вважаю, що варто заохочувати людей помічати дрібниці."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about cheering up a colleague for a while.",
+      "translation": "Я вже певний час подумую про те, щоб підбадьорити колегу."
+    },
+    {
+      "example": "We’ve been learning how to see the bright side together.",
+      "translation": "Останнім часом ми разом учимося бачити позитивний бік."
+    },
+    {
+      "example": "People have been asking how to notice the little things.",
+      "translation": "Останнім часом люди запитують, як помічати дрібниці."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to see the bright side.",
+      "translation": "Вона показала мені, як бачити позитивний бік."
+    },
+    {
+      "example": "I’m still figuring out how to get to know someone better.",
+      "translation": "Я досі з’ясовую, як пізнати людину ближче."
+    },
+    {
+      "example": "I asked a friend how to notice the little things.",
+      "translation": "Я запитав друга, як помічати дрібниці."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d cheer up a colleague.",
+      "translation": "Якби мені випала нагода, я б спробував підбадьорити колегу."
+    },
+    {
+      "example": "I’d find it easier to see the bright side if I had some guidance.",
+      "translation": "Мені було б легше бачити позитивний бік, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to notice the little things.",
+      "translation": "На їхньому місці я б спробував помічати дрібниці."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Spending time with cheerful people takes time.",
+      "translation": "Щоб проводити час із життєрадісними людьми, потрібен час."
+    },
+    {
+      "example": "Noticing the little things is a good starting point.",
+      "translation": "Для початку добре було б помічати дрібниці."
+    },
+    {
+      "example": "Learning to see the bright side can make a real difference.",
+      "translation": "Уміння бачити позитивний бік може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When she got everyone laughing on a rainy Monday, I was genuinely surprised.",
+      "translation": "Коли вона всіх розсмішила дощового понеділка, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when he brought everyone coffee.",
+      "translation": "Я пам’ятаю свої відчуття, коли він приніс усім каву."
+    },
+    {
+      "example": "When I got the chance to cheer up a colleague, I took it.",
+      "translation": "Коли мені випала нагода підбадьорити колегу, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Small wins are usually celebrated at work.",
+      "translation": "Маленькі перемоги зазвичай відзначають на роботі."
+    },
+    {
+      "example": "In some places, people are encouraged to notice the little things.",
+      "translation": "Подекуди людей заохочують помічати дрібниці."
+    },
+    {
+      "example": "In our group, time is set aside to notice the little things.",
+      "translation": "У нашій групі виділяють час на те, щоб помічати дрібниці."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to cheer up a colleague before that day.",
+      "translation": "До того дня я ніколи не пробував підбадьорити колегу."
+    },
+    {
+      "example": "By then, we’d already decided to make a good first impression.",
+      "translation": "На той час ми вже вирішили справити гарне перше враження."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to get to know someone better.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко пізнати людину ближче."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to cheer up a colleague.",
+      "translation": "Я знаю людину, якій вдалося підбадьорити колегу."
+    },
+    {
+      "example": "The person who taught me to see the bright side was incredibly patient.",
+      "translation": "Людина, яка навчила мене бачити позитивний бік, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to notice the little things.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння помічати дрібниці."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "She got everyone laughing on a rainy Monday, which took me by surprise.",
+      "translation": "Вона всіх розсмішила дощового понеділка, що мене здивувало."
+    },
+    {
+      "example": "He brought everyone coffee, which I still remember clearly.",
+      "translation": "Він приніс усім каву, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to put people at ease, which was new to me.",
+      "translation": "Мені випала нагода допомагати людям почуватися невимушено, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to see the bright side.",
+      "translation": "Я надто хвилювався, щоб запитати, як бачити позитивний бік."
+    },
+    {
+      "example": "We were lucky enough to cheer up a colleague.",
+      "translation": "Нам пощастило підбадьорити колегу."
+    },
+    {
+      "example": "Some people are too busy to spend time with cheerful people regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно проводити час із життєрадісними людьми."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to cheer up a colleague.",
+      "translation": "Якби я мав більше часу, то спробував би підбадьорити колегу."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to get to know someone better.",
+      "translation": "Я почувався б упевненіше, якби знав, як пізнати людину ближче."
+    },
+    {
+      "example": "If someone had offered to show me how to notice the little things, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як помічати дрібниці, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to see the bright side earlier.",
+      "translation": "Шкода, що я раніше не навчився бачити позитивний бік."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to put people at ease.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою допомагати людям почуватися невимушено."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to spend time with cheerful people.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб проводити час із життєрадісними людьми."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment she got everyone laughing on a rainy Monday.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли вона всіх розсмішила дощового понеділка."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to cheer up a colleague.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося підбадьорити колегу."
+    },
+    {
+      "example": "Even though it takes effort to get to know someone better, I think it’s worth it.",
+      "translation": "Хоча для того, щоб пізнати людину ближче, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to make a good first impression.",
+      "translation": "Друг заохотив мене справити гарне перше враження."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to notice the little things.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися помічати дрібниці."
+    },
+    {
+      "example": "I’d encourage others to learn how to see the bright side.",
+      "translation": "Я б заохотив інших навчитися бачити позитивний бік."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that a good mood can spread through a whole team.",
+      "translation": "Мені здається, що гарний настрій може передатися всій команді."
+    },
+    {
+      "example": "From what I’ve seen, it appears that money cannot guarantee happiness.",
+      "translation": "З того, що я бачив, здається, що гроші не гарантують щастя."
+    },
+    {
+      "example": "It seems that more people are starting to spend time with cheerful people.",
+      "translation": "Схоже, дедалі більше людей починають проводити час із життєрадісними людьми."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you spend time with cheerful people, the easier it gets to see the bright side.",
+      "translation": "Що частіше вдається проводити час із життєрадісними людьми, то легше бачити позитивний бік."
+    },
+    {
+      "example": "The more time I spend learning to get to know someone better, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися пізнати людину ближче, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to get to know someone better, the more independent they become.",
+      "translation": "Що раніше люди навчаються пізнати людину ближче, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me cheer up a colleague.",
+      "translation": "Я міг би попросити когось допомогти мені підбадьорити колегу."
+    },
+    {
+      "example": "With more practice, I might have learnt to see the bright side sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б бачити позитивний бік."
+    },
+    {
+      "example": "We could have given people more time to notice the little things.",
+      "translation": "Ми могли б дати людям більше часу, щоб помічати дрібниці."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to cheer up a colleague unless I felt ready.",
+      "translation": "Я б не пробував підбадьорити колегу, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to see the bright side unless you know the basics.",
+      "translation": "Важко бачити позитивний бік, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to spend time with cheerful people regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно проводити час із життєрадісними людьми."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to see the bright side, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб бачити позитивний бік, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to cheer up a colleague straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу підбадьорити колегу, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to get to know someone better by watching, whereas others need practice.",
+      "translation": "Дехто вчиться пізнати людину ближче зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to notice the little things, but my plans changed.",
+      "translation": "Я збирався помічати дрібниці, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to make a good first impression, but we ran out of time.",
+      "translation": "Ми збиралися справити гарне перше враження, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to notice the little things, but someone beat me to it.",
+      "translation": "Я збирався запитати, як помічати дрібниці, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to see the bright side, I’d still need help today.",
+      "translation": "Якби я не навчився бачити позитивний бік, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to notice the little things.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як помічати дрібниці."
+    },
+    {
+      "example": "If we’d spent more time learning to get to know someone better, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися пізнати людину ближче, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to cheer up a colleague.",
+      "translation": "Пам’ятаю, що мені дали можливість підбадьорити колегу."
+    },
+    {
+      "example": "I don’t recall having been taught how to get to know someone better.",
+      "translation": "Не пригадую, щоб мене вчили пізнати людину ближче."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to make a good first impression.",
+      "translation": "Я вдячний за те, що мав можливість справити гарне перше враження."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to cheer up a colleague.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість підбадьорити колегу."
+    },
+    {
+      "example": "People shouldn’t be expected to see the bright side without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть бачити позитивний бік без допомоги."
+    },
+    {
+      "example": "People could be shown how to notice the little things instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як помічати дрібниці, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that she got everyone laughing on a rainy Monday.",
+      "translation": "Мене здивувало саме те, що вона всіх розсмішила дощового понеділка."
+    },
+    {
+      "example": "What I remember most clearly is that he brought everyone coffee.",
+      "translation": "Найчіткіше я пам’ятаю те, що він приніс усім каву."
+    },
+    {
+      "example": "What worries me is how difficult it can be to get to know someone better.",
+      "translation": "Мене турбує те, наскільки важко буває пізнати людину ближче."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to see the bright side, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було бачити позитивний бік, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to spend time with cheerful people.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб проводити час із життєрадісними людьми."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to notice the little things.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб помічати дрібниці."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to cheer up a colleague.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість підбадьорити колегу."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to get to know someone better.",
+      "translation": "Лише згодом я зрозумів, чому було так складно пізнати людину ближче."
+    },
+    {
+      "example": "Only later did it occur to me that a good mood can spread through a whole team.",
+      "translation": "Лише згодом мені спало на думку, що гарний настрій може передатися всій команді."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to make a good first impression.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб справити гарне перше враження."
+    },
+    {
+      "example": "Had someone shown me how to see the bright side, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як бачити позитивний бік, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to cheer up a colleague, we’d have taken it.",
+      "translation": "Якби нам дали нагоду підбадьорити колегу, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say a good mood can spread through a whole team.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що гарний настрій може передатися всій команді."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to see the bright side at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися бачити позитивний бік у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say money cannot guarantee happiness.",
+      "translation": "Якби довелося відповісти, я б сказав, що гроші не гарантують щастя."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to cheer up a colleague, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу підбадьорити колегу, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy spending time with cheerful people, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається проводити час із життєрадісними людьми, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to make a good first impression, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу справити гарне перше враження, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to see the bright side.",
+      "translation": "Вражає, як швидко люди можуть навчитися бачити позитивний бік."
+    },
+    {
+      "example": "It became clear to me that money cannot guarantee happiness.",
+      "translation": "Мені стало зрозуміло, що гроші не гарантують щастя."
+    },
+    {
+      "example": "It’s clear from my experience that a good mood can spread through a whole team.",
+      "translation": "З мого досвіду очевидно, що гарний настрій може передатися всій команді."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when she got everyone laughing on a rainy Monday that I understood what was happening.",
+      "translation": "Лише коли вона всіх розсмішила дощового понеділка, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to cheer up a colleague.",
+      "translation": "Саме того дня я вперше отримав нагоду підбадьорити колегу."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to notice the little things.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було помічати дрібниці."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to see the bright side.",
+      "translation": "Схоже, я недооцінив, наскільки важко бачити позитивний бік."
+    },
+    {
+      "example": "More people appear to have started spending time with cheerful people lately.",
+      "translation": "Здається, останнім часом більше людей почали проводити час із життєрадісними людьми."
+    },
+    {
+      "example": "We seem to have missed an opportunity to make a good first impression.",
+      "translation": "Схоже, ми пропустили нагоду справити гарне перше враження."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to get to know someone better.",
+      "translation": "Мені треба було лише запитати когось, як пізнати людину ближче."
+    },
+    {
+      "example": "All we had to do was find out whether we could cheer up a colleague.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми підбадьорити колегу."
+    },
+    {
+      "example": "All they had to do was give us a chance to notice the little things.",
+      "translation": "Їм треба було лише дати нам можливість помічати дрібниці."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to see the bright side myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував бачити позитивний бік, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that he brought everyone coffee.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що він приніс усім каву."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to notice the little things.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо помічати дрібниці."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether small wins are still celebrated at work.",
+      "translation": "Не можу сказати напевно, чи маленькі перемоги досі відзначають на роботі."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to put people at ease sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати допомагати людям почуватися невимушено."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to spend time with cheerful people regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно проводити час із життєрадісними людьми."
+    }
+  ]
+}

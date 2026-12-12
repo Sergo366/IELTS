@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to spend a day without social media once.",
+      "translation": "Мені якось випала нагода провести день без соцмереж."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to try a new routine.",
+      "translation": "Я часто замислювався, як це — спробувати новий розпорядок."
+    },
+    {
+      "example": "I’ve always wanted to know how to notice time-wasting habits.",
+      "translation": "Я завжди хотів знати, як помічати звички, що забирають час."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "I checked my weekly screen time.",
+      "translation": "Я перевірив свій екранний час за тиждень."
+    },
+    {
+      "example": "I switched off most notifications.",
+      "translation": "Я вимкнув більшість сповіщень."
+    },
+    {
+      "example": "That day I learnt how to set a daily screen limit.",
+      "translation": "Того дня я дізнався, як установити щоденне обмеження екранного часу."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think endless scrolling eats into our free time.",
+      "translation": "Я думаю, що нескінченне гортання стрічки забирає наш вільний час."
+    },
+    {
+      "example": "I believe a short break can help people focus.",
+      "translation": "Я вважаю, що коротка перерва може допомогти зосередитися."
+    },
+    {
+      "example": "I think it helps to set a daily screen limit.",
+      "translation": "Думаю, корисно установити щоденне обмеження екранного часу."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to notice time-wasting habits.",
+      "translation": "Трохи попрактикувавшись, можна навчитися помічати звички, що забирають час."
+    },
+    {
+      "example": "You can always ask someone to help you spend a day without social media.",
+      "translation": "Завжди можна попросити когось допомогти провести день без соцмереж."
+    },
+    {
+      "example": "A good example can show people how to break a bad habit.",
+      "translation": "Вдалий приклад може показати людям, як позбутися шкідливої звички."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because I checked my weekly screen time.",
+      "translation": "Я пам’ятаю той день, бо я перевірив свій екранний час за тиждень."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day I switched off most notifications.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли я вимкнув більшість сповіщень."
+    },
+    {
+      "example": "I say that because endless scrolling eats into our free time.",
+      "translation": "Я кажу так, тому що нескінченне гортання стрічки забирає наш вільний час."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time I checked my weekly screen time when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як я перевірив свій екранний час за тиждень, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to set a daily screen limit.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як установити щоденне обмеження екранного часу."
+    },
+    {
+      "example": "I was trying to notice time-wasting habits when my friend called.",
+      "translation": "Я саме намагався помічати звички, що забирають час, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to spend a day without social media, I’ll take it.",
+      "translation": "Якщо мені випаде нагода провести день без соцмереж, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to notice time-wasting habits, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як помічати звички, що забирають час, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to make time for a break.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо знайти час для перерви."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind monitoring screen time now and then.",
+      "translation": "Я не проти час від часу стежити за екранним часом."
+    },
+    {
+      "example": "I don’t mind helping a friend set a daily screen limit.",
+      "translation": "Я не проти допомогти другові установити щоденне обмеження екранного часу."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to notice time-wasting habits.",
+      "translation": "Я не проти, коли мене запитують, як я навчився помічати звички, що забирають час."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to notice time-wasting habits.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як помічати звички, що забирають час."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to spend a day without social media.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби провести день без соцмереж."
+    },
+    {
+      "example": "We asked around to find out how to set a daily screen limit.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як установити щоденне обмеження екранного часу."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to break a bad habit first.",
+      "translation": "Думаю, початківцям слід спершу навчитися позбутися шкідливої звички."
+    },
+    {
+      "example": "People should have a chance to monitor screen time.",
+      "translation": "Люди повинні мати можливість стежити за екранним часом."
+    },
+    {
+      "example": "I think people should be encouraged to set a daily screen limit.",
+      "translation": "Я вважаю, що варто заохочувати людей установити щоденне обмеження екранного часу."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about spending a day without social media for a while.",
+      "translation": "Я вже певний час подумую про те, щоб провести день без соцмереж."
+    },
+    {
+      "example": "We’ve been learning how to notice time-wasting habits together.",
+      "translation": "Останнім часом ми разом учимося помічати звички, що забирають час."
+    },
+    {
+      "example": "People have been asking how to set a daily screen limit.",
+      "translation": "Останнім часом люди запитують, як установити щоденне обмеження екранного часу."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to notice time-wasting habits.",
+      "translation": "Вона показала мені, як помічати звички, що забирають час."
+    },
+    {
+      "example": "I’m still figuring out how to break a bad habit.",
+      "translation": "Я досі з’ясовую, як позбутися шкідливої звички."
+    },
+    {
+      "example": "I asked a friend how to set a daily screen limit.",
+      "translation": "Я запитав друга, як установити щоденне обмеження екранного часу."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d spend a day without social media.",
+      "translation": "Якби мені випала нагода, я б спробував провести день без соцмереж."
+    },
+    {
+      "example": "I’d find it easier to notice time-wasting habits if I had some guidance.",
+      "translation": "Мені було б легше помічати звички, що забирають час, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to set a daily screen limit.",
+      "translation": "На їхньому місці я б спробував установити щоденне обмеження екранного часу."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Monitoring screen time takes time.",
+      "translation": "Щоб стежити за екранним часом, потрібен час."
+    },
+    {
+      "example": "Setting a daily screen limit is a good starting point.",
+      "translation": "Для початку добре було б установити щоденне обмеження екранного часу."
+    },
+    {
+      "example": "Learning to notice time-wasting habits can make a real difference.",
+      "translation": "Уміння помічати звички, що забирають час може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When I checked my weekly screen time, I was genuinely surprised.",
+      "translation": "Коли я перевірив свій екранний час за тиждень, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when I switched off most notifications.",
+      "translation": "Я пам’ятаю свої відчуття, коли я вимкнув більшість сповіщень."
+    },
+    {
+      "example": "When I got the chance to spend a day without social media, I took it.",
+      "translation": "Коли мені випала нагода провести день без соцмереж, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Screen time reports are usually sent every week.",
+      "translation": "Звіти про екранний час зазвичай надсилають щотижня."
+    },
+    {
+      "example": "In some places, people are encouraged to set a daily screen limit.",
+      "translation": "Подекуди людей заохочують установити щоденне обмеження екранного часу."
+    },
+    {
+      "example": "In our group, time is set aside to set a daily screen limit.",
+      "translation": "У нашій групі виділяють час на те, щоб установити щоденне обмеження екранного часу."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to spend a day without social media before that day.",
+      "translation": "До того дня я ніколи не пробував провести день без соцмереж."
+    },
+    {
+      "example": "By then, we’d already decided to make time for a break.",
+      "translation": "На той час ми вже вирішили знайти час для перерви."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to break a bad habit.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко позбутися шкідливої звички."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to spend a day without social media.",
+      "translation": "Я знаю людину, якій вдалося провести день без соцмереж."
+    },
+    {
+      "example": "The person who taught me to notice time-wasting habits was incredibly patient.",
+      "translation": "Людина, яка навчила мене помічати звички, що забирають час, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to set a daily screen limit.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння установити щоденне обмеження екранного часу."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "I checked my weekly screen time, which took me by surprise.",
+      "translation": "Я перевірив свій екранний час за тиждень, що мене здивувало."
+    },
+    {
+      "example": "I switched off most notifications, which I still remember clearly.",
+      "translation": "Я вимкнув більшість сповіщень, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to try a new routine, which was new to me.",
+      "translation": "Мені випала нагода спробувати новий розпорядок, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to notice time-wasting habits.",
+      "translation": "Я надто хвилювався, щоб запитати, як помічати звички, що забирають час."
+    },
+    {
+      "example": "We were lucky enough to spend a day without social media.",
+      "translation": "Нам пощастило провести день без соцмереж."
+    },
+    {
+      "example": "Some people are too busy to monitor screen time regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно стежити за екранним часом."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to spend a day without social media.",
+      "translation": "Якби я мав більше часу, то спробував би провести день без соцмереж."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to break a bad habit.",
+      "translation": "Я почувався б упевненіше, якби знав, як позбутися шкідливої звички."
+    },
+    {
+      "example": "If someone had offered to show me how to set a daily screen limit, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як установити щоденне обмеження екранного часу, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to notice time-wasting habits earlier.",
+      "translation": "Шкода, що я раніше не навчився помічати звички, що забирають час."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to try a new routine.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою спробувати новий розпорядок."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to monitor screen time.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб стежити за екранним часом."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment I checked my weekly screen time.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли я перевірив свій екранний час за тиждень."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to spend a day without social media.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося провести день без соцмереж."
+    },
+    {
+      "example": "Even though it takes effort to break a bad habit, I think it’s worth it.",
+      "translation": "Хоча для того, щоб позбутися шкідливої звички, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to make time for a break.",
+      "translation": "Друг заохотив мене знайти час для перерви."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to set a daily screen limit.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися установити щоденне обмеження екранного часу."
+    },
+    {
+      "example": "I’d encourage others to learn how to notice time-wasting habits.",
+      "translation": "Я б заохотив інших навчитися помічати звички, що забирають час."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that endless scrolling eats into our free time.",
+      "translation": "Мені здається, що нескінченне гортання стрічки забирає наш вільний час."
+    },
+    {
+      "example": "From what I’ve seen, it appears that a short break can help people focus.",
+      "translation": "З того, що я бачив, здається, що коротка перерва може допомогти зосередитися."
+    },
+    {
+      "example": "It seems that more people are starting to monitor screen time.",
+      "translation": "Схоже, дедалі більше людей починають стежити за екранним часом."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you monitor screen time, the easier it gets to notice time-wasting habits.",
+      "translation": "Що частіше вдається стежити за екранним часом, то легше помічати звички, що забирають час."
+    },
+    {
+      "example": "The more time I spend learning to break a bad habit, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися позбутися шкідливої звички, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to break a bad habit, the more independent they become.",
+      "translation": "Що раніше люди навчаються позбутися шкідливої звички, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me spend a day without social media.",
+      "translation": "Я міг би попросити когось допомогти мені провести день без соцмереж."
+    },
+    {
+      "example": "With more practice, I might have learnt to notice time-wasting habits sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б помічати звички, що забирають час."
+    },
+    {
+      "example": "We could have given people more time to set a daily screen limit.",
+      "translation": "Ми могли б дати людям більше часу, щоб установити щоденне обмеження екранного часу."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to spend a day without social media unless I felt ready.",
+      "translation": "Я б не пробував провести день без соцмереж, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to notice time-wasting habits unless you know the basics.",
+      "translation": "Важко помічати звички, що забирають час, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to monitor screen time regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно стежити за екранним часом."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to notice time-wasting habits, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб помічати звички, що забирають час, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to spend a day without social media straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу провести день без соцмереж, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to break a bad habit by watching, whereas others need practice.",
+      "translation": "Дехто вчиться позбутися шкідливої звички зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to set a daily screen limit, but my plans changed.",
+      "translation": "Я збирався установити щоденне обмеження екранного часу, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to make time for a break, but we ran out of time.",
+      "translation": "Ми збиралися знайти час для перерви, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to set a daily screen limit, but someone beat me to it.",
+      "translation": "Я збирався запитати, як установити щоденне обмеження екранного часу, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to notice time-wasting habits, I’d still need help today.",
+      "translation": "Якби я не навчився помічати звички, що забирають час, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to set a daily screen limit.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як установити щоденне обмеження екранного часу."
+    },
+    {
+      "example": "If we’d spent more time learning to break a bad habit, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися позбутися шкідливої звички, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to spend a day without social media.",
+      "translation": "Пам’ятаю, що мені дали можливість провести день без соцмереж."
+    },
+    {
+      "example": "I don’t recall having been taught how to break a bad habit.",
+      "translation": "Не пригадую, щоб мене вчили позбутися шкідливої звички."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to make time for a break.",
+      "translation": "Я вдячний за те, що мав можливість знайти час для перерви."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to spend a day without social media.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість провести день без соцмереж."
+    },
+    {
+      "example": "People shouldn’t be expected to notice time-wasting habits without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть помічати звички, що забирають час без допомоги."
+    },
+    {
+      "example": "People could be shown how to set a daily screen limit instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як установити щоденне обмеження екранного часу, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that I checked my weekly screen time.",
+      "translation": "Мене здивувало саме те, що я перевірив свій екранний час за тиждень."
+    },
+    {
+      "example": "What I remember most clearly is that I switched off most notifications.",
+      "translation": "Найчіткіше я пам’ятаю те, що я вимкнув більшість сповіщень."
+    },
+    {
+      "example": "What worries me is how difficult it can be to break a bad habit.",
+      "translation": "Мене турбує те, наскільки важко буває позбутися шкідливої звички."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to notice time-wasting habits, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було помічати звички, що забирають час, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to monitor screen time.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб стежити за екранним часом."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to set a daily screen limit.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб установити щоденне обмеження екранного часу."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to spend a day without social media.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість провести день без соцмереж."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to break a bad habit.",
+      "translation": "Лише згодом я зрозумів, чому було так складно позбутися шкідливої звички."
+    },
+    {
+      "example": "Only later did it occur to me that endless scrolling eats into our free time.",
+      "translation": "Лише згодом мені спало на думку, що нескінченне гортання стрічки забирає наш вільний час."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to make time for a break.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб знайти час для перерви."
+    },
+    {
+      "example": "Had someone shown me how to notice time-wasting habits, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як помічати звички, що забирають час, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to spend a day without social media, we’d have taken it.",
+      "translation": "Якби нам дали нагоду провести день без соцмереж, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say endless scrolling eats into our free time.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що нескінченне гортання стрічки забирає наш вільний час."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to notice time-wasting habits at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися помічати звички, що забирають час у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say a short break can help people focus.",
+      "translation": "Якби довелося відповісти, я б сказав, що коротка перерва може допомогти зосередитися."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to spend a day without social media, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу провести день без соцмереж, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy monitoring screen time, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається стежити за екранним часом, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to make time for a break, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу знайти час для перерви, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to notice time-wasting habits.",
+      "translation": "Вражає, як швидко люди можуть навчитися помічати звички, що забирають час."
+    },
+    {
+      "example": "It became clear to me that a short break can help people focus.",
+      "translation": "Мені стало зрозуміло, що коротка перерва може допомогти зосередитися."
+    },
+    {
+      "example": "It’s clear from my experience that endless scrolling eats into our free time.",
+      "translation": "З мого досвіду очевидно, що нескінченне гортання стрічки забирає наш вільний час."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when I checked my weekly screen time that I understood what was happening.",
+      "translation": "Лише коли я перевірив свій екранний час за тиждень, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to spend a day without social media.",
+      "translation": "Саме того дня я вперше отримав нагоду провести день без соцмереж."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to set a daily screen limit.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було установити щоденне обмеження екранного часу."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to notice time-wasting habits.",
+      "translation": "Схоже, я недооцінив, наскільки важко помічати звички, що забирають час."
+    },
+    {
+      "example": "More people appear to have started monitoring screen time lately.",
+      "translation": "Здається, останнім часом більше людей почали стежити за екранним часом."
+    },
+    {
+      "example": "We seem to have missed an opportunity to make time for a break.",
+      "translation": "Схоже, ми пропустили нагоду знайти час для перерви."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to break a bad habit.",
+      "translation": "Мені треба було лише запитати когось, як позбутися шкідливої звички."
+    },
+    {
+      "example": "All we had to do was find out whether we could spend a day without social media.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми провести день без соцмереж."
+    },
+    {
+      "example": "All they had to do was give us a chance to set a daily screen limit.",
+      "translation": "Їм треба було лише дати нам можливість установити щоденне обмеження екранного часу."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to notice time-wasting habits myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував помічати звички, що забирають час, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that I switched off most notifications.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що я вимкнув більшість сповіщень."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to set a daily screen limit.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо установити щоденне обмеження екранного часу."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether screen time reports are still sent every week.",
+      "translation": "Не можу сказати напевно, чи звіти про екранний час досі надсилають щотижня."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to try a new routine sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати спробувати новий розпорядок."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to monitor screen time regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно стежити за екранним часом."
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to explore a library after hours once.",
+      "translation": "Мені якось випала нагода оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to take a guided tour.",
+      "translation": "Я часто замислювався, як це — піти на екскурсію з гідом."
+    },
+    {
+      "example": "I’ve always wanted to know how to find reliable information.",
+      "translation": "Я завжди хотів знати, як знаходити надійну інформацію."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "The library opened its roof garden.",
+      "translation": "Бібліотека відкрила сад на даху."
+    },
+    {
+      "example": "Students started studying on the roof.",
+      "translation": "Студенти почали вчитися на даху."
+    },
+    {
+      "example": "That day I learnt how to preserve the original building.",
+      "translation": "Того дня я дізнався, як зберегти первісну будівлю."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think public buildings should be accessible to everyone.",
+      "translation": "Я думаю, що громадські будівлі мають бути доступними для всіх."
+    },
+    {
+      "example": "I believe old buildings can serve new purposes.",
+      "translation": "Я вважаю, що старі будівлі можна використовувати по-новому."
+    },
+    {
+      "example": "I think it helps to preserve the original building.",
+      "translation": "Думаю, корисно зберегти первісну будівлю."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to find reliable information.",
+      "translation": "Трохи попрактикувавшись, можна навчитися знаходити надійну інформацію."
+    },
+    {
+      "example": "You can always ask someone to help you explore a library after hours.",
+      "translation": "Завжди можна попросити когось допомогти оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "A good example can show people how to appreciate the architecture.",
+      "translation": "Вдалий приклад може показати людям, як оцінити архітектуру."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because the library opened its roof garden.",
+      "translation": "Я пам’ятаю той день, бо бібліотека відкрила сад на даху."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day students started studying on the roof.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли студенти почали вчитися на даху."
+    },
+    {
+      "example": "I say that because public buildings should be accessible to everyone.",
+      "translation": "Я кажу так, тому що громадські будівлі мають бути доступними для всіх."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time the library opened its roof garden when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як бібліотека відкрила сад на даху, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to preserve the original building.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як зберегти первісну будівлю."
+    },
+    {
+      "example": "I was trying to find reliable information when my friend called.",
+      "translation": "Я саме намагався знаходити надійну інформацію, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to explore a library after hours, I’ll take it.",
+      "translation": "Якщо мені випаде нагода оглянути бібліотеку в неробочий час, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to find reliable information, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як знаходити надійну інформацію, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to see the building from inside.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо побачити будівлю зсередини."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind using public libraries now and then.",
+      "translation": "Я не проти час від часу користуватися публічними бібліотеками."
+    },
+    {
+      "example": "I don’t mind helping a friend preserve the original building.",
+      "translation": "Я не проти допомогти другові зберегти первісну будівлю."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to find reliable information.",
+      "translation": "Я не проти, коли мене запитують, як я навчився знаходити надійну інформацію."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to find reliable information.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як знаходити надійну інформацію."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to explore a library after hours.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "We asked around to find out how to preserve the original building.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як зберегти первісну будівлю."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to appreciate the architecture first.",
+      "translation": "Думаю, початківцям слід спершу навчитися оцінити архітектуру."
+    },
+    {
+      "example": "People should have a chance to use public libraries.",
+      "translation": "Люди повинні мати можливість користуватися публічними бібліотеками."
+    },
+    {
+      "example": "I think people should be encouraged to preserve the original building.",
+      "translation": "Я вважаю, що варто заохочувати людей зберегти первісну будівлю."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about exploring a library after hours for a while.",
+      "translation": "Я вже певний час подумую про те, щоб оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "We’ve been learning how to find reliable information together.",
+      "translation": "Останнім часом ми разом учимося знаходити надійну інформацію."
+    },
+    {
+      "example": "People have been asking how to preserve the original building.",
+      "translation": "Останнім часом люди запитують, як зберегти первісну будівлю."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to find reliable information.",
+      "translation": "Вона показала мені, як знаходити надійну інформацію."
+    },
+    {
+      "example": "I’m still figuring out how to appreciate the architecture.",
+      "translation": "Я досі з’ясовую, як оцінити архітектуру."
+    },
+    {
+      "example": "I asked a friend how to preserve the original building.",
+      "translation": "Я запитав друга, як зберегти первісну будівлю."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d explore a library after hours.",
+      "translation": "Якби мені випала нагода, я б спробував оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "I’d find it easier to find reliable information if I had some guidance.",
+      "translation": "Мені було б легше знаходити надійну інформацію, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to preserve the original building.",
+      "translation": "На їхньому місці я б спробував зберегти первісну будівлю."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Using public libraries takes time.",
+      "translation": "Щоб користуватися публічними бібліотеками, потрібен час."
+    },
+    {
+      "example": "Preserving the original building is a good starting point.",
+      "translation": "Для початку добре було б зберегти первісну будівлю."
+    },
+    {
+      "example": "Learning to find reliable information can make a real difference.",
+      "translation": "Уміння знаходити надійну інформацію може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When the library opened its roof garden, I was genuinely surprised.",
+      "translation": "Коли бібліотека відкрила сад на даху, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when students started studying on the roof.",
+      "translation": "Я пам’ятаю свої відчуття, коли студенти почали вчитися на даху."
+    },
+    {
+      "example": "When I got the chance to explore a library after hours, I took it.",
+      "translation": "Коли мені випала нагода оглянути бібліотеку в неробочий час, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Library rooms are usually booked free of charge.",
+      "translation": "Приміщення бібліотеки зазвичай бронюють безкоштовно."
+    },
+    {
+      "example": "In some places, people are encouraged to preserve the original building.",
+      "translation": "Подекуди людей заохочують зберегти первісну будівлю."
+    },
+    {
+      "example": "In our group, time is set aside to preserve the original building.",
+      "translation": "У нашій групі виділяють час на те, щоб зберегти первісну будівлю."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to explore a library after hours before that day.",
+      "translation": "До того дня я ніколи не пробував оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "By then, we’d already decided to see the building from inside.",
+      "translation": "На той час ми вже вирішили побачити будівлю зсередини."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to appreciate the architecture.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко оцінити архітектуру."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to explore a library after hours.",
+      "translation": "Я знаю людину, якій вдалося оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "The person who taught me to find reliable information was incredibly patient.",
+      "translation": "Людина, яка навчила мене знаходити надійну інформацію, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to preserve the original building.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння зберегти первісну будівлю."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "The library opened its roof garden, which took me by surprise.",
+      "translation": "Бібліотека відкрила сад на даху, що мене здивувало."
+    },
+    {
+      "example": "Students started studying on the roof, which I still remember clearly.",
+      "translation": "Студенти почали вчитися на даху, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to take a guided tour, which was new to me.",
+      "translation": "Мені випала нагода піти на екскурсію з гідом, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to find reliable information.",
+      "translation": "Я надто хвилювався, щоб запитати, як знаходити надійну інформацію."
+    },
+    {
+      "example": "We were lucky enough to explore a library after hours.",
+      "translation": "Нам пощастило оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "Some people are too busy to use public libraries regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно користуватися публічними бібліотеками."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to explore a library after hours.",
+      "translation": "Якби я мав більше часу, то спробував би оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to appreciate the architecture.",
+      "translation": "Я почувався б упевненіше, якби знав, як оцінити архітектуру."
+    },
+    {
+      "example": "If someone had offered to show me how to preserve the original building, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як зберегти первісну будівлю, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to find reliable information earlier.",
+      "translation": "Шкода, що я раніше не навчився знаходити надійну інформацію."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to take a guided tour.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою піти на екскурсію з гідом."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to use public libraries.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб користуватися публічними бібліотеками."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment the library opened its roof garden.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли бібліотека відкрила сад на даху."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to explore a library after hours.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "Even though it takes effort to appreciate the architecture, I think it’s worth it.",
+      "translation": "Хоча для того, щоб оцінити архітектуру, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to see the building from inside.",
+      "translation": "Друг заохотив мене побачити будівлю зсередини."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to preserve the original building.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися зберегти первісну будівлю."
+    },
+    {
+      "example": "I’d encourage others to learn how to find reliable information.",
+      "translation": "Я б заохотив інших навчитися знаходити надійну інформацію."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that public buildings should be accessible to everyone.",
+      "translation": "Мені здається, що громадські будівлі мають бути доступними для всіх."
+    },
+    {
+      "example": "From what I’ve seen, it appears that old buildings can serve new purposes.",
+      "translation": "З того, що я бачив, здається, що старі будівлі можна використовувати по-новому."
+    },
+    {
+      "example": "It seems that more people are starting to use public libraries.",
+      "translation": "Схоже, дедалі більше людей починають користуватися публічними бібліотеками."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you use public libraries, the easier it gets to find reliable information.",
+      "translation": "Що частіше вдається користуватися публічними бібліотеками, то легше знаходити надійну інформацію."
+    },
+    {
+      "example": "The more time I spend learning to appreciate the architecture, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися оцінити архітектуру, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to appreciate the architecture, the more independent they become.",
+      "translation": "Що раніше люди навчаються оцінити архітектуру, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me explore a library after hours.",
+      "translation": "Я міг би попросити когось допомогти мені оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "With more practice, I might have learnt to find reliable information sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б знаходити надійну інформацію."
+    },
+    {
+      "example": "We could have given people more time to preserve the original building.",
+      "translation": "Ми могли б дати людям більше часу, щоб зберегти первісну будівлю."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to explore a library after hours unless I felt ready.",
+      "translation": "Я б не пробував оглянути бібліотеку в неробочий час, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to find reliable information unless you know the basics.",
+      "translation": "Важко знаходити надійну інформацію, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to use public libraries regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно користуватися публічними бібліотеками."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to find reliable information, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб знаходити надійну інформацію, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to explore a library after hours straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу оглянути бібліотеку в неробочий час, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to appreciate the architecture by watching, whereas others need practice.",
+      "translation": "Дехто вчиться оцінити архітектуру зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to preserve the original building, but my plans changed.",
+      "translation": "Я збирався зберегти первісну будівлю, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to see the building from inside, but we ran out of time.",
+      "translation": "Ми збиралися побачити будівлю зсередини, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to preserve the original building, but someone beat me to it.",
+      "translation": "Я збирався запитати, як зберегти первісну будівлю, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to find reliable information, I’d still need help today.",
+      "translation": "Якби я не навчився знаходити надійну інформацію, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to preserve the original building.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як зберегти первісну будівлю."
+    },
+    {
+      "example": "If we’d spent more time learning to appreciate the architecture, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися оцінити архітектуру, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to explore a library after hours.",
+      "translation": "Пам’ятаю, що мені дали можливість оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "I don’t recall having been taught how to appreciate the architecture.",
+      "translation": "Не пригадую, щоб мене вчили оцінити архітектуру."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to see the building from inside.",
+      "translation": "Я вдячний за те, що мав можливість побачити будівлю зсередини."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to explore a library after hours.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "People shouldn’t be expected to find reliable information without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть знаходити надійну інформацію без допомоги."
+    },
+    {
+      "example": "People could be shown how to preserve the original building instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як зберегти первісну будівлю, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that the library opened its roof garden.",
+      "translation": "Мене здивувало саме те, що бібліотека відкрила сад на даху."
+    },
+    {
+      "example": "What I remember most clearly is that students started studying on the roof.",
+      "translation": "Найчіткіше я пам’ятаю те, що студенти почали вчитися на даху."
+    },
+    {
+      "example": "What worries me is how difficult it can be to appreciate the architecture.",
+      "translation": "Мене турбує те, наскільки важко буває оцінити архітектуру."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to find reliable information, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було знаходити надійну інформацію, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to use public libraries.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб користуватися публічними бібліотеками."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to preserve the original building.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб зберегти первісну будівлю."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to explore a library after hours.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to appreciate the architecture.",
+      "translation": "Лише згодом я зрозумів, чому було так складно оцінити архітектуру."
+    },
+    {
+      "example": "Only later did it occur to me that public buildings should be accessible to everyone.",
+      "translation": "Лише згодом мені спало на думку, що громадські будівлі мають бути доступними для всіх."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to see the building from inside.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб побачити будівлю зсередини."
+    },
+    {
+      "example": "Had someone shown me how to find reliable information, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як знаходити надійну інформацію, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to explore a library after hours, we’d have taken it.",
+      "translation": "Якби нам дали нагоду оглянути бібліотеку в неробочий час, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say public buildings should be accessible to everyone.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що громадські будівлі мають бути доступними для всіх."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to find reliable information at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися знаходити надійну інформацію у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say old buildings can serve new purposes.",
+      "translation": "Якби довелося відповісти, я б сказав, що старі будівлі можна використовувати по-новому."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to explore a library after hours, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу оглянути бібліотеку в неробочий час, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy using public libraries, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається користуватися публічними бібліотеками, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to see the building from inside, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу побачити будівлю зсередини, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to find reliable information.",
+      "translation": "Вражає, як швидко люди можуть навчитися знаходити надійну інформацію."
+    },
+    {
+      "example": "It became clear to me that old buildings can serve new purposes.",
+      "translation": "Мені стало зрозуміло, що старі будівлі можна використовувати по-новому."
+    },
+    {
+      "example": "It’s clear from my experience that public buildings should be accessible to everyone.",
+      "translation": "З мого досвіду очевидно, що громадські будівлі мають бути доступними для всіх."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when the library opened its roof garden that I understood what was happening.",
+      "translation": "Лише коли бібліотека відкрила сад на даху, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to explore a library after hours.",
+      "translation": "Саме того дня я вперше отримав нагоду оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to preserve the original building.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було зберегти первісну будівлю."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to find reliable information.",
+      "translation": "Схоже, я недооцінив, наскільки важко знаходити надійну інформацію."
+    },
+    {
+      "example": "More people appear to have started using public libraries lately.",
+      "translation": "Здається, останнім часом більше людей почали користуватися публічними бібліотеками."
+    },
+    {
+      "example": "We seem to have missed an opportunity to see the building from inside.",
+      "translation": "Схоже, ми пропустили нагоду побачити будівлю зсередини."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to appreciate the architecture.",
+      "translation": "Мені треба було лише запитати когось, як оцінити архітектуру."
+    },
+    {
+      "example": "All we had to do was find out whether we could explore a library after hours.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми оглянути бібліотеку в неробочий час."
+    },
+    {
+      "example": "All they had to do was give us a chance to preserve the original building.",
+      "translation": "Їм треба було лише дати нам можливість зберегти первісну будівлю."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to find reliable information myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував знаходити надійну інформацію, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that students started studying on the roof.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що студенти почали вчитися на даху."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to preserve the original building.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо зберегти первісну будівлю."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether library rooms are still booked free of charge.",
+      "translation": "Не можу сказати напевно, чи приміщення бібліотеки досі бронюють безкоштовно."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to take a guided tour sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати піти на екскурсію з гідом."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to use public libraries regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно користуватися публічними бібліотеками."
+    }
+  ]
+}

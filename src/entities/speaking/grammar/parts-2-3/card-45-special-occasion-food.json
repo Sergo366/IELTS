@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to make dumplings for a family celebration once.",
+      "translation": "Мені якось випала нагода приготувати вареники на родинне свято."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to try a new recipe.",
+      "translation": "Я часто замислювався, як це — спробувати новий рецепт."
+    },
+    {
+      "example": "I’ve always wanted to know how to remember family recipes.",
+      "translation": "Я завжди хотів знати, як запам’ятовувати родинні рецепти."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "My grandmother taught us to fold dumplings.",
+      "translation": "Бабуся навчила нас ліпити вареники."
+    },
+    {
+      "example": "Everyone helped with the filling.",
+      "translation": "Усі допомагали готувати начинку."
+    },
+    {
+      "example": "That day I learnt how to pass on cooking skills.",
+      "translation": "Того дня я дізнався, як передавати кулінарні навички."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think special dishes help keep family traditions alive.",
+      "translation": "Я думаю, що особливі страви допомагають зберігати родинні традиції."
+    },
+    {
+      "example": "I believe family recipes change over time.",
+      "translation": "Я вважаю, що родинні рецепти з часом змінюються."
+    },
+    {
+      "example": "I think it helps to pass on cooking skills.",
+      "translation": "Думаю, корисно передавати кулінарні навички."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to remember family recipes.",
+      "translation": "Трохи попрактикувавшись, можна навчитися запам’ятовувати родинні рецепти."
+    },
+    {
+      "example": "You can always ask someone to help you make dumplings for a family celebration.",
+      "translation": "Завжди можна попросити когось допомогти приготувати вареники на родинне свято."
+    },
+    {
+      "example": "A good example can show people how to get the flavour right.",
+      "translation": "Вдалий приклад може показати людям, як досягти потрібного смаку."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because my grandmother taught us to fold dumplings.",
+      "translation": "Я пам’ятаю той день, бо бабуся навчила нас ліпити вареники."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day everyone helped with the filling.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли усі допомагали готувати начинку."
+    },
+    {
+      "example": "I say that because special dishes help keep family traditions alive.",
+      "translation": "Я кажу так, тому що особливі страви допомагають зберігати родинні традиції."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time my grandmother taught us to fold dumplings when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як бабуся навчила нас ліпити вареники, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to pass on cooking skills.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як передавати кулінарні навички."
+    },
+    {
+      "example": "I was trying to remember family recipes when my friend called.",
+      "translation": "Я саме намагався запам’ятовувати родинні рецепти, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to make dumplings for a family celebration, I’ll take it.",
+      "translation": "Якщо мені випаде нагода приготувати вареники на родинне свято, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to remember family recipes, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як запам’ятовувати родинні рецепти, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to cook for a large group.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо готувати на велику компанію."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind cooking with relatives now and then.",
+      "translation": "Я не проти час від часу готувати з родичами."
+    },
+    {
+      "example": "I don’t mind helping a friend pass on cooking skills.",
+      "translation": "Я не проти допомогти другові передавати кулінарні навички."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to remember family recipes.",
+      "translation": "Я не проти, коли мене запитують, як я навчився запам’ятовувати родинні рецепти."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to remember family recipes.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як запам’ятовувати родинні рецепти."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to make dumplings for a family celebration.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби приготувати вареники на родинне свято."
+    },
+    {
+      "example": "We asked around to find out how to pass on cooking skills.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як передавати кулінарні навички."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to get the flavour right first.",
+      "translation": "Думаю, початківцям слід спершу навчитися досягти потрібного смаку."
+    },
+    {
+      "example": "People should have a chance to cook with relatives.",
+      "translation": "Люди повинні мати можливість готувати з родичами."
+    },
+    {
+      "example": "I think people should be encouraged to pass on cooking skills.",
+      "translation": "Я вважаю, що варто заохочувати людей передавати кулінарні навички."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about making dumplings for a family celebration for a while.",
+      "translation": "Я вже певний час подумую про те, щоб приготувати вареники на родинне свято."
+    },
+    {
+      "example": "We’ve been learning how to remember family recipes together.",
+      "translation": "Останнім часом ми разом учимося запам’ятовувати родинні рецепти."
+    },
+    {
+      "example": "People have been asking how to pass on cooking skills.",
+      "translation": "Останнім часом люди запитують, як передавати кулінарні навички."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to remember family recipes.",
+      "translation": "Вона показала мені, як запам’ятовувати родинні рецепти."
+    },
+    {
+      "example": "I’m still figuring out how to get the flavour right.",
+      "translation": "Я досі з’ясовую, як досягти потрібного смаку."
+    },
+    {
+      "example": "I asked a friend how to pass on cooking skills.",
+      "translation": "Я запитав друга, як передавати кулінарні навички."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d make dumplings for a family celebration.",
+      "translation": "Якби мені випала нагода, я б спробував приготувати вареники на родинне свято."
+    },
+    {
+      "example": "I’d find it easier to remember family recipes if I had some guidance.",
+      "translation": "Мені було б легше запам’ятовувати родинні рецепти, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to pass on cooking skills.",
+      "translation": "На їхньому місці я б спробував передавати кулінарні навички."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Cooking with relatives takes time.",
+      "translation": "Щоб готувати з родичами, потрібен час."
+    },
+    {
+      "example": "Passing on cooking skills is a good starting point.",
+      "translation": "Для початку добре було б передавати кулінарні навички."
+    },
+    {
+      "example": "Learning to remember family recipes can make a real difference.",
+      "translation": "Уміння запам’ятовувати родинні рецепти може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When my grandmother taught us to fold dumplings, I was genuinely surprised.",
+      "translation": "Коли бабуся навчила нас ліпити вареники, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when everyone helped with the filling.",
+      "translation": "Я пам’ятаю свої відчуття, коли усі допомагали готувати начинку."
+    },
+    {
+      "example": "When I got the chance to make dumplings for a family celebration, I took it.",
+      "translation": "Коли мені випала нагода приготувати вареники на родинне свято, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Dumplings are usually served with sour cream.",
+      "translation": "Вареники зазвичай подають зі сметаною."
+    },
+    {
+      "example": "In some places, people are encouraged to pass on cooking skills.",
+      "translation": "Подекуди людей заохочують передавати кулінарні навички."
+    },
+    {
+      "example": "In our group, time is set aside to pass on cooking skills.",
+      "translation": "У нашій групі виділяють час на те, щоб передавати кулінарні навички."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to make dumplings for a family celebration before that day.",
+      "translation": "До того дня я ніколи не пробував приготувати вареники на родинне свято."
+    },
+    {
+      "example": "By then, we’d already decided to cook for a large group.",
+      "translation": "На той час ми вже вирішили готувати на велику компанію."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to get the flavour right.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко досягти потрібного смаку."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to make dumplings for a family celebration.",
+      "translation": "Я знаю людину, якій вдалося приготувати вареники на родинне свято."
+    },
+    {
+      "example": "The person who taught me to remember family recipes was incredibly patient.",
+      "translation": "Людина, яка навчила мене запам’ятовувати родинні рецепти, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to pass on cooking skills.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння передавати кулінарні навички."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "My grandmother taught us to fold dumplings, which took me by surprise.",
+      "translation": "Бабуся навчила нас ліпити вареники, що мене здивувало."
+    },
+    {
+      "example": "Everyone helped with the filling, which I still remember clearly.",
+      "translation": "Усі допомагали готувати начинку, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to try a new recipe, which was new to me.",
+      "translation": "Мені випала нагода спробувати новий рецепт, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to remember family recipes.",
+      "translation": "Я надто хвилювався, щоб запитати, як запам’ятовувати родинні рецепти."
+    },
+    {
+      "example": "We were lucky enough to make dumplings for a family celebration.",
+      "translation": "Нам пощастило приготувати вареники на родинне свято."
+    },
+    {
+      "example": "Some people are too busy to cook with relatives regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно готувати з родичами."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to make dumplings for a family celebration.",
+      "translation": "Якби я мав більше часу, то спробував би приготувати вареники на родинне свято."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to get the flavour right.",
+      "translation": "Я почувався б упевненіше, якби знав, як досягти потрібного смаку."
+    },
+    {
+      "example": "If someone had offered to show me how to pass on cooking skills, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як передавати кулінарні навички, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to remember family recipes earlier.",
+      "translation": "Шкода, що я раніше не навчився запам’ятовувати родинні рецепти."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to try a new recipe.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою спробувати новий рецепт."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to cook with relatives.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб готувати з родичами."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment my grandmother taught us to fold dumplings.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли бабуся навчила нас ліпити вареники."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to make dumplings for a family celebration.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося приготувати вареники на родинне свято."
+    },
+    {
+      "example": "Even though it takes effort to get the flavour right, I think it’s worth it.",
+      "translation": "Хоча для того, щоб досягти потрібного смаку, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to cook for a large group.",
+      "translation": "Друг заохотив мене готувати на велику компанію."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to pass on cooking skills.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися передавати кулінарні навички."
+    },
+    {
+      "example": "I’d encourage others to learn how to remember family recipes.",
+      "translation": "Я б заохотив інших навчитися запам’ятовувати родинні рецепти."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that special dishes help keep family traditions alive.",
+      "translation": "Мені здається, що особливі страви допомагають зберігати родинні традиції."
+    },
+    {
+      "example": "From what I’ve seen, it appears that family recipes change over time.",
+      "translation": "З того, що я бачив, здається, що родинні рецепти з часом змінюються."
+    },
+    {
+      "example": "It seems that more people are starting to cook with relatives.",
+      "translation": "Схоже, дедалі більше людей починають готувати з родичами."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you cook with relatives, the easier it gets to remember family recipes.",
+      "translation": "Що частіше вдається готувати з родичами, то легше запам’ятовувати родинні рецепти."
+    },
+    {
+      "example": "The more time I spend learning to get the flavour right, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися досягти потрібного смаку, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to get the flavour right, the more independent they become.",
+      "translation": "Що раніше люди навчаються досягти потрібного смаку, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me make dumplings for a family celebration.",
+      "translation": "Я міг би попросити когось допомогти мені приготувати вареники на родинне свято."
+    },
+    {
+      "example": "With more practice, I might have learnt to remember family recipes sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б запам’ятовувати родинні рецепти."
+    },
+    {
+      "example": "We could have given people more time to pass on cooking skills.",
+      "translation": "Ми могли б дати людям більше часу, щоб передавати кулінарні навички."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to make dumplings for a family celebration unless I felt ready.",
+      "translation": "Я б не пробував приготувати вареники на родинне свято, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to remember family recipes unless you know the basics.",
+      "translation": "Важко запам’ятовувати родинні рецепти, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to cook with relatives regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно готувати з родичами."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to remember family recipes, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб запам’ятовувати родинні рецепти, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to make dumplings for a family celebration straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу приготувати вареники на родинне свято, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to get the flavour right by watching, whereas others need practice.",
+      "translation": "Дехто вчиться досягти потрібного смаку зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to pass on cooking skills, but my plans changed.",
+      "translation": "Я збирався передавати кулінарні навички, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to cook for a large group, but we ran out of time.",
+      "translation": "Ми збиралися готувати на велику компанію, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to pass on cooking skills, but someone beat me to it.",
+      "translation": "Я збирався запитати, як передавати кулінарні навички, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to remember family recipes, I’d still need help today.",
+      "translation": "Якби я не навчився запам’ятовувати родинні рецепти, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to pass on cooking skills.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як передавати кулінарні навички."
+    },
+    {
+      "example": "If we’d spent more time learning to get the flavour right, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися досягти потрібного смаку, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to make dumplings for a family celebration.",
+      "translation": "Пам’ятаю, що мені дали можливість приготувати вареники на родинне свято."
+    },
+    {
+      "example": "I don’t recall having been taught how to get the flavour right.",
+      "translation": "Не пригадую, щоб мене вчили досягти потрібного смаку."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to cook for a large group.",
+      "translation": "Я вдячний за те, що мав можливість готувати на велику компанію."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to make dumplings for a family celebration.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість приготувати вареники на родинне свято."
+    },
+    {
+      "example": "People shouldn’t be expected to remember family recipes without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть запам’ятовувати родинні рецепти без допомоги."
+    },
+    {
+      "example": "People could be shown how to pass on cooking skills instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як передавати кулінарні навички, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that my grandmother taught us to fold dumplings.",
+      "translation": "Мене здивувало саме те, що бабуся навчила нас ліпити вареники."
+    },
+    {
+      "example": "What I remember most clearly is that everyone helped with the filling.",
+      "translation": "Найчіткіше я пам’ятаю те, що усі допомагали готувати начинку."
+    },
+    {
+      "example": "What worries me is how difficult it can be to get the flavour right.",
+      "translation": "Мене турбує те, наскільки важко буває досягти потрібного смаку."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to remember family recipes, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було запам’ятовувати родинні рецепти, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to cook with relatives.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб готувати з родичами."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to pass on cooking skills.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб передавати кулінарні навички."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to make dumplings for a family celebration.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість приготувати вареники на родинне свято."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to get the flavour right.",
+      "translation": "Лише згодом я зрозумів, чому було так складно досягти потрібного смаку."
+    },
+    {
+      "example": "Only later did it occur to me that special dishes help keep family traditions alive.",
+      "translation": "Лише згодом мені спало на думку, що особливі страви допомагають зберігати родинні традиції."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to cook for a large group.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб готувати на велику компанію."
+    },
+    {
+      "example": "Had someone shown me how to remember family recipes, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як запам’ятовувати родинні рецепти, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to make dumplings for a family celebration, we’d have taken it.",
+      "translation": "Якби нам дали нагоду приготувати вареники на родинне свято, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say special dishes help keep family traditions alive.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що особливі страви допомагають зберігати родинні традиції."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to remember family recipes at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися запам’ятовувати родинні рецепти у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say family recipes change over time.",
+      "translation": "Якби довелося відповісти, я б сказав, що родинні рецепти з часом змінюються."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to make dumplings for a family celebration, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу приготувати вареники на родинне свято, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy cooking with relatives, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається готувати з родичами, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to cook for a large group, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу готувати на велику компанію, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to remember family recipes.",
+      "translation": "Вражає, як швидко люди можуть навчитися запам’ятовувати родинні рецепти."
+    },
+    {
+      "example": "It became clear to me that family recipes change over time.",
+      "translation": "Мені стало зрозуміло, що родинні рецепти з часом змінюються."
+    },
+    {
+      "example": "It’s clear from my experience that special dishes help keep family traditions alive.",
+      "translation": "З мого досвіду очевидно, що особливі страви допомагають зберігати родинні традиції."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when my grandmother taught us to fold dumplings that I understood what was happening.",
+      "translation": "Лише коли бабуся навчила нас ліпити вареники, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to make dumplings for a family celebration.",
+      "translation": "Саме того дня я вперше отримав нагоду приготувати вареники на родинне свято."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to pass on cooking skills.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було передавати кулінарні навички."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to remember family recipes.",
+      "translation": "Схоже, я недооцінив, наскільки важко запам’ятовувати родинні рецепти."
+    },
+    {
+      "example": "More people appear to have started cooking with relatives lately.",
+      "translation": "Здається, останнім часом більше людей почали готувати з родичами."
+    },
+    {
+      "example": "We seem to have missed an opportunity to cook for a large group.",
+      "translation": "Схоже, ми пропустили нагоду готувати на велику компанію."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to get the flavour right.",
+      "translation": "Мені треба було лише запитати когось, як досягти потрібного смаку."
+    },
+    {
+      "example": "All we had to do was find out whether we could make dumplings for a family celebration.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми приготувати вареники на родинне свято."
+    },
+    {
+      "example": "All they had to do was give us a chance to pass on cooking skills.",
+      "translation": "Їм треба було лише дати нам можливість передавати кулінарні навички."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to remember family recipes myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував запам’ятовувати родинні рецепти, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that everyone helped with the filling.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що усі допомагали готувати начинку."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to pass on cooking skills.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо передавати кулінарні навички."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether dumplings are still served with sour cream.",
+      "translation": "Не можу сказати напевно, чи вареники досі подають зі сметаною."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to try a new recipe sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати спробувати новий рецепт."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to cook with relatives regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно готувати з родичами."
+    }
+  ]
+}
