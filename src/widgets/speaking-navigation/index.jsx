@@ -36,7 +36,7 @@ export function TopicMenu({ part, bank, entry }) {
   const matches = bank.filter(candidate => candidate.title.toLowerCase().includes(searchTerm));
 
   return (
-    <aside className="topics" aria-label={label}>
+    <aside id="topic-menu" className="topics" aria-label={label}>
       <h2>{label} ({bank.length})</h2>
       <input
         id="topic-search"

@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve bought a watch as a gift before, but only once or twice.",
+      "translation": "Мені вже доводилося купувати годинник у подарунок, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to get my grandfather’s watch restored.",
+      "translation": "Нарешті мені випала нагода віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "I’ve always wanted to wear a fitness tracker.",
+      "translation": "Я завжди хотів носити фітнес-браслет."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually wear a watch to work.",
+      "translation": "Зазвичай я ношу годинник на роботу."
+    },
+    {
+      "example": "I often check my watch these days.",
+      "translation": "Останнім часом я часто дивлюся на годинник."
+    },
+    {
+      "example": "I hardly ever wear a watch to work these days.",
+      "translation": "Останнім часом я майже ніколи не ношу годинник на роботу."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to rely on my phone for the time, but I don’t anymore.",
+      "translation": "Раніше я мав звичку дізнаватися час із телефона, але тепер уже ні."
+    },
+    {
+      "example": "I used to wear a fitness tracker quite regularly.",
+      "translation": "Раніше я мав звичку регулярно носити фітнес-браслет."
+    },
+    {
+      "example": "I never used to take my watch off at night until recently.",
+      "translation": "Ще донедавна я не мав звички знімати годинник на ніч."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to get my grandfather’s watch restored when I get the chance.",
+      "translation": "За першої нагоди я планую віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "I’m going to keep a watch for special occasions next time.",
+      "translation": "Наступного разу я збираюся зберігати годинник для особливих нагод."
+    },
+    {
+      "example": "My sister’s going to wear a fitness tracker this summer.",
+      "translation": "Цього літа моя сестра збирається носити фітнес-браслет."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I take my watch off at night, I sleep more comfortably.",
+      "translation": "Якщо я знімаю годинник на ніч, мені зручніше спати."
+    },
+    {
+      "example": "If I have a bit of free time, I usually check my watch.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай дивлюся на годинник."
+    },
+    {
+      "example": "If I wear a watch to work too often, I get tired of it.",
+      "translation": "Якщо я надто часто ношу годинник на роботу, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m wearing a watch to work more often these days.",
+      "translation": "Останнім часом я частіше ношу годинник на роботу."
+    },
+    {
+      "example": "I’m checking my watch less often this month.",
+      "translation": "Цього місяця я рідше дивлюся на годинник."
+    },
+    {
+      "example": "I’m trying to wear a fitness tracker more often this year.",
+      "translation": "Цього року я намагаюся частіше носити фітнес-браслет."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind tracking my steps now and then.",
+      "translation": "Я не проти час від часу рахувати кроки."
+    },
+    {
+      "example": "I don’t mind relying on my phone for the time as long as I’m not rushed.",
+      "translation": "Я не проти дізнаватися час із телефона, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind wearing a fitness tracker, but he prefers other things.",
+      "translation": "Мій брат не проти носити фітнес-браслет, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to buy a watch as a gift, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода купувати годинник у подарунок, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll get my grandfather’s watch restored.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "If you show me how to change the battery, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як міняти батарейку, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to get my grandfather’s watch restored at some point.",
+      "translation": "Колись я планую віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "I plan to wear a fitness tracker again next month.",
+      "translation": "Наступного місяця я планую знову носити фітнес-браслет."
+    },
+    {
+      "example": "I plan to buy a watch as a gift before the end of the month.",
+      "translation": "До кінця місяця я планую купувати годинник у подарунок."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might set an alarm next time.",
+      "translation": "Можливо, наступного разу я вирішу ставити будильник."
+    },
+    {
+      "example": "I might get my grandfather’s watch restored this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "I might try to wear a fitness tracker again soon.",
+      "translation": "Можливо, невдовзі я знову спробую носити фітнес-браслет."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been wearing a watch to work a lot lately.",
+      "translation": "Останнім часом я часто ношу годинник на роботу."
+    },
+    {
+      "example": "I’ve been checking my watch more often since last month.",
+      "translation": "З минулого місяця я частіше дивлюся на годинник."
+    },
+    {
+      "example": "We’ve been talking about getting my grandfather’s watch restored for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб віддати дідусів годинник на реставрацію."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to change the battery.",
+      "translation": "Я досі намагаюся зрозуміти, як міняти батарейку."
+    },
+    {
+      "example": "My friend showed me how to keep a watch for special occasions.",
+      "translation": "Друг показав мені, як зберігати годинник для особливих нагод."
+    },
+    {
+      "example": "I’ve been looking up how to set my watch ahead by a few minutes.",
+      "translation": "Останнім часом я шукаю інформацію про те, як переводити годинник на кілька хвилин уперед."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d get my grandfather’s watch restored.",
+      "translation": "Якби в мене була нагода, я б спробував віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "If I had more free time, I’d wear a fitness tracker more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би носити фітнес-браслет."
+    },
+    {
+      "example": "I’d find it easier to change the battery if someone showed me how.",
+      "translation": "Мені було б легше міняти батарейку, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Wearing a watch to work has become second nature to me.",
+      "translation": "Я вже звик носити годинник на роботу і роблю це автоматично."
+    },
+    {
+      "example": "Checking my watch has become a habit of mine.",
+      "translation": "Я взяв за звичку дивитися на годинник."
+    },
+    {
+      "example": "Wearing a fitness tracker is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати носити фітнес-браслет."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to set my watch ahead by a few minutes.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся переводити годинник на кілька хвилин уперед."
+    },
+    {
+      "example": "Whenever I check my watch, I notice something new.",
+      "translation": "Щоразу, коли я дивлюся на годинник, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I wear a watch to work, I think of my dad.",
+      "translation": "Щоразу, коли я ношу годинник на роботу, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Watch batteries are usually replaced at the shop.",
+      "translation": "Батарейки в годинниках зазвичай замінюють у магазині."
+    },
+    {
+      "example": "Expensive watches are kept behind glass.",
+      "translation": "Дорогі годинники тримають за склом."
+    },
+    {
+      "example": "Leather straps are generally sold separately.",
+      "translation": "Шкіряні ремінці зазвичай продають окремо."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to get my grandfather’s watch restored.",
+      "translation": "До того я навіть не пробував віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "Before that, I’d never had a reason to keep a watch for special occasions.",
+      "translation": "До того в мене не було причин зберігати годинник для особливих нагод."
+    },
+    {
+      "example": "Before that, I’d never thought of wearing a fitness tracker.",
+      "translation": "До того мені навіть не спадало на думку носити фітнес-браслет."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to relying on my phone for the time, so it feels quite natural.",
+      "translation": "Я звик дізнаватися час із телефона, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to wearing a watch to work.",
+      "translation": "Я досі не звик носити годинник на роботу."
+    },
+    {
+      "example": "My friends are used to wearing a fitness tracker, but I’m not.",
+      "translation": "Мої друзі звикли носити фітнес-браслет, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I wear a watch to work, which is a habit I picked up years ago.",
+      "translation": "Я ношу годинник на роботу — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often check my watch, which my friends find surprising.",
+      "translation": "Я часто дивлюся на годинник, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to get my grandfather’s watch restored, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду віддати дідусів годинник на реставрацію, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to set an alarm.",
+      "translation": "Іноді я просто надто втомлений, щоб ставити будильник."
+    },
+    {
+      "example": "I was too busy to buy a watch as a gift last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу купувати годинник у подарунок."
+    },
+    {
+      "example": "My evenings are usually too short to wear a fitness tracker as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб носити фітнес-браслет так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to set my watch ahead by a few minutes sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би переводити годинник на кілька хвилин уперед."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to get my grandfather’s watch restored.",
+      "translation": "Якби я мав більше часу, то зміг би віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to change the battery.",
+      "translation": "Я б менше хвилювався, якби знав, як міняти батарейку."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could change the battery more easily.",
+      "translation": "Хотілося б, щоб мені було легше міняти батарейку."
+    },
+    {
+      "example": "I wish I could get my grandfather’s watch restored this year.",
+      "translation": "Хотілося б мати змогу віддати дідусів годинник на реставрацію цього року."
+    },
+    {
+      "example": "Sometimes I wish I could wear a fitness tracker as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу носити фітнес-браслет так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to set my watch ahead by a few minutes.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся переводити годинник на кілька хвилин уперед."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually check my watch.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай дивлюся на годинник."
+    },
+    {
+      "example": "I still try to take my watch off at night even though I sometimes forget.",
+      "translation": "Я все одно намагаюся знімати годинник на ніч, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on buying a watch as a gift.",
+      "translation": "Спочатку мені не дуже хотілося купувати годинник у подарунок."
+    },
+    {
+      "example": "My friends are really keen on wearing a fitness tracker.",
+      "translation": "Мої друзі дуже люблять носити фітнес-браслет."
+    },
+    {
+      "example": "I’m not particularly keen on relying on my phone for the time anymore.",
+      "translation": "Мені вже не дуже подобається дізнаватися час із телефона."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I got a smartwatch, I’ve been more inclined to take my watch off at night.",
+      "translation": "Відтоді як у мене з’явився смартгодинник, я частіше намагаюся знімати годинник на ніч."
+    },
+    {
+      "example": "Ever since I got a smartwatch, I’ve wanted to get my grandfather’s watch restored.",
+      "translation": "Відтоді як у мене з’явився смартгодинник, я хочу віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "I’ve found it easier to change the battery ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше міняти батарейку."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The simpler the dial is, the easier it is to read.",
+      "translation": "Що простіший циферблат, то легше побачити час."
+    },
+    {
+      "example": "The more often I check my watch, the slower time seems to pass.",
+      "translation": "Що частіше я дивлюся на годинник, то повільніше, здається, минає час."
+    },
+    {
+      "example": "The heavier the watch, the sooner I take it off.",
+      "translation": "Що важчий годинник, то швидше я його знімаю."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have bought a watch as a gift, but the idea never crossed my mind.",
+      "translation": "Я міг би купувати годинник у подарунок, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me change the battery.",
+      "translation": "Я міг би попросити когось допомогти мені міняти батарейку."
+    },
+    {
+      "example": "I could have chosen to wear a fitness tracker, but I decided against it.",
+      "translation": "Я міг би носити фітнес-браслет, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely wear a watch to work unless I have a good reason to.",
+      "translation": "Я рідко ношу годинник на роботу, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to get my grandfather’s watch restored unless I make time for it.",
+      "translation": "Мені не вдасться віддати дідусів годинник на реставрацію, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually take my watch off at night.",
+      "translation": "Якщо я не поспішаю, то зазвичай знімаю годинник на ніч."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to get my grandfather’s watch restored rather than wait another year.",
+      "translation": "Я волів би віддати дідусів годинник на реставрацію, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to wear a fitness tracker rather than spend all day watching videos about it.",
+      "translation": "Я волів би носити фітнес-браслет, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to change the battery rather than rely on someone else.",
+      "translation": "Я волів би навчитися міняти батарейку, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of taking my watch off at night.",
+      "translation": "Мені знадобився час, щоб виробити звичку знімати годинник на ніч."
+    },
+    {
+      "example": "It took me a few tries to learn how to change the battery.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися міняти батарейку."
+    },
+    {
+      "example": "It took me a while to decide whether to wear a fitness tracker.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто носити фітнес-браслет."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to change the battery, I’d still need help with it today.",
+      "translation": "Якби я не навчився міняти батарейку, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to change the battery earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився міняти батарейку, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to wear a fitness tracker now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб носити фітнес-браслет, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having bought a watch as a gift more than once.",
+      "translation": "Не пригадую, щоб мені доводилося купувати годинник у подарунок більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to get my grandfather’s watch restored before that.",
+      "translation": "Не пригадую, щоб до того я пробував віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "I don’t recall having ever been asked to keep a watch for special occasions.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили зберігати годинник для особливих нагод."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, watch batteries are supposed to be replaced at the shop.",
+      "translation": "Наскільки я знаю, за правилами батарейки в годинниках замінюють у магазині."
+    },
+    {
+      "example": "Expensive watches are supposed to be kept behind glass, at least in theory.",
+      "translation": "Принаймні за задумом, дорогі годинники тримають за склом."
+    },
+    {
+      "example": "I’m told leather straps are supposed to be sold separately.",
+      "translation": "Мені кажуть, що за правилами шкіряні ремінці продають окремо."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to change the battery over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало міняти батарейку."
+    },
+    {
+      "example": "What struck me was how little time it took to keep a watch for special occasions.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб зберігати годинник для особливих нагод."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to change the battery.",
+      "translation": "Мене вразило, як швидко мій друг навчився міняти батарейку."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of keeping a watch for special occasions.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся зберігати годинник для особливих нагод."
+    },
+    {
+      "example": "However tired I am, I still try to take my watch off at night.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся знімати годинник на ніч."
+    },
+    {
+      "example": "However tempting it is to buy a watch as a gift, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться купувати годинник у подарунок, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to change the battery.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти міняти батарейку."
+    },
+    {
+      "example": "Only recently have I had the chance to get my grandfather’s watch restored.",
+      "translation": "Лише нещодавно мені випала нагода віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "Only recently have I got into the habit of checking my watch.",
+      "translation": "Лише нещодавно я взяв за звичку дивитися на годинник."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to keep a watch for special occasions.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб зберігати годинник для особливих нагод."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to get my grandfather’s watch restored last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "Had someone shown me how to change the battery, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як міняти батарейку, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest taking my watch off at night.",
+      "translation": "Якби в мене попросили поради, я б запропонував знімати годинник на ніч."
+    },
+    {
+      "example": "If given the opportunity, I’d love to get my grandfather’s watch restored.",
+      "translation": "Якби випала нагода, я б залюбки спробував віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to change the battery.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися міняти батарейку."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to get my grandfather’s watch restored, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б віддати дідусів годинник на реставрацію, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to wear a fitness tracker more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше носити фітнес-браслет, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to change the battery, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти міняти батарейку, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to take my watch off at night when you’re in a rush.",
+      "translation": "Дивно, як легко забути знімати годинник на ніч, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I check my watch these days.",
+      "translation": "Цікаво, як часто я тепер дивлюся на годинник."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to change the battery with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше міняти батарейку, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I got a smartwatch that I began to appreciate how important it is to take my watch off at night.",
+      "translation": "Лише після того, як у мене з’явився смартгодинник, я почав розуміти, наскільки важливо знімати годинник на ніч."
+    },
+    {
+      "example": "It was back when I got a smartwatch that I first thought about getting my grandfather’s watch restored.",
+      "translation": "Саме тоді, коли у мене з’явився смартгодинник, я вперше замислився над тим, щоб віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "It was only last year that I finally got to wear a fitness tracker.",
+      "translation": "Лише торік мені нарешті випала нагода носити фітнес-браслет."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "My watch seems to have lost five minutes overnight.",
+      "translation": "Схоже, за ніч мій годинник відстав на п’ять хвилин."
+    },
+    {
+      "example": "I seem to have got into the habit of checking my watch without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку дивитися на годинник."
+    },
+    {
+      "example": "My friend appears to have found a way to change the battery without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб міняти батарейку без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was take my watch off at night.",
+      "translation": "Зрештою мені треба було лише знімати годинник на ніч."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to change the battery.",
+      "translation": "Мені треба було лише попросити когось показати, як міняти батарейку."
+    },
+    {
+      "example": "All I had to do was find out whether I could wear a fitness tracker.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я носити фітнес-браслет."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to change the battery myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував міняти батарейку, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I got a smartwatch did I seriously consider getting my grandfather’s watch restored.",
+      "translation": "Лише коли у мене з’явився смартгодинник, я всерйоз замислився над тим, щоб віддати дідусів годинник на реставрацію."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I wear a watch to work.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто ношу годинник на роботу."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether watch batteries are still replaced at the shop.",
+      "translation": "Не можу сказати напевно, чи батарейки в годинниках досі замінюють у магазині."
+    },
+    {
+      "example": "I can’t say whether expensive watches are always kept behind glass.",
+      "translation": "Не можу сказати, чи завжди дорогі годинники тримають за склом."
+    },
+    {
+      "example": "I can’t say for sure whether leather straps are sold separately here as well.",
+      "translation": "Не можу сказати напевно, чи тут також шкіряні ремінці продають окремо."
+    }
+  ]
+}

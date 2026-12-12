@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve watched a race live before, but only once or twice.",
+      "translation": "Мені вже доводилося дивитися перегони наживо, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to watch the final on a big screen outdoors.",
+      "translation": "Нарешті мені випала нагода подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "I’ve always wanted to stream matches on my phone.",
+      "translation": "Я завжди хотів дивитися трансляції матчів на телефоні."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually watch a match on TV.",
+      "translation": "Зазвичай я дивлюся матч по телевізору."
+    },
+    {
+      "example": "I often watch live matches these days.",
+      "translation": "Останнім часом я часто дивлюся матчі наживо."
+    },
+    {
+      "example": "I hardly ever watch a match on TV these days.",
+      "translation": "Останнім часом я майже ніколи не дивлюся матч по телевізору."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to watch highlights after work, but I don’t anymore.",
+      "translation": "Раніше я мав звичку дивитися найкращі моменти матчу після роботи, але тепер уже ні."
+    },
+    {
+      "example": "I used to stream matches on my phone quite regularly.",
+      "translation": "Раніше я мав звичку регулярно дивитися трансляції матчів на телефоні."
+    },
+    {
+      "example": "I never used to check the final score until recently.",
+      "translation": "Ще донедавна я не мав звички дізнаватися остаточний рахунок."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to watch the final on a big screen outdoors when I get the chance.",
+      "translation": "За першої нагоди я планую подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "I’m going to listen to the commentary next time.",
+      "translation": "Наступного разу я збираюся слухати коментар."
+    },
+    {
+      "example": "My sister’s going to stream matches on my phone this summer.",
+      "translation": "Цього літа моя сестра збирається дивитися трансляції матчів на телефоні."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I check the final score, the replay loses some of its excitement.",
+      "translation": "Якщо я дізнаюся остаточний рахунок, повтор уже не такий захопливий."
+    },
+    {
+      "example": "If I have a bit of free time, I usually watch live matches.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай дивлюся матчі наживо."
+    },
+    {
+      "example": "If I watch a match on TV too often, I get tired of it.",
+      "translation": "Якщо я надто часто дивлюся матч по телевізору, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m watching a match on TV more often these days.",
+      "translation": "Останнім часом я частіше дивлюся матч по телевізору."
+    },
+    {
+      "example": "I’m watching live matches less often this month.",
+      "translation": "Цього місяця я рідше дивлюся матчі наживо."
+    },
+    {
+      "example": "I’m trying to stream matches on my phone more often this year.",
+      "translation": "Цього року я намагаюся частіше дивитися трансляції матчів на телефоні."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind watching a game with friends now and then.",
+      "translation": "Я не проти час від часу дивитися гру з друзями."
+    },
+    {
+      "example": "I don’t mind watching highlights after work as long as I’m not rushed.",
+      "translation": "Я не проти дивитися найкращі моменти матчу після роботи, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind streaming matches on my phone, but he prefers other things.",
+      "translation": "Мій брат не проти дивитися трансляції матчів на телефоні, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to watch a race live, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода дивитися перегони наживо, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll watch the final on a big screen outdoors.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "If you show me how to notice changes in a team's tactics, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як помічати зміни в тактиці команди, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to watch the final on a big screen outdoors at some point.",
+      "translation": "Колись я планую подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "I plan to stream matches on my phone again next month.",
+      "translation": "Наступного місяця я планую знову дивитися трансляції матчів на телефоні."
+    },
+    {
+      "example": "I plan to watch a race live before the end of the month.",
+      "translation": "До кінця місяця я планую дивитися перегони наживо."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might catch up on results next time.",
+      "translation": "Можливо, наступного разу я вирішу переглядати останні результати."
+    },
+    {
+      "example": "I might watch the final on a big screen outdoors this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "I might try to stream matches on my phone again soon.",
+      "translation": "Можливо, невдовзі я знову спробую дивитися трансляції матчів на телефоні."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been watching a match on TV a lot lately.",
+      "translation": "Останнім часом я часто дивлюся матч по телевізору."
+    },
+    {
+      "example": "I’ve been watching live matches more often since last month.",
+      "translation": "З минулого місяця я частіше дивлюся матчі наживо."
+    },
+    {
+      "example": "We’ve been talking about watching the final on a big screen outdoors for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб подивитися фінал на великому екрані просто неба."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to notice changes in a team's tactics.",
+      "translation": "Я досі намагаюся зрозуміти, як помічати зміни в тактиці команди."
+    },
+    {
+      "example": "My friend showed me how to listen to the commentary.",
+      "translation": "Друг показав мені, як слухати коментар."
+    },
+    {
+      "example": "I’ve been looking up how to follow a tournament.",
+      "translation": "Останнім часом я шукаю інформацію про те, як стежити за турніром."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d watch the final on a big screen outdoors.",
+      "translation": "Якби в мене була нагода, я б спробував подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "If I had more free time, I’d stream matches on my phone more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би дивитися трансляції матчів на телефоні."
+    },
+    {
+      "example": "I’d find it easier to notice changes in a team's tactics if someone showed me how.",
+      "translation": "Мені було б легше помічати зміни в тактиці команди, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Watching a match on TV has become second nature to me.",
+      "translation": "Я вже звик дивитися матч по телевізору і роблю це автоматично."
+    },
+    {
+      "example": "Watching live matches has become a habit of mine.",
+      "translation": "Я взяв за звичку дивитися матчі наживо."
+    },
+    {
+      "example": "Streaming matches on my phone is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати дивитися трансляції матчів на телефоні."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to follow a tournament.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся стежити за турніром."
+    },
+    {
+      "example": "Whenever I watch live matches, I notice something new.",
+      "translation": "Щоразу, коли я дивлюся матчі наживо, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I watch a match on TV, I think of my dad.",
+      "translation": "Щоразу, коли я дивлюся матч по телевізору, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Match highlights are usually shown after the news.",
+      "translation": "Найкращі моменти матчу зазвичай показують після новин."
+    },
+    {
+      "example": "Finals are broadcast live.",
+      "translation": "Фінали транслюють наживо."
+    },
+    {
+      "example": "Replays are generally shown in slow motion.",
+      "translation": "Повтори зазвичай показують в уповільненому темпі."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to watch the final on a big screen outdoors.",
+      "translation": "До того я навіть не пробував подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "Before that, I’d never had a reason to listen to the commentary.",
+      "translation": "До того в мене не було причин слухати коментар."
+    },
+    {
+      "example": "Before that, I’d never thought of streaming matches on my phone.",
+      "translation": "До того мені навіть не спадало на думку дивитися трансляції матчів на телефоні."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to watching highlights after work, so it feels quite natural.",
+      "translation": "Я звик дивитися найкращі моменти матчу після роботи, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to watching a match on TV.",
+      "translation": "Я досі не звик дивитися матч по телевізору."
+    },
+    {
+      "example": "My friends are used to streaming matches on my phone, but I’m not.",
+      "translation": "Мої друзі звикли дивитися трансляції матчів на телефоні, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I watch a match on TV, which is a habit I picked up years ago.",
+      "translation": "Я дивлюся матч по телевізору — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often watch live matches, which my friends find surprising.",
+      "translation": "Я часто дивлюся матчі наживо, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to watch the final on a big screen outdoors, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду подивитися фінал на великому екрані просто неба, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to catch up on results.",
+      "translation": "Іноді я просто надто втомлений, щоб переглядати останні результати."
+    },
+    {
+      "example": "I was too busy to watch a race live last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу дивитися перегони наживо."
+    },
+    {
+      "example": "My evenings are usually too short to stream matches on my phone as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб дивитися трансляції матчів на телефоні так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to follow a tournament sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би стежити за турніром."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to watch the final on a big screen outdoors.",
+      "translation": "Якби я мав більше часу, то зміг би подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to notice changes in a team's tactics.",
+      "translation": "Я б менше хвилювався, якби знав, як помічати зміни в тактиці команди."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could notice changes in a team's tactics more easily.",
+      "translation": "Хотілося б, щоб мені було легше помічати зміни в тактиці команди."
+    },
+    {
+      "example": "I wish I could watch the final on a big screen outdoors this year.",
+      "translation": "Хотілося б мати змогу подивитися фінал на великому екрані просто неба цього року."
+    },
+    {
+      "example": "Sometimes I wish I could stream matches on my phone as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу дивитися трансляції матчів на телефоні так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to follow a tournament.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся стежити за турніром."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually watch live matches.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай дивлюся матчі наживо."
+    },
+    {
+      "example": "I still try to check the final score even though I sometimes forget.",
+      "translation": "Я все одно намагаюся дізнаватися остаточний рахунок, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on watching a race live.",
+      "translation": "Спочатку мені не дуже хотілося дивитися перегони наживо."
+    },
+    {
+      "example": "My friends are really keen on streaming matches on my phone.",
+      "translation": "Мої друзі дуже люблять дивитися трансляції матчів на телефоні."
+    },
+    {
+      "example": "I’m not particularly keen on watching highlights after work anymore.",
+      "translation": "Мені вже не дуже подобається дивитися найкращі моменти матчу після роботи."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since my team reached the final, I’ve been more inclined to check the final score.",
+      "translation": "Відтоді як моя команда вийшла у фінал, я частіше намагаюся дізнаватися остаточний рахунок."
+    },
+    {
+      "example": "Ever since my team reached the final, I’ve wanted to watch the final on a big screen outdoors.",
+      "translation": "Відтоді як моя команда вийшла у фінал, я хочу подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "I’ve found it easier to notice changes in a team's tactics ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше помічати зміни в тактиці команди."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The closer the score is, the harder it is to look away.",
+      "translation": "Що менша різниця в рахунку, то важче відірвати погляд."
+    },
+    {
+      "example": "The more often I watch live matches, the better I understand the tactics.",
+      "translation": "Що частіше я дивлюся матчі наживо, то краще розумію тактику."
+    },
+    {
+      "example": "The louder the crowd, the more exciting the match feels.",
+      "translation": "Що голосніші вболівальники, то захопливішим здається матч."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have watched a race live, but the idea never crossed my mind.",
+      "translation": "Я міг би дивитися перегони наживо, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me notice changes in a team's tactics.",
+      "translation": "Я міг би попросити когось допомогти мені помічати зміни в тактиці команди."
+    },
+    {
+      "example": "I could have chosen to stream matches on my phone, but I decided against it.",
+      "translation": "Я міг би дивитися трансляції матчів на телефоні, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely watch a match on TV unless I have a good reason to.",
+      "translation": "Я рідко дивлюся матч по телевізору, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to watch the final on a big screen outdoors unless I make time for it.",
+      "translation": "Мені не вдасться подивитися фінал на великому екрані просто неба, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually check the final score.",
+      "translation": "Якщо я не поспішаю, то зазвичай дізнаюся остаточний рахунок."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to watch the final on a big screen outdoors rather than wait another year.",
+      "translation": "Я волів би подивитися фінал на великому екрані просто неба, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to stream matches on my phone rather than spend all day watching videos about it.",
+      "translation": "Я волів би дивитися трансляції матчів на телефоні, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to notice changes in a team's tactics rather than rely on someone else.",
+      "translation": "Я волів би навчитися помічати зміни в тактиці команди, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of checking the final score.",
+      "translation": "Мені знадобився час, щоб виробити звичку дізнаватися остаточний рахунок."
+    },
+    {
+      "example": "It took me a few tries to learn how to notice changes in a team's tactics.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися помічати зміни в тактиці команди."
+    },
+    {
+      "example": "It took me a while to decide whether to stream matches on my phone.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто дивитися трансляції матчів на телефоні."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to notice changes in a team's tactics, I’d still need help with it today.",
+      "translation": "Якби я не навчився помічати зміни в тактиці команди, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to notice changes in a team's tactics earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився помічати зміни в тактиці команди, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to stream matches on my phone now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб дивитися трансляції матчів на телефоні, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having watched a race live more than once.",
+      "translation": "Не пригадую, щоб мені доводилося дивитися перегони наживо більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to watch the final on a big screen outdoors before that.",
+      "translation": "Не пригадую, щоб до того я пробував подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "I don’t recall having ever been asked to listen to the commentary.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили слухати коментар."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, match highlights are supposed to be shown after the news.",
+      "translation": "Наскільки я знаю, за правилами найкращі моменти матчу показують після новин."
+    },
+    {
+      "example": "Finals are supposed to be broadcast live, at least in theory.",
+      "translation": "Принаймні за задумом, фінали транслюють наживо."
+    },
+    {
+      "example": "I’m told replays are supposed to be shown in slow motion.",
+      "translation": "Мені кажуть, що за правилами повтори показують в уповільненому темпі."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to notice changes in a team's tactics over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало помічати зміни в тактиці команди."
+    },
+    {
+      "example": "What struck me was how little time it took to listen to the commentary.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб слухати коментар."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to notice changes in a team's tactics.",
+      "translation": "Мене вразило, як швидко мій друг навчився помічати зміни в тактиці команди."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of listening to the commentary.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся слухати коментар."
+    },
+    {
+      "example": "However tired I am, I still try to check the final score.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся дізнаватися остаточний рахунок."
+    },
+    {
+      "example": "However tempting it is to watch a race live, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться дивитися перегони наживо, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to notice changes in a team's tactics.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти помічати зміни в тактиці команди."
+    },
+    {
+      "example": "Only recently have I had the chance to watch the final on a big screen outdoors.",
+      "translation": "Лише нещодавно мені випала нагода подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "Only recently have I got into the habit of watching live matches.",
+      "translation": "Лише нещодавно я взяв за звичку дивитися матчі наживо."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to listen to the commentary.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб слухати коментар."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to watch the final on a big screen outdoors last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "Had someone shown me how to notice changes in a team's tactics, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як помічати зміни в тактиці команди, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest avoiding spoilers until you’ve seen the replay.",
+      "translation": "Якби в мене попросили поради, я б запропонував уникати спойлерів до перегляду повтору."
+    },
+    {
+      "example": "If given the opportunity, I’d love to watch the final on a big screen outdoors.",
+      "translation": "Якби випала нагода, я б залюбки спробував подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to notice changes in a team's tactics.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися помічати зміни в тактиці команди."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to watch the final on a big screen outdoors, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б подивитися фінал на великому екрані просто неба, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to stream matches on my phone more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше дивитися трансляції матчів на телефоні, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to notice changes in a team's tactics, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти помічати зміни в тактиці команди, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to check the final score when you’re in a rush.",
+      "translation": "Дивно, як легко забути дізнаватися остаточний рахунок, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I watch live matches these days.",
+      "translation": "Цікаво, як часто я тепер дивлюся матчі наживо."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to notice changes in a team's tactics with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше помічати зміни в тактиці команди, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after my team reached the final that I began to appreciate how important it is to check the final score.",
+      "translation": "Лише після того, як моя команда вийшла у фінал, я почав розуміти, наскільки важливо дізнаватися остаточний рахунок."
+    },
+    {
+      "example": "It was back when my team reached the final that I first thought about watching the final on a big screen outdoors.",
+      "translation": "Саме тоді, коли моя команда вийшла у фінал, я вперше замислився над тим, щоб подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "It was only last year that I finally got to stream matches on my phone.",
+      "translation": "Лише торік мені нарешті випала нагода дивитися трансляції матчів на телефоні."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "The channel seems to have cut back on live coverage.",
+      "translation": "Схоже, канал скоротив кількість прямих трансляцій."
+    },
+    {
+      "example": "I seem to have got into the habit of watching live matches without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку дивитися матчі наживо."
+    },
+    {
+      "example": "My friend appears to have found a way to notice changes in a team's tactics without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб помічати зміни в тактиці команди без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was check the final score.",
+      "translation": "Зрештою мені треба було лише дізнаватися остаточний рахунок."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to notice changes in a team's tactics.",
+      "translation": "Мені треба було лише попросити когось показати, як помічати зміни в тактиці команди."
+    },
+    {
+      "example": "All I had to do was find out whether I could stream matches on my phone.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я дивитися трансляції матчів на телефоні."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to notice changes in a team's tactics myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував помічати зміни в тактиці команди, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until my team reached the final did I seriously consider watching the final on a big screen outdoors.",
+      "translation": "Лише коли моя команда вийшла у фінал, я всерйоз замислився над тим, щоб подивитися фінал на великому екрані просто неба."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I watch a match on TV.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто дивлюся матч по телевізору."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether match highlights are still shown after the news.",
+      "translation": "Не можу сказати напевно, чи найкращі моменти матчу досі показують після новин."
+    },
+    {
+      "example": "I can’t say whether finals are always broadcast live.",
+      "translation": "Не можу сказати, чи завжди фінали транслюють наживо."
+    },
+    {
+      "example": "I can’t say for sure whether replays are shown in slow motion here as well.",
+      "translation": "Не можу сказати напевно, чи тут також повтори показують в уповільненому темпі."
+    }
+  ]
+}

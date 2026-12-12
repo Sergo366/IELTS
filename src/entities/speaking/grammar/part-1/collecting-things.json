@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve swapped items with a friend before, but only once or twice.",
+      "translation": "Мені вже доводилося обмінюватися предметами з другом, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to go to a collectors’ fair.",
+      "translation": "Нарешті мені випала нагода відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "I’ve always wanted to trade stamps online.",
+      "translation": "Я завжди хотів обмінюватися марками онлайн."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually keep old postcards.",
+      "translation": "Зазвичай я зберігаю старі листівки."
+    },
+    {
+      "example": "I often visit flea markets these days.",
+      "translation": "Останнім часом я часто відвідую блошині ринки."
+    },
+    {
+      "example": "I hardly ever keep old postcards these days.",
+      "translation": "Останнім часом я майже ніколи не зберігаю старі листівки."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to collect stamps, but I don’t anymore.",
+      "translation": "Раніше я мав звичку колекціонувати марки, але тепер уже ні."
+    },
+    {
+      "example": "I used to trade stamps online quite regularly.",
+      "translation": "Раніше я мав звичку регулярно обмінюватися марками онлайн."
+    },
+    {
+      "example": "I never used to keep records of where things came from until recently.",
+      "translation": "Ще донедавна я не мав звички вести записи про походження речей."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to go to a collectors’ fair when I get the chance.",
+      "translation": "За першої нагоди я планую відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "I’m going to sort a collection by date next time.",
+      "translation": "Наступного разу я збираюся сортувати колекцію за датою."
+    },
+    {
+      "example": "My sister’s going to trade stamps online this summer.",
+      "translation": "Цього літа моя сестра збирається обмінюватися марками онлайн."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I keep records of where things came from, each piece has a story.",
+      "translation": "Якщо я веду записи про походження речей, кожна річ має свою історію."
+    },
+    {
+      "example": "If I have a bit of free time, I usually visit flea markets.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай відвідую блошині ринки."
+    },
+    {
+      "example": "If I keep old postcards too often, I get tired of it.",
+      "translation": "Якщо я надто часто зберігаю старі листівки, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m keeping old postcards more often these days.",
+      "translation": "Останнім часом я частіше зберігаю старі листівки."
+    },
+    {
+      "example": "I’m visiting flea markets less often this month.",
+      "translation": "Цього місяця я рідше відвідую блошині ринки."
+    },
+    {
+      "example": "I’m trying to trade stamps online more often this year.",
+      "translation": "Цього року я намагаюся частіше обмінюватися марками онлайн."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind saving tickets from trips now and then.",
+      "translation": "Я не проти час від часу зберігати квитки з поїздок."
+    },
+    {
+      "example": "I don’t mind collecting stamps as long as I’m not rushed.",
+      "translation": "Я не проти колекціонувати марки, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind trading stamps online, but he prefers other things.",
+      "translation": "Мій брат не проти обмінюватися марками онлайн, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to swap items with a friend, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода обмінюватися предметами з другом, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll go to a collectors’ fair.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "If you show me how to track down an unusual piece, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як розшукувати незвичайний екземпляр, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to go to a collectors’ fair at some point.",
+      "translation": "Колись я планую відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "I plan to trade stamps online again next month.",
+      "translation": "Наступного місяця я планую знову обмінюватися марками онлайн."
+    },
+    {
+      "example": "I plan to swap items with a friend before the end of the month.",
+      "translation": "До кінця місяця я планую обмінюватися предметами з другом."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might show someone my collection next time.",
+      "translation": "Можливо, наступного разу я вирішу показувати комусь свою колекцію."
+    },
+    {
+      "example": "I might go to a collectors’ fair this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "I might try to trade stamps online again soon.",
+      "translation": "Можливо, невдовзі я знову спробую обмінюватися марками онлайн."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been keeping old postcards a lot lately.",
+      "translation": "Останнім часом я часто зберігаю старі листівки."
+    },
+    {
+      "example": "I’ve been visiting flea markets more often since last month.",
+      "translation": "З минулого місяця я частіше відвідую блошині ринки."
+    },
+    {
+      "example": "We’ve been talking about going to a collectors’ fair for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб відвідати ярмарок колекціонерів."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to track down an unusual piece.",
+      "translation": "Я досі намагаюся зрозуміти, як розшукувати незвичайний екземпляр."
+    },
+    {
+      "example": "My friend showed me how to sort a collection by date.",
+      "translation": "Друг показав мені, як сортувати колекцію за датою."
+    },
+    {
+      "example": "I’ve been looking up how to keep an eye out for rare finds.",
+      "translation": "Останнім часом я шукаю інформацію про те, як вишукувати рідкісні знахідки."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d go to a collectors’ fair.",
+      "translation": "Якби в мене була нагода, я б спробував відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "If I had more free time, I’d trade stamps online more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би обмінюватися марками онлайн."
+    },
+    {
+      "example": "I’d find it easier to track down an unusual piece if someone showed me how.",
+      "translation": "Мені було б легше розшукувати незвичайний екземпляр, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Keeping old postcards has become second nature to me.",
+      "translation": "Я вже звик зберігати старі листівки і роблю це автоматично."
+    },
+    {
+      "example": "Visiting flea markets has become a habit of mine.",
+      "translation": "Я взяв за звичку відвідувати блошині ринки."
+    },
+    {
+      "example": "Trading stamps online is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати обмінюватися марками онлайн."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to keep an eye out for rare finds.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся вишукувати рідкісні знахідки."
+    },
+    {
+      "example": "Whenever I visit flea markets, I notice something new.",
+      "translation": "Щоразу, коли я відвідую блошині ринки, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I keep old postcards, I think of my dad.",
+      "translation": "Щоразу, коли я зберігаю старі листівки, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Rare stamps are usually sold at auction.",
+      "translation": "Рідкісні марки зазвичай продають на аукціоні."
+    },
+    {
+      "example": "Coins are sorted by year.",
+      "translation": "Монети сортують за роками."
+    },
+    {
+      "example": "Duplicates are generally swapped at club meetings.",
+      "translation": "Дублікатами зазвичай обмінюються на зустрічах клубу."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to go to a collectors’ fair.",
+      "translation": "До того я навіть не пробував відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "Before that, I’d never had a reason to sort a collection by date.",
+      "translation": "До того в мене не було причин сортувати колекцію за датою."
+    },
+    {
+      "example": "Before that, I’d never thought of trading stamps online.",
+      "translation": "До того мені навіть не спадало на думку обмінюватися марками онлайн."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to collecting stamps, so it feels quite natural.",
+      "translation": "Я звик колекціонувати марки, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to keeping old postcards.",
+      "translation": "Я досі не звик зберігати старі листівки."
+    },
+    {
+      "example": "My friends are used to trading stamps online, but I’m not.",
+      "translation": "Мої друзі звикли обмінюватися марками онлайн, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I keep old postcards, which is a habit I picked up years ago.",
+      "translation": "Я зберігаю старі листівки — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often visit flea markets, which my friends find surprising.",
+      "translation": "Я часто відвідую блошині ринки, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to go to a collectors’ fair, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду відвідати ярмарок колекціонерів, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to show someone my collection.",
+      "translation": "Іноді я просто надто втомлений, щоб показувати комусь свою колекцію."
+    },
+    {
+      "example": "I was too busy to swap items with a friend last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу обмінюватися предметами з другом."
+    },
+    {
+      "example": "My evenings are usually too short to trade stamps online as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб обмінюватися марками онлайн так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to keep an eye out for rare finds sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би вишукувати рідкісні знахідки."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to go to a collectors’ fair.",
+      "translation": "Якби я мав більше часу, то зміг би відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to track down an unusual piece.",
+      "translation": "Я б менше хвилювався, якби знав, як розшукувати незвичайний екземпляр."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could track down an unusual piece more easily.",
+      "translation": "Хотілося б, щоб мені було легше розшукувати незвичайний екземпляр."
+    },
+    {
+      "example": "I wish I could go to a collectors’ fair this year.",
+      "translation": "Хотілося б мати змогу відвідати ярмарок колекціонерів цього року."
+    },
+    {
+      "example": "Sometimes I wish I could trade stamps online as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу обмінюватися марками онлайн так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to keep an eye out for rare finds.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся вишукувати рідкісні знахідки."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually visit flea markets.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай відвідую блошині ринки."
+    },
+    {
+      "example": "I still try to keep records of where things came from even though I sometimes forget.",
+      "translation": "Я все одно намагаюся вести записи про походження речей, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on swapping items with a friend.",
+      "translation": "Спочатку мені не дуже хотілося обмінюватися предметами з другом."
+    },
+    {
+      "example": "My friends are really keen on trading stamps online.",
+      "translation": "Мої друзі дуже люблять обмінюватися марками онлайн."
+    },
+    {
+      "example": "I’m not particularly keen on collecting stamps anymore.",
+      "translation": "Мені вже не дуже подобається колекціонувати марки."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I inherited a stamp album, I’ve been more inclined to keep records of where things came from.",
+      "translation": "Відтоді як я успадкував альбом із марками, я частіше намагаюся вести записи про походження речей."
+    },
+    {
+      "example": "Ever since I inherited a stamp album, I’ve wanted to go to a collectors’ fair.",
+      "translation": "Відтоді як я успадкував альбом із марками, я хочу відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "I’ve found it easier to track down an unusual piece ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше розшукувати незвичайний екземпляр."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The rarer a stamp is, the more I want it.",
+      "translation": "Що рідкісніша марка, то більше я хочу її мати."
+    },
+    {
+      "example": "The more often I visit flea markets, the more unusual pieces I find.",
+      "translation": "Що частіше я відвідую блошині ринки, то більше незвичайних речей знаходжу."
+    },
+    {
+      "example": "The larger my collection gets, the harder it is to store.",
+      "translation": "Що більшою стає моя колекція, то важче її зберігати."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have swapped items with a friend, but the idea never crossed my mind.",
+      "translation": "Я міг би обмінюватися предметами з другом, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me track down an unusual piece.",
+      "translation": "Я міг би попросити когось допомогти мені розшукувати незвичайний екземпляр."
+    },
+    {
+      "example": "I could have chosen to trade stamps online, but I decided against it.",
+      "translation": "Я міг би обмінюватися марками онлайн, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely keep old postcards unless I have a good reason to.",
+      "translation": "Я рідко зберігаю старі листівки, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to go to a collectors’ fair unless I make time for it.",
+      "translation": "Мені не вдасться відвідати ярмарок колекціонерів, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually keep records of where things came from.",
+      "translation": "Якщо я не поспішаю, то зазвичай веду записи про походження речей."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to go to a collectors’ fair rather than wait another year.",
+      "translation": "Я волів би відвідати ярмарок колекціонерів, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to trade stamps online rather than spend all day watching videos about it.",
+      "translation": "Я волів би обмінюватися марками онлайн, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to track down an unusual piece rather than rely on someone else.",
+      "translation": "Я волів би навчитися розшукувати незвичайний екземпляр, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of keeping records of where things came from.",
+      "translation": "Мені знадобився час, щоб виробити звичку вести записи про походження речей."
+    },
+    {
+      "example": "It took me a few tries to learn how to track down an unusual piece.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися розшукувати незвичайний екземпляр."
+    },
+    {
+      "example": "It took me a while to decide whether to trade stamps online.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто обмінюватися марками онлайн."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to track down an unusual piece, I’d still need help with it today.",
+      "translation": "Якби я не навчився розшукувати незвичайний екземпляр, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to track down an unusual piece earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився розшукувати незвичайний екземпляр, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to trade stamps online now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб обмінюватися марками онлайн, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having swapped items with a friend more than once.",
+      "translation": "Не пригадую, щоб мені доводилося обмінюватися предметами з другом більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to go to a collectors’ fair before that.",
+      "translation": "Не пригадую, щоб до того я пробував відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "I don’t recall having ever been asked to sort a collection by date.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили сортувати колекцію за датою."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, rare stamps are supposed to be sold at auction.",
+      "translation": "Наскільки я знаю, за правилами рідкісні марки продають на аукціоні."
+    },
+    {
+      "example": "Coins are supposed to be sorted by year, at least in theory.",
+      "translation": "Принаймні за задумом, монети сортують за роками."
+    },
+    {
+      "example": "I’m told duplicates are supposed to be swapped at club meetings.",
+      "translation": "Мені кажуть, що за правилами дублікатами обмінюються на зустрічах клубу."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to track down an unusual piece over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало розшукувати незвичайний екземпляр."
+    },
+    {
+      "example": "What struck me was how little time it took to sort a collection by date.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб сортувати колекцію за датою."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to track down an unusual piece.",
+      "translation": "Мене вразило, як швидко мій друг навчився розшукувати незвичайний екземпляр."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of sorting a collection by date.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся сортувати колекцію за датою."
+    },
+    {
+      "example": "However tired I am, I still try to keep records of where things came from.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся вести записи про походження речей."
+    },
+    {
+      "example": "However tempting it is to swap items with a friend, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться обмінюватися предметами з другом, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to track down an unusual piece.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти розшукувати незвичайний екземпляр."
+    },
+    {
+      "example": "Only recently have I had the chance to go to a collectors’ fair.",
+      "translation": "Лише нещодавно мені випала нагода відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "Only recently have I got into the habit of visiting flea markets.",
+      "translation": "Лише нещодавно я взяв за звичку відвідувати блошині ринки."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to sort a collection by date.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб сортувати колекцію за датою."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to go to a collectors’ fair last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "Had someone shown me how to track down an unusual piece, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як розшукувати незвичайний екземпляр, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest keeping records of where things came from.",
+      "translation": "Якби в мене попросили поради, я б запропонував вести записи про походження речей."
+    },
+    {
+      "example": "If given the opportunity, I’d love to go to a collectors’ fair.",
+      "translation": "Якби випала нагода, я б залюбки спробував відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to track down an unusual piece.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися розшукувати незвичайний екземпляр."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to go to a collectors’ fair, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б відвідати ярмарок колекціонерів, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to trade stamps online more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше обмінюватися марками онлайн, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to track down an unusual piece, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти розшукувати незвичайний екземпляр, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to keep records of where things came from when you’re in a rush.",
+      "translation": "Дивно, як легко забути вести записи про походження речей, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I visit flea markets these days.",
+      "translation": "Цікаво, як часто я тепер відвідую блошині ринки."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to track down an unusual piece with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше розшукувати незвичайний екземпляр, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I inherited a stamp album that I began to appreciate how important it is to keep records of where things came from.",
+      "translation": "Лише після того, як я успадкував альбом із марками, я почав розуміти, наскільки важливо вести записи про походження речей."
+    },
+    {
+      "example": "It was back when I inherited a stamp album that I first thought about going to a collectors’ fair.",
+      "translation": "Саме тоді, коли я успадкував альбом із марками, я вперше замислився над тим, щоб відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "It was only last year that I finally got to trade stamps online.",
+      "translation": "Лише торік мені нарешті випала нагода обмінюватися марками онлайн."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "One of my stamps appears to have doubled in value.",
+      "translation": "Схоже, одна з моїх марок подорожчала вдвічі."
+    },
+    {
+      "example": "I seem to have got into the habit of visiting flea markets without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку відвідувати блошині ринки."
+    },
+    {
+      "example": "My friend appears to have found a way to track down an unusual piece without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб розшукувати незвичайний екземпляр без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was keep records of where things came from.",
+      "translation": "Зрештою мені треба було лише вести записи про походження речей."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to track down an unusual piece.",
+      "translation": "Мені треба було лише попросити когось показати, як розшукувати незвичайний екземпляр."
+    },
+    {
+      "example": "All I had to do was find out whether I could trade stamps online.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я обмінюватися марками онлайн."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to track down an unusual piece myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував розшукувати незвичайний екземпляр, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I inherited a stamp album did I seriously consider going to a collectors’ fair.",
+      "translation": "Лише коли я успадкував альбом із марками, я всерйоз замислився над тим, щоб відвідати ярмарок колекціонерів."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I keep old postcards.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто зберігаю старі листівки."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether rare stamps are still sold at auction.",
+      "translation": "Не можу сказати напевно, чи рідкісні марки досі продають на аукціоні."
+    },
+    {
+      "example": "I can’t say whether coins are always sorted by year.",
+      "translation": "Не можу сказати, чи завжди монети сортують за роками."
+    },
+    {
+      "example": "I can’t say for sure whether duplicates are swapped at club meetings here as well.",
+      "translation": "Не можу сказати напевно, чи тут також дублікатами обмінюються на зустрічах клубу."
+    }
+  ]
+}

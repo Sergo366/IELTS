@@ -8,3 +8,4 @@ export const speakingParts = {
 };
 
 export { targetBands, loadTopicVocabulary } from './band-vocabulary';
+export { loadTopicGrammar } from './grammar';

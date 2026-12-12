@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve picked strawberries before, but only once or twice.",
+      "translation": "Мені вже доводилося збирати полуниці, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to grow tomatoes on my balcony.",
+      "translation": "Нарешті мені випала нагода виростити помідори на балконі."
+    },
+    {
+      "example": "I’ve always wanted to grow strawberries in pots.",
+      "translation": "Я завжди хотів вирощувати полуницю в горщиках."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually water vegetable plants.",
+      "translation": "Зазвичай я поливаю овочі."
+    },
+    {
+      "example": "I often weed the garden these days.",
+      "translation": "Останнім часом я часто прополюю город."
+    },
+    {
+      "example": "I hardly ever water vegetable plants these days.",
+      "translation": "Останнім часом я майже ніколи не поливаю овочі."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to plant seeds in a pot, but I don’t anymore.",
+      "translation": "Раніше я мав звичку садити насіння в горщик, але тепер уже ні."
+    },
+    {
+      "example": "I used to grow strawberries in pots quite regularly.",
+      "translation": "Раніше я мав звичку регулярно вирощувати полуницю в горщиках."
+    },
+    {
+      "example": "I never used to protect young plants from cold weather until recently.",
+      "translation": "Ще донедавна я не мав звички захищати молоді рослини від холоду."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to grow tomatoes on my balcony when I get the chance.",
+      "translation": "За першої нагоди я планую виростити помідори на балконі."
+    },
+    {
+      "example": "I’m going to start seedlings indoors next time.",
+      "translation": "Наступного разу я збираюся вирощувати розсаду в приміщенні."
+    },
+    {
+      "example": "My sister’s going to grow strawberries in pots this summer.",
+      "translation": "Цього літа моя сестра збирається вирощувати полуницю в горщиках."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I protect young plants from cold weather, more seedlings survive.",
+      "translation": "Якщо я захищаю молоді рослини від холоду, виживає більше сіянців."
+    },
+    {
+      "example": "If I have a bit of free time, I usually weed the garden.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай прополюю город."
+    },
+    {
+      "example": "If I water vegetable plants too often, I get tired of it.",
+      "translation": "Якщо я надто часто поливаю овочі, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m watering vegetable plants more often these days.",
+      "translation": "Останнім часом я частіше поливаю овочі."
+    },
+    {
+      "example": "I’m weeding the garden less often this month.",
+      "translation": "Цього місяця я рідше прополюю город."
+    },
+    {
+      "example": "I’m trying to grow strawberries in pots more often this year.",
+      "translation": "Цього року я намагаюся частіше вирощувати полуницю в горщиках."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind pulling up weeds now and then.",
+      "translation": "Я не проти час від часу виполювати бур’яни."
+    },
+    {
+      "example": "I don’t mind planting seeds in a pot as long as I’m not rushed.",
+      "translation": "Я не проти садити насіння в горщик, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind growing strawberries in pots, but he prefers other things.",
+      "translation": "Мій брат не проти вирощувати полуницю в горщиках, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to pick strawberries, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода збирати полуниці, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll grow tomatoes on my balcony.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую виростити помідори на балконі."
+    },
+    {
+      "example": "If you show me how to choose crops that suit a small space, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як обирати культури для невеликої площі, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to grow tomatoes on my balcony at some point.",
+      "translation": "Колись я планую виростити помідори на балконі."
+    },
+    {
+      "example": "I plan to grow strawberries in pots again next month.",
+      "translation": "Наступного місяця я планую знову вирощувати полуницю в горщиках."
+    },
+    {
+      "example": "I plan to pick strawberries before the end of the month.",
+      "translation": "До кінця місяця я планую збирати полуниці."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might buy seeds for spring next time.",
+      "translation": "Можливо, наступного разу я вирішу купувати насіння на весну."
+    },
+    {
+      "example": "I might grow tomatoes on my balcony this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі виростити помідори на балконі."
+    },
+    {
+      "example": "I might try to grow strawberries in pots again soon.",
+      "translation": "Можливо, невдовзі я знову спробую вирощувати полуницю в горщиках."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been watering vegetable plants a lot lately.",
+      "translation": "Останнім часом я часто поливаю овочі."
+    },
+    {
+      "example": "I’ve been weeding the garden more often since last month.",
+      "translation": "З минулого місяця я частіше прополюю город."
+    },
+    {
+      "example": "We’ve been talking about growing tomatoes on my balcony for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб виростити помідори на балконі."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to choose crops that suit a small space.",
+      "translation": "Я досі намагаюся зрозуміти, як обирати культури для невеликої площі."
+    },
+    {
+      "example": "My friend showed me how to start seedlings indoors.",
+      "translation": "Друг показав мені, як вирощувати розсаду в приміщенні."
+    },
+    {
+      "example": "I’ve been looking up how to make compost from kitchen scraps.",
+      "translation": "Останнім часом я шукаю інформацію про те, як робити компост із кухонних відходів."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d grow tomatoes on my balcony.",
+      "translation": "Якби в мене була нагода, я б спробував виростити помідори на балконі."
+    },
+    {
+      "example": "If I had more free time, I’d grow strawberries in pots more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би вирощувати полуницю в горщиках."
+    },
+    {
+      "example": "I’d find it easier to choose crops that suit a small space if someone showed me how.",
+      "translation": "Мені було б легше обирати культури для невеликої площі, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Watering vegetable plants has become second nature to me.",
+      "translation": "Я вже звик поливати овочеві рослини і роблю це автоматично."
+    },
+    {
+      "example": "Weeding the garden has become a habit of mine.",
+      "translation": "Я взяв за звичку прополювати город."
+    },
+    {
+      "example": "Growing strawberries in pots is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати вирощувати полуницю в горщиках."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to make compost from kitchen scraps.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся робити компост із кухонних відходів."
+    },
+    {
+      "example": "Whenever I weed the garden, I notice something new.",
+      "translation": "Щоразу, коли я прополюю город, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I water vegetable plants, I think of my dad.",
+      "translation": "Щоразу, коли я поливаю овочі, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Tomato seeds are usually planted in March.",
+      "translation": "Насіння помідорів зазвичай висівають у березні."
+    },
+    {
+      "example": "Strawberries are picked early in the morning.",
+      "translation": "Полуницю збирають рано-вранці."
+    },
+    {
+      "example": "Young plants are generally protected from frost.",
+      "translation": "Молоді рослини зазвичай захищають від заморозків."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to grow tomatoes on my balcony.",
+      "translation": "До того я навіть не пробував виростити помідори на балконі."
+    },
+    {
+      "example": "Before that, I’d never had a reason to start seedlings indoors.",
+      "translation": "До того в мене не було причин вирощувати розсаду в приміщенні."
+    },
+    {
+      "example": "Before that, I’d never thought of growing strawberries in pots.",
+      "translation": "До того мені навіть не спадало на думку вирощувати полуницю в горщиках."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to planting seeds in a pot, so it feels quite natural.",
+      "translation": "Я звик садити насіння в горщик, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to watering vegetable plants.",
+      "translation": "Я досі не звик поливати овочеві рослини."
+    },
+    {
+      "example": "My friends are used to growing strawberries in pots, but I’m not.",
+      "translation": "Мої друзі звикли вирощувати полуницю в горщиках, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I water vegetable plants, which is a habit I picked up years ago.",
+      "translation": "Я поливаю овочі — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often weed the garden, which my friends find surprising.",
+      "translation": "Я часто прополюю город, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to grow tomatoes on my balcony, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду виростити помідори на балконі, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to buy seeds for spring.",
+      "translation": "Іноді я просто надто втомлений, щоб купувати насіння на весну."
+    },
+    {
+      "example": "I was too busy to pick strawberries last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу збирати полуниці."
+    },
+    {
+      "example": "My evenings are usually too short to grow strawberries in pots as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб вирощувати полуницю в горщиках так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to make compost from kitchen scraps sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би робити компост із кухонних відходів."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to grow tomatoes on my balcony.",
+      "translation": "Якби я мав більше часу, то зміг би виростити помідори на балконі."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to choose crops that suit a small space.",
+      "translation": "Я б менше хвилювався, якби знав, як обирати культури для невеликої площі."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could choose crops that suit a small space more easily.",
+      "translation": "Хотілося б, щоб мені було легше обирати культури для невеликої площі."
+    },
+    {
+      "example": "I wish I could grow tomatoes on my balcony this year.",
+      "translation": "Хотілося б мати змогу виростити помідори на балконі цього року."
+    },
+    {
+      "example": "Sometimes I wish I could grow strawberries in pots as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу вирощувати полуницю в горщиках так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to make compost from kitchen scraps.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся робити компост із кухонних відходів."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually weed the garden.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай прополюю город."
+    },
+    {
+      "example": "I still try to protect young plants from cold weather even though I sometimes forget.",
+      "translation": "Я все одно намагаюся захищати молоді рослини від холоду, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on picking strawberries.",
+      "translation": "Спочатку мені не дуже хотілося збирати полуниці."
+    },
+    {
+      "example": "My friends are really keen on growing strawberries in pots.",
+      "translation": "Мої друзі дуже люблять вирощувати полуницю в горщиках."
+    },
+    {
+      "example": "I’m not particularly keen on planting seeds in a pot anymore.",
+      "translation": "Мені вже не дуже подобається садити насіння в горщик."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I got a small garden, I’ve been more inclined to protect young plants from cold weather.",
+      "translation": "Відтоді як у мене з’явився невеликий город, я частіше намагаюся захищати молоді рослини від холоду."
+    },
+    {
+      "example": "Ever since I got a small garden, I’ve wanted to grow tomatoes on my balcony.",
+      "translation": "Відтоді як у мене з’явився невеликий город, я хочу виростити помідори на балконі."
+    },
+    {
+      "example": "I’ve found it easier to choose crops that suit a small space ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше обирати культури для невеликої площі."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more sun my tomatoes get, the sweeter they taste.",
+      "translation": "Що більше сонця отримують мої помідори, то солодші вони на смак."
+    },
+    {
+      "example": "The more often I weed the garden, the less time it takes.",
+      "translation": "Що частіше я прополюю город, то менше часу це займає."
+    },
+    {
+      "example": "The warmer the spring, the earlier I plant my seeds.",
+      "translation": "Що тепліша весна, то раніше я сію насіння."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have picked strawberries, but the idea never crossed my mind.",
+      "translation": "Я міг би збирати полуниці, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me choose crops that suit a small space.",
+      "translation": "Я міг би попросити когось допомогти мені обирати культури для невеликої площі."
+    },
+    {
+      "example": "I could have chosen to grow strawberries in pots, but I decided against it.",
+      "translation": "Я міг би вирощувати полуницю в горщиках, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely water vegetable plants unless I have a good reason to.",
+      "translation": "Я рідко поливаю овочі, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to grow tomatoes on my balcony unless I make time for it.",
+      "translation": "Мені не вдасться виростити помідори на балконі, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually protect young plants from cold weather.",
+      "translation": "Якщо я не поспішаю, то зазвичай захищаю молоді рослини від холоду."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to grow tomatoes on my balcony rather than wait another year.",
+      "translation": "Я волів би виростити помідори на балконі, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to grow strawberries in pots rather than spend all day watching videos about it.",
+      "translation": "Я волів би вирощувати полуницю в горщиках, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to choose crops that suit a small space rather than rely on someone else.",
+      "translation": "Я волів би навчитися обирати культури для невеликої площі, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of protecting young plants from cold weather.",
+      "translation": "Мені знадобився час, щоб виробити звичку захищати молоді рослини від холоду."
+    },
+    {
+      "example": "It took me a few tries to learn how to choose crops that suit a small space.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися обирати культури для невеликої площі."
+    },
+    {
+      "example": "It took me a while to decide whether to grow strawberries in pots.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто вирощувати полуницю в горщиках."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to choose crops that suit a small space, I’d still need help with it today.",
+      "translation": "Якби я не навчився обирати культури для невеликої площі, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to choose crops that suit a small space earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився обирати культури для невеликої площі, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to grow strawberries in pots now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб вирощувати полуницю в горщиках, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having picked strawberries more than once.",
+      "translation": "Не пригадую, щоб мені доводилося збирати полуниці більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to grow tomatoes on my balcony before that.",
+      "translation": "Не пригадую, щоб до того я пробував виростити помідори на балконі."
+    },
+    {
+      "example": "I don’t recall having ever been asked to start seedlings indoors.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили вирощувати розсаду в приміщенні."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, tomato seeds are supposed to be planted in March.",
+      "translation": "Наскільки я знаю, за правилами насіння помідорів висівають у березні."
+    },
+    {
+      "example": "Strawberries are supposed to be picked early in the morning, at least in theory.",
+      "translation": "Принаймні за задумом, полуницю збирають рано-вранці."
+    },
+    {
+      "example": "I’m told young plants are supposed to be protected from frost.",
+      "translation": "Мені кажуть, що за правилами молоді рослини захищають від заморозків."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to choose crops that suit a small space over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало обирати культури для невеликої площі."
+    },
+    {
+      "example": "What struck me was how little time it took to start seedlings indoors.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб вирощувати розсаду в приміщенні."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to choose crops that suit a small space.",
+      "translation": "Мене вразило, як швидко мій друг навчився обирати культури для невеликої площі."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of starting seedlings indoors.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся вирощувати розсаду в приміщенні."
+    },
+    {
+      "example": "However tired I am, I still try to protect young plants from cold weather.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся захищати молоді рослини від холоду."
+    },
+    {
+      "example": "However tempting it is to pick strawberries, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться збирати полуниці, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to choose crops that suit a small space.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти обирати культури для невеликої площі."
+    },
+    {
+      "example": "Only recently have I had the chance to grow tomatoes on my balcony.",
+      "translation": "Лише нещодавно мені випала нагода виростити помідори на балконі."
+    },
+    {
+      "example": "Only recently have I got into the habit of weeding the garden.",
+      "translation": "Лише нещодавно я взяв за звичку прополювати город."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to start seedlings indoors.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб вирощувати розсаду в приміщенні."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to grow tomatoes on my balcony last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би виростити помідори на балконі."
+    },
+    {
+      "example": "Had someone shown me how to choose crops that suit a small space, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як обирати культури для невеликої площі, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest protecting young plants from cold weather.",
+      "translation": "Якби в мене попросили поради, я б запропонував захищати молоді рослини від холоду."
+    },
+    {
+      "example": "If given the opportunity, I’d love to grow tomatoes on my balcony.",
+      "translation": "Якби випала нагода, я б залюбки спробував виростити помідори на балконі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to choose crops that suit a small space.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися обирати культури для невеликої площі."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to grow tomatoes on my balcony, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б виростити помідори на балконі, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to grow strawberries in pots more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше вирощувати полуницю в горщиках, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to choose crops that suit a small space, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти обирати культури для невеликої площі, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to protect young plants from cold weather when you’re in a rush.",
+      "translation": "Дивно, як легко забути захищати молоді рослини від холоду, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I weed the garden these days.",
+      "translation": "Цікаво, як часто я тепер прополюю город."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to choose crops that suit a small space with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше обирати культури для невеликої площі, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I got a small garden that I began to appreciate how important it is to protect young plants from cold weather.",
+      "translation": "Лише після того, як у мене з’явився невеликий город, я почав розуміти, наскільки важливо захищати молоді рослини від холоду."
+    },
+    {
+      "example": "It was back when I got a small garden that I first thought about growing tomatoes on my balcony.",
+      "translation": "Саме тоді, коли у мене з’явився невеликий город, я вперше замислився над тим, щоб виростити помідори на балконі."
+    },
+    {
+      "example": "It was only last year that I finally got to grow strawberries in pots.",
+      "translation": "Лише торік мені нарешті випала нагода вирощувати полуницю в горщиках."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "The frost seems to have damaged a few seedlings.",
+      "translation": "Схоже, заморозки пошкодили кілька сіянців."
+    },
+    {
+      "example": "I seem to have got into the habit of weeding the garden without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку прополювати город."
+    },
+    {
+      "example": "My friend appears to have found a way to choose crops that suit a small space without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб обирати культури для невеликої площі без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was protect young plants from cold weather.",
+      "translation": "Зрештою мені треба було лише захищати молоді рослини від холоду."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to choose crops that suit a small space.",
+      "translation": "Мені треба було лише попросити когось показати, як обирати культури для невеликої площі."
+    },
+    {
+      "example": "All I had to do was find out whether I could grow strawberries in pots.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я вирощувати полуницю в горщиках."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to choose crops that suit a small space myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував обирати культури для невеликої площі, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I got a small garden did I seriously consider growing tomatoes on my balcony.",
+      "translation": "Лише коли у мене з’явився невеликий город, я всерйоз замислився над тим, щоб виростити помідори на балконі."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I water vegetable plants.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто поливаю овочі."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether tomato seeds are still planted in March.",
+      "translation": "Не можу сказати напевно, чи насіння помідорів досі висівають у березні."
+    },
+    {
+      "example": "I can’t say whether strawberries are always picked early in the morning.",
+      "translation": "Не можу сказати, чи завжди полуницю збирають рано-вранці."
+    },
+    {
+      "example": "I can’t say for sure whether young plants are protected from frost here as well.",
+      "translation": "Не можу сказати напевно, чи тут також молоді рослини захищають від заморозків."
+    }
+  ]
+}

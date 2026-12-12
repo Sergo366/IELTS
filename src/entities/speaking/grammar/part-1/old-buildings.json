@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve joined a walking tour before, but only once or twice.",
+      "translation": "Мені вже доводилося долучатися до пішохідної екскурсії, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to take a guided tour of the old theatre.",
+      "translation": "Нарешті мені випала нагода піти на екскурсію старим театром."
+    },
+    {
+      "example": "I’ve always wanted to photograph historic buildings.",
+      "translation": "Я завжди хотів фотографувати історичні будівлі."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually walk past an old house.",
+      "translation": "Зазвичай я проходжу повз старий будинок."
+    },
+    {
+      "example": "I often walk through the old town these days.",
+      "translation": "Останнім часом я часто гуляю старим містом."
+    },
+    {
+      "example": "I hardly ever walk past an old house these days.",
+      "translation": "Останнім часом я майже ніколи не проходжу повз старий будинок."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to take pictures of a building, but I don’t anymore.",
+      "translation": "Раніше я мав звичку фотографувати будівлю, але тепер уже ні."
+    },
+    {
+      "example": "I used to photograph historic buildings quite regularly.",
+      "translation": "Раніше я мав звичку регулярно фотографувати історичні будівлі."
+    },
+    {
+      "example": "I never used to read a sign about the building’s history until recently.",
+      "translation": "Ще донедавна я не мав звички читати табличку про історію будівлі."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to take a guided tour of the old theatre when I get the chance.",
+      "translation": "За першої нагоди я планую піти на екскурсію старим театром."
+    },
+    {
+      "example": "I’m going to show a visitor an old street next time.",
+      "translation": "Наступного разу я збираюся показувати гостеві стару вулицю."
+    },
+    {
+      "example": "My sister’s going to photograph historic buildings this summer.",
+      "translation": "Цього літа моя сестра збирається фотографувати історичні будівлі."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I read a sign about the building’s history, I notice details I’d otherwise miss.",
+      "translation": "Якщо я читаю табличку про історію будівлі, я помічаю деталі, які інакше пропустив би."
+    },
+    {
+      "example": "If I have a bit of free time, I usually walk through the old town.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай гуляю старим містом."
+    },
+    {
+      "example": "If I walk past an old house too often, I get tired of it.",
+      "translation": "Якщо я надто часто проходжу повз старий будинок, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m walking past an old house more often these days.",
+      "translation": "Останнім часом я частіше проходжу повз старий будинок."
+    },
+    {
+      "example": "I’m walking through the old town less often this month.",
+      "translation": "Цього місяця я рідше гуляю старим містом."
+    },
+    {
+      "example": "I’m trying to photograph historic buildings more often this year.",
+      "translation": "Цього року я намагаюся частіше фотографувати історичні будівлі."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind taking visitors round the old town now and then.",
+      "translation": "Я не проти час від часу показувати гостям старе місто."
+    },
+    {
+      "example": "I don’t mind taking pictures of a building as long as I’m not rushed.",
+      "translation": "Я не проти фотографувати будівлю, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind photographing historic buildings, but he prefers other things.",
+      "translation": "Мій брат не проти фотографувати історичні будівлі, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to join a walking tour, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода долучатися до пішохідної екскурсії, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll take a guided tour of the old theatre.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую піти на екскурсію старим театром."
+    },
+    {
+      "example": "If you show me how to recognise a style from its details, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як впізнавати стиль за деталями, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to take a guided tour of the old theatre at some point.",
+      "translation": "Колись я планую піти на екскурсію старим театром."
+    },
+    {
+      "example": "I plan to photograph historic buildings again next month.",
+      "translation": "Наступного місяця я планую знову фотографувати історичні будівлі."
+    },
+    {
+      "example": "I plan to join a walking tour before the end of the month.",
+      "translation": "До кінця місяця я планую долучатися до пішохідної екскурсії."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might go inside a museum next time.",
+      "translation": "Можливо, наступного разу я вирішу заходити в музей."
+    },
+    {
+      "example": "I might take a guided tour of the old theatre this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі піти на екскурсію старим театром."
+    },
+    {
+      "example": "I might try to photograph historic buildings again soon.",
+      "translation": "Можливо, невдовзі я знову спробую фотографувати історичні будівлі."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been walking past an old house a lot lately.",
+      "translation": "Останнім часом я часто проходжу повз старий будинок."
+    },
+    {
+      "example": "I’ve been walking through the old town more often since last month.",
+      "translation": "З минулого місяця я частіше гуляю старим містом."
+    },
+    {
+      "example": "We’ve been talking about taking a guided tour of the old theatre for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб піти на екскурсію старим театром."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to recognise a style from its details.",
+      "translation": "Я досі намагаюся зрозуміти, як впізнавати стиль за деталями."
+    },
+    {
+      "example": "My friend showed me how to show a visitor an old street.",
+      "translation": "Друг показав мені, як показувати гостеві стару вулицю."
+    },
+    {
+      "example": "I’ve been looking up how to compare old buildings with nearby modern ones.",
+      "translation": "Останнім часом я шукаю інформацію про те, як порівнювати старі та сусідні нові будівлі."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d take a guided tour of the old theatre.",
+      "translation": "Якби в мене була нагода, я б спробував піти на екскурсію старим театром."
+    },
+    {
+      "example": "If I had more free time, I’d photograph historic buildings more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би фотографувати історичні будівлі."
+    },
+    {
+      "example": "I’d find it easier to recognise a style from its details if someone showed me how.",
+      "translation": "Мені було б легше впізнавати стиль за деталями, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Walking past an old house has become second nature to me.",
+      "translation": "Я вже звик проходити повз старий будинок і роблю це автоматично."
+    },
+    {
+      "example": "Walking through the old town has become a habit of mine.",
+      "translation": "Я взяв за звичку гуляти старим містом."
+    },
+    {
+      "example": "Photographing historic buildings is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати фотографувати історичні будівлі."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to compare old buildings with nearby modern ones.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся порівнювати старі та сусідні нові будівлі."
+    },
+    {
+      "example": "Whenever I walk through the old town, I notice something new.",
+      "translation": "Щоразу, коли я гуляю старим містом, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I walk past an old house, I think of my dad.",
+      "translation": "Щоразу, коли я проходжу повз старий будинок, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Original windows are usually restored by hand.",
+      "translation": "Оригінальні вікна зазвичай реставрують вручну."
+    },
+    {
+      "example": "Historic buildings are protected by law.",
+      "translation": "Історичні будівлі охороняють законом."
+    },
+    {
+      "example": "Guided tours are generally offered at weekends.",
+      "translation": "Екскурсії з гідом зазвичай пропонують на вихідних."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to take a guided tour of the old theatre.",
+      "translation": "До того я навіть не пробував піти на екскурсію старим театром."
+    },
+    {
+      "example": "Before that, I’d never had a reason to show a visitor an old street.",
+      "translation": "До того в мене не було причин показувати гостеві стару вулицю."
+    },
+    {
+      "example": "Before that, I’d never thought of photographing historic buildings.",
+      "translation": "До того мені навіть не спадало на думку фотографувати історичні будівлі."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to taking pictures of a building, so it feels quite natural.",
+      "translation": "Я звик фотографувати будівлю, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to walking past an old house.",
+      "translation": "Я досі не звик проходити повз старий будинок."
+    },
+    {
+      "example": "My friends are used to photographing historic buildings, but I’m not.",
+      "translation": "Мої друзі звикли фотографувати історичні будівлі, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I walk past an old house, which is a habit I picked up years ago.",
+      "translation": "Я проходжу повз старий будинок — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often walk through the old town, which my friends find surprising.",
+      "translation": "Я часто гуляю старим містом, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to take a guided tour of the old theatre, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду піти на екскурсію старим театром, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to go inside a museum.",
+      "translation": "Іноді я просто надто втомлений, щоб заходити в музей."
+    },
+    {
+      "example": "I was too busy to join a walking tour last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу долучатися до пішохідної екскурсії."
+    },
+    {
+      "example": "My evenings are usually too short to photograph historic buildings as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб фотографувати історичні будівлі так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to compare old buildings with nearby modern ones sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би порівнювати старі та сусідні нові будівлі."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to take a guided tour of the old theatre.",
+      "translation": "Якби я мав більше часу, то зміг би піти на екскурсію старим театром."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to recognise a style from its details.",
+      "translation": "Я б менше хвилювався, якби знав, як впізнавати стиль за деталями."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could recognise a style from its details more easily.",
+      "translation": "Хотілося б, щоб мені було легше впізнавати стиль за деталями."
+    },
+    {
+      "example": "I wish I could take a guided tour of the old theatre this year.",
+      "translation": "Хотілося б мати змогу піти на екскурсію старим театром цього року."
+    },
+    {
+      "example": "Sometimes I wish I could photograph historic buildings as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу фотографувати історичні будівлі так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to compare old buildings with nearby modern ones.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся порівнювати старі та сусідні нові будівлі."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually walk through the old town.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай гуляю старим містом."
+    },
+    {
+      "example": "I still try to read a sign about the building’s history even though I sometimes forget.",
+      "translation": "Я все одно намагаюся читати табличку про історію будівлі, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on joining a walking tour.",
+      "translation": "Спочатку мені не дуже хотілося долучатися до пішохідної екскурсії."
+    },
+    {
+      "example": "My friends are really keen on photographing historic buildings.",
+      "translation": "Мої друзі дуже люблять фотографувати історичні будівлі."
+    },
+    {
+      "example": "I’m not particularly keen on taking pictures of a building anymore.",
+      "translation": "Мені вже не дуже подобається фотографувати будівлю."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since our old theatre reopened, I’ve been more inclined to read a sign about the building’s history.",
+      "translation": "Відтоді як наш старий театр знову відкрився, я частіше намагаюся читати табличку про історію будівлі."
+    },
+    {
+      "example": "Ever since our old theatre reopened, I’ve wanted to take a guided tour of the old theatre.",
+      "translation": "Відтоді як наш старий театр знову відкрився, я хочу піти на екскурсію старим театром."
+    },
+    {
+      "example": "I’ve found it easier to recognise a style from its details ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше впізнавати стиль за деталями."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The older a building is, the more curious I am about its past.",
+      "translation": "Що старіша будівля, то більше мене цікавить її минуле."
+    },
+    {
+      "example": "The more often I walk through the old town, the more architectural details I spot.",
+      "translation": "Що частіше я гуляю старим містом, то більше архітектурних деталей помічаю."
+    },
+    {
+      "example": "The longer a house stands empty, the more repairs it needs.",
+      "translation": "Що довше будинок стоїть порожнім, то більше ремонту він потребує."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have joined a walking tour, but the idea never crossed my mind.",
+      "translation": "Я міг би долучатися до пішохідної екскурсії, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me recognise a style from its details.",
+      "translation": "Я міг би попросити когось допомогти мені впізнавати стиль за деталями."
+    },
+    {
+      "example": "I could have chosen to photograph historic buildings, but I decided against it.",
+      "translation": "Я міг би фотографувати історичні будівлі, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely walk past an old house unless I have a good reason to.",
+      "translation": "Я рідко проходжу повз старий будинок, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to take a guided tour of the old theatre unless I make time for it.",
+      "translation": "Мені не вдасться піти на екскурсію старим театром, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually read a sign about the building’s history.",
+      "translation": "Якщо я не поспішаю, то зазвичай читаю табличку про історію будівлі."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to take a guided tour of the old theatre rather than wait another year.",
+      "translation": "Я волів би піти на екскурсію старим театром, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to photograph historic buildings rather than spend all day watching videos about it.",
+      "translation": "Я волів би фотографувати історичні будівлі, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to recognise a style from its details rather than rely on someone else.",
+      "translation": "Я волів би навчитися впізнавати стиль за деталями, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of reading a sign about the building’s history.",
+      "translation": "Мені знадобився час, щоб виробити звичку читати табличку про історію будівлі."
+    },
+    {
+      "example": "It took me a few tries to learn how to recognise a style from its details.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися впізнавати стиль за деталями."
+    },
+    {
+      "example": "It took me a while to decide whether to photograph historic buildings.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто фотографувати історичні будівлі."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to recognise a style from its details, I’d still need help with it today.",
+      "translation": "Якби я не навчився впізнавати стиль за деталями, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to recognise a style from its details earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився впізнавати стиль за деталями, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to photograph historic buildings now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб фотографувати історичні будівлі, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having joined a walking tour more than once.",
+      "translation": "Не пригадую, щоб мені доводилося долучатися до пішохідної екскурсії більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to take a guided tour of the old theatre before that.",
+      "translation": "Не пригадую, щоб до того я пробував піти на екскурсію старим театром."
+    },
+    {
+      "example": "I don’t recall having ever been asked to show a visitor an old street.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили показувати гостеві стару вулицю."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, original windows are supposed to be restored by hand.",
+      "translation": "Наскільки я знаю, за правилами оригінальні вікна реставрують вручну."
+    },
+    {
+      "example": "Historic buildings are supposed to be protected by law, at least in theory.",
+      "translation": "Принаймні за задумом, історичні будівлі охороняють законом."
+    },
+    {
+      "example": "I’m told guided tours are supposed to be offered at weekends.",
+      "translation": "Мені кажуть, що за правилами екскурсії з гідом пропонують на вихідних."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to recognise a style from its details over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало впізнавати стиль за деталями."
+    },
+    {
+      "example": "What struck me was how little time it took to show a visitor an old street.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб показувати гостеві стару вулицю."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to recognise a style from its details.",
+      "translation": "Мене вразило, як швидко мій друг навчився впізнавати стиль за деталями."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of showing a visitor an old street.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся показувати гостеві стару вулицю."
+    },
+    {
+      "example": "However tired I am, I still try to read a sign about the building’s history.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся читати табличку про історію будівлі."
+    },
+    {
+      "example": "However tempting it is to join a walking tour, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться долучатися до пішохідної екскурсії, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to recognise a style from its details.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти впізнавати стиль за деталями."
+    },
+    {
+      "example": "Only recently have I had the chance to take a guided tour of the old theatre.",
+      "translation": "Лише нещодавно мені випала нагода піти на екскурсію старим театром."
+    },
+    {
+      "example": "Only recently have I got into the habit of walking through the old town.",
+      "translation": "Лише нещодавно я взяв за звичку гуляти старим містом."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to show a visitor an old street.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб показувати гостеві стару вулицю."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to take a guided tour of the old theatre last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би піти на екскурсію старим театром."
+    },
+    {
+      "example": "Had someone shown me how to recognise a style from its details, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як впізнавати стиль за деталями, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest reading a sign about the building’s history.",
+      "translation": "Якби в мене попросили поради, я б запропонував читати табличку про історію будівлі."
+    },
+    {
+      "example": "If given the opportunity, I’d love to take a guided tour of the old theatre.",
+      "translation": "Якби випала нагода, я б залюбки спробував піти на екскурсію старим театром."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to recognise a style from its details.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися впізнавати стиль за деталями."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to take a guided tour of the old theatre, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б піти на екскурсію старим театром, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to photograph historic buildings more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше фотографувати історичні будівлі, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to recognise a style from its details, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти впізнавати стиль за деталями, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to read a sign about the building’s history when you’re in a rush.",
+      "translation": "Дивно, як легко забути читати табличку про історію будівлі, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I walk through the old town these days.",
+      "translation": "Цікаво, як часто я тепер гуляю старим містом."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to recognise a style from its details with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше впізнавати стиль за деталями, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after our old theatre reopened that I began to appreciate how important it is to read a sign about the building’s history.",
+      "translation": "Лише після того, як наш старий театр знову відкрився, я почав розуміти, наскільки важливо читати табличку про історію будівлі."
+    },
+    {
+      "example": "It was back when our old theatre reopened that I first thought about taking a guided tour of the old theatre.",
+      "translation": "Саме тоді, коли наш старий театр знову відкрився, я вперше замислився над тим, щоб піти на екскурсію старим театром."
+    },
+    {
+      "example": "It was only last year that I finally got to photograph historic buildings.",
+      "translation": "Лише торік мені нарешті випала нагода фотографувати історичні будівлі."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "The builders appear to have kept the original brickwork.",
+      "translation": "Схоже, будівельники зберегли оригінальну цегляну кладку."
+    },
+    {
+      "example": "I seem to have got into the habit of walking through the old town without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку гуляти старим містом."
+    },
+    {
+      "example": "My friend appears to have found a way to recognise a style from its details without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб впізнавати стиль за деталями без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was read a sign about the building’s history.",
+      "translation": "Зрештою мені треба було лише читати табличку про історію будівлі."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to recognise a style from its details.",
+      "translation": "Мені треба було лише попросити когось показати, як впізнавати стиль за деталями."
+    },
+    {
+      "example": "All I had to do was find out whether I could photograph historic buildings.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я фотографувати історичні будівлі."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to recognise a style from its details myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував впізнавати стиль за деталями, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until our old theatre reopened did I seriously consider taking a guided tour of the old theatre.",
+      "translation": "Лише коли наш старий театр знову відкрився, я всерйоз замислився над тим, щоб піти на екскурсію старим театром."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I walk past an old house.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто проходжу повз старий будинок."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether original windows are still restored by hand.",
+      "translation": "Не можу сказати напевно, чи оригінальні вікна досі реставрують вручну."
+    },
+    {
+      "example": "I can’t say whether historic buildings are always protected by law.",
+      "translation": "Не можу сказати, чи завжди історичні будівлі охороняють законом."
+    },
+    {
+      "example": "I can’t say for sure whether guided tours are offered at weekends here as well.",
+      "translation": "Не можу сказати напевно, чи тут також екскурсії з гідом пропонують на вихідних."
+    }
+  ]
+}

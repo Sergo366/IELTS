@@ -1,15 +1,4 @@
-.content.speaking-content--vocabulary {
-  max-width: none;
-}
-
-.speaking-practice-grid {
-  display: grid;
-  gap: 20px;
-  grid-template-columns: minmax(0, 1fr);
-  min-width: 0;
-}
-
-.band-vocabulary {
+.band-practice {
   min-width: 0;
   border: 1px solid var(--line);
   border-radius: 16px;
@@ -17,20 +6,20 @@
   background: #fff;
 }
 
-.band-vocabulary h2 {
+.band-practice h2 {
   margin: 0;
   font-size: clamp(20px, 3vw, 26px);
   letter-spacing: -.025em;
 }
 
-.band-vocabulary__intro {
+.band-practice__intro {
   margin: 8px 0 16px;
   color: #4b6257;
   font-size: 14px;
   line-height: 1.5;
 }
 
-.band-vocabulary__tabs {
+.band-practice__tabs {
   display: flex;
   flex-wrap: wrap;
   gap: 5px;
@@ -39,7 +28,7 @@
   background: #edf2e9;
 }
 
-.band-vocabulary__tabs button {
+.band-practice__tabs button {
   flex: 1 0 29px;
   padding: 7px 4px;
   border: 0;
@@ -51,16 +40,16 @@
   font-weight: 650;
 }
 
-.band-vocabulary__tabs button:hover {
+.band-practice__tabs button:hover {
   background: #dcebdd;
 }
 
-.band-vocabulary__tabs button[aria-selected="true"] {
+.band-practice__tabs button[aria-selected="true"] {
   color: white;
   background: #165742;
 }
 
-.band-vocabulary__panel ul {
+.band-practice__panel ul {
   display: grid;
   gap: 7px;
   margin: 15px 0 0;
@@ -68,7 +57,7 @@
   list-style: none;
 }
 
-.band-vocabulary__panel details {
+.band-practice__panel details {
   border: 1px solid #e8eee7;
   border-radius: 8px;
   background: #f7f9f6;
@@ -76,38 +65,38 @@
   line-height: 1.45;
 }
 
-.band-vocabulary__panel summary {
+.band-practice__panel summary {
   padding: 10px 12px;
   border-radius: 8px;
   cursor: pointer;
   font-weight: 600;
 }
 
-.band-vocabulary__panel summary::marker {
+.band-practice__panel summary::marker {
   color: #165742;
 }
 
-.band-vocabulary__panel details[open] {
+.band-practice__panel details[open] {
   border-color: #c9ded1;
   background: #fff;
 }
 
-.band-vocabulary__definition {
+.band-practice__definition {
   margin: 0;
   padding: 0 12px 12px;
 }
 
-.band-vocabulary__definition dt {
+.band-practice__definition dt {
   margin-top: 6px;
   color: #4b6257;
   font-size: 12px;
   font-weight: 700;
 }
 
-.band-vocabulary__definition dd {
+.band-practice__definition dd {
   margin: 2px 0 9px;
 }
 
-.band-vocabulary__definition dd:last-child {
+.band-practice__definition dd:last-child {
   margin-bottom: 0;
 }

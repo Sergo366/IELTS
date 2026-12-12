@@ -1,10 +1,12 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Navigate, useParams } from 'react-router-dom';
 import { speakingParts } from '../../entities/speaking';
+import { TargetBandGrammar } from '../../features/target-band-grammar';
 import { TargetBandVocabulary } from '../../features/target-band-vocabulary';
 import { speakingPath, speakingRoute } from '../../shared/config/routes';
 import { SectionsMenu, TopicMenu } from '../../widgets/speaking-navigation';
 import { Practice } from './Practice';
+import './styles.css';
 
 export function SpeakingPage() {
   const { partSlug, id } = useParams();
@@ -12,6 +14,8 @@ export function SpeakingPage() {
   const bank = speakingParts[part]?.bank;
   const entry = bank?.find(candidate => candidate.id === id);
   const partLabel = bank ? `Part ${part}` : 'Speaking';
+  const [menuOpen, setMenuOpen] = useState(true);
+  const menuLabel = `${menuOpen ? 'Hide' : 'Show'} ${part === 1 ? 'topics' : 'cue cards'}`;
   const main = useRef(null);
 
   useEffect(() => {
@@ -28,7 +32,26 @@ export function SpeakingPage() {
   return (
     <div className={bank ? 'app-layout' : 'app-layout app-layout--start'}>
       <SectionsMenu part={part} entry={entry} />
-      {bank && <TopicMenu key={part === 1 ? 'topics' : 'cards'} part={part} bank={bank} entry={entry} />}
+      {bank && (
+        <div className="topic-panel" data-open={menuOpen}>
+          <button
+            type="button"
+            className="practice-control topic-toggle"
+            aria-label={menuLabel}
+            title={menuLabel}
+            aria-controls="topic-menu"
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen(open => !open)}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m15 6-6 6 6 6" />
+            </svg>
+          </button>
+          <div className="topic-clip" inert={!menuOpen}>
+            <TopicMenu key={part === 1 ? 'topics' : 'cards'} part={part} bank={bank} entry={entry} />
+          </div>
+        </div>
+      )}
       <main ref={main}>
         <div className={entry ? 'content speaking-content--vocabulary' : 'content'}>
           <p className="eyebrow">IELTS SPEAKING PRACTICE</p>
@@ -37,8 +60,11 @@ export function SpeakingPage() {
           ) : <h1>{partLabel}</h1>}
           {entry ? (
             <div className="speaking-practice-grid">
-              <Practice part={part} entry={entry} />
-              <TargetBandVocabulary vocabularyKey={entry.vocabularyKey} />
+              <Practice key={`${part}-${entry.id}`} part={part} entry={entry} />
+              <div className="speaking-study-cards">
+                <TargetBandVocabulary vocabularyKey={entry.vocabularyKey} />
+                {part === 1 && <TargetBandGrammar topicId={entry.id} />}
+              </div>
             </div>
           ) : <p id="selection-hint">{hint}</p>}
         </div>

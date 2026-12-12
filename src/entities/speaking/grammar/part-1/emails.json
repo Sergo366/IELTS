@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve asked for a quick reply before, but only once or twice.",
+      "translation": "Мені вже доводилося просити швидко відповісти, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to set up automatic filters for my inbox.",
+      "translation": "Нарешті мені випала нагода налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "I’ve always wanted to schedule emails in advance.",
+      "translation": "Я завжди хотів планувати надсилання листів заздалегідь."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually check my inbox.",
+      "translation": "Зазвичай я перевіряю вхідні листи."
+    },
+    {
+      "example": "I often check my email these days.",
+      "translation": "Останнім часом я часто перевіряю пошту."
+    },
+    {
+      "example": "I hardly ever check my inbox these days.",
+      "translation": "Останнім часом я майже ніколи не перевіряю вхідні листи."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to send a short email, but I don’t anymore.",
+      "translation": "Раніше я мав звичку надсилати короткий електронний лист, але тепер уже ні."
+    },
+    {
+      "example": "I used to schedule emails in advance quite regularly.",
+      "translation": "Раніше я мав звичку регулярно планувати надсилання листів заздалегідь."
+    },
+    {
+      "example": "I never used to read a message twice until recently.",
+      "translation": "Ще донедавна я не мав звички двічі перечитувати повідомлення."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to set up automatic filters for my inbox when I get the chance.",
+      "translation": "За першої нагоди я планую налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "I’m going to check the attachment before sending next time.",
+      "translation": "Наступного разу я збираюся перевіряти вкладення перед відправленням."
+    },
+    {
+      "example": "My sister’s going to schedule emails in advance this summer.",
+      "translation": "Цього літа моя сестра збирається планувати надсилання листів заздалегідь."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I read a message twice, I catch more typos.",
+      "translation": "Якщо я двічі перечитую повідомлення, я помічаю більше друкарських помилок."
+    },
+    {
+      "example": "If I have a bit of free time, I usually check my email.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай перевіряю пошту."
+    },
+    {
+      "example": "If I check my inbox too often, I get tired of it.",
+      "translation": "Якщо я надто часто перевіряю вхідні листи, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m checking my inbox more often these days.",
+      "translation": "Останнім часом я частіше перевіряю вхідні листи."
+    },
+    {
+      "example": "I’m checking my email less often this month.",
+      "translation": "Цього місяця я рідше перевіряю пошту."
+    },
+    {
+      "example": "I’m trying to schedule emails in advance more often this year.",
+      "translation": "Цього року я намагаюся частіше планувати надсилання листів заздалегідь."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind sending a file to a colleague now and then.",
+      "translation": "Я не проти час від часу надсилати файл колезі."
+    },
+    {
+      "example": "I don’t mind sending a short email as long as I’m not rushed.",
+      "translation": "Я не проти надсилати короткий електронний лист, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind scheduling emails in advance, but he prefers other things.",
+      "translation": "Мій брат не проти планувати надсилання листів заздалегідь, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to ask for a quick reply, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода просити швидко відповісти, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll set up automatic filters for my inbox.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "If you show me how to get back to someone promptly, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як оперативно відповідати, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to set up automatic filters for my inbox at some point.",
+      "translation": "Колись я планую налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "I plan to schedule emails in advance again next month.",
+      "translation": "Наступного місяця я планую знову планувати надсилання листів заздалегідь."
+    },
+    {
+      "example": "I plan to ask for a quick reply before the end of the month.",
+      "translation": "До кінця місяця я планую просити швидко відповісти."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might delete junk mail next time.",
+      "translation": "Можливо, наступного разу я вирішу видаляти спам."
+    },
+    {
+      "example": "I might set up automatic filters for my inbox this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "I might try to schedule emails in advance again soon.",
+      "translation": "Можливо, невдовзі я знову спробую планувати надсилання листів заздалегідь."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been checking my inbox a lot lately.",
+      "translation": "Останнім часом я часто перевіряю вхідні листи."
+    },
+    {
+      "example": "I’ve been checking my email more often since last month.",
+      "translation": "З минулого місяця я частіше перевіряю пошту."
+    },
+    {
+      "example": "We’ve been talking about setting up automatic filters for my inbox for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб налаштувати автоматичні фільтри для вхідних листів."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to get back to someone promptly.",
+      "translation": "Я досі намагаюся зрозуміти, як оперативно відповідати."
+    },
+    {
+      "example": "My friend showed me how to check the attachment before sending.",
+      "translation": "Друг показав мені, як перевіряти вкладення перед відправленням."
+    },
+    {
+      "example": "I’ve been looking up how to keep track of an email thread.",
+      "translation": "Останнім часом я шукаю інформацію про те, як стежити за ланцюжком листування."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d set up automatic filters for my inbox.",
+      "translation": "Якби в мене була нагода, я б спробував налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "If I had more free time, I’d schedule emails in advance more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би планувати надсилання листів заздалегідь."
+    },
+    {
+      "example": "I’d find it easier to get back to someone promptly if someone showed me how.",
+      "translation": "Мені було б легше оперативно відповідати, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Checking my inbox has become second nature to me.",
+      "translation": "Я вже звик перевіряти вхідні листи і роблю це автоматично."
+    },
+    {
+      "example": "Checking my email has become a habit of mine.",
+      "translation": "Я взяв за звичку перевіряти пошту."
+    },
+    {
+      "example": "Scheduling emails in advance is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати планувати надсилання листів заздалегідь."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to keep track of an email thread.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся стежити за ланцюжком листування."
+    },
+    {
+      "example": "Whenever I check my email, I notice something new.",
+      "translation": "Щоразу, коли я перевіряю пошту, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I check my inbox, I think of my dad.",
+      "translation": "Щоразу, коли я перевіряю вхідні листи, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Urgent emails are usually flagged automatically.",
+      "translation": "Термінові листи зазвичай автоматично позначають."
+    },
+    {
+      "example": "Attachments are scanned automatically.",
+      "translation": "Вкладення сканують автоматично."
+    },
+    {
+      "example": "Newsletters are generally sent every Friday.",
+      "translation": "Інформаційні розсилки зазвичай надсилають щоп’ятниці."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to set up automatic filters for my inbox.",
+      "translation": "До того я навіть не пробував налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "Before that, I’d never had a reason to check the attachment before sending.",
+      "translation": "До того в мене не було причин перевіряти вкладення перед відправленням."
+    },
+    {
+      "example": "Before that, I’d never thought of scheduling emails in advance.",
+      "translation": "До того мені навіть не спадало на думку планувати надсилання листів заздалегідь."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to sending a short email, so it feels quite natural.",
+      "translation": "Я звик надсилати короткий електронний лист, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to checking my inbox.",
+      "translation": "Я досі не звик перевіряти вхідні листи."
+    },
+    {
+      "example": "My friends are used to scheduling emails in advance, but I’m not.",
+      "translation": "Мої друзі звикли планувати надсилання листів заздалегідь, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I check my inbox, which is a habit I picked up years ago.",
+      "translation": "Я перевіряю вхідні листи — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often check my email, which my friends find surprising.",
+      "translation": "Я часто перевіряю пошту, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to set up automatic filters for my inbox, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду налаштувати автоматичні фільтри для вхідних листів, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to delete junk mail.",
+      "translation": "Іноді я просто надто втомлений, щоб видаляти спам."
+    },
+    {
+      "example": "I was too busy to ask for a quick reply last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу просити швидко відповісти."
+    },
+    {
+      "example": "My evenings are usually too short to schedule emails in advance as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб планувати надсилання листів заздалегідь так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to keep track of an email thread sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би стежити за ланцюжком листування."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to set up automatic filters for my inbox.",
+      "translation": "Якби я мав більше часу, то зміг би налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to get back to someone promptly.",
+      "translation": "Я б менше хвилювався, якби знав, як оперативно відповідати."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could get back to someone promptly more easily.",
+      "translation": "Хотілося б, щоб мені було легше оперативно відповідати."
+    },
+    {
+      "example": "I wish I could set up automatic filters for my inbox this year.",
+      "translation": "Хотілося б мати змогу налаштувати автоматичні фільтри для вхідних листів цього року."
+    },
+    {
+      "example": "Sometimes I wish I could schedule emails in advance as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу планувати надсилання листів заздалегідь так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to keep track of an email thread.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся стежити за ланцюжком листування."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually check my email.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай перевіряю пошту."
+    },
+    {
+      "example": "I still try to read a message twice even though I sometimes forget.",
+      "translation": "Я все одно намагаюся двічі перечитувати повідомлення, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on asking for a quick reply.",
+      "translation": "Спочатку мені не дуже хотілося просити швидко відповісти."
+    },
+    {
+      "example": "My friends are really keen on scheduling emails in advance.",
+      "translation": "Мої друзі дуже люблять планувати надсилання листів заздалегідь."
+    },
+    {
+      "example": "I’m not particularly keen on sending a short email anymore.",
+      "translation": "Мені вже не дуже подобається надсилати короткий електронний лист."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I started managing a team, I’ve been more inclined to read a message twice.",
+      "translation": "Відтоді як я почав керувати командою, я частіше намагаюся двічі перечитувати повідомлення."
+    },
+    {
+      "example": "Ever since I started managing a team, I’ve wanted to set up automatic filters for my inbox.",
+      "translation": "Відтоді як я почав керувати командою, я хочу налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "I’ve found it easier to get back to someone promptly ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше оперативно відповідати."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The shorter my emails are, the faster people reply.",
+      "translation": "Що коротші мої листи, то швидше люди відповідають."
+    },
+    {
+      "example": "The more often I check my email, the harder it is to focus.",
+      "translation": "Що частіше я перевіряю пошту, то важче зосередитися."
+    },
+    {
+      "example": "The clearer the subject line, the easier it is to find an email.",
+      "translation": "Що зрозуміліша тема листа, то легше його знайти."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have asked for a quick reply, but the idea never crossed my mind.",
+      "translation": "Я міг би просити швидко відповісти, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me get back to someone promptly.",
+      "translation": "Я міг би попросити когось допомогти мені оперативно відповідати."
+    },
+    {
+      "example": "I could have chosen to schedule emails in advance, but I decided against it.",
+      "translation": "Я міг би планувати надсилання листів заздалегідь, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely check my inbox unless I have a good reason to.",
+      "translation": "Я рідко перевіряю вхідні листи, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to set up automatic filters for my inbox unless I make time for it.",
+      "translation": "Мені не вдасться налаштувати автоматичні фільтри для вхідних листів, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually read a message twice.",
+      "translation": "Якщо я не поспішаю, то зазвичай двічі перечитую повідомлення."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to set up automatic filters for my inbox rather than wait another year.",
+      "translation": "Я волів би налаштувати автоматичні фільтри для вхідних листів, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to schedule emails in advance rather than spend all day watching videos about it.",
+      "translation": "Я волів би планувати надсилання листів заздалегідь, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to get back to someone promptly rather than rely on someone else.",
+      "translation": "Я волів би навчитися оперативно відповідати, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of reading a message twice.",
+      "translation": "Мені знадобився час, щоб виробити звичку двічі перечитувати повідомлення."
+    },
+    {
+      "example": "It took me a few tries to learn how to get back to someone promptly.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися оперативно відповідати."
+    },
+    {
+      "example": "It took me a while to decide whether to schedule emails in advance.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто планувати надсилання листів заздалегідь."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to get back to someone promptly, I’d still need help with it today.",
+      "translation": "Якби я не навчився оперативно відповідати, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to get back to someone promptly earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився оперативно відповідати, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to schedule emails in advance now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб планувати надсилання листів заздалегідь, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having asked for a quick reply more than once.",
+      "translation": "Не пригадую, щоб мені доводилося просити швидко відповісти більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to set up automatic filters for my inbox before that.",
+      "translation": "Не пригадую, щоб до того я пробував налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "I don’t recall having ever been asked to check the attachment before sending.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили перевіряти вкладення перед відправленням."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, urgent emails are supposed to be flagged automatically.",
+      "translation": "Наскільки я знаю, за правилами термінові листи автоматично позначають."
+    },
+    {
+      "example": "Attachments are supposed to be scanned automatically, at least in theory.",
+      "translation": "Принаймні за задумом, вкладення сканують автоматично."
+    },
+    {
+      "example": "I’m told newsletters are supposed to be sent every Friday.",
+      "translation": "Мені кажуть, що за правилами інформаційні розсилки надсилають щоп’ятниці."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to get back to someone promptly over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало оперативно відповідати."
+    },
+    {
+      "example": "What struck me was how little time it took to check the attachment before sending.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб перевіряти вкладення перед відправленням."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to get back to someone promptly.",
+      "translation": "Мене вразило, як швидко мій друг навчився оперативно відповідати."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of checking the attachment before sending.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся перевіряти вкладення перед відправленням."
+    },
+    {
+      "example": "However tired I am, I still try to read a message twice.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся двічі перечитувати повідомлення."
+    },
+    {
+      "example": "However tempting it is to ask for a quick reply, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться просити швидко відповісти, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to get back to someone promptly.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти оперативно відповідати."
+    },
+    {
+      "example": "Only recently have I had the chance to set up automatic filters for my inbox.",
+      "translation": "Лише нещодавно мені випала нагода налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "Only recently have I got into the habit of checking my email.",
+      "translation": "Лише нещодавно я взяв за звичку перевіряти пошту."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to check the attachment before sending.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб перевіряти вкладення перед відправленням."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to set up automatic filters for my inbox last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "Had someone shown me how to get back to someone promptly, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як оперативно відповідати, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest reading a message twice.",
+      "translation": "Якби в мене попросили поради, я б запропонував двічі перечитувати повідомлення."
+    },
+    {
+      "example": "If given the opportunity, I’d love to set up automatic filters for my inbox.",
+      "translation": "Якби випала нагода, я б залюбки спробував налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to get back to someone promptly.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися оперативно відповідати."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to set up automatic filters for my inbox, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б налаштувати автоматичні фільтри для вхідних листів, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to schedule emails in advance more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше планувати надсилання листів заздалегідь, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to get back to someone promptly, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти оперативно відповідати, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to read a message twice when you’re in a rush.",
+      "translation": "Дивно, як легко забути двічі перечитувати повідомлення, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I check my email these days.",
+      "translation": "Цікаво, як часто я тепер перевіряю пошту."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to get back to someone promptly with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше оперативно відповідати, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I started managing a team that I began to appreciate how important it is to read a message twice.",
+      "translation": "Лише після того, як я почав керувати командою, я почав розуміти, наскільки важливо двічі перечитувати повідомлення."
+    },
+    {
+      "example": "It was back when I started managing a team that I first thought about setting up automatic filters for my inbox.",
+      "translation": "Саме тоді, коли я почав керувати командою, я вперше замислився над тим, щоб налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "It was only last year that I finally got to schedule emails in advance.",
+      "translation": "Лише торік мені нарешті випала нагода планувати надсилання листів заздалегідь."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "My reply seems to have ended up in her spam folder.",
+      "translation": "Схоже, моя відповідь потрапила до її папки зі спамом."
+    },
+    {
+      "example": "I seem to have got into the habit of checking my email without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку перевіряти пошту."
+    },
+    {
+      "example": "My friend appears to have found a way to get back to someone promptly without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб оперативно відповідати без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was read a message twice.",
+      "translation": "Зрештою мені треба було лише двічі перечитувати повідомлення."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to get back to someone promptly.",
+      "translation": "Мені треба було лише попросити когось показати, як оперативно відповідати."
+    },
+    {
+      "example": "All I had to do was find out whether I could schedule emails in advance.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я планувати надсилання листів заздалегідь."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to get back to someone promptly myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував оперативно відповідати, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I started managing a team did I seriously consider setting up automatic filters for my inbox.",
+      "translation": "Лише коли я почав керувати командою, я всерйоз замислився над тим, щоб налаштувати автоматичні фільтри для вхідних листів."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I check my inbox.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто перевіряю вхідні листи."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether urgent emails are still flagged automatically.",
+      "translation": "Не можу сказати напевно, чи термінові листи досі автоматично позначають."
+    },
+    {
+      "example": "I can’t say whether attachments are always scanned automatically.",
+      "translation": "Не можу сказати, чи завжди вкладення сканують автоматично."
+    },
+    {
+      "example": "I can’t say for sure whether newsletters are sent every Friday here as well.",
+      "translation": "Не можу сказати напевно, чи тут також інформаційні розсилки надсилають щоп’ятниці."
+    }
+  ]
+}

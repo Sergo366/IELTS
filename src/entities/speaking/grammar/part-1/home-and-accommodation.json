@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had people over before, but only once or twice.",
+      "translation": "Мені вже доводилося запрошувати гостей, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to rent a place of my own.",
+      "translation": "Нарешті мені випала нагода винайняти власне житло."
+    },
+    {
+      "example": "I’ve always wanted to share a flat with friends.",
+      "translation": "Я завжди хотів ділити квартиру з друзями."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually walk to the shops.",
+      "translation": "Зазвичай я ходжу до магазинів пішки."
+    },
+    {
+      "example": "I often open the windows these days.",
+      "translation": "Останнім часом я часто відчиняю вікна."
+    },
+    {
+      "example": "I hardly ever walk to the shops these days.",
+      "translation": "Останнім часом я майже ніколи не ходжу до магазинів пішки."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to share a kitchen, but I don’t anymore.",
+      "translation": "Раніше я мав звичку користуватися спільною кухнею, але тепер уже ні."
+    },
+    {
+      "example": "I used to share a flat with friends quite regularly.",
+      "translation": "Раніше я мав звичку регулярно ділити квартиру з друзями."
+    },
+    {
+      "example": "I never used to keep my room tidy until recently.",
+      "translation": "Ще донедавна я не мав звички підтримувати порядок у кімнаті."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to rent a place of my own when I get the chance.",
+      "translation": "За першої нагоди я планую винайняти власне житло."
+    },
+    {
+      "example": "I’m going to store things under the bed next time.",
+      "translation": "Наступного разу я збираюся зберігати речі під ліжком."
+    },
+    {
+      "example": "My sister’s going to share a flat with friends this summer.",
+      "translation": "Цього літа моя сестра збирається ділити квартиру з друзями."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I keep my room tidy, I feel more relaxed at home.",
+      "translation": "Якщо я підтримую порядок у кімнаті, я почуваюся спокійніше вдома."
+    },
+    {
+      "example": "If I have a bit of free time, I usually open the windows.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай відчиняю вікна."
+    },
+    {
+      "example": "If I walk to the shops too often, I get tired of it.",
+      "translation": "Якщо я надто часто ходжу до магазинів пішки, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m walking to the shops more often these days.",
+      "translation": "Останнім часом я частіше ходжу до магазинів пішки."
+    },
+    {
+      "example": "I’m opening the windows less often this month.",
+      "translation": "Цього місяця я рідше відчиняю вікна."
+    },
+    {
+      "example": "I’m trying to share a flat with friends more often this year.",
+      "translation": "Цього року я намагаюся частіше ділити квартиру з друзями."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind sharing a kitchen now and then.",
+      "translation": "Я не проти час від часу користуватися спільною кухнею."
+    },
+    {
+      "example": "I don’t mind sharing a kitchen as long as I’m not rushed.",
+      "translation": "Я не проти користуватися спільною кухнею, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind sharing a flat with friends, but he prefers other things.",
+      "translation": "Мій брат не проти ділити квартиру з друзями, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to have people over, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода запрошувати гостей, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll rent a place of my own.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую винайняти власне житло."
+    },
+    {
+      "example": "If you show me how to make the most of a small space, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як максимально використовувати невеликий простір, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to rent a place of my own at some point.",
+      "translation": "Колись я планую винайняти власне житло."
+    },
+    {
+      "example": "I plan to share a flat with friends again next month.",
+      "translation": "Наступного місяця я планую знову ділити квартиру з друзями."
+    },
+    {
+      "example": "I plan to have people over before the end of the month.",
+      "translation": "До кінця місяця я планую запрошувати гостей."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might make room for guests next time.",
+      "translation": "Можливо, наступного разу я вирішу звільняти місце для гостей."
+    },
+    {
+      "example": "I might rent a place of my own this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі винайняти власне житло."
+    },
+    {
+      "example": "I might try to share a flat with friends again soon.",
+      "translation": "Можливо, невдовзі я знову спробую ділити квартиру з друзями."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been walking to the shops a lot lately.",
+      "translation": "Останнім часом я часто ходжу до магазинів пішки."
+    },
+    {
+      "example": "I’ve been opening the windows more often since last month.",
+      "translation": "З минулого місяця я частіше відчиняю вікна."
+    },
+    {
+      "example": "We’ve been talking about renting a place of my own for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб винайняти власне житло."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to make the most of a small space.",
+      "translation": "Я досі намагаюся зрозуміти, як максимально використовувати невеликий простір."
+    },
+    {
+      "example": "My friend showed me how to store things under the bed.",
+      "translation": "Друг показав мені, як зберігати речі під ліжком."
+    },
+    {
+      "example": "I’ve been looking up how to decorate on a budget.",
+      "translation": "Останнім часом я шукаю інформацію про те, як облаштовувати оселю з невеликим бюджетом."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d rent a place of my own.",
+      "translation": "Якби в мене була нагода, я б спробував винайняти власне житло."
+    },
+    {
+      "example": "If I had more free time, I’d share a flat with friends more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би ділити квартиру з друзями."
+    },
+    {
+      "example": "I’d find it easier to make the most of a small space if someone showed me how.",
+      "translation": "Мені було б легше максимально використовувати невеликий простір, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Walking to the shops has become second nature to me.",
+      "translation": "Я вже звик ходити до магазинів пішки і роблю це автоматично."
+    },
+    {
+      "example": "Opening the windows has become a habit of mine.",
+      "translation": "Я взяв за звичку відчиняти вікна."
+    },
+    {
+      "example": "Sharing a flat with friends is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати ділити квартиру з друзями."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to decorate on a budget.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся облаштовувати оселю з невеликим бюджетом."
+    },
+    {
+      "example": "Whenever I open the windows, I notice something new.",
+      "translation": "Щоразу, коли я відчиняю вікна, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I walk to the shops, I think of my dad.",
+      "translation": "Щоразу, коли я ходжу до магазинів пішки, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Utility bills are usually split equally.",
+      "translation": "Рахунки за комунальні послуги зазвичай ділять порівну."
+    },
+    {
+      "example": "Repairs are handled by the landlord.",
+      "translation": "Ремонтом займається власник."
+    },
+    {
+      "example": "Rooms are generally rented out separately.",
+      "translation": "Кімнати зазвичай здають окремо."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to rent a place of my own.",
+      "translation": "До того я навіть не пробував винайняти власне житло."
+    },
+    {
+      "example": "Before that, I’d never had a reason to store things under the bed.",
+      "translation": "До того в мене не було причин зберігати речі під ліжком."
+    },
+    {
+      "example": "Before that, I’d never thought of sharing a flat with friends.",
+      "translation": "До того мені навіть не спадало на думку ділити квартиру з друзями."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to sharing a kitchen, so it feels quite natural.",
+      "translation": "Я звик користуватися спільною кухнею, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to walking to the shops.",
+      "translation": "Я досі не звик ходити до магазинів пішки."
+    },
+    {
+      "example": "My friends are used to sharing a flat with friends, but I’m not.",
+      "translation": "Мої друзі звикли ділити квартиру з друзями, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I walk to the shops, which is a habit I picked up years ago.",
+      "translation": "Я ходжу до магазинів пішки — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often open the windows, which my friends find surprising.",
+      "translation": "Я часто відчиняю вікна, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to rent a place of my own, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду винайняти власне житло, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to make room for guests.",
+      "translation": "Іноді я просто надто втомлений, щоб звільняти місце для гостей."
+    },
+    {
+      "example": "I was too busy to have people over last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу запрошувати гостей."
+    },
+    {
+      "example": "My evenings are usually too short to share a flat with friends as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб ділити квартиру з друзями так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to decorate on a budget sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би облаштовувати оселю з невеликим бюджетом."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to rent a place of my own.",
+      "translation": "Якби я мав більше часу, то зміг би винайняти власне житло."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to make the most of a small space.",
+      "translation": "Я б менше хвилювався, якби знав, як максимально використовувати невеликий простір."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could make the most of a small space more easily.",
+      "translation": "Хотілося б, щоб мені було легше максимально використовувати невеликий простір."
+    },
+    {
+      "example": "I wish I could rent a place of my own this year.",
+      "translation": "Хотілося б мати змогу винайняти власне житло цього року."
+    },
+    {
+      "example": "Sometimes I wish I could share a flat with friends as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу ділити квартиру з друзями так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to decorate on a budget.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся облаштовувати оселю з невеликим бюджетом."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually open the windows.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай відчиняю вікна."
+    },
+    {
+      "example": "I still try to keep my room tidy even though I sometimes forget.",
+      "translation": "Я все одно намагаюся підтримувати порядок у кімнаті, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on having people over.",
+      "translation": "Спочатку мені не дуже хотілося запрошувати гостей."
+    },
+    {
+      "example": "My friends are really keen on sharing a flat with friends.",
+      "translation": "Мої друзі дуже люблять ділити квартиру з друзями."
+    },
+    {
+      "example": "I’m not particularly keen on sharing a kitchen anymore.",
+      "translation": "Мені вже не дуже подобається користуватися спільною кухнею."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I moved into a shared flat, I’ve been more inclined to keep my room tidy.",
+      "translation": "Відтоді як я переїхав у спільну квартиру, я частіше намагаюся підтримувати порядок у кімнаті."
+    },
+    {
+      "example": "Ever since I moved into a shared flat, I’ve wanted to rent a place of my own.",
+      "translation": "Відтоді як я переїхав у спільну квартиру, я хочу винайняти власне житло."
+    },
+    {
+      "example": "I’ve found it easier to make the most of a small space ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше максимально використовувати невеликий простір."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The less furniture I have, the bigger my flat feels.",
+      "translation": "Що менше в мене меблів, то просторішою здається квартира."
+    },
+    {
+      "example": "The more often I open the windows, the fresher the flat smells.",
+      "translation": "Що частіше я відчиняю вікна, то свіжіше пахне у квартирі."
+    },
+    {
+      "example": "The higher the rent, the less I can save.",
+      "translation": "Що вища орендна плата, то менше я можу заощадити."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have had people over, but the idea never crossed my mind.",
+      "translation": "Я міг би запрошувати гостей, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me make the most of a small space.",
+      "translation": "Я міг би попросити когось допомогти мені максимально використовувати невеликий простір."
+    },
+    {
+      "example": "I could have chosen to share a flat with friends, but I decided against it.",
+      "translation": "Я міг би ділити квартиру з друзями, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely walk to the shops unless I have a good reason to.",
+      "translation": "Я рідко ходжу до магазинів пішки, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to rent a place of my own unless I make time for it.",
+      "translation": "Мені не вдасться винайняти власне житло, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually keep my room tidy.",
+      "translation": "Якщо я не поспішаю, то зазвичай підтримую порядок у кімнаті."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to rent a place of my own rather than wait another year.",
+      "translation": "Я волів би винайняти власне житло, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to share a flat with friends rather than spend all day watching videos about it.",
+      "translation": "Я волів би ділити квартиру з друзями, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to make the most of a small space rather than rely on someone else.",
+      "translation": "Я волів би навчитися максимально використовувати невеликий простір, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of keeping my room tidy.",
+      "translation": "Мені знадобився час, щоб виробити звичку підтримувати порядок у кімнаті."
+    },
+    {
+      "example": "It took me a few tries to learn how to make the most of a small space.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися максимально використовувати невеликий простір."
+    },
+    {
+      "example": "It took me a while to decide whether to share a flat with friends.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто ділити квартиру з друзями."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to make the most of a small space, I’d still need help with it today.",
+      "translation": "Якби я не навчився максимально використовувати невеликий простір, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to make the most of a small space earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився максимально використовувати невеликий простір, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to share a flat with friends now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб ділити квартиру з друзями, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having had people over more than once.",
+      "translation": "Не пригадую, щоб мені доводилося запрошувати гостей більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to rent a place of my own before that.",
+      "translation": "Не пригадую, щоб до того я пробував винайняти власне житло."
+    },
+    {
+      "example": "I don’t recall having ever been asked to store things under the bed.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили зберігати речі під ліжком."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, utility bills are supposed to be split equally.",
+      "translation": "Наскільки я знаю, за правилами рахунки за комунальні послуги ділять порівну."
+    },
+    {
+      "example": "Repairs are supposed to be handled by the landlord, at least in theory.",
+      "translation": "Принаймні за задумом, ремонтом займається власник."
+    },
+    {
+      "example": "I’m told rooms are supposed to be rented out separately.",
+      "translation": "Мені кажуть, що за правилами кімнати здають окремо."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to make the most of a small space over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало максимально використовувати невеликий простір."
+    },
+    {
+      "example": "What struck me was how little time it took to store things under the bed.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб зберігати речі під ліжком."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to make the most of a small space.",
+      "translation": "Мене вразило, як швидко мій друг навчився максимально використовувати невеликий простір."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of storing things under the bed.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся зберігати речі під ліжком."
+    },
+    {
+      "example": "However tired I am, I still try to keep my room tidy.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся підтримувати порядок у кімнаті."
+    },
+    {
+      "example": "However tempting it is to have people over, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться запрошувати гостей, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to make the most of a small space.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти максимально використовувати невеликий простір."
+    },
+    {
+      "example": "Only recently have I had the chance to rent a place of my own.",
+      "translation": "Лише нещодавно мені випала нагода винайняти власне житло."
+    },
+    {
+      "example": "Only recently have I got into the habit of opening the windows.",
+      "translation": "Лише нещодавно я взяв за звичку відчиняти вікна."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to store things under the bed.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб зберігати речі під ліжком."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to rent a place of my own last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би винайняти власне житло."
+    },
+    {
+      "example": "Had someone shown me how to make the most of a small space, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як максимально використовувати невеликий простір, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest keeping my room tidy.",
+      "translation": "Якби в мене попросили поради, я б запропонував підтримувати порядок у кімнаті."
+    },
+    {
+      "example": "If given the opportunity, I’d love to rent a place of my own.",
+      "translation": "Якби випала нагода, я б залюбки спробував винайняти власне житло."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to make the most of a small space.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися максимально використовувати невеликий простір."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to rent a place of my own, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б винайняти власне житло, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to share a flat with friends more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше ділити квартиру з друзями, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to make the most of a small space, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти максимально використовувати невеликий простір, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to keep my room tidy when you’re in a rush.",
+      "translation": "Дивно, як легко забути підтримувати порядок у кімнаті, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I open the windows these days.",
+      "translation": "Цікаво, як часто я тепер відчиняю вікна."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to make the most of a small space with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше максимально використовувати невеликий простір, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I moved into a shared flat that I began to appreciate how important it is to keep my room tidy.",
+      "translation": "Лише після того, як я переїхав у спільну квартиру, я почав розуміти, наскільки важливо підтримувати порядок у кімнаті."
+    },
+    {
+      "example": "It was back when I moved into a shared flat that I first thought about renting a place of my own.",
+      "translation": "Саме тоді, коли я переїхав у спільну квартиру, я вперше замислився над тим, щоб винайняти власне житло."
+    },
+    {
+      "example": "It was only last year that I finally got to share a flat with friends.",
+      "translation": "Лише торік мені нарешті випала нагода ділити квартиру з друзями."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "Our landlord appears to have changed his mind about selling.",
+      "translation": "Схоже, наш орендодавець передумав продавати квартиру."
+    },
+    {
+      "example": "I seem to have got into the habit of opening the windows without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку відчиняти вікна."
+    },
+    {
+      "example": "My friend appears to have found a way to make the most of a small space without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб максимально використовувати невеликий простір без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was keep my room tidy.",
+      "translation": "Зрештою мені треба було лише підтримувати порядок у кімнаті."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to make the most of a small space.",
+      "translation": "Мені треба було лише попросити когось показати, як максимально використовувати невеликий простір."
+    },
+    {
+      "example": "All I had to do was find out whether I could share a flat with friends.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я ділити квартиру з друзями."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to make the most of a small space myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував максимально використовувати невеликий простір, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I moved into a shared flat did I seriously consider renting a place of my own.",
+      "translation": "Лише коли я переїхав у спільну квартиру, я всерйоз замислився над тим, щоб винайняти власне житло."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I walk to the shops.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто ходжу до магазинів пішки."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether utility bills are still split equally.",
+      "translation": "Не можу сказати напевно, чи рахунки за комунальні послуги досі ділять порівну."
+    },
+    {
+      "example": "I can’t say whether repairs are always handled by the landlord.",
+      "translation": "Не можу сказати, чи завжди ремонтом займається власник."
+    },
+    {
+      "example": "I can’t say for sure whether rooms are rented out separately here as well.",
+      "translation": "Не можу сказати напевно, чи тут також кімнати здають окремо."
+    }
+  ]
+}
