@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "fuel costs",
+      "meaning": "money spent on petrol or diesel",
+      "translation": "витрати на пальне",
+      "example": "I started thinking about fuel costs when I started commuting."
+    },
+    {
+      "expression": "to judge a car by reliability as well as comfort",
+      "meaning": "to evaluate a car's reliability as well as how comfortable it is",
+      "translation": "оцінювати автомобіль за надійністю та комфортом",
+      "example": "I judge a car by reliability as well as comfort before looking at extras."
+    },
+    {
+      "expression": "to talk about traffic jams",
+      "meaning": "to discuss traffic jams with someone",
+      "translation": "говорити про затор на дорозі",
+      "example": "We ended up talking about traffic jams after a long motorway delay."
+    },
+    {
+      "expression": "to share a ride",
+      "meaning": "to travel in the same car as another person",
+      "translation": "їхати разом з іншими",
+      "example": "I share a ride with two colleagues on early shifts."
+    },
+    {
+      "expression": "to change my mind about car maintenance",
+      "meaning": "to form a different opinion of car maintenance",
+      "translation": "змінити думку про обслуговування автомобіля",
+      "example": "I changed my mind about car maintenance after an unexpected repair bill."
+    },
+    {
+      "expression": "to take extra care on wet roads",
+      "meaning": "to adjust your driving to wet conditions",
+      "translation": "обережніше водити в дощ",
+      "example": "I take extra care on wet roads because stopping takes longer."
+    },
+    {
+      "expression": "to take a closer look at electric cars",
+      "meaning": "to examine electric cars in more detail",
+      "translation": "уважніше розглянути електромобілі",
+      "example": "I took a closer look at electric cars when my neighbour bought one."
+    },
+    {
+      "expression": "to leave the car at home when public transport is quicker",
+      "meaning": "to use public transport when it will get you there sooner",
+      "translation": "залишати машину вдома, коли громадський транспорт швидший",
+      "example": "I leave the car at home when public transport is quicker during the rush hour."
+    },
+    {
+      "expression": "to find out more about road safety",
+      "meaning": "to get more information about road safety",
+      "translation": "дізнатися більше про безпеку на дорогах",
+      "example": "I found out more about road safety during a driving lesson."
+    },
+    {
+      "expression": "to get held up in a traffic jam",
+      "meaning": "to be unable to make normal progress because of traffic",
+      "translation": "застрягати в заторі",
+      "example": "I sometimes get held up in a traffic jam near the bridge."
+    },
+    {
+      "expression": "to allow for parking when planning a trip",
+      "meaning": "to allow for the time or expense of finding a parking space",
+      "translation": "враховувати паркування у своїх планах",
+      "example": "I allow for parking when planning a trip if I need to arrive by a set time."
+    },
+    {
+      "expression": "to drive to work",
+      "meaning": "to travel to your job by car",
+      "translation": "їздити на роботу автомобілем",
+      "example": "I drive to work when the early bus isn't running."
+    },
+    {
+      "expression": "to find somewhere legal to park",
+      "meaning": "to find a space where parking is allowed",
+      "translation": "знаходити місце, де дозволено паркуватися",
+      "example": "I find somewhere legal to park before collecting my friend."
+    },
+    {
+      "expression": "to leave the car and take the bus",
+      "meaning": "to use the bus instead of a car",
+      "translation": "замість машини їхати автобусом",
+      "example": "I leave the car and take the bus when parking is expensive."
+    },
+    {
+      "expression": "to check the tyre pressure",
+      "meaning": "to check the amount of air in the tyres",
+      "translation": "перевіряти тиск у шинах",
+      "example": "I check the tyre pressure before motorway journeys."
+    },
+    {
+      "expression": "to leave the car near my flat",
+      "meaning": "to leave your vehicle close to your home",
+      "translation": "паркуватися біля дому",
+      "example": "I leave the car near my flat rather than renting a space."
+    },
+    {
+      "expression": "to take the car for a service",
+      "meaning": "to take a vehicle for regular checks and maintenance",
+      "translation": "відвозити машину на техобслуговування",
+      "example": "I take the car for a service before driving across the country."
+    },
+    {
+      "expression": "to have a lesson with a driving instructor",
+      "meaning": "to receive instruction from someone teaching you to drive",
+      "translation": "брати урок водіння",
+      "example": "I have a lesson with a driving instructor on quiet streets first."
+    },
+    {
+      "expression": "to compare fuel use on short and long journeys",
+      "meaning": "to look at how fuel use differs between types of journey",
+      "translation": "порівнювати витрати пального в коротких і довгих поїздках",
+      "example": "I compare fuel use on short and long journeys using the dashboard display."
+    },
+    {
+      "expression": "to adjust to driving beyond the city",
+      "meaning": "to notice differences between urban and non-urban driving",
+      "translation": "помічати, як змінюється водіння за межами міста",
+      "example": "I adjust to driving beyond the city by watching for changes in the speed limit."
+    },
+    {
+      "expression": "to keep running costs down",
+      "meaning": "to reduce the continuing expenses of using a vehicle",
+      "translation": "зменшувати витрати на експлуатацію",
+      "example": "I keep running costs down by combining short journeys."
+    },
+    {
+      "expression": "to buckle up",
+      "meaning": "to fasten the safety belt before travelling",
+      "translation": "пристібатися ременем безпеки",
+      "example": "I buckle up before starting the engine."
+    },
+    {
+      "expression": "to weigh the convenience against the cost",
+      "meaning": "to compare convenience with what it costs",
+      "translation": "зважувати зручність і вартість",
+      "example": "I weigh the convenience against the cost before driving into the centre."
+    },
+    {
+      "expression": "to refuel the car",
+      "meaning": "to put fuel into a vehicle",
+      "translation": "заправляти бак",
+      "example": "I refuel the car before a long trip."
+    },
+    {
+      "expression": "to notice how driving changes outside the city",
+      "meaning": "to notice differences between urban and non-urban driving",
+      "translation": "помічати, як змінюється водіння за межами міста",
+      "example": "I notice how driving changes outside the city as soon as the roads get narrower."
+    },
+    {
+      "expression": "to compare fuel consumption across journeys",
+      "meaning": "to look at how fuel use differs between types of journey",
+      "translation": "порівнювати витрати пального в коротких і довгих поїздках",
+      "example": "I compare fuel consumption across journeys using the dashboard display."
+    },
+    {
+      "expression": "to park near home",
+      "meaning": "to leave your vehicle close to your home",
+      "translation": "паркуватися біля дому",
+      "example": "I park near home rather than renting a space."
+    },
+    {
+      "expression": "to limit the cost of running my car",
+      "meaning": "to reduce the continuing expenses of using a vehicle",
+      "translation": "зменшувати витрати на експлуатацію",
+      "example": "I limit the cost of running my car by combining short journeys."
+    },
+    {
+      "expression": "to choose a car that fits the way I travel",
+      "meaning": "to select a car that suits your usual travel needs",
+      "translation": "вибирати машину під свої типові поїздки",
+      "example": "I'd choose a car that fits the way I travel rather than buy the largest one I can afford."
+    },
+    {
+      "expression": "to have the car serviced",
+      "meaning": "to take a vehicle for regular checks and maintenance",
+      "translation": "відвозити машину на техобслуговування",
+      "example": "I have the car serviced before driving across the country."
+    },
+    {
+      "expression": "to travel by bus instead",
+      "meaning": "to use the bus instead of a car",
+      "translation": "замість машини їхати автобусом",
+      "example": "I travel by bus instead when parking is expensive."
+    },
+    {
+      "expression": "to find a permitted parking spot",
+      "meaning": "to find a space where parking is allowed",
+      "translation": "знаходити місце, де дозволено паркуватися",
+      "example": "I find a permitted parking spot before collecting my friend."
+    },
+    {
+      "expression": "to wear a seat belt",
+      "meaning": "to fasten the safety belt before travelling",
+      "translation": "пристібатися ременем безпеки",
+      "example": "I wear a seat belt before starting the engine."
+    },
+    {
+      "expression": "to check that the tyres are properly inflated",
+      "meaning": "to check the amount of air in the tyres",
+      "translation": "перевіряти тиск у шинах",
+      "example": "I check that the tyres are properly inflated before motorway journeys."
+    },
+    {
+      "expression": "to commute by car",
+      "meaning": "to travel to your job by car",
+      "translation": "їздити на роботу автомобілем",
+      "example": "I commute by car when the early bus isn't running."
+    },
+    {
+      "expression": "to factor parking into my plans",
+      "meaning": "to allow for the time or expense of finding a parking space",
+      "translation": "враховувати паркування у своїх планах",
+      "example": "I factor parking into my plans if I need to arrive by a set time."
+    },
+    {
+      "expression": "to fill up the tank",
+      "meaning": "to put fuel into a vehicle",
+      "translation": "заправляти бак",
+      "example": "I fill up the tank before a long trip."
+    },
+    {
+      "expression": "to get stuck in traffic",
+      "meaning": "to be unable to make normal progress because of traffic",
+      "translation": "застрягати в заторі",
+      "example": "I sometimes get stuck in traffic near the bridge."
+    },
+    {
+      "expression": "to take a driving lesson",
+      "meaning": "to receive instruction from someone teaching you to drive",
+      "translation": "брати урок водіння",
+      "example": "I take a driving lesson on quiet streets first."
+    },
+    {
+      "expression": "to carpool",
+      "meaning": "to travel in the same car as another person",
+      "translation": "їздити разом з іншими в одному автомобілі",
+      "example": "I carpool with two colleagues on early shifts."
+    },
+    {
+      "expression": "traffic jams",
+      "meaning": "long lines of slow or stationary vehicles",
+      "translation": "затор на дорозі",
+      "example": "I realised how little I knew about traffic jams after a long motorway delay."
+    },
+    {
+      "expression": "car maintenance",
+      "meaning": "routine work that keeps a vehicle running",
+      "translation": "обслуговування автомобіля",
+      "example": "I finally gave some thought to car maintenance after an unexpected repair bill."
+    },
+    {
+      "expression": "electric cars",
+      "meaning": "cars powered by batteries",
+      "translation": "електромобілі",
+      "example": "I learnt a lot about electric cars when my neighbour bought one."
+    },
+    {
+      "expression": "road safety",
+      "meaning": "measures to prevent accidents in traffic",
+      "translation": "безпека на дорогах",
+      "example": "I brought up road safety during a driving lesson."
+    },
+    {
+      "expression": "to give someone a lift",
+      "meaning": "to take someone somewhere in your vehicle",
+      "translation": "підвезти когось",
+      "example": "My neighbour gives me a lift when our shifts start at the same time."
+    },
+    {
+      "expression": "to stall at a junction",
+      "meaning": "to cause the engine to stop unintentionally at a road junction",
+      "translation": "заглохнути на перехресті",
+      "example": "I stalled at a junction during my first lesson because I lifted the clutch too quickly."
+    },
+    {
+      "expression": "to guzzle fuel",
+      "meaning": "to use an unusually large amount of petrol or diesel",
+      "translation": "споживати дуже багато пального",
+      "example": "Our old car guzzled fuel in stop-start traffic."
+    },
+    {
+      "expression": "a blind spot",
+      "meaning": "an area a driver cannot see in the mirrors",
+      "translation": "сліпа зона",
+      "example": "I always check my blind spot before changing lanes."
+    },
+    {
+      "expression": "to steer the conversation towards traffic jams",
+      "meaning": "to guide a discussion towards traffic jams deliberately",
+      "translation": "перевести розмову на затор на дорозі",
+      "example": "I steered the conversation towards traffic jams after a long motorway delay."
+    },
+    {
+      "expression": "to be no mean feat",
+      "meaning": "to require considerable skill or effort",
+      "translation": "бути неабияким досягненням",
+      "example": "Believe me, parking in a tight space is no mean feat."
+    },
+    {
+      "expression": "to have mixed feelings about road safety",
+      "meaning": "to see both good and bad sides to road safety",
+      "translation": "неоднозначно сприймати безпеку на дорогах",
+      "example": "I found myself having mixed feelings about road safety during a driving lesson."
+    },
+    {
+      "expression": "to strike up a conversation about car maintenance",
+      "meaning": "to start talking to someone about car maintenance",
+      "translation": "завести розмову про обслуговування автомобіля",
+      "example": "I struck up a conversation about car maintenance after an unexpected repair bill."
+    },
+    {
+      "expression": "to be my strong suit",
+      "meaning": "to be something you do particularly well",
+      "translation": "бути моєю сильною стороною",
+      "example": "I wouldn't say parking in a tight space is my strong suit."
+    },
+    {
+      "expression": "to trade views on fuel costs",
+      "meaning": "to exchange opinions about fuel costs",
+      "translation": "обмінятися думками про витрати на пальне",
+      "example": "A friend and I traded views on fuel costs when I started commuting."
+    },
+    {
+      "expression": "to go off on a tangent about car maintenance",
+      "meaning": "to leave the main subject and start talking about car maintenance",
+      "translation": "відхилитися від теми й заговорити про обслуговування автомобіля",
+      "example": "I went off on a tangent about car maintenance after an unexpected repair bill."
+    },
+    {
+      "expression": "to stall",
+      "meaning": "to stop running unexpectedly while driving",
+      "translation": "заглухнути",
+      "example": "The engine stalled at the lights."
+    },
+    {
+      "expression": "fuel-efficient",
+      "meaning": "using relatively little fuel for the distance travelled",
+      "translation": "економний щодо витрат пального",
+      "example": "I want a fuel-efficient car for my commute."
+    },
+    {
+      "expression": "a tight squeeze",
+      "meaning": "a situation where something barely fits",
+      "translation": "дуже мало місця",
+      "example": "Getting three adults in the back is a tight squeeze."
+    },
+    {
+      "expression": "to bear in mind",
+      "meaning": "to remember a relevant detail when judging a situation",
+      "translation": "мати на увазі",
+      "example": "You have to bear in mind that the street was barely wide enough for two cars."
+    },
+    {
+      "expression": "to get into a debate about traffic jams",
+      "meaning": "to start discussing opposing views on traffic jams",
+      "translation": "вступити в дискусію про затор на дорозі",
+      "example": "We got into a debate about traffic jams after a long motorway delay."
+    },
+    {
+      "expression": "to give someone the full picture",
+      "meaning": "to explain all the relevant circumstances",
+      "translation": "дати комусь повне уявлення про ситуацію",
+      "example": "To give you the full picture, the street was barely wide enough for two cars."
+    },
+    {
+      "expression": "to come round to learning to drive",
+      "meaning": "to change your mind in favour of something",
+      "translation": "зрештою погодитися вчитися водити",
+      "example": "It took me a while to come round to learning to drive."
+    },
+    {
+      "expression": "to have a knack for parking in a tight space",
+      "meaning": "to be naturally good at a particular task",
+      "translation": "мати хист до того, щоб припаркуватися на тісному місці",
+      "example": "My sister has a real knack for parking in a tight space."
+    },
+    {
+      "expression": "to be put off by the thought of learning to drive",
+      "meaning": "to lose interest because a prospect seems unpleasant",
+      "translation": "не хотіти навіть думати про те, щоб вчитися водити",
+      "example": "At first I was put off by the thought of learning to drive."
+    },
+    {
+      "expression": "to question my assumptions about electric cars",
+      "meaning": "to check whether my existing beliefs about electric cars are sound",
+      "translation": "поставити під сумнів власні уявлення про електромобілі",
+      "example": "I started to question my assumptions about electric cars when my neighbour bought one."
+    },
+    {
+      "expression": "to catch me off guard",
+      "meaning": "to surprise me when I am unprepared",
+      "translation": "застати мене зненацька",
+      "example": "It caught me off guard when I realised that the street was barely wide enough for two cars."
+    },
+    {
+      "expression": "to swap stories about electric cars",
+      "meaning": "to share personal experiences of electric cars",
+      "translation": "обмінятися історіями про електромобілі",
+      "example": "We swapped stories about electric cars when my neighbour bought one."
+    },
+    {
+      "expression": "to drive more carefully in the rain",
+      "meaning": "to adjust your driving to wet conditions",
+      "translation": "обережніше водити в дощ",
+      "example": "I drive more carefully in the rain because stopping takes longer."
+    },
+    {
+      "expression": "to switch to public transport when it saves time",
+      "meaning": "to use public transport when it will get you there sooner",
+      "translation": "залишати машину вдома, коли громадський транспорт швидший",
+      "example": "I switch to public transport when it saves time during the rush hour."
+    },
+    {
+      "expression": "to balance convenience against expense",
+      "meaning": "to compare convenience with what it costs",
+      "translation": "зважувати зручність і вартість",
+      "example": "I balance convenience against expense before driving into the centre."
+    },
+    {
+      "expression": "to pick a vehicle that suits my journeys",
+      "meaning": "to select a car that suits your usual travel needs",
+      "translation": "вибирати машину під свої типові поїздки",
+      "example": "I'd pick a vehicle that suits my journeys rather than buy the largest one I can afford."
+    },
+    {
+      "expression": "to assess a car's dependability and comfort",
+      "meaning": "to evaluate a car's reliability as well as how comfortable it is",
+      "translation": "оцінювати автомобіль за надійністю та комфортом",
+      "example": "I assess a car's dependability and comfort before looking at extras."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      4,
+      0,
+      32,
+      6,
+      38,
+      18,
+      12,
+      14,
+      20,
+      22,
+      30,
+      26,
+      10,
+      34,
+      28,
+      8,
+      36,
+      2,
+      16,
+      24
+    ],
+    "5.5": [
+      24,
+      17,
+      35,
+      18,
+      21,
+      6,
+      33,
+      3,
+      5,
+      23,
+      12,
+      15,
+      27,
+      9,
+      41,
+      29,
+      40,
+      0,
+      30,
+      11
+    ],
+    "6.0": [
+      20,
+      8,
+      37,
+      19,
+      39,
+      5,
+      2,
+      11,
+      25,
+      7,
+      32,
+      29,
+      23,
+      1,
+      35,
+      31,
+      17,
+      13,
+      26,
+      14
+    ],
+    "6.5": [
+      33,
+      43,
+      21,
+      15,
+      9,
+      1,
+      27,
+      31,
+      10,
+      3,
+      16,
+      22,
+      28,
+      4,
+      25,
+      13,
+      42,
+      34,
+      19,
+      7
+    ],
+    "7.0": [
+      42,
+      20,
+      64,
+      28,
+      50,
+      24,
+      49,
+      40,
+      56,
+      26,
+      18,
+      22,
+      43,
+      53,
+      58,
+      55,
+      41,
+      54,
+      57,
+      47
+    ],
+    "7.5": [
+      56,
+      29,
+      21,
+      51,
+      54,
+      67,
+      48,
+      19,
+      13,
+      15,
+      61,
+      35,
+      46,
+      42,
+      43,
+      50,
+      57,
+      17,
+      70,
+      23
+    ],
+    "8.0": [
+      39,
+      25,
+      15,
+      58,
+      60,
+      49,
+      66,
+      27,
+      33,
+      21,
+      69,
+      37,
+      31,
+      45,
+      55,
+      51,
+      17,
+      52,
+      54,
+      23
+    ],
+    "8.5": [
+      29,
+      58,
+      64,
+      56,
+      71,
+      59,
+      48,
+      52,
+      62,
+      47,
+      60,
+      68,
+      33,
+      66,
+      13,
+      31,
+      67,
+      61,
+      44,
+      53
+    ],
+    "9.0": [
+      55,
+      49,
+      65,
+      50,
+      27,
+      19,
+      44,
+      63,
+      57,
+      45,
+      25,
+      69,
+      46,
+      35,
+      71,
+      70,
+      47,
+      59,
+      68,
+      53
+    ]
+  }
+}

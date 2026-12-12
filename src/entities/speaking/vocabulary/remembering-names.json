@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "name pronunciation",
+      "meaning": "how someone's name is said aloud",
+      "translation": "вимова імен",
+      "example": "I learnt a lot about name pronunciation when I met my new classmates."
+    },
+    {
+      "expression": "to use a familiar association to recall a name",
+      "meaning": "to use a known connection to bring a name back to mind",
+      "translation": "користуватися знайомою асоціацією, щоб пригадати ім’я",
+      "example": "I often use a familiar association to recall a name by thinking about our first conversation."
+    },
+    {
+      "expression": "to hear about name badges",
+      "meaning": "to be told about name badges",
+      "translation": "почути про іменні бейджі",
+      "example": "I heard quite a bit about name badges at our last work conference."
+    },
+    {
+      "expression": "to ask how to spell a name",
+      "meaning": "to check the letters used in someone's name",
+      "translation": "питати, як пишеться ім’я",
+      "example": "I ask how to spell a name before sending an invitation."
+    },
+    {
+      "expression": "to change my mind about unfamiliar names",
+      "meaning": "to form a different opinion of unfamiliar names",
+      "translation": "змінити думку про незнайомі імена",
+      "example": "I changed my mind about unfamiliar names at a crowded welcome event."
+    },
+    {
+      "expression": "to associate a name with a detail",
+      "meaning": "to connect someone's name with a memorable detail",
+      "translation": "пов’язувати ім’я з деталлю",
+      "example": "I associate a name with a detail when I meet several people at once."
+    },
+    {
+      "expression": "to take a closer look at first introductions",
+      "meaning": "to examine first introductions in more detail",
+      "translation": "уважніше розглянути перше знайомство",
+      "example": "I took a closer look at first introductions on the first day of my course."
+    },
+    {
+      "expression": "to smooth over a slip-up",
+      "meaning": "to deal calmly with having used the wrong name",
+      "translation": "гідно виходити з незручної помилки",
+      "example": "A quick apology helps me smooth over a slip-up."
+    },
+    {
+      "expression": "to find out more about mental associations",
+      "meaning": "to get more information about mental associations",
+      "translation": "дізнатися більше про асоціації в пам’яті",
+      "example": "I found out more about mental associations during a memory game."
+    },
+    {
+      "expression": "to write a name down",
+      "meaning": "to make a written record of someone's name",
+      "translation": "записувати ім’я",
+      "example": "I write a name down after meeting a client."
+    },
+    {
+      "expression": "to get the pronunciation right",
+      "meaning": "to say someone's name correctly",
+      "translation": "правильно вимовляти ім’я",
+      "example": "I ask people to repeat it so I can get the pronunciation right."
+    },
+    {
+      "expression": "to ask for someone's name",
+      "meaning": "to ask what a person is called",
+      "translation": "питати, як когось звати",
+      "example": "I ask for someone's name before introducing them to others."
+    },
+    {
+      "expression": "to match a face with a name",
+      "meaning": "to recall the name of a person you recognise",
+      "translation": "пригадувати ім’я за обличчям",
+      "example": "It can take me a minute to match a face with a name."
+    },
+    {
+      "expression": "to confuse two people's names",
+      "meaning": "to use one person's name when you mean another's",
+      "translation": "плутати два імені",
+      "example": "I occasionally confuse two people's names if they sound alike."
+    },
+    {
+      "expression": "to save a name in my phone",
+      "meaning": "to store someone's name in your phone contacts",
+      "translation": "зберігати ім’я в телефоні",
+      "example": "I save a name in my phone straight after a meeting."
+    },
+    {
+      "expression": "to repeat a name aloud",
+      "meaning": "to repeat a person's name to remember it",
+      "translation": "двічі повторювати ім’я",
+      "example": "I repeat a name aloud so I remember it."
+    },
+    {
+      "expression": "to use a name in conversation",
+      "meaning": "to say someone's name while speaking with them",
+      "translation": "вживати ім’я в розмові",
+      "example": "I use a name in conversation when we next meet."
+    },
+    {
+      "expression": "to let a name slip my mind",
+      "meaning": "to fail to remember a name shortly after hearing it",
+      "translation": "одразу забувати ім’я",
+      "example": "I sometimes let a name slip my mind during a hurried introduction."
+    },
+    {
+      "expression": "to remember where we first met",
+      "meaning": "to remember the place where you first met",
+      "translation": "пам’ятати, де ми вперше зустрілися",
+      "example": "I remember where we first met when a name escapes me."
+    },
+    {
+      "expression": "to quietly ask for a reminder",
+      "meaning": "to ask quietly for help remembering a name",
+      "translation": "ненав’язливо просити нагадати ім’я",
+      "example": "I quietly ask for a reminder rather than guessing."
+    },
+    {
+      "expression": "to recognise a face from last time",
+      "meaning": "to recognise a person from an earlier meeting",
+      "translation": "впізнавати обличчя з попередньої зустрічі",
+      "example": "I can usually recognise a face from last time before remembering the name."
+    },
+    {
+      "expression": "to make the first introduction",
+      "meaning": "to tell others your name before they introduce themselves",
+      "translation": "представлятися першим",
+      "example": "I make the first introduction when nobody else knows each other."
+    },
+    {
+      "expression": "to tell similar names apart",
+      "meaning": "to remember which name belongs to which person",
+      "translation": "не плутати імена у великій групі",
+      "example": "Seating plans help me tell similar names apart."
+    },
+    {
+      "expression": "to check someone's name tag",
+      "meaning": "to look at a badge to find a person's name",
+      "translation": "дивитися на іменний бейдж",
+      "example": "I discreetly check someone's name tag if I'm unsure."
+    },
+    {
+      "expression": "to ask someone to remind me discreetly",
+      "meaning": "to ask quietly for help remembering a name",
+      "translation": "ненав’язливо просити нагадати ім’я",
+      "example": "I ask someone to remind me discreetly rather than guessing."
+    },
+    {
+      "expression": "to recall our first meeting place",
+      "meaning": "to remember the place where you first met",
+      "translation": "пам’ятати, де ми вперше зустрілися",
+      "example": "I recall our first meeting place when a name escapes me."
+    },
+    {
+      "expression": "to say a name twice",
+      "meaning": "to repeat a person's name to remember it",
+      "translation": "двічі повторювати ім’я",
+      "example": "I say a name twice so I remember it."
+    },
+    {
+      "expression": "to place a familiar face",
+      "meaning": "to recognise a person from an earlier meeting",
+      "translation": "впізнавати обличчя з попередньої зустрічі",
+      "example": "I can usually place a familiar face before remembering the name."
+    },
+    {
+      "expression": "to make a mental link",
+      "meaning": "to connect two ideas to help remember something",
+      "translation": "створювати асоціацію в пам’яті",
+      "example": "I make a mental link between a new name and a familiar word."
+    },
+    {
+      "expression": "to address someone by name",
+      "meaning": "to say someone's name while speaking with them",
+      "translation": "вживати ім’я в розмові",
+      "example": "I address someone by name when we next meet."
+    },
+    {
+      "expression": "to mix up two names",
+      "meaning": "to use one person's name when you mean another's",
+      "translation": "плутати два імені",
+      "example": "I occasionally mix up two names if they sound alike."
+    },
+    {
+      "expression": "to put a name to a face",
+      "meaning": "to remember the name of someone you recognise",
+      "translation": "пригадати ім’я знайомої на вигляд людини",
+      "example": "I recognised her from school, but I couldn't put a name to the face."
+    },
+    {
+      "expression": "to introduce myself first",
+      "meaning": "to tell others your name before they introduce themselves",
+      "translation": "представлятися першим",
+      "example": "I introduce myself first when nobody else knows each other."
+    },
+    {
+      "expression": "to add a name to my contacts",
+      "meaning": "to store someone's name in your phone contacts",
+      "translation": "зберігати ім’я в телефоні",
+      "example": "I add a name to my contacts straight after a meeting."
+    },
+    {
+      "expression": "to find out what someone is called",
+      "meaning": "to ask what a person is called",
+      "translation": "питати, як когось звати",
+      "example": "I find out what someone is called before introducing them to others."
+    },
+    {
+      "expression": "to pronounce a name accurately",
+      "meaning": "to say someone's name correctly",
+      "translation": "правильно вимовляти ім’я",
+      "example": "I ask people to repeat it so I can pronounce a name accurately."
+    },
+    {
+      "expression": "to look at a name badge",
+      "meaning": "to look at a badge to find a person's name",
+      "translation": "дивитися на іменний бейдж",
+      "example": "I discreetly look at a name badge if I'm unsure."
+    },
+    {
+      "expression": "to make a note of a name",
+      "meaning": "to make a written record of someone's name",
+      "translation": "записувати ім’я",
+      "example": "I make a note of a name after meeting a client."
+    },
+    {
+      "expression": "to forget a name straight away",
+      "meaning": "to fail to remember a name shortly after hearing it",
+      "translation": "одразу забувати ім’я",
+      "example": "I sometimes forget a name straight away during a hurried introduction."
+    },
+    {
+      "expression": "to check the spelling of a name",
+      "meaning": "to check the letters used in someone's name",
+      "translation": "питати, як пишеться ім’я",
+      "example": "I check the spelling of a name before sending an invitation."
+    },
+    {
+      "expression": "name badges",
+      "meaning": "small labels identifying the people wearing them",
+      "translation": "іменні бейджі",
+      "example": "I realised how little I knew about name badges at our last work conference."
+    },
+    {
+      "expression": "unfamiliar names",
+      "meaning": "names you have rarely heard before",
+      "translation": "незнайомі імена",
+      "example": "I started thinking about unfamiliar names at a crowded welcome event."
+    },
+    {
+      "expression": "first introductions",
+      "meaning": "occasions when people give their names on meeting",
+      "translation": "перше знайомство",
+      "example": "I finally gave some thought to first introductions on the first day of my course."
+    },
+    {
+      "expression": "mental associations",
+      "meaning": "connections between ideas that help you remember",
+      "translation": "асоціації в пам’яті",
+      "example": "I brought up mental associations during a memory game."
+    },
+    {
+      "expression": "to draw a blank on a name",
+      "meaning": "to be temporarily unable to recall someone's name",
+      "translation": "ніяк не могти пригадати чиєсь ім’я",
+      "example": "I recognised our former neighbour immediately but drew a blank on his name."
+    },
+    {
+      "expression": "on the tip of my tongue",
+      "meaning": "almost remembered but still impossible to say",
+      "translation": "крутиться на язиці",
+      "example": "Her name was on the tip of my tongue all through lunch."
+    },
+    {
+      "expression": "to draw a blank",
+      "meaning": "to be unable to remember something at all",
+      "translation": "нічого не пригадати",
+      "example": "I recognised her face but drew a blank when she asked if I remembered her name."
+    },
+    {
+      "expression": "to mix up names",
+      "meaning": "to use one person's name for another",
+      "translation": "плутати імена",
+      "example": "I still mix up the twins' names."
+    },
+    {
+      "expression": "to steer the conversation towards name badges",
+      "meaning": "to guide a discussion towards name badges deliberately",
+      "translation": "перевести розмову на іменні бейджі",
+      "example": "I steered the conversation towards name badges at our last work conference."
+    },
+    {
+      "expression": "to take the guesswork out of remembering everyone's names",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of remembering everyone's names."
+    },
+    {
+      "expression": "to touch on mental associations",
+      "meaning": "to mention mental associations briefly in conversation",
+      "translation": "побіжно згадати про асоціації в пам’яті",
+      "example": "We touched on mental associations during a memory game."
+    },
+    {
+      "expression": "to trade views on unfamiliar names",
+      "meaning": "to exchange opinions about unfamiliar names",
+      "translation": "обмінятися думками про незнайомі імена",
+      "example": "A friend and I traded views on unfamiliar names at a crowded welcome event."
+    },
+    {
+      "expression": "a tall order",
+      "meaning": "something that is particularly difficult to achieve",
+      "translation": "непросте завдання",
+      "example": "At first, remembering everyone's names seemed like a tall order."
+    },
+    {
+      "expression": "to get into a debate about name pronunciation",
+      "meaning": "to start discussing opposing views on name pronunciation",
+      "translation": "вступити в дискусію про вимову імен",
+      "example": "We got into a debate about name pronunciation when I met my new classmates."
+    },
+    {
+      "expression": "to go off on a tangent about unfamiliar names",
+      "meaning": "to leave the main subject and start talking about unfamiliar names",
+      "translation": "відхилитися від теми й заговорити про незнайомі імена",
+      "example": "I went off on a tangent about unfamiliar names at a crowded welcome event."
+    },
+    {
+      "expression": "a memory aid",
+      "meaning": "something that helps you remember",
+      "translation": "засіб для запам’ятовування",
+      "example": "I use a seating plan as a memory aid."
+    },
+    {
+      "expression": "to touch on name badges",
+      "meaning": "to mention name badges briefly in conversation",
+      "translation": "побіжно згадати про іменні бейджі",
+      "example": "We touched on name badges at our last work conference."
+    },
+    {
+      "expression": "a namesake",
+      "meaning": "someone who shares your name",
+      "translation": "тезка",
+      "example": "I met my namesake on my first day at work."
+    },
+    {
+      "expression": "as it turned out",
+      "meaning": "used to introduce what was eventually discovered",
+      "translation": "як виявилося",
+      "example": "As it turned out, I met twelve new colleagues in one morning."
+    },
+    {
+      "expression": "to look into name badges",
+      "meaning": "to investigate name badges more closely",
+      "translation": "дослідити іменні бейджі",
+      "example": "I decided to look into name badges at our last work conference."
+    },
+    {
+      "expression": "to dawn on me",
+      "meaning": "to become clear to me gradually",
+      "translation": "поступово дійти до мене",
+      "example": "It slowly dawned on me that I met twelve new colleagues in one morning."
+    },
+    {
+      "expression": "to stop short of introducing myself at a party",
+      "meaning": "to almost do something but decide against the final step",
+      "translation": "так і не наважитися представитися на вечірці",
+      "example": "I considered it, but I stopped short of introducing myself at a party."
+    },
+    {
+      "expression": "to be a breeze",
+      "meaning": "to require very little effort",
+      "translation": "даватися дуже легко",
+      "example": "I thought remembering everyone's names would be a breeze. I was wrong."
+    },
+    {
+      "expression": "to be on the fence about introducing myself at a party",
+      "meaning": "to have no firm opinion either way",
+      "translation": "ще не вирішити, чи варто представитися на вечірці",
+      "example": "I'm still on the fence about introducing myself at a party."
+    },
+    {
+      "expression": "to question my assumptions about first introductions",
+      "meaning": "to check whether my existing beliefs about first introductions are sound",
+      "translation": "поставити під сумнів власні уявлення про перше знайомство",
+      "example": "I started to question my assumptions about first introductions on the first day of my course."
+    },
+    {
+      "expression": "to come as a bit of a shock",
+      "meaning": "to be unexpectedly upsetting",
+      "translation": "стати неприємною несподіванкою",
+      "example": "It came as a bit of a shock to find out that I met twelve new colleagues in one morning."
+    },
+    {
+      "expression": "to swap stories about first introductions",
+      "meaning": "to share personal experiences of first introductions",
+      "translation": "обмінятися історіями про перше знайомство",
+      "example": "We swapped stories about first introductions on the first day of my course."
+    },
+    {
+      "expression": "to link a name to a memorable feature",
+      "meaning": "to connect someone's name with a memorable detail",
+      "translation": "пов’язувати ім’я з деталлю",
+      "example": "I link a name to a memorable feature when I meet several people at once."
+    },
+    {
+      "expression": "to recover gracefully from a mistake",
+      "meaning": "to deal calmly with having used the wrong name",
+      "translation": "гідно виходити з незручної помилки",
+      "example": "A quick apology helps me recover gracefully from a mistake."
+    },
+    {
+      "expression": "to keep names straight in a big group",
+      "meaning": "to remember which name belongs to which person",
+      "translation": "не плутати імена у великій групі",
+      "example": "Seating plans help me keep names straight in a big group."
+    },
+    {
+      "expression": "to form a mental association",
+      "meaning": "to connect two ideas to help remember something",
+      "translation": "створювати асоціацію в пам’яті",
+      "example": "I form a mental association between a new name and a familiar word."
+    },
+    {
+      "expression": "to retrieve a name through association",
+      "meaning": "to use a known connection to bring a name back to mind",
+      "translation": "користуватися знайомою асоціацією, щоб пригадати ім’я",
+      "example": "I often retrieve a name through association by thinking about our first conversation."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      10,
+      0,
+      34,
+      18,
+      2,
+      14,
+      32,
+      30,
+      24,
+      36,
+      12,
+      4,
+      6,
+      28,
+      16,
+      20,
+      26,
+      38,
+      22,
+      8
+    ],
+    "5.5": [
+      12,
+      41,
+      21,
+      15,
+      11,
+      3,
+      17,
+      9,
+      35,
+      30,
+      40,
+      6,
+      5,
+      33,
+      0,
+      29,
+      23,
+      18,
+      24,
+      27
+    ],
+    "6.0": [
+      32,
+      19,
+      1,
+      13,
+      11,
+      25,
+      39,
+      29,
+      17,
+      26,
+      2,
+      14,
+      8,
+      23,
+      5,
+      31,
+      20,
+      37,
+      35,
+      7
+    ],
+    "6.5": [
+      22,
+      21,
+      33,
+      16,
+      42,
+      3,
+      4,
+      34,
+      13,
+      27,
+      9,
+      1,
+      31,
+      25,
+      7,
+      43,
+      28,
+      19,
+      10,
+      15
+    ],
+    "7.0": [
+      24,
+      28,
+      57,
+      18,
+      49,
+      22,
+      53,
+      50,
+      56,
+      58,
+      43,
+      41,
+      26,
+      40,
+      42,
+      55,
+      64,
+      20,
+      54,
+      47
+    ],
+    "7.5": [
+      13,
+      51,
+      29,
+      35,
+      50,
+      56,
+      19,
+      15,
+      70,
+      17,
+      23,
+      42,
+      57,
+      61,
+      54,
+      21,
+      43,
+      67,
+      46,
+      48
+    ],
+    "8.0": [
+      37,
+      49,
+      55,
+      60,
+      39,
+      66,
+      58,
+      27,
+      25,
+      21,
+      15,
+      69,
+      51,
+      54,
+      33,
+      52,
+      45,
+      17,
+      31,
+      23
+    ],
+    "8.5": [
+      13,
+      48,
+      66,
+      53,
+      58,
+      33,
+      56,
+      29,
+      62,
+      68,
+      60,
+      71,
+      67,
+      47,
+      59,
+      52,
+      61,
+      64,
+      31,
+      44
+    ],
+    "9.0": [
+      57,
+      35,
+      71,
+      46,
+      27,
+      25,
+      63,
+      19,
+      44,
+      55,
+      69,
+      47,
+      65,
+      70,
+      49,
+      50,
+      68,
+      59,
+      45,
+      53
+    ]
+  }
+}

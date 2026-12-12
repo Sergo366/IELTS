@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "film trailers",
+      "meaning": "short previews of films",
+      "translation": "кінотрейлери",
+      "example": "I started thinking about film trailers before booking tickets."
+    },
+    {
+      "expression": "to give a film a chance outside my usual genres",
+      "meaning": "to watch a kind of film you would not normally choose",
+      "translation": "давати шанс фільму незвичного для мене жанру",
+      "example": "I give a film a chance outside my usual genres when a friend recommends one."
+    },
+    {
+      "expression": "to talk about film soundtracks",
+      "meaning": "to discuss film soundtracks with someone",
+      "translation": "говорити про кіносаундтреки",
+      "example": "We ended up talking about film soundtracks on the walk home from the cinema."
+    },
+    {
+      "expression": "to see a film with friends",
+      "meaning": "to watch a film in the company of friends",
+      "translation": "дивитися фільм із друзями",
+      "example": "I see a film with friends after exams."
+    },
+    {
+      "expression": "to hear about subtitled films",
+      "meaning": "to be told about subtitled films",
+      "translation": "почути про фільми із субтитрами",
+      "example": "I heard quite a bit about subtitled films when watching a foreign comedy."
+    },
+    {
+      "expression": "to notice the soundtrack",
+      "meaning": "to pay attention to the music used in a film",
+      "translation": "помічати музичний супровід",
+      "example": "I notice the soundtrack during scenes without dialogue."
+    },
+    {
+      "expression": "to change my mind about plot twists",
+      "meaning": "to form a different opinion of plot twists",
+      "translation": "змінити думку про сюжетні повороти",
+      "example": "I changed my mind about plot twists after a mystery film."
+    },
+    {
+      "expression": "to judge whether the pacing works for me",
+      "meaning": "to decide whether the story develops at a satisfying speed",
+      "translation": "оцінювати, чи підходить мені темп оповіді",
+      "example": "I judge whether the pacing works for me by noticing when my attention wanders."
+    },
+    {
+      "expression": "to take a closer look at cinema screenings",
+      "meaning": "to examine cinema screenings in more detail",
+      "translation": "уважніше розглянути кіносеанси",
+      "example": "I took a closer look at cinema screenings during a local film festival."
+    },
+    {
+      "expression": "to read a film review",
+      "meaning": "to read someone's assessment of a film",
+      "translation": "читати рецензію на фільм",
+      "example": "I read a film review after forming my own opinion."
+    },
+    {
+      "expression": "to wait for a film to come out online",
+      "meaning": "to delay watching until a film is available online",
+      "translation": "чекати виходу фільму в інтернеті",
+      "example": "I wait for a film to come out online if the only screening is after ten."
+    },
+    {
+      "expression": "to watch a film at home",
+      "meaning": "to watch a film in your own home",
+      "translation": "дивитися фільм удома",
+      "example": "I watch a film at home when tickets are expensive."
+    },
+    {
+      "expression": "to become absorbed in the plot",
+      "meaning": "to become very involved in a film's story",
+      "translation": "захоплюватися сюжетом",
+      "example": "I often become absorbed in the plot if the characters seem believable."
+    },
+    {
+      "expression": "to pick up popcorn before the screening",
+      "meaning": "to buy popcorn before the screening begins",
+      "translation": "брати попкорн перед сеансом",
+      "example": "We pick up popcorn before the screening and share one tub."
+    },
+    {
+      "expression": "to follow the story",
+      "meaning": "to understand the sequence of events in a story",
+      "translation": "стежити за сюжетом",
+      "example": "I can follow the story better without checking my phone."
+    },
+    {
+      "expression": "to catch a film at the cinema",
+      "meaning": "to go to a place that shows films on a large screen",
+      "translation": "ходити в кіно",
+      "example": "I catch a film at the cinema on quiet weekday evenings."
+    },
+    {
+      "expression": "to watch a film with subtitles",
+      "meaning": "to watch a film with written dialogue on screen",
+      "translation": "дивитися фільм із субтитрами",
+      "example": "I watch a film with subtitles when I want to hear the actors' real voices."
+    },
+    {
+      "expression": "to book my seat ahead of time",
+      "meaning": "to purchase your ticket before the day or time of screening",
+      "translation": "купувати квиток заздалегідь",
+      "example": "I book my seat ahead of time for a popular release."
+    },
+    {
+      "expression": "to be surprised by the ending",
+      "meaning": "to find that what happens at the end is difficult to guess",
+      "translation": "насилу передбачати фінал",
+      "example": "I like to be surprised by the ending without feeling cheated."
+    },
+    {
+      "expression": "to pick a film for its director",
+      "meaning": "to choose a film because of the person who directed it",
+      "translation": "обирати фільм за режисером",
+      "example": "I pick a film for its director if I enjoyed their previous work."
+    },
+    {
+      "expression": "to choose the big screen for action films",
+      "meaning": "to prefer a large cinema screen for action scenes",
+      "translation": "віддавати перевагу великому екрану для бойовиків",
+      "example": "I choose the big screen for action films because the sound makes a difference."
+    },
+    {
+      "expression": "to pick my seat in the auditorium",
+      "meaning": "to select a particular cinema seat",
+      "translation": "вибирати місце",
+      "example": "I like to pick my seat in the auditorium near the middle."
+    },
+    {
+      "expression": "to rewatch a film and notice different details",
+      "meaning": "to watch again and see things you missed the first time",
+      "translation": "переглядати фільм і помічати нові деталі",
+      "example": "I rewatch a film and notice different details when I already know the plot."
+    },
+    {
+      "expression": "to get a taste of a film from its trailer",
+      "meaning": "to watch a short promotional preview of a film",
+      "translation": "складати перше враження про фільм за трейлером",
+      "example": "I get a taste of a film from its trailer before deciding on tickets."
+    },
+    {
+      "expression": "to choose something based on the director",
+      "meaning": "to choose a film because of the person who directed it",
+      "translation": "обирати фільм за режисером",
+      "example": "I choose something based on the director if I enjoyed their previous work."
+    },
+    {
+      "expression": "to find the ending hard to predict",
+      "meaning": "to find that what happens at the end is difficult to guess",
+      "translation": "насилу передбачати фінал",
+      "example": "I like to find the ending hard to predict without feeling cheated."
+    },
+    {
+      "expression": "to go to the cinema",
+      "meaning": "to go to a place that shows films on a large screen",
+      "translation": "ходити в кіно",
+      "example": "I go to the cinema on quiet weekday evenings."
+    },
+    {
+      "expression": "to prefer a cinema screen for action films",
+      "meaning": "to prefer a large cinema screen for action scenes",
+      "translation": "віддавати перевагу великому екрану для бойовиків",
+      "example": "I prefer a cinema screen for action films because the sound makes a difference."
+    },
+    {
+      "expression": "to talk about the characters afterwards",
+      "meaning": "to discuss the people in the story after watching",
+      "translation": "обговорювати персонажів після перегляду",
+      "example": "We talk about the characters afterwards on the walk home."
+    },
+    {
+      "expression": "to watch a subtitled film",
+      "meaning": "to watch a film with written dialogue on screen",
+      "translation": "дивитися фільм із субтитрами",
+      "example": "I watch a subtitled film when I want to hear the actors' real voices."
+    },
+    {
+      "expression": "to get popcorn before the film",
+      "meaning": "to buy popcorn before the screening begins",
+      "translation": "брати попкорн перед сеансом",
+      "example": "We get popcorn before the film and share one tub."
+    },
+    {
+      "expression": "to get drawn into a story",
+      "meaning": "to become very involved in a film's story",
+      "translation": "захоплюватися сюжетом",
+      "example": "I often get drawn into a story if the characters seem believable."
+    },
+    {
+      "expression": "to choose where to sit",
+      "meaning": "to select a particular cinema seat",
+      "translation": "вибирати місце",
+      "example": "I like to choose where to sit near the middle."
+    },
+    {
+      "expression": "to keep up with the plot",
+      "meaning": "to understand the sequence of events in a story",
+      "translation": "стежити за сюжетом",
+      "example": "I can keep up with the plot better without checking my phone."
+    },
+    {
+      "expression": "to have a film night in",
+      "meaning": "to watch a film in your own home",
+      "translation": "дивитися фільм удома",
+      "example": "I have a film night in when tickets are expensive."
+    },
+    {
+      "expression": "to wait for the streaming release",
+      "meaning": "to delay watching until a film is available online",
+      "translation": "чекати виходу фільму в інтернеті",
+      "example": "I wait for the streaming release if a film is showing only late at night."
+    },
+    {
+      "expression": "to watch a trailer",
+      "meaning": "to watch a short promotional preview of a film",
+      "translation": "дивитися трейлер",
+      "example": "I watch a trailer before deciding on tickets."
+    },
+    {
+      "expression": "to look up a critic's review",
+      "meaning": "to read someone's assessment of a film",
+      "translation": "читати рецензію на фільм",
+      "example": "I look up a critic's review after forming my own opinion."
+    },
+    {
+      "expression": "to buy a ticket in advance",
+      "meaning": "to purchase your ticket before the day or time of screening",
+      "translation": "купувати квиток заздалегідь",
+      "example": "I buy a ticket in advance for a popular release."
+    },
+    {
+      "expression": "to catch a film with friends",
+      "meaning": "to watch a film in the company of friends",
+      "translation": "дивитися фільм із друзями",
+      "example": "I catch a film with friends after exams."
+    },
+    {
+      "expression": "film soundtracks",
+      "meaning": "music heard in films",
+      "translation": "кіносаундтреки",
+      "example": "I learnt a lot about film soundtracks on the walk home from the cinema."
+    },
+    {
+      "expression": "subtitled films",
+      "meaning": "films with dialogue shown in writing",
+      "translation": "фільми із субтитрами",
+      "example": "I finally gave some thought to subtitled films when watching a foreign comedy."
+    },
+    {
+      "expression": "plot twists",
+      "meaning": "unexpected turns in a story",
+      "translation": "сюжетні повороти",
+      "example": "I realised how little I knew about plot twists after a mystery film."
+    },
+    {
+      "expression": "cinema screenings",
+      "meaning": "showings of films at a cinema",
+      "translation": "кіносеанси",
+      "example": "I brought up cinema screenings during a local film festival."
+    },
+    {
+      "expression": "to give away the ending",
+      "meaning": "to reveal how a story ends before someone sees it",
+      "translation": "розкривати кінцівку",
+      "example": "I liked the review because it explained the premise without giving away the ending."
+    },
+    {
+      "expression": "to keep someone guessing",
+      "meaning": "to make the audience uncertain about what will happen next",
+      "translation": "тримати глядача в здогадках",
+      "example": "The film kept me guessing right up to the final scene."
+    },
+    {
+      "expression": "a slow burn",
+      "meaning": "a story that builds its impact gradually",
+      "translation": "фільм із поступовим наростанням напруги",
+      "example": "The film is a slow burn, but the last twenty minutes are brilliant."
+    },
+    {
+      "expression": "a plot hole",
+      "meaning": "a gap or contradiction in a story's logic",
+      "translation": "сюжетна нестиковка",
+      "example": "There was a glaring plot hole in the film. How did she get the key?"
+    },
+    {
+      "expression": "to steer the conversation towards film soundtracks",
+      "meaning": "to guide a discussion towards film soundtracks deliberately",
+      "translation": "перевести розмову на кіносаундтреки",
+      "example": "I steered the conversation towards film soundtracks on the walk home from the cinema."
+    },
+    {
+      "expression": "to be half the battle",
+      "meaning": "to be a major step towards solving a problem",
+      "translation": "бути половиною справи",
+      "example": "For me, following a complicated plot is half the battle."
+    },
+    {
+      "expression": "to strike up a conversation about cinema screenings",
+      "meaning": "to start talking to someone about cinema screenings",
+      "translation": "завести розмову про кіносеанси",
+      "example": "I struck up a conversation about cinema screenings during a local film festival."
+    },
+    {
+      "expression": "to touch on subtitled films",
+      "meaning": "to mention subtitled films briefly in conversation",
+      "translation": "побіжно згадати про фільми із субтитрами",
+      "example": "We touched on subtitled films when watching a foreign comedy."
+    },
+    {
+      "expression": "to be a sticking point",
+      "meaning": "to be the difficulty that prevents progress",
+      "translation": "бути каменем спотикання",
+      "example": "For me, following a complicated plot was always the sticking point."
+    },
+    {
+      "expression": "to have mixed feelings about film trailers",
+      "meaning": "to see both good and bad sides to film trailers",
+      "translation": "неоднозначно сприймати кінотрейлери",
+      "example": "I found myself having mixed feelings about film trailers before booking tickets."
+    },
+    {
+      "expression": "to go off on a tangent about subtitled films",
+      "meaning": "to leave the main subject and start talking about subtitled films",
+      "translation": "відхилитися від теми й заговорити про фільми із субтитрами",
+      "example": "I went off on a tangent about subtitled films when watching a foreign comedy."
+    },
+    {
+      "expression": "a tearjerker",
+      "meaning": "a story designed to make people cry",
+      "translation": "зворушливий фільм до сліз",
+      "example": "I love a good tearjerker on a rainy Sunday."
+    },
+    {
+      "expression": "a screening",
+      "meaning": "a showing of a film",
+      "translation": "кіносеанс",
+      "example": "We caught the last screening on Friday."
+    },
+    {
+      "expression": "a cliffhanger",
+      "meaning": "an ending that leaves an important question unanswered",
+      "translation": "напружений відкритий фінал",
+      "example": "The film ended on a cliffhanger, so I wanted a sequel."
+    },
+    {
+      "expression": "as it turned out",
+      "meaning": "used to introduce what was eventually discovered",
+      "translation": "як виявилося",
+      "example": "As it turned out, the opening scene gave the whole ending away."
+    },
+    {
+      "expression": "to get into a debate about film soundtracks",
+      "meaning": "to start discussing opposing views on film soundtracks",
+      "translation": "вступити в дискусію про кіносаундтреки",
+      "example": "We got into a debate about film soundtracks on the walk home from the cinema."
+    },
+    {
+      "expression": "to tell the whole story",
+      "meaning": "to give a complete account of a situation",
+      "translation": "розкрити всю суть справи",
+      "example": "That doesn't tell the whole story, though. What mattered was that the opening scene gave the whole ending away."
+    },
+    {
+      "expression": "to think twice about going to a midnight screening",
+      "meaning": "to consider the risks before deciding to do something",
+      "translation": "добре подумати, перш ніж піти на опівнічний сеанс",
+      "example": "I'd think twice about going to a midnight screening next time."
+    },
+    {
+      "expression": "to make light work of following a complicated plot",
+      "meaning": "to finish a difficult task surprisingly easily",
+      "translation": "з легкістю простежити за складним сюжетом",
+      "example": "My brother makes light work of following a complicated plot."
+    },
+    {
+      "expression": "to be put off by the thought of going to a midnight screening",
+      "meaning": "to lose interest because a prospect seems unpleasant",
+      "translation": "не хотіти навіть думати про те, щоб піти на опівнічний сеанс",
+      "example": "At first I was put off by the thought of going to a midnight screening."
+    },
+    {
+      "expression": "to see eye to eye on plot twists",
+      "meaning": "to agree with someone about plot twists",
+      "translation": "мати однакові погляди на сюжетні повороти",
+      "example": "We discovered we didn't quite see eye to eye on plot twists after a mystery film."
+    },
+    {
+      "expression": "to come as a bit of a shock",
+      "meaning": "to be unexpectedly upsetting",
+      "translation": "стати неприємною несподіванкою",
+      "example": "It came as a bit of a shock to find out that the opening scene gave the whole ending away."
+    },
+    {
+      "expression": "to swap stories about plot twists",
+      "meaning": "to share personal experiences of plot twists",
+      "translation": "обмінятися історіями про сюжетні повороти",
+      "example": "We swapped stories about plot twists after a mystery film."
+    },
+    {
+      "expression": "to pay attention to the film score",
+      "meaning": "to pay attention to the music used in a film",
+      "translation": "помічати музичний супровід",
+      "example": "I pay attention to the film score during scenes without dialogue."
+    },
+    {
+      "expression": "to decide whether the story moves at the right pace",
+      "meaning": "to decide whether the story develops at a satisfying speed",
+      "translation": "оцінювати, чи підходить мені темп оповіді",
+      "example": "I decide whether the story moves at the right pace by noticing when my attention wanders."
+    },
+    {
+      "expression": "to discover details on a second viewing",
+      "meaning": "to watch again and see things you missed the first time",
+      "translation": "переглядати фільм і помічати нові деталі",
+      "example": "I discover details on a second viewing when I already know the plot."
+    },
+    {
+      "expression": "to discuss the characters after the screening",
+      "meaning": "to discuss the people in the story after watching",
+      "translation": "обговорювати персонажів після перегляду",
+      "example": "We discuss the characters after the screening on the walk home."
+    },
+    {
+      "expression": "to try a film outside my comfort zone",
+      "meaning": "to watch a kind of film you would not normally choose",
+      "translation": "давати шанс фільму незвичного для мене жанру",
+      "example": "I try a film outside my comfort zone when a friend recommends one."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      36,
+      24,
+      8,
+      28,
+      38,
+      34,
+      30,
+      0,
+      10,
+      2,
+      22,
+      16,
+      6,
+      4,
+      18,
+      12,
+      26,
+      32,
+      14,
+      20
+    ],
+    "5.5": [
+      9,
+      35,
+      18,
+      27,
+      40,
+      0,
+      5,
+      29,
+      3,
+      6,
+      33,
+      30,
+      12,
+      17,
+      15,
+      21,
+      41,
+      24,
+      23,
+      11
+    ],
+    "6.0": [
+      26,
+      8,
+      1,
+      13,
+      5,
+      23,
+      29,
+      7,
+      37,
+      25,
+      35,
+      11,
+      2,
+      31,
+      39,
+      17,
+      32,
+      20,
+      14,
+      19
+    ],
+    "6.5": [
+      7,
+      31,
+      10,
+      1,
+      3,
+      33,
+      22,
+      34,
+      42,
+      27,
+      21,
+      4,
+      15,
+      19,
+      16,
+      13,
+      28,
+      25,
+      9,
+      43
+    ],
+    "7.0": [
+      55,
+      22,
+      18,
+      53,
+      56,
+      24,
+      50,
+      41,
+      43,
+      64,
+      57,
+      47,
+      58,
+      49,
+      28,
+      42,
+      20,
+      54,
+      40,
+      26
+    ],
+    "7.5": [
+      54,
+      35,
+      29,
+      15,
+      42,
+      17,
+      46,
+      57,
+      56,
+      61,
+      70,
+      51,
+      21,
+      19,
+      23,
+      48,
+      50,
+      67,
+      43,
+      13
+    ],
+    "8.0": [
+      27,
+      21,
+      49,
+      33,
+      17,
+      23,
+      69,
+      58,
+      60,
+      39,
+      15,
+      54,
+      25,
+      55,
+      51,
+      37,
+      52,
+      66,
+      31,
+      45
+    ],
+    "8.5": [
+      68,
+      47,
+      58,
+      71,
+      56,
+      59,
+      61,
+      64,
+      66,
+      13,
+      31,
+      44,
+      33,
+      67,
+      48,
+      53,
+      52,
+      60,
+      62,
+      29
+    ],
+    "9.0": [
+      35,
+      27,
+      25,
+      65,
+      49,
+      53,
+      55,
+      50,
+      44,
+      59,
+      63,
+      57,
+      71,
+      47,
+      46,
+      70,
+      68,
+      19,
+      69,
+      45
+    ]
+  }
+}

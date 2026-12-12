@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "musical taste",
+      "meaning": "the kinds of music a person likes",
+      "translation": "музичний смак",
+      "example": "I finally gave some thought to musical taste while making a playlist with friends."
+    },
+    {
+      "expression": "to find something new in a style I usually overlook",
+      "meaning": "to find something enjoyable in a musical style you normally skip",
+      "translation": "знаходити щось нове в стилі, якого зазвичай не помічаю",
+      "example": "I find something new in a style I usually overlook when a friend explains what to listen for."
+    },
+    {
+      "expression": "to talk about live music",
+      "meaning": "to discuss live music with someone",
+      "translation": "говорити про живу музику",
+      "example": "We ended up talking about live music at a summer festival."
+    },
+    {
+      "expression": "to play an instrument",
+      "meaning": "to produce music using a musical instrument",
+      "translation": "грати на інструменті",
+      "example": "I play an instrument with my cousins at weekends."
+    },
+    {
+      "expression": "to take a closer look at song lyrics",
+      "meaning": "to examine song lyrics in more detail",
+      "translation": "уважніше розглянути тексти пісень",
+      "example": "I took a closer look at song lyrics while learning a favourite song."
+    },
+    {
+      "expression": "to discover music through friends",
+      "meaning": "to find new music through recommendations from friends",
+      "translation": "знаходити нову музику через друзів",
+      "example": "I discover music through friends instead of relying on the charts."
+    },
+    {
+      "expression": "to hear about music streaming",
+      "meaning": "to be told about music streaming",
+      "translation": "почути про потокове прослуховування музики",
+      "example": "I heard quite a bit about music streaming when my old music player broke."
+    },
+    {
+      "expression": "to appreciate the difference between live and recorded music",
+      "meaning": "to notice what distinguishes a live performance from a recording",
+      "translation": "цінувати різницю між живим виконанням і записом",
+      "example": "I appreciate the difference between live and recorded music when the singer changes the phrasing."
+    },
+    {
+      "expression": "to change my mind about a catchy tune",
+      "meaning": "to form a different opinion of a catchy tune",
+      "translation": "змінити думку про мелодію, що легко запам’ятовується",
+      "example": "I changed my mind about a catchy tune after hearing a song on the radio."
+    },
+    {
+      "expression": "to listen to music while studying",
+      "meaning": "to play music in the background while you study",
+      "translation": "слухати музику під час навчання",
+      "example": "I listen to music while studying if the track has no lyrics."
+    },
+    {
+      "expression": "to keep track of the beat",
+      "meaning": "to follow the pattern of beats in a piece of music",
+      "translation": "стежити за ритмом",
+      "example": "I keep track of the beat by tapping my foot."
+    },
+    {
+      "expression": "to listen to music on the way home",
+      "meaning": "to listen to songs while travelling home",
+      "translation": "слухати музику дорогою додому",
+      "example": "I listen to music on the way home to unwind after work."
+    },
+    {
+      "expression": "to loop a favourite track",
+      "meaning": "to play the same song repeatedly",
+      "translation": "ставити улюблену композицію на повтор",
+      "example": "I loop a favourite track until I know the chorus."
+    },
+    {
+      "expression": "to lower the music volume",
+      "meaning": "to reduce the volume of the music",
+      "translation": "робити музику тихішою",
+      "example": "I lower the music volume when someone starts speaking."
+    },
+    {
+      "expression": "to listen to the lyrics",
+      "meaning": "to pay attention to the words being sung",
+      "translation": "вслухатися у слова пісні",
+      "example": "I listen to the lyrics the second time I hear it."
+    },
+    {
+      "expression": "to put on a familiar song",
+      "meaning": "to play a song you already recognise",
+      "translation": "вмикати знайому пісню",
+      "example": "I put on a familiar song when I need a lift."
+    },
+    {
+      "expression": "to find a new artist",
+      "meaning": "to come across a musician you did not know",
+      "translation": "відкривати для себе нового виконавця",
+      "example": "I often find a new artist through a friend's playlist."
+    },
+    {
+      "expression": "to sing along with the radio",
+      "meaning": "to sing at the same time as music on the radio",
+      "translation": "підспівувати радіо",
+      "example": "I sing along with the radio when I'm alone in the car."
+    },
+    {
+      "expression": "to notice how a song builds",
+      "meaning": "to notice a gradual increase in a song's energy",
+      "translation": "помічати, як наростає звучання пісні",
+      "example": "I love to notice how a song builds before the final chorus."
+    },
+    {
+      "expression": "to match my playlist to my mood",
+      "meaning": "to select tracks that fit how you feel",
+      "translation": "обирати музику під настрій",
+      "example": "I match my playlist to my mood on the walk home."
+    },
+    {
+      "expression": "to have a melody running through my head",
+      "meaning": "to keep hearing a tune in your mind after it stops",
+      "translation": "не могти викинути мелодію з голови",
+      "example": "I often have a melody running through my head after hearing a catchy advert."
+    },
+    {
+      "expression": "to put together a playlist",
+      "meaning": "to create an ordered selection of songs",
+      "translation": "складати плейліст",
+      "example": "I put together a playlist before a long trip."
+    },
+    {
+      "expression": "to connect a song with a particular memory",
+      "meaning": "to link a piece of music with a particular experience",
+      "translation": "пов’язувати пісню з конкретним спогадом",
+      "example": "I connect a song with a particular memory when I hear songs from school."
+    },
+    {
+      "expression": "to see a live gig",
+      "meaning": "to attend a live musical performance",
+      "translation": "ходити на концерт",
+      "example": "I see a live gig whenever my favourite band comes to town."
+    },
+    {
+      "expression": "to choose music to suit my mood",
+      "meaning": "to select tracks that fit how you feel",
+      "translation": "обирати музику під настрій",
+      "example": "I choose music to suit my mood on the walk home."
+    },
+    {
+      "expression": "to hear a song build in intensity",
+      "meaning": "to notice a gradual increase in a song's energy",
+      "translation": "помічати, як наростає звучання пісні",
+      "example": "I love to hear a song build in intensity before the final chorus."
+    },
+    {
+      "expression": "to play a song I know",
+      "meaning": "to play a song you already recognise",
+      "translation": "вмикати знайому пісню",
+      "example": "I play a song I know when I need a lift."
+    },
+    {
+      "expression": "to get a tune stuck in my head",
+      "meaning": "to keep hearing a tune in your mind after it stops",
+      "translation": "не могти викинути мелодію з голови",
+      "example": "I often get a tune stuck in my head after hearing a catchy advert."
+    },
+    {
+      "expression": "to play an album from start to finish",
+      "meaning": "to listen to all the tracks of an album in order",
+      "translation": "прослуховувати альбом від початку до кінця",
+      "example": "I play an album from start to finish when I have a quiet evening."
+    },
+    {
+      "expression": "to discover a new musician",
+      "meaning": "to come across a musician you did not know",
+      "translation": "відкривати для себе нового виконавця",
+      "example": "I often discover a new musician through a friend's playlist."
+    },
+    {
+      "expression": "to turn the music down",
+      "meaning": "to reduce the volume of the music",
+      "translation": "робити музику тихішою",
+      "example": "I turn the music down when someone starts speaking."
+    },
+    {
+      "expression": "to put a favourite track on repeat",
+      "meaning": "to play the same song repeatedly",
+      "translation": "ставити улюблену композицію на повтор",
+      "example": "I put a favourite track on repeat until I know the chorus."
+    },
+    {
+      "expression": "to make a playlist",
+      "meaning": "to create an ordered selection of songs",
+      "translation": "складати плейліст",
+      "example": "I make a playlist before a long trip."
+    },
+    {
+      "expression": "to focus on the words of a song",
+      "meaning": "to pay attention to the words being sung",
+      "translation": "вслухатися у слова пісні",
+      "example": "I focus on the words of a song the second time I hear it."
+    },
+    {
+      "expression": "to listen to songs on my journey home",
+      "meaning": "to listen to songs while travelling home",
+      "translation": "слухати музику дорогою додому",
+      "example": "I listen to songs on my journey home to unwind after work."
+    },
+    {
+      "expression": "to follow the rhythm",
+      "meaning": "to follow the pattern of beats in a piece of music",
+      "translation": "стежити за ритмом",
+      "example": "I follow the rhythm by tapping my foot."
+    },
+    {
+      "expression": "to go to a concert",
+      "meaning": "to attend a live musical performance",
+      "translation": "ходити на концерт",
+      "example": "I go to a concert whenever my favourite band comes to town."
+    },
+    {
+      "expression": "to study with music on",
+      "meaning": "to play music in the background while you study",
+      "translation": "слухати музику під час навчання",
+      "example": "I study with music on if the track has no lyrics."
+    },
+    {
+      "expression": "to sing along to the radio",
+      "meaning": "to sing at the same time as music on the radio",
+      "translation": "підспівувати радіо",
+      "example": "I sing along to the radio when I'm alone in the car."
+    },
+    {
+      "expression": "to make music on an instrument",
+      "meaning": "to produce music using a musical instrument",
+      "translation": "грати на інструменті",
+      "example": "I make music on an instrument with my cousins at weekends."
+    },
+    {
+      "expression": "live music",
+      "meaning": "music performed in front of an audience",
+      "translation": "жива музика",
+      "example": "I started thinking about live music at a summer festival."
+    },
+    {
+      "expression": "song lyrics",
+      "meaning": "the words of a song",
+      "translation": "тексти пісень",
+      "example": "I realised how little I knew about song lyrics while learning a favourite song."
+    },
+    {
+      "expression": "music streaming",
+      "meaning": "listening to music online as it plays",
+      "translation": "потокове прослуховування музики",
+      "example": "I brought up music streaming when my old music player broke."
+    },
+    {
+      "expression": "a catchy tune",
+      "meaning": "a melody that sticks in your head",
+      "translation": "мелодія, що легко запам’ятовується",
+      "example": "I learnt a lot about a catchy tune after hearing a song on the radio."
+    },
+    {
+      "expression": "to play a track on repeat",
+      "meaning": "to listen to the same recording again and again",
+      "translation": "слухати композицію на повторі",
+      "example": "I played that track on repeat on the trip home because I loved the bass line."
+    },
+    {
+      "expression": "to improvise a melody",
+      "meaning": "to invent a tune while performing instead of playing a fixed one",
+      "translation": "імпровізувати мелодію",
+      "example": "Our guitarist improvised a melody over the last chorus, so the live version felt completely different."
+    },
+    {
+      "expression": "an earworm",
+      "meaning": "a tune that keeps repeating in your mind",
+      "translation": "нав’язлива мелодія",
+      "example": "That chorus is such an earworm that I was humming it all morning."
+    },
+    {
+      "expression": "a stripped-back version",
+      "meaning": "a recording with most of the instruments removed",
+      "translation": "версія з мінімальним аранжуванням",
+      "example": "I prefer the stripped-back version with just a voice and a piano."
+    },
+    {
+      "expression": "to steer the conversation towards live music",
+      "meaning": "to guide a discussion towards live music deliberately",
+      "translation": "перевести розмову на живу музику",
+      "example": "I steered the conversation towards live music at a summer festival."
+    },
+    {
+      "expression": "to get the hang of learning a tune by ear",
+      "meaning": "to learn how to do something through practice",
+      "translation": "навчитися підібрати мелодію на слух",
+      "example": "It took me a while to get the hang of learning a tune by ear."
+    },
+    {
+      "expression": "to have mixed feelings about a catchy tune",
+      "meaning": "to see both good and bad sides to a catchy tune",
+      "translation": "неоднозначно сприймати мелодію, що легко запам’ятовується",
+      "example": "I found myself having mixed feelings about a catchy tune after hearing a song on the radio."
+    },
+    {
+      "expression": "to strike up a conversation about song lyrics",
+      "meaning": "to start talking to someone about song lyrics",
+      "translation": "завести розмову про тексти пісень",
+      "example": "I struck up a conversation about song lyrics while learning a favourite song."
+    },
+    {
+      "expression": "to be my strong suit",
+      "meaning": "to be something you do particularly well",
+      "translation": "бути моєю сильною стороною",
+      "example": "I wouldn't say learning a tune by ear is my strong suit."
+    },
+    {
+      "expression": "to get a fresh perspective on musical taste",
+      "meaning": "to see musical taste from a different point of view",
+      "translation": "по-новому поглянути на музичний смак",
+      "example": "I got a fresh perspective on musical taste while making a playlist with friends."
+    },
+    {
+      "expression": "to go off on a tangent about song lyrics",
+      "meaning": "to leave the main subject and start talking about song lyrics",
+      "translation": "відхилитися від теми й заговорити про тексти пісень",
+      "example": "I went off on a tangent about song lyrics while learning a favourite song."
+    },
+    {
+      "expression": "a live set",
+      "meaning": "a group of songs performed together in concert",
+      "translation": "концертна програма",
+      "example": "Their live set sounded better than the album."
+    },
+    {
+      "expression": "to sing along",
+      "meaning": "to join in with a song that is playing",
+      "translation": "підспівувати",
+      "example": "I sing along in the car when nobody else is there."
+    },
+    {
+      "expression": "a bassline",
+      "meaning": "the low notes that give a song its foundation",
+      "translation": "басова партія",
+      "example": "I recognised the song from the bassline alone."
+    },
+    {
+      "expression": "to take a while to sink in",
+      "meaning": "to take time to be fully understood",
+      "translation": "потребувати часу для усвідомлення",
+      "example": "It took a while to sink in that the band played an entirely acoustic set."
+    },
+    {
+      "expression": "to question my assumptions about live music",
+      "meaning": "to check whether my existing beliefs about live music are sound",
+      "translation": "поставити під сумнів власні уявлення про живу музику",
+      "example": "I started to question my assumptions about live music at a summer festival."
+    },
+    {
+      "expression": "as it turned out",
+      "meaning": "used to introduce what was eventually discovered",
+      "translation": "як виявилося",
+      "example": "As it turned out, the band played an entirely acoustic set."
+    },
+    {
+      "expression": "to rule out going to my first gig",
+      "meaning": "to decide that an option is no longer possible",
+      "translation": "виключити можливість піти на свій перший концерт",
+      "example": "I wouldn't rule out going to my first gig in the future."
+    },
+    {
+      "expression": "to be a breeze",
+      "meaning": "to require very little effort",
+      "translation": "даватися дуже легко",
+      "example": "I thought learning a tune by ear would be a breeze. I was wrong."
+    },
+    {
+      "expression": "to go off the idea of going to my first gig",
+      "meaning": "to lose interest in a plan",
+      "translation": "передумати й відмовитися від ідеї піти на свій перший концерт",
+      "example": "I've gone off the idea of going to my first gig for now."
+    },
+    {
+      "expression": "to trade views on music streaming",
+      "meaning": "to exchange opinions about music streaming",
+      "translation": "обмінятися думками про потокове прослуховування музики",
+      "example": "A friend and I traded views on music streaming when my old music player broke."
+    },
+    {
+      "expression": "to come as a bit of a shock",
+      "meaning": "to be unexpectedly upsetting",
+      "translation": "стати неприємною несподіванкою",
+      "example": "It came as a bit of a shock to find out that the band played an entirely acoustic set."
+    },
+    {
+      "expression": "to swap stories about music streaming",
+      "meaning": "to share personal experiences of music streaming",
+      "translation": "обмінятися історіями про потокове прослуховування музики",
+      "example": "We swapped stories about music streaming when my old music player broke."
+    },
+    {
+      "expression": "to get music recommendations from friends",
+      "meaning": "to find new music through recommendations from friends",
+      "translation": "знаходити нову музику через друзів",
+      "example": "I get music recommendations from friends instead of relying on the charts."
+    },
+    {
+      "expression": "to hear what sets a live performance apart",
+      "meaning": "to notice what distinguishes a live performance from a recording",
+      "translation": "цінувати різницю між живим виконанням і записом",
+      "example": "I hear what sets a live performance apart when the singer changes the phrasing."
+    },
+    {
+      "expression": "to associate a track with a particular memory",
+      "meaning": "to link a piece of music with a particular experience",
+      "translation": "пов’язувати пісню з конкретним спогадом",
+      "example": "I associate a track with a particular memory when I hear songs from school."
+    },
+    {
+      "expression": "to listen to an album all the way through",
+      "meaning": "to listen to all the tracks of an album in order",
+      "translation": "прослуховувати альбом від початку до кінця",
+      "example": "I listen to an album all the way through when I have a quiet evening."
+    },
+    {
+      "expression": "to discover something in an unfamiliar genre",
+      "meaning": "to find something enjoyable in a musical style you normally skip",
+      "translation": "знаходити щось нове в стилі, якого зазвичай не помічаю",
+      "example": "I discover something in an unfamiliar genre when a friend explains what to listen for."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      6,
+      24,
+      18,
+      14,
+      12,
+      16,
+      20,
+      26,
+      4,
+      0,
+      28,
+      34,
+      2,
+      38,
+      10,
+      8,
+      36,
+      30,
+      32,
+      22
+    ],
+    "5.5": [
+      9,
+      11,
+      30,
+      24,
+      35,
+      12,
+      27,
+      15,
+      0,
+      17,
+      5,
+      21,
+      23,
+      3,
+      18,
+      6,
+      40,
+      33,
+      29,
+      41
+    ],
+    "6.0": [
+      37,
+      8,
+      20,
+      2,
+      13,
+      32,
+      35,
+      23,
+      1,
+      5,
+      14,
+      31,
+      25,
+      29,
+      39,
+      17,
+      19,
+      11,
+      7,
+      26
+    ],
+    "6.5": [
+      13,
+      25,
+      7,
+      34,
+      4,
+      3,
+      19,
+      15,
+      9,
+      31,
+      1,
+      42,
+      21,
+      16,
+      27,
+      33,
+      43,
+      28,
+      10,
+      22
+    ],
+    "7.0": [
+      55,
+      42,
+      24,
+      56,
+      50,
+      54,
+      41,
+      18,
+      64,
+      53,
+      40,
+      57,
+      47,
+      22,
+      43,
+      58,
+      20,
+      26,
+      49,
+      28
+    ],
+    "7.5": [
+      57,
+      15,
+      56,
+      23,
+      51,
+      54,
+      67,
+      43,
+      13,
+      29,
+      21,
+      19,
+      46,
+      35,
+      61,
+      70,
+      50,
+      17,
+      42,
+      48
+    ],
+    "8.0": [
+      17,
+      21,
+      33,
+      39,
+      60,
+      45,
+      23,
+      54,
+      51,
+      69,
+      25,
+      55,
+      58,
+      37,
+      66,
+      49,
+      15,
+      31,
+      52,
+      27
+    ],
+    "8.5": [
+      68,
+      67,
+      61,
+      13,
+      29,
+      33,
+      47,
+      66,
+      56,
+      64,
+      44,
+      60,
+      48,
+      58,
+      62,
+      59,
+      53,
+      71,
+      52,
+      31
+    ],
+    "9.0": [
+      49,
+      59,
+      46,
+      44,
+      50,
+      19,
+      47,
+      27,
+      63,
+      35,
+      53,
+      69,
+      57,
+      65,
+      71,
+      70,
+      68,
+      45,
+      25,
+      55
+    ]
+  }
+}

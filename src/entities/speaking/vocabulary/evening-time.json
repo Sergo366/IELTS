@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "bedtime routines",
+      "meaning": "regular habits before sleep",
+      "translation": "підготовка до сну",
+      "example": "I brought up bedtime routines when I had to start work earlier."
+    },
+    {
+      "expression": "to make the most of a free evening",
+      "meaning": "to use an unoccupied evening in a satisfying way",
+      "translation": "якнайкраще використовувати вільний вечір",
+      "example": "I make the most of a free evening by cooking enough for the next day."
+    },
+    {
+      "expression": "to change my mind about a quiet night in",
+      "meaning": "to form a different opinion of a quiet night in",
+      "translation": "змінити думку про тихий вечір удома",
+      "example": "I changed my mind about a quiet night in after a hectic day."
+    },
+    {
+      "expression": "to read before bed",
+      "meaning": "to spend time reading before you go to sleep",
+      "translation": "читати перед сном",
+      "example": "I read before bed instead of checking messages."
+    },
+    {
+      "expression": "to hear about evening walks",
+      "meaning": "to be told about evening walks",
+      "translation": "почути про вечірні прогулянки",
+      "example": "I heard quite a bit about evening walks on warm summer nights."
+    },
+    {
+      "expression": "to swap news over dinner",
+      "meaning": "to tell each other recent news while eating",
+      "translation": "ділитися новинами за вечерею",
+      "example": "We swap news over dinner when everyone is home."
+    },
+    {
+      "expression": "to take a closer look at dinner with family",
+      "meaning": "to examine dinner with family in more detail",
+      "translation": "уважніше розглянути вечерю з родиною",
+      "example": "I took a closer look at dinner with family when my sister moved home."
+    },
+    {
+      "expression": "to leave work behind mentally",
+      "meaning": "to stop thinking about your job in your free time",
+      "translation": "перемикатися з роботи на відпочинок",
+      "example": "A swim helps me leave work behind mentally."
+    },
+    {
+      "expression": "to talk about evening plans",
+      "meaning": "to discuss evening plans with someone",
+      "translation": "говорити про вечірні плани",
+      "example": "We ended up talking about evening plans when our shifts changed."
+    },
+    {
+      "expression": "to take a walk after work",
+      "meaning": "to walk for pleasure after finishing work",
+      "translation": "гуляти після роботи",
+      "example": "I take a walk after work to clear my head."
+    },
+    {
+      "expression": "to change into comfortable clothes",
+      "meaning": "to put on clothes that feel more relaxing",
+      "translation": "переодягатися в зручний одяг",
+      "example": "I change into comfortable clothes the moment I get home."
+    },
+    {
+      "expression": "to cook dinner",
+      "meaning": "to prepare food for the evening meal",
+      "translation": "готувати вечерю",
+      "example": "I cook dinner as soon as I get home."
+    },
+    {
+      "expression": "to decompress after work",
+      "meaning": "to gradually relax when work is over",
+      "translation": "розслаблятися після роботи",
+      "example": "Music helps me decompress after work."
+    },
+    {
+      "expression": "to spend the evening with my family",
+      "meaning": "to do things with members of your family",
+      "translation": "проводити час із родиною",
+      "example": "I spend the evening with my family when my shift finishes early."
+    },
+    {
+      "expression": "to prepare for the next day",
+      "meaning": "to prepare what you will need tomorrow",
+      "translation": "готуватися до наступного дня",
+      "example": "I prepare for the next day before I start watching TV."
+    },
+    {
+      "expression": "to arrive home after sunset",
+      "meaning": "to reach home after the sun has set",
+      "translation": "повертатися додому після настання темряви",
+      "example": "I usually arrive home after sunset in winter."
+    },
+    {
+      "expression": "to put my phone away",
+      "meaning": "to leave your phone somewhere you will not use it",
+      "translation": "відкладати телефон",
+      "example": "I put my phone away while we eat."
+    },
+    {
+      "expression": "to follow a TV series",
+      "meaning": "to watch a programme told in episodes",
+      "translation": "дивитися серіал",
+      "example": "I follow a TV series with my flatmate once a week."
+    },
+    {
+      "expression": "to set aside time to relax",
+      "meaning": "to keep part of the evening free for rest",
+      "translation": "виділяти час на відпочинок",
+      "example": "I set aside time to relax even on busy evenings."
+    },
+    {
+      "expression": "to sort out my weekend plans",
+      "meaning": "to decide what to do on your next days off",
+      "translation": "будувати плани на вихідні",
+      "example": "I sort out my weekend plans on Thursday evenings."
+    },
+    {
+      "expression": "to stay up later than planned",
+      "meaning": "to go to bed later than you intended",
+      "translation": "не лягати спати довше, ніж планувалося",
+      "example": "I sometimes stay up later than planned if a film is really good."
+    },
+    {
+      "expression": "to ring a friend",
+      "meaning": "to speak to a friend by phone",
+      "translation": "телефонувати другові",
+      "example": "I ring a friend while walking home."
+    },
+    {
+      "expression": "to get ready for an early start",
+      "meaning": "to prepare the things you need for an early start",
+      "translation": "готуватися до раннього підйому",
+      "example": "I get ready for an early start if my train leaves before seven."
+    },
+    {
+      "expression": "to eat out in the evening",
+      "meaning": "to have your evening meal in a restaurant",
+      "translation": "вечеряти поза домом",
+      "example": "We eat out in the evening on Fridays."
+    },
+    {
+      "expression": "to make plans for the weekend",
+      "meaning": "to decide what to do on your next days off",
+      "translation": "будувати плани на вихідні",
+      "example": "I make plans for the weekend on Thursday evenings."
+    },
+    {
+      "expression": "to reserve some downtime",
+      "meaning": "to keep part of the evening free for rest",
+      "translation": "виділяти час на відпочинок",
+      "example": "I reserve some downtime even on busy evenings."
+    },
+    {
+      "expression": "to get home after dark",
+      "meaning": "to reach home after the sun has set",
+      "translation": "повертатися додому після настання темряви",
+      "example": "I usually get home after dark in winter."
+    },
+    {
+      "expression": "to let bedtime slip",
+      "meaning": "to go to bed later than you intended",
+      "translation": "не лягати спати довше, ніж планувалося",
+      "example": "I sometimes let bedtime slip if a film is really good."
+    },
+    {
+      "expression": "to stay in for a quiet evening",
+      "meaning": "to spend an evening relaxing at home",
+      "translation": "проводити тихий вечір удома",
+      "example": "I stay in for a quiet evening when the weather is bad."
+    },
+    {
+      "expression": "to set my phone aside",
+      "meaning": "to leave your phone somewhere you will not use it",
+      "translation": "відкладати телефон",
+      "example": "I set my phone aside while we eat."
+    },
+    {
+      "expression": "to spend time with my family",
+      "meaning": "to do things with members of your family",
+      "translation": "проводити час із родиною",
+      "example": "I spend time with my family when my shift finishes early."
+    },
+    {
+      "expression": "to wind down after work",
+      "meaning": "to gradually relax when work is over",
+      "translation": "розслаблятися після роботи",
+      "example": "Music helps me wind down after work."
+    },
+    {
+      "expression": "to call a friend",
+      "meaning": "to speak to a friend by phone",
+      "translation": "телефонувати другові",
+      "example": "I call a friend while walking home."
+    },
+    {
+      "expression": "to get ready for tomorrow",
+      "meaning": "to prepare what you will need tomorrow",
+      "translation": "готуватися до наступного дня",
+      "example": "I get ready for tomorrow before I start watching TV."
+    },
+    {
+      "expression": "to make the evening meal",
+      "meaning": "to prepare food for the evening meal",
+      "translation": "готувати вечерю",
+      "example": "I make the evening meal as soon as I get home."
+    },
+    {
+      "expression": "to slip into something comfortable",
+      "meaning": "to put on clothes that feel more relaxing",
+      "translation": "переодягатися в зручний одяг",
+      "example": "I slip into something comfortable the moment I get home."
+    },
+    {
+      "expression": "to go out for dinner",
+      "meaning": "to have your evening meal in a restaurant",
+      "translation": "вечеряти поза домом",
+      "example": "We go out for dinner on Fridays."
+    },
+    {
+      "expression": "to go for a post-work stroll",
+      "meaning": "to walk for pleasure after finishing work",
+      "translation": "гуляти після роботи",
+      "example": "I go for a post-work stroll to clear my head."
+    },
+    {
+      "expression": "to watch a series",
+      "meaning": "to watch a programme told in episodes",
+      "translation": "дивитися серіал",
+      "example": "I watch a series with my flatmate once a week."
+    },
+    {
+      "expression": "to unwind with a book before bed",
+      "meaning": "to spend time reading before you go to sleep",
+      "translation": "читати перед сном",
+      "example": "I unwind with a book before bed instead of checking messages."
+    },
+    {
+      "expression": "a quiet night in",
+      "meaning": "a relaxing evening at home",
+      "translation": "тихий вечір удома",
+      "example": "I started thinking about a quiet night in after a hectic day."
+    },
+    {
+      "expression": "evening walks",
+      "meaning": "strolls towards the end of the day",
+      "translation": "вечірні прогулянки",
+      "example": "I realised how little I knew about evening walks on warm summer nights."
+    },
+    {
+      "expression": "dinner with family",
+      "meaning": "an evening meal with relatives",
+      "translation": "вечеря з родиною",
+      "example": "I learnt a lot about dinner with family when my sister moved home."
+    },
+    {
+      "expression": "evening plans",
+      "meaning": "things arranged for later in the day",
+      "translation": "вечірні плани",
+      "example": "I finally gave some thought to evening plans when our shifts changed."
+    },
+    {
+      "expression": "to wind down",
+      "meaning": "to gradually relax after being active",
+      "translation": "поступово розслаблятися",
+      "example": "A walk after dinner helps me wind down before bed."
+    },
+    {
+      "expression": "to call it a night",
+      "meaning": "to decide to stop what you are doing for the evening",
+      "translation": "закінчувати справи чи розваги й іти відпочивати",
+      "example": "I called it a night after one episode because I had an early train."
+    },
+    {
+      "expression": "to put my feet up",
+      "meaning": "to sit down and relax after being busy",
+      "translation": "дати собі відпочити",
+      "example": "After dinner I finally get to put my feet up."
+    },
+    {
+      "expression": "to potter about",
+      "meaning": "to do small jobs at a relaxed pace",
+      "translation": "неквапливо займатися дрібними справами",
+      "example": "I potter about in the kitchen after dinner."
+    },
+    {
+      "expression": "to steer the conversation towards a quiet night in",
+      "meaning": "to guide a discussion towards a quiet night in deliberately",
+      "translation": "перевести розмову на тихий вечір удома",
+      "example": "I steered the conversation towards a quiet night in after a hectic day."
+    },
+    {
+      "expression": "to get the hang of fitting in a little downtime",
+      "meaning": "to learn how to do something through practice",
+      "translation": "навчитися викроїти час на відпочинок",
+      "example": "It took me a while to get the hang of fitting in a little downtime."
+    },
+    {
+      "expression": "to read up on evening plans",
+      "meaning": "to learn about evening plans by doing some reading",
+      "translation": "почитати про вечірні плани",
+      "example": "I decided to read up on evening plans when our shifts changed."
+    },
+    {
+      "expression": "to give evening walks a second thought",
+      "meaning": "to give evening walks more attention than before",
+      "translation": "ще раз обдумати вечірні прогулянки",
+      "example": "I hardly gave evening walks a second thought on warm summer nights."
+    },
+    {
+      "expression": "to take the guesswork out of fitting in a little downtime",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of fitting in a little downtime."
+    },
+    {
+      "expression": "to question my assumptions about bedtime routines",
+      "meaning": "to check whether my existing beliefs about bedtime routines are sound",
+      "translation": "поставити під сумнів власні уявлення про підготовку до сну",
+      "example": "I started to question my assumptions about bedtime routines when I had to start work earlier."
+    },
+    {
+      "expression": "to go off on a tangent about evening walks",
+      "meaning": "to leave the main subject and start talking about evening walks",
+      "translation": "відхилитися від теми й заговорити про вечірні прогулянки",
+      "example": "I went off on a tangent about evening walks on warm summer nights."
+    },
+    {
+      "expression": "an early night",
+      "meaning": "an evening when you go to bed sooner than usual",
+      "translation": "ранній відхід до сну",
+      "example": "I need an early night before a morning flight."
+    },
+    {
+      "expression": "to touch on a quiet night in",
+      "meaning": "to mention a quiet night in briefly in conversation",
+      "translation": "побіжно згадати про тихий вечір удома",
+      "example": "We touched on a quiet night in after a hectic day."
+    },
+    {
+      "expression": "a night owl",
+      "meaning": "someone who likes staying up late",
+      "translation": "сова",
+      "example": "I'm a night owl so I often read until one."
+    },
+    {
+      "expression": "to bear in mind",
+      "meaning": "to remember a relevant detail when judging a situation",
+      "translation": "мати на увазі",
+      "example": "You have to bear in mind that I was still answering emails at ten."
+    },
+    {
+      "expression": "to look into a quiet night in",
+      "meaning": "to investigate a quiet night in more closely",
+      "translation": "дослідити тихий вечір удома",
+      "example": "I decided to look into a quiet night in after a hectic day."
+    },
+    {
+      "expression": "to dawn on me",
+      "meaning": "to become clear to me gradually",
+      "translation": "поступово дійти до мене",
+      "example": "It slowly dawned on me that I was still answering emails at ten."
+    },
+    {
+      "expression": "to have second thoughts about switching off after work",
+      "meaning": "to become unsure about a decision",
+      "translation": "почати сумніватися, чи варто відволіктися від роботи ввечері",
+      "example": "I'm having second thoughts about switching off after work now."
+    },
+    {
+      "expression": "to be a breeze",
+      "meaning": "to require very little effort",
+      "translation": "даватися дуже легко",
+      "example": "I thought fitting in a little downtime would be a breeze. I was wrong."
+    },
+    {
+      "expression": "to toy with the idea of switching off after work",
+      "meaning": "to consider an idea without making a firm decision",
+      "translation": "подумувати про те, щоб відволіктися від роботи ввечері",
+      "example": "I've been toying with the idea of switching off after work for a while."
+    },
+    {
+      "expression": "to see eye to eye on dinner with family",
+      "meaning": "to agree with someone about dinner with family",
+      "translation": "мати однакові погляди на вечерю з родиною",
+      "example": "We discovered we didn't quite see eye to eye on dinner with family when my sister moved home."
+    },
+    {
+      "expression": "to come as a bit of a shock",
+      "meaning": "to be unexpectedly upsetting",
+      "translation": "стати неприємною несподіванкою",
+      "example": "It came as a bit of a shock to find out that I was still answering emails at ten."
+    },
+    {
+      "expression": "to swap stories about dinner with family",
+      "meaning": "to share personal experiences of dinner with family",
+      "translation": "обмінятися історіями про вечерю з родиною",
+      "example": "We swapped stories about dinner with family when my sister moved home."
+    },
+    {
+      "expression": "to catch up over dinner",
+      "meaning": "to tell each other recent news while eating",
+      "translation": "ділитися новинами за вечерею",
+      "example": "We catch up over dinner when everyone is home."
+    },
+    {
+      "expression": "to switch off from work",
+      "meaning": "to stop thinking about your job in your free time",
+      "translation": "перемикатися з роботи на відпочинок",
+      "example": "A swim helps me switch off from work."
+    },
+    {
+      "expression": "to get everything ready for an early morning",
+      "meaning": "to prepare the things you need for an early start",
+      "translation": "готуватися до раннього підйому",
+      "example": "I get everything ready for an early morning if my train leaves before seven."
+    },
+    {
+      "expression": "to have a quiet night in",
+      "meaning": "to spend an evening relaxing at home",
+      "translation": "проводити тихий вечір удома",
+      "example": "I have a quiet night in when the weather is bad."
+    },
+    {
+      "expression": "to put a free evening to good use",
+      "meaning": "to use an unoccupied evening in a satisfying way",
+      "translation": "якнайкраще використовувати вільний вечір",
+      "example": "I put a free evening to good use by cooking enough for the next day."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      30,
+      2,
+      36,
+      32,
+      22,
+      8,
+      4,
+      26,
+      34,
+      0,
+      38,
+      12,
+      24,
+      18,
+      14,
+      28,
+      16,
+      6,
+      10,
+      20
+    ],
+    "5.5": [
+      3,
+      23,
+      15,
+      30,
+      24,
+      27,
+      6,
+      21,
+      40,
+      9,
+      17,
+      11,
+      41,
+      33,
+      0,
+      18,
+      5,
+      35,
+      12,
+      29
+    ],
+    "6.0": [
+      7,
+      37,
+      20,
+      17,
+      31,
+      25,
+      19,
+      29,
+      35,
+      1,
+      14,
+      2,
+      39,
+      11,
+      23,
+      5,
+      32,
+      13,
+      26,
+      8
+    ],
+    "6.5": [
+      42,
+      10,
+      22,
+      34,
+      16,
+      21,
+      1,
+      27,
+      15,
+      9,
+      13,
+      4,
+      28,
+      25,
+      33,
+      3,
+      19,
+      7,
+      31,
+      43
+    ],
+    "7.0": [
+      53,
+      57,
+      42,
+      58,
+      18,
+      28,
+      54,
+      49,
+      56,
+      55,
+      22,
+      50,
+      64,
+      24,
+      43,
+      41,
+      40,
+      20,
+      26,
+      47
+    ],
+    "7.5": [
+      51,
+      29,
+      43,
+      13,
+      50,
+      17,
+      57,
+      61,
+      46,
+      19,
+      56,
+      67,
+      21,
+      15,
+      23,
+      35,
+      70,
+      48,
+      42,
+      54
+    ],
+    "8.0": [
+      60,
+      33,
+      45,
+      54,
+      52,
+      37,
+      55,
+      58,
+      25,
+      21,
+      66,
+      23,
+      31,
+      51,
+      39,
+      15,
+      17,
+      69,
+      27,
+      49
+    ],
+    "8.5": [
+      60,
+      64,
+      61,
+      68,
+      67,
+      58,
+      47,
+      52,
+      62,
+      33,
+      53,
+      31,
+      29,
+      56,
+      59,
+      48,
+      13,
+      66,
+      44,
+      71
+    ],
+    "9.0": [
+      45,
+      27,
+      47,
+      19,
+      68,
+      50,
+      69,
+      49,
+      55,
+      63,
+      57,
+      59,
+      25,
+      70,
+      46,
+      71,
+      35,
+      65,
+      44,
+      53
+    ]
+  }
+}

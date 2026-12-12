@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a friendly greeting",
+      "meaning": "a warm way of saying hello",
+      "translation": "привітне вітання",
+      "example": "I brought up a friendly greeting on my first day in a new office."
+    },
+    {
+      "expression": "to know when a simple thank-you is enough",
+      "meaning": "to judge when a short expression of gratitude is enough",
+      "translation": "розуміти, коли достатньо простого «дякую»",
+      "example": "I try to know when a simple thank-you is enough rather than making a fuss."
+    },
+    {
+      "expression": "to change my mind about good manners",
+      "meaning": "to form a different opinion of good manners",
+      "translation": "змінити думку про гарні манери",
+      "example": "I changed my mind about good manners when I started a customer-facing job."
+    },
+    {
+      "expression": "to wait for someone to finish",
+      "meaning": "to wait until the speaker has finished before replying",
+      "translation": "чекати, поки співрозмовник закінчить",
+      "example": "I wait for someone to finish before adding my opinion."
+    },
+    {
+      "expression": "to hear about a sincere apology",
+      "meaning": "to be told about a sincere apology",
+      "translation": "почути про щире вибачення",
+      "example": "I heard quite a bit about a sincere apology after a mix-up at work."
+    },
+    {
+      "expression": "to give someone room to speak",
+      "meaning": "to give another person a chance to express an opinion",
+      "translation": "давати співрозмовнику можливість висловитися",
+      "example": "I give someone room to speak before arguing my point."
+    },
+    {
+      "expression": "to take a closer look at a respectful tone",
+      "meaning": "to examine a respectful tone in more detail",
+      "translation": "уважніше розглянути шанобливий тон",
+      "example": "I took a closer look at a respectful tone during a difficult conversation."
+    },
+    {
+      "expression": "to find a polite way to disagree",
+      "meaning": "to express a different opinion respectfully",
+      "translation": "знаходити ввічливий спосіб не погодитися",
+      "example": "I find a polite way to disagree by acknowledging the other view first."
+    },
+    {
+      "expression": "to talk about a polite refusal",
+      "meaning": "to discuss a polite refusal with someone",
+      "translation": "говорити про ввічливу відмову",
+      "example": "We ended up talking about a polite refusal when I received two invitations for the same night."
+    },
+    {
+      "expression": "to ask before borrowing things",
+      "meaning": "to request permission before using someone else's belongings",
+      "translation": "питати дозволу, перш ніж позичати речі",
+      "example": "I ask before borrowing things, even at home."
+    },
+    {
+      "expression": "to avoid embarrassing someone in public",
+      "meaning": "to avoid making someone feel embarrassed or pressured",
+      "translation": "уникати незручних ситуацій для інших",
+      "example": "I avoid embarrassing someone in public by asking privately."
+    },
+    {
+      "expression": "to say please and thank you",
+      "meaning": "to use everyday words that show consideration",
+      "translation": "казати «будь ласка» і «дякую»",
+      "example": "I say please and thank you even when I'm in a hurry."
+    },
+    {
+      "expression": "to watch how I sound",
+      "meaning": "to pay attention to how your voice sounds to others",
+      "translation": "стежити за тоном голосу",
+      "example": "I watch how I sound when I disagree."
+    },
+    {
+      "expression": "to acknowledge someone's apology",
+      "meaning": "to show you recognise someone's attempt to say sorry",
+      "translation": "приймати вибачення",
+      "example": "I acknowledge someone's apology rather than dwelling on the mistake."
+    },
+    {
+      "expression": "to make a polite request",
+      "meaning": "to ask someone to do something respectfully",
+      "translation": "ввічливо просити",
+      "example": "I make a polite request when I need help in a shop."
+    },
+    {
+      "expression": "to keep the door open for someone",
+      "meaning": "to continue holding a door so another person can pass",
+      "translation": "притримувати двері",
+      "example": "I keep the door open for someone if they're carrying shopping."
+    },
+    {
+      "expression": "to greet people properly",
+      "meaning": "to acknowledge people politely when you meet them",
+      "translation": "вітатися належним чином",
+      "example": "I greet people properly when I arrive at a meeting."
+    },
+    {
+      "expression": "to give someone the first turn",
+      "meaning": "to allow another person to take their turn first",
+      "translation": "пропускати когось уперед",
+      "example": "I give someone the first turn when we reach the till together."
+    },
+    {
+      "expression": "to handle a misunderstanding tactfully",
+      "meaning": "to resolve confusion without hurting people's feelings",
+      "translation": "тактовно усувати непорозуміння",
+      "example": "A private conversation helps me handle a misunderstanding tactfully."
+    },
+    {
+      "expression": "to be respectful without standing on ceremony",
+      "meaning": "to be considerate without being unnecessarily formal",
+      "translation": "виявляти повагу без зайвої офіційності",
+      "example": "I am respectful without standing on ceremony with older neighbours."
+    },
+    {
+      "expression": "to turn down an invitation politely",
+      "meaning": "to say no to an invitation respectfully",
+      "translation": "ввічливо відхиляти запрошення",
+      "example": "I turn down an invitation politely if I have another commitment."
+    },
+    {
+      "expression": "to apologise for my lateness",
+      "meaning": "to say you are sorry for arriving late",
+      "translation": "вибачатися за запізнення",
+      "example": "I always apologise for my lateness if someone has been waiting."
+    },
+    {
+      "expression": "to make people feel welcome",
+      "meaning": "to help guests feel comfortable and included",
+      "translation": "допомагати людям почуватися бажаними гостями",
+      "example": "I make people feel welcome by introducing them to guests with similar interests."
+    },
+    {
+      "expression": "to give up my seat",
+      "meaning": "to give another person the chance to sit down",
+      "translation": "пропонувати комусь місце",
+      "example": "I give up my seat when someone looks unsteady."
+    },
+    {
+      "expression": "to show respect without sounding formal",
+      "meaning": "to be considerate without being unnecessarily formal",
+      "translation": "виявляти повагу без зайвої офіційності",
+      "example": "I show respect without sounding formal with older neighbours."
+    },
+    {
+      "expression": "to clear up confusion diplomatically",
+      "meaning": "to resolve confusion without hurting people's feelings",
+      "translation": "тактовно усувати непорозуміння",
+      "example": "A private conversation helps me clear up confusion diplomatically."
+    },
+    {
+      "expression": "to hold the door open",
+      "meaning": "to continue holding a door so another person can pass",
+      "translation": "притримувати двері",
+      "example": "I hold the door open if they're carrying shopping."
+    },
+    {
+      "expression": "to decline an invitation graciously",
+      "meaning": "to say no to an invitation respectfully",
+      "translation": "ввічливо відхиляти запрошення",
+      "example": "I decline an invitation graciously if I have another commitment."
+    },
+    {
+      "expression": "to sense the atmosphere",
+      "meaning": "to notice how the people present are feeling",
+      "translation": "відчувати настрій присутніх",
+      "example": "I try to sense the atmosphere before making a joke."
+    },
+    {
+      "expression": "to give people a proper greeting",
+      "meaning": "to acknowledge people politely when you meet them",
+      "translation": "вітатися належним чином",
+      "example": "I give people a proper greeting when I arrive at a meeting."
+    },
+    {
+      "expression": "to accept an apology",
+      "meaning": "to show you recognise someone's attempt to say sorry",
+      "translation": "приймати вибачення",
+      "example": "I accept an apology rather than dwelling on the mistake."
+    },
+    {
+      "expression": "to mind my tone of voice",
+      "meaning": "to pay attention to how your voice sounds to others",
+      "translation": "стежити за тоном голосу",
+      "example": "I mind my tone of voice when I disagree."
+    },
+    {
+      "expression": "to say sorry for being late",
+      "meaning": "to say you are sorry for arriving late",
+      "translation": "вибачатися за запізнення",
+      "example": "I always say sorry for being late if someone has been waiting."
+    },
+    {
+      "expression": "to ask for something courteously",
+      "meaning": "to ask someone to do something respectfully",
+      "translation": "ввічливо просити",
+      "example": "I ask for something courteously when I need help in a shop."
+    },
+    {
+      "expression": "to use basic courtesies",
+      "meaning": "to use everyday words that show consideration",
+      "translation": "казати «будь ласка» і «дякую»",
+      "example": "I use basic courtesies even when I'm in a hurry."
+    },
+    {
+      "expression": "to avoid putting someone on the spot",
+      "meaning": "to avoid making someone feel embarrassed or pressured",
+      "translation": "уникати незручних ситуацій для інших",
+      "example": "I avoid putting someone on the spot by asking privately."
+    },
+    {
+      "expression": "to offer someone a seat",
+      "meaning": "to give another person the chance to sit down",
+      "translation": "пропонувати комусь місце",
+      "example": "I offer someone a seat if they look unsteady on the bus."
+    },
+    {
+      "expression": "to get permission before borrowing anything",
+      "meaning": "to request permission before using someone else's belongings",
+      "translation": "питати дозволу, перш ніж позичати речі",
+      "example": "I get permission before borrowing anything, even at home."
+    },
+    {
+      "expression": "to let someone go first",
+      "meaning": "to allow another person to take their turn first",
+      "translation": "пропускати когось уперед",
+      "example": "I let someone go first when we reach the till together."
+    },
+    {
+      "expression": "to let people finish speaking",
+      "meaning": "to wait until the speaker has finished before replying",
+      "translation": "чекати, поки співрозмовник закінчить",
+      "example": "I let people finish speaking before adding my opinion."
+    },
+    {
+      "expression": "good manners",
+      "meaning": "polite ways of behaving",
+      "translation": "гарні манери",
+      "example": "I started thinking about good manners when I started a customer-facing job."
+    },
+    {
+      "expression": "a sincere apology",
+      "meaning": "an expression of genuine regret",
+      "translation": "щире вибачення",
+      "example": "I learnt a lot about a sincere apology after a mix-up at work."
+    },
+    {
+      "expression": "a respectful tone",
+      "meaning": "a way of speaking that shows consideration",
+      "translation": "шанобливий тон",
+      "example": "I finally gave some thought to a respectful tone during a difficult conversation."
+    },
+    {
+      "expression": "a polite refusal",
+      "meaning": "a courteous way of saying no",
+      "translation": "ввічлива відмова",
+      "example": "I realised how little I knew about a polite refusal when I received two invitations for the same night."
+    },
+    {
+      "expression": "to let someone go ahead",
+      "meaning": "to give another person your place in a queue or turn order",
+      "translation": "пропускати когось уперед",
+      "example": "I let the man behind me go ahead because he was only buying milk."
+    },
+    {
+      "expression": "to soften a refusal",
+      "meaning": "to make saying no sound less abrupt or hurtful",
+      "translation": "пом’якшувати відмову",
+      "example": "I softened my refusal by thanking her for thinking of me."
+    },
+    {
+      "expression": "to mind my manners",
+      "meaning": "to make a conscious effort to behave politely",
+      "translation": "стежити за своїми манерами",
+      "example": "My dad always reminded me to mind my manners when we visited people."
+    },
+    {
+      "expression": "to soften the blow",
+      "meaning": "to make unwelcome news less upsetting",
+      "translation": "пом’якшити неприємну звістку",
+      "example": "I try to soften the blow by suggesting another date."
+    },
+    {
+      "expression": "to steer the conversation towards good manners",
+      "meaning": "to guide a discussion towards good manners deliberately",
+      "translation": "перевести розмову на гарні манери",
+      "example": "I steered the conversation towards good manners when I started a customer-facing job."
+    },
+    {
+      "expression": "to take the guesswork out of saying no without causing offence",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of saying no without causing offence."
+    },
+    {
+      "expression": "to question my assumptions about a polite refusal",
+      "meaning": "to check whether my existing beliefs about a polite refusal are sound",
+      "translation": "поставити під сумнів власні уявлення про ввічливу відмову",
+      "example": "I started to question my assumptions about a polite refusal when I received two invitations for the same night."
+    },
+    {
+      "expression": "to get into a debate about a sincere apology",
+      "meaning": "to start discussing opposing views on a sincere apology",
+      "translation": "вступити в дискусію про щире вибачення",
+      "example": "We got into a debate about a sincere apology after a mix-up at work."
+    },
+    {
+      "expression": "to be half the battle",
+      "meaning": "to be a major step towards solving a problem",
+      "translation": "бути половиною справи",
+      "example": "For me, saying no without causing offence is half the battle."
+    },
+    {
+      "expression": "to have mixed feelings about a friendly greeting",
+      "meaning": "to see both good and bad sides to a friendly greeting",
+      "translation": "неоднозначно сприймати привітне вітання",
+      "example": "I found myself having mixed feelings about a friendly greeting on my first day in a new office."
+    },
+    {
+      "expression": "to go off on a tangent about a sincere apology",
+      "meaning": "to leave the main subject and start talking about a sincere apology",
+      "translation": "відхилитися від теми й заговорити про щире вибачення",
+      "example": "I went off on a tangent about a sincere apology after a mix-up at work."
+    },
+    {
+      "expression": "a courtesy call",
+      "meaning": "a phone call made to show consideration",
+      "translation": "дзвінок із ввічливості",
+      "example": "I gave our host a courtesy call before we set off."
+    },
+    {
+      "expression": "to hold back a comment",
+      "meaning": "to choose not to say what you think",
+      "translation": "утриматися від коментаря",
+      "example": "I held back a comment about the food."
+    },
+    {
+      "expression": "tactful",
+      "meaning": "careful not to upset people",
+      "translation": "тактовний",
+      "example": "I try to be tactful when a friend asks for feedback."
+    },
+    {
+      "expression": "to take a while to sink in",
+      "meaning": "to take time to be fully understood",
+      "translation": "потребувати часу для усвідомлення",
+      "example": "It took a while to sink in that I didn't want my host to feel uncomfortable."
+    },
+    {
+      "expression": "to trade views on good manners",
+      "meaning": "to exchange opinions about good manners",
+      "translation": "обмінятися думками про гарні манери",
+      "example": "A friend and I traded views on good manners when I started a customer-facing job."
+    },
+    {
+      "expression": "as it turned out",
+      "meaning": "used to introduce what was eventually discovered",
+      "translation": "як виявилося",
+      "example": "As it turned out, I didn't want my host to feel uncomfortable."
+    },
+    {
+      "expression": "to be dead set on turning down an invitation",
+      "meaning": "to be completely determined to do something",
+      "translation": "твердо вирішити відхилити запрошення",
+      "example": "I was dead set on turning down an invitation, whatever my friends thought."
+    },
+    {
+      "expression": "to make light work of saying no without causing offence",
+      "meaning": "to finish a difficult task surprisingly easily",
+      "translation": "з легкістю відмовити, нікого не образивши",
+      "example": "My brother makes light work of saying no without causing offence."
+    },
+    {
+      "expression": "to have reservations about turning down an invitation",
+      "meaning": "to have specific doubts about a plan",
+      "translation": "мати сумніви щодо того, чи варто відхилити запрошення",
+      "example": "I had a few reservations about turning down an invitation at first."
+    },
+    {
+      "expression": "to see eye to eye on a respectful tone",
+      "meaning": "to agree with someone about a respectful tone",
+      "translation": "мати однакові погляди на шанобливий тон",
+      "example": "We discovered we didn't quite see eye to eye on a respectful tone during a difficult conversation."
+    },
+    {
+      "expression": "to hit home",
+      "meaning": "to finally be fully understood on a personal level",
+      "translation": "дійти до свідомості",
+      "example": "That was when it really hit home that I didn't want my host to feel uncomfortable."
+    },
+    {
+      "expression": "to swap stories about a respectful tone",
+      "meaning": "to share personal experiences of a respectful tone",
+      "translation": "обмінятися історіями про шанобливий тон",
+      "example": "We swapped stories about a respectful tone during a difficult conversation."
+    },
+    {
+      "expression": "to let another person have their say",
+      "meaning": "to give another person a chance to express an opinion",
+      "translation": "давати співрозмовнику можливість висловитися",
+      "example": "I let another person have their say before arguing my point."
+    },
+    {
+      "expression": "to disagree without causing offence",
+      "meaning": "to express a different opinion respectfully",
+      "translation": "знаходити ввічливий спосіб не погодитися",
+      "example": "I disagree without causing offence by acknowledging the other view first."
+    },
+    {
+      "expression": "to put guests at ease",
+      "meaning": "to help guests feel comfortable and included",
+      "translation": "допомагати людям почуватися бажаними гостями",
+      "example": "I put guests at ease by introducing people to each other."
+    },
+    {
+      "expression": "to read the mood in a room",
+      "meaning": "to notice how the people present are feeling",
+      "translation": "відчувати настрій присутніх",
+      "example": "I try to read the mood in a room before making a joke."
+    },
+    {
+      "expression": "to recognise when a brief thanks will do",
+      "meaning": "to judge when a short expression of gratitude is enough",
+      "translation": "розуміти, коли достатньо простого «дякую»",
+      "example": "I try to recognise when a brief thanks will do rather than making a fuss."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      4,
+      36,
+      18,
+      0,
+      22,
+      6,
+      34,
+      20,
+      2,
+      24,
+      12,
+      10,
+      16,
+      38,
+      26,
+      14,
+      8,
+      30,
+      32,
+      28
+    ],
+    "5.5": [
+      5,
+      18,
+      9,
+      41,
+      21,
+      3,
+      35,
+      33,
+      29,
+      17,
+      40,
+      11,
+      15,
+      0,
+      12,
+      24,
+      27,
+      23,
+      6,
+      30
+    ],
+    "6.0": [
+      35,
+      39,
+      25,
+      17,
+      5,
+      2,
+      7,
+      32,
+      1,
+      23,
+      26,
+      14,
+      29,
+      8,
+      37,
+      19,
+      31,
+      11,
+      20,
+      13
+    ],
+    "6.5": [
+      9,
+      43,
+      27,
+      16,
+      10,
+      28,
+      15,
+      25,
+      7,
+      42,
+      13,
+      4,
+      19,
+      22,
+      1,
+      33,
+      31,
+      21,
+      3,
+      34
+    ],
+    "7.0": [
+      54,
+      40,
+      18,
+      55,
+      28,
+      64,
+      53,
+      57,
+      26,
+      58,
+      22,
+      20,
+      41,
+      42,
+      43,
+      50,
+      56,
+      47,
+      49,
+      24
+    ],
+    "7.5": [
+      48,
+      46,
+      23,
+      56,
+      42,
+      57,
+      15,
+      21,
+      43,
+      67,
+      70,
+      17,
+      29,
+      35,
+      51,
+      13,
+      61,
+      50,
+      19,
+      54
+    ],
+    "8.0": [
+      49,
+      23,
+      69,
+      58,
+      45,
+      31,
+      54,
+      37,
+      39,
+      33,
+      52,
+      15,
+      60,
+      66,
+      17,
+      27,
+      51,
+      55,
+      25,
+      21
+    ],
+    "8.5": [
+      53,
+      33,
+      64,
+      56,
+      68,
+      13,
+      59,
+      60,
+      58,
+      44,
+      61,
+      47,
+      29,
+      62,
+      67,
+      31,
+      52,
+      71,
+      48,
+      66
+    ],
+    "9.0": [
+      27,
+      45,
+      65,
+      49,
+      25,
+      19,
+      44,
+      55,
+      50,
+      46,
+      63,
+      53,
+      71,
+      59,
+      70,
+      68,
+      47,
+      57,
+      69,
+      35
+    ]
+  }
+}

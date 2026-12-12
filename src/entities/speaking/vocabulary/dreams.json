@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "dream journals",
+      "meaning": "notebooks for recording dreams",
+      "translation": "щоденники сновидінь",
+      "example": "I brought up dream journals when I kept a notebook by my bed."
+    },
+    {
+      "expression": "to remember the mood more clearly than the details",
+      "meaning": "to remember the emotion of a dream better than its events",
+      "translation": "пам’ятати настрій краще за подробиці",
+      "example": "I often remember the mood more clearly than the details when I think back over a dream."
+    },
+    {
+      "expression": "to hear about recurring dreams",
+      "meaning": "to be told about recurring dreams",
+      "translation": "почути про повторювані сни",
+      "example": "I heard quite a bit about recurring dreams during exam season."
+    },
+    {
+      "expression": "to dream about a place I know",
+      "meaning": "to dream about somewhere familiar",
+      "translation": "бачити уві сні знайоме місце",
+      "example": "I often dream about a place I know mixed up in unusual ways."
+    },
+    {
+      "expression": "to change my mind about nightmares",
+      "meaning": "to form a different opinion of nightmares",
+      "translation": "змінити думку про кошмари",
+      "example": "I changed my mind about nightmares after a scary film."
+    },
+    {
+      "expression": "to notice a recurring theme",
+      "meaning": "to identify an idea or event that repeats in dreams",
+      "translation": "помічати повторюваний мотив",
+      "example": "I notice a recurring theme when I look back through my notes."
+    },
+    {
+      "expression": "to talk about fragments of dreams",
+      "meaning": "to discuss fragments of dreams with someone",
+      "translation": "говорити про уривки сновидінь",
+      "example": "We ended up talking about fragments of dreams just after waking up."
+    },
+    {
+      "expression": "to put a nightmare out of my mind",
+      "meaning": "to stop thinking about a disturbing dream",
+      "translation": "викидати кошмар із голови",
+      "example": "Opening the curtains helps me put a nightmare out of my mind."
+    },
+    {
+      "expression": "to find out more about vivid dreams",
+      "meaning": "to get more information about vivid dreams",
+      "translation": "дізнатися більше про яскраві сни",
+      "example": "I found out more about vivid dreams after an especially vivid night’s sleep."
+    },
+    {
+      "expression": "to write a dream down",
+      "meaning": "to make a written record of a dream",
+      "translation": "записувати сон",
+      "example": "I write a dream down before I check my phone."
+    },
+    {
+      "expression": "to jolt awake",
+      "meaning": "to wake suddenly in surprise or fear",
+      "translation": "прокидатися здригнувшись",
+      "example": "I jolt awake if I dream that I'm falling."
+    },
+    {
+      "expression": "to remember a dream",
+      "meaning": "to remember what you experienced in a dream",
+      "translation": "пам’ятати сон",
+      "example": "I can sometimes remember a dream in remarkable detail."
+    },
+    {
+      "expression": "to recall a vivid detail",
+      "meaning": "to remember a particularly clear detail",
+      "translation": "пригадувати яскраву деталь",
+      "example": "A smell can help me recall a vivid detail from the night before."
+    },
+    {
+      "expression": "to wake up disoriented",
+      "meaning": "to feel unsure where you are when you wake",
+      "translation": "прокидатися розгубленим",
+      "example": "I wake up disoriented when a dream has felt especially real."
+    },
+    {
+      "expression": "to have the same dream again",
+      "meaning": "to experience a dream with a repeating story or theme",
+      "translation": "бачити той самий сон знову",
+      "example": "I sometimes have the same dream again about missing a train."
+    },
+    {
+      "expression": "to lose the memory of a dream over breakfast",
+      "meaning": "to forget a dream soon after waking",
+      "translation": "забувати сон до сніданку",
+      "example": "I often lose the memory of a dream over breakfast unless I write it down."
+    },
+    {
+      "expression": "to go back to sleep",
+      "meaning": "to fall asleep again after waking",
+      "translation": "знову засинати",
+      "example": "I can usually go back to sleep within minutes."
+    },
+    {
+      "expression": "to wake from a bad dream",
+      "meaning": "to stop sleeping because of a frightening dream",
+      "translation": "прокидатися від кошмару",
+      "example": "I sometimes wake from a bad dream with my heart racing."
+    },
+    {
+      "expression": "to link a dream to a recent event",
+      "meaning": "to see a link between a dream and a recent experience",
+      "translation": "пов’язувати сон із недавньою подією",
+      "example": "I can sometimes link a dream to a recent event that happened at work."
+    },
+    {
+      "expression": "to forget the sequence of events",
+      "meaning": "to forget the order of events in a dream",
+      "translation": "забувати послідовність подій",
+      "example": "I usually forget the sequence of events but remember the ending."
+    },
+    {
+      "expression": "to interpret an unusual dream",
+      "meaning": "to try to understand an unusual dream",
+      "translation": "осмислювати дивний сон",
+      "example": "I sometimes try to interpret an unusual dream with a friend."
+    },
+    {
+      "expression": "to see my old school in a dream",
+      "meaning": "to experience a dream set at school",
+      "translation": "бачити уві сні школу",
+      "example": "I still see my old school in a dream when I'm under pressure."
+    },
+    {
+      "expression": "to experience a remarkably lifelike dream",
+      "meaning": "to have a dream that seems very close to real life",
+      "translation": "бачити сон, який здається надзвичайно реальним",
+      "example": "I occasionally experience a remarkably lifelike dream just before waking."
+    },
+    {
+      "expression": "to describe a dream to someone",
+      "meaning": "to tell another person about a dream you had",
+      "translation": "розповідати комусь про сон",
+      "example": "I describe a dream to someone if it was particularly strange."
+    },
+    {
+      "expression": "to lose track of what happened",
+      "meaning": "to forget the order of events in a dream",
+      "translation": "забувати послідовність подій",
+      "example": "I usually lose track of what happened but remember the ending."
+    },
+    {
+      "expression": "to connect a dream with something recent",
+      "meaning": "to see a link between a dream and a recent experience",
+      "translation": "пов’язувати сон із недавньою подією",
+      "example": "I can sometimes connect a dream with something recent that happened at work."
+    },
+    {
+      "expression": "to forget a dream by breakfast",
+      "meaning": "to forget a dream soon after waking",
+      "translation": "забувати сон до сніданку",
+      "example": "I often forget a dream by breakfast unless I write it down."
+    },
+    {
+      "expression": "to make sense of a strange dream",
+      "meaning": "to try to understand an unusual dream",
+      "translation": "осмислювати дивний сон",
+      "example": "I sometimes try to make sense of a strange dream with a friend."
+    },
+    {
+      "expression": "to remember only fragments",
+      "meaning": "to remember short disconnected parts of a dream",
+      "translation": "пам’ятати лише уривки",
+      "example": "I remember only fragments by the time I get dressed."
+    },
+    {
+      "expression": "to drift back to sleep",
+      "meaning": "to fall asleep again after waking",
+      "translation": "знову засинати",
+      "example": "I can usually drift back to sleep within minutes."
+    },
+    {
+      "expression": "to wake up feeling confused",
+      "meaning": "to feel unsure where you are when you wake",
+      "translation": "прокидатися розгубленим",
+      "example": "I wake up feeling confused when a dream has felt especially real."
+    },
+    {
+      "expression": "to bring a striking image to mind",
+      "meaning": "to remember a particularly clear detail",
+      "translation": "пригадувати яскраву деталь",
+      "example": "A smell can help me bring a striking image to mind from the night before."
+    },
+    {
+      "expression": "to dream about school",
+      "meaning": "to experience a dream set at school",
+      "translation": "бачити уві сні школу",
+      "example": "I still dream about school when I'm under pressure."
+    },
+    {
+      "expression": "to have a recurring dream",
+      "meaning": "to experience a similar dream repeatedly",
+      "translation": "бачити сон, який повторюється",
+      "example": "Before exams I used to have a recurring dream about arriving at the wrong school."
+    },
+    {
+      "expression": "to recall a dream",
+      "meaning": "to remember what you experienced in a dream",
+      "translation": "пам’ятати сон",
+      "example": "I can sometimes recall a dream in remarkable detail."
+    },
+    {
+      "expression": "to wake with a start",
+      "meaning": "to wake suddenly in surprise or fear",
+      "translation": "прокидатися здригнувшись",
+      "example": "I wake with a start if I dream that I'm falling."
+    },
+    {
+      "expression": "to tell someone about a dream",
+      "meaning": "to tell another person about a dream you had",
+      "translation": "розповідати комусь про сон",
+      "example": "I tell someone about a dream if it was particularly strange."
+    },
+    {
+      "expression": "to record a dream in a notebook",
+      "meaning": "to make a written record of a dream",
+      "translation": "записувати сон",
+      "example": "I record a dream in a notebook before I check my phone."
+    },
+    {
+      "expression": "to wake up from a nightmare",
+      "meaning": "to stop sleeping because of a frightening dream",
+      "translation": "прокидатися від кошмару",
+      "example": "I sometimes wake up from a nightmare with my heart racing."
+    },
+    {
+      "expression": "to dream of familiar surroundings",
+      "meaning": "to dream about somewhere familiar",
+      "translation": "бачити уві сні знайоме місце",
+      "example": "I often dream of familiar surroundings mixed up in unusual ways."
+    },
+    {
+      "expression": "recurring dreams",
+      "meaning": "dreams that come back repeatedly",
+      "translation": "повторювані сни",
+      "example": "I realised how little I knew about recurring dreams during exam season."
+    },
+    {
+      "expression": "nightmares",
+      "meaning": "frightening dreams",
+      "translation": "кошмари",
+      "example": "I learnt a lot about nightmares after a scary film."
+    },
+    {
+      "expression": "fragments of dreams",
+      "meaning": "small parts of dreams you can still recall",
+      "translation": "уривки сновидінь",
+      "example": "I finally gave some thought to fragments of dreams just after waking up."
+    },
+    {
+      "expression": "vivid dreams",
+      "meaning": "dreams that feel unusually real",
+      "translation": "яскраві сни",
+      "example": "I started thinking about vivid dreams after an especially vivid night’s sleep."
+    },
+    {
+      "expression": "to slip back into the same dream",
+      "meaning": "to fall asleep again and find yourself in the dream you were having before",
+      "translation": "знову заснути й повернутися в той самий сон",
+      "example": "I woke up briefly, then slipped back into the same dream about a railway station."
+    },
+    {
+      "expression": "to wake up in a cold sweat",
+      "meaning": "to wake up sweating after a frightening experience",
+      "translation": "прокидатися в холодному поту",
+      "example": "I woke up in a cold sweat after dreaming I'd missed my flight."
+    },
+    {
+      "expression": "to get into a debate about recurring dreams",
+      "meaning": "to start discussing opposing views on recurring dreams",
+      "translation": "вступити в дискусію про повторювані сни",
+      "example": "We got into a debate about recurring dreams during exam season."
+    },
+    {
+      "expression": "to fade away",
+      "meaning": "to become less distinct until gone",
+      "translation": "поступово зникати",
+      "example": "My dreams fade away as soon as I get up."
+    },
+    {
+      "expression": "to steer the conversation towards recurring dreams",
+      "meaning": "to guide a discussion towards recurring dreams deliberately",
+      "translation": "перевести розмову на повторювані сни",
+      "example": "I steered the conversation towards recurring dreams during exam season."
+    },
+    {
+      "expression": "easier said than done",
+      "meaning": "more difficult in practice than it sounds",
+      "translation": "легше сказати, ніж зробити",
+      "example": "It turns out that remembering a dream in detail is easier said than done."
+    },
+    {
+      "expression": "to strike up a conversation about vivid dreams",
+      "meaning": "to start talking to someone about vivid dreams",
+      "translation": "завести розмову про яскраві сни",
+      "example": "I struck up a conversation about vivid dreams after an especially vivid night’s sleep."
+    },
+    {
+      "expression": "to trade views on nightmares",
+      "meaning": "to exchange opinions about nightmares",
+      "translation": "обмінятися думками про кошмари",
+      "example": "A friend and I traded views on nightmares after a scary film."
+    },
+    {
+      "expression": "to be no mean feat",
+      "meaning": "to require considerable skill or effort",
+      "translation": "бути неабияким досягненням",
+      "example": "Believe me, remembering a dream in detail is no mean feat."
+    },
+    {
+      "expression": "to give dream journals a second thought",
+      "meaning": "to give dream journals more attention than before",
+      "translation": "ще раз обдумати щоденники сновидінь",
+      "example": "I hardly gave dream journals a second thought when I kept a notebook by my bed."
+    },
+    {
+      "expression": "to go off on a tangent about nightmares",
+      "meaning": "to leave the main subject and start talking about nightmares",
+      "translation": "відхилитися від теми й заговорити про кошмари",
+      "example": "I went off on a tangent about nightmares after a scary film."
+    },
+    {
+      "expression": "hazy",
+      "meaning": "difficult to remember clearly",
+      "translation": "нечіткий",
+      "example": "The details are hazy by breakfast."
+    },
+    {
+      "expression": "to touch on recurring dreams",
+      "meaning": "to mention recurring dreams briefly in conversation",
+      "translation": "побіжно згадати про повторювані сни",
+      "example": "We touched on recurring dreams during exam season."
+    },
+    {
+      "expression": "a recurring nightmare",
+      "meaning": "a frightening dream that keeps coming back",
+      "translation": "повторюваний кошмар",
+      "example": "I have a recurring nightmare about missing a train."
+    },
+    {
+      "expression": "to take a while to sink in",
+      "meaning": "to take time to be fully understood",
+      "translation": "потребувати часу для усвідомлення",
+      "example": "It took a while to sink in that the ending had already slipped my mind."
+    },
+    {
+      "expression": "to have mixed feelings about recurring dreams",
+      "meaning": "to see both good and bad sides to recurring dreams",
+      "translation": "неоднозначно сприймати повторювані сни",
+      "example": "I found myself having mixed feelings about recurring dreams during exam season."
+    },
+    {
+      "expression": "to bear in mind",
+      "meaning": "to remember a relevant detail when judging a situation",
+      "translation": "мати на увазі",
+      "example": "You have to bear in mind that the ending had already slipped my mind."
+    },
+    {
+      "expression": "to come round to writing down my dreams",
+      "meaning": "to change your mind in favour of something",
+      "translation": "зрештою погодитися записувати свої сни",
+      "example": "It took me a while to come round to writing down my dreams."
+    },
+    {
+      "expression": "to be second nature",
+      "meaning": "to feel automatic after lots of practice",
+      "translation": "бути чимось цілком природним",
+      "example": "By now, remembering a dream in detail is second nature to me."
+    },
+    {
+      "expression": "to have reservations about writing down my dreams",
+      "meaning": "to have specific doubts about a plan",
+      "translation": "мати сумніви щодо того, чи варто записувати свої сни",
+      "example": "I had a few reservations about writing down my dreams at first."
+    },
+    {
+      "expression": "to question my assumptions about fragments of dreams",
+      "meaning": "to check whether my existing beliefs about fragments of dreams are sound",
+      "translation": "поставити під сумнів власні уявлення про уривки сновидінь",
+      "example": "I started to question my assumptions about fragments of dreams just after waking up."
+    },
+    {
+      "expression": "to take me aback",
+      "meaning": "to surprise me so much that I pause",
+      "translation": "приголомшити мене",
+      "example": "I was taken aback when I realised that the ending had already slipped my mind."
+    },
+    {
+      "expression": "to swap stories about fragments of dreams",
+      "meaning": "to share personal experiences of fragments of dreams",
+      "translation": "обмінятися історіями про уривки сновидінь",
+      "example": "We swapped stories about fragments of dreams just after waking up."
+    },
+    {
+      "expression": "to recognise a pattern in my dreams",
+      "meaning": "to identify an idea or event that repeats in dreams",
+      "translation": "помічати повторюваний мотив",
+      "example": "I recognise a pattern in my dreams when I look back through my notes."
+    },
+    {
+      "expression": "to shake off a bad dream",
+      "meaning": "to stop thinking about a disturbing dream",
+      "translation": "викидати кошмар із голови",
+      "example": "Opening the curtains helps me shake off a bad dream."
+    },
+    {
+      "expression": "to have a dream that feels unusually real",
+      "meaning": "to have a dream that seems very close to real life",
+      "translation": "бачити сон, який здається надзвичайно реальним",
+      "example": "I occasionally have a dream that feels unusually real just before waking."
+    },
+    {
+      "expression": "to recall only bits and pieces",
+      "meaning": "to remember short disconnected parts of a dream",
+      "translation": "пам’ятати лише уривки",
+      "example": "I recall only bits and pieces by the time I get dressed."
+    },
+    {
+      "expression": "to retain the feeling more than the storyline",
+      "meaning": "to remember the emotion of a dream better than its events",
+      "translation": "пам’ятати настрій краще за подробиці",
+      "example": "I often retain the feeling more than the storyline when I think back over a dream."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      34,
+      0,
+      20,
+      38,
+      22,
+      32,
+      18,
+      30,
+      26,
+      24,
+      6,
+      14,
+      4,
+      2,
+      28,
+      12,
+      10,
+      16,
+      36,
+      8
+    ],
+    "5.5": [
+      35,
+      24,
+      5,
+      3,
+      30,
+      18,
+      29,
+      41,
+      12,
+      33,
+      6,
+      17,
+      15,
+      40,
+      11,
+      21,
+      23,
+      27,
+      9,
+      0
+    ],
+    "6.0": [
+      5,
+      11,
+      8,
+      32,
+      29,
+      39,
+      17,
+      31,
+      35,
+      14,
+      20,
+      25,
+      23,
+      7,
+      2,
+      19,
+      1,
+      37,
+      26,
+      13
+    ],
+    "6.5": [
+      27,
+      28,
+      34,
+      16,
+      4,
+      13,
+      31,
+      3,
+      15,
+      10,
+      19,
+      1,
+      21,
+      43,
+      25,
+      9,
+      33,
+      7,
+      22,
+      42
+    ],
+    "7.0": [
+      28,
+      43,
+      47,
+      54,
+      64,
+      42,
+      57,
+      24,
+      56,
+      50,
+      26,
+      49,
+      18,
+      58,
+      41,
+      53,
+      20,
+      40,
+      22,
+      55
+    ],
+    "7.5": [
+      17,
+      23,
+      21,
+      50,
+      35,
+      42,
+      56,
+      43,
+      46,
+      57,
+      19,
+      51,
+      54,
+      70,
+      15,
+      48,
+      13,
+      61,
+      67,
+      29
+    ],
+    "8.0": [
+      49,
+      58,
+      39,
+      55,
+      15,
+      51,
+      54,
+      45,
+      33,
+      25,
+      69,
+      17,
+      66,
+      52,
+      23,
+      31,
+      27,
+      60,
+      37,
+      21
+    ],
+    "8.5": [
+      64,
+      62,
+      58,
+      56,
+      60,
+      44,
+      67,
+      53,
+      33,
+      61,
+      66,
+      47,
+      48,
+      68,
+      59,
+      31,
+      29,
+      71,
+      52,
+      13
+    ],
+    "9.0": [
+      19,
+      68,
+      25,
+      35,
+      65,
+      47,
+      27,
+      69,
+      44,
+      49,
+      57,
+      53,
+      70,
+      55,
+      50,
+      71,
+      45,
+      63,
+      46,
+      59
+    ]
+  }
+}

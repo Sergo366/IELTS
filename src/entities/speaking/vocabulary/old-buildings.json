@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "historic buildings",
+      "meaning": "structures with a significant past",
+      "translation": "історичні будівлі",
+      "example": "I started thinking about historic buildings on a walking tour."
+    },
+    {
+      "expression": "to notice when a restoration preserves the character of a place",
+      "meaning": "to recognise repairs that respect the original character",
+      "translation": "помічати, коли реставрація зберігає характер місця",
+      "example": "I notice when a restoration preserves the character of a place, especially if the old shopfront survives."
+    },
+    {
+      "expression": "to find out more about local heritage",
+      "meaning": "to get more information about local heritage",
+      "translation": "дізнатися більше про місцеву спадщину",
+      "example": "I found out more about local heritage during a debate about the town hall."
+    },
+    {
+      "expression": "to go inside a museum",
+      "meaning": "to enter a place where objects are displayed",
+      "translation": "заходити в музей",
+      "example": "I go inside a museum to see how the interior has been preserved."
+    },
+    {
+      "expression": "to take a closer look at architectural details",
+      "meaning": "to examine architectural details in more detail",
+      "translation": "уважніше розглянути архітектурні деталі",
+      "example": "I took a closer look at architectural details when visiting the old station."
+    },
+    {
+      "expression": "to notice the wear on a stone staircase",
+      "meaning": "to recognise marks left by years of use on stone steps",
+      "translation": "помічати сліди зношення на кам’яних сходах",
+      "example": "I notice the wear on a stone staircase when exploring historic houses."
+    },
+    {
+      "expression": "to talk about restoration work",
+      "meaning": "to discuss restoration work with someone",
+      "translation": "говорити про реставраційні роботи",
+      "example": "We ended up talking about restoration work when our library reopened."
+    },
+    {
+      "expression": "to see how maintenance affects whether a building can stay in use",
+      "meaning": "to understand how care and repairs allow continued use",
+      "translation": "розуміти, як догляд впливає на можливість далі користуватися будівлею",
+      "example": "I see how maintenance affects whether a building can stay in use when an old warehouse becomes a library."
+    },
+    {
+      "expression": "to hear about traditional craftsmanship",
+      "meaning": "to be told about traditional craftsmanship",
+      "translation": "почути про традиційну майстерність",
+      "example": "I heard quite a bit about traditional craftsmanship while watching a carpenter restore a door."
+    },
+    {
+      "expression": "to join a walking tour",
+      "meaning": "to join an organised tour that goes on foot",
+      "translation": "долучатися до пішохідної екскурсії",
+      "example": "I join a walking tour when visiting a historic district."
+    },
+    {
+      "expression": "to admire the work of skilled craftspeople",
+      "meaning": "to value the skilled manual work of earlier builders",
+      "translation": "цінувати традиційну майстерність",
+      "example": "I admire the work of skilled craftspeople when I see carved wooden doors."
+    },
+    {
+      "expression": "to visit an old church",
+      "meaning": "to go to see a church that has existed for a long time",
+      "translation": "відвідувати стару церкву",
+      "example": "I visit an old church when it is open to visitors."
+    },
+    {
+      "expression": "to recognise a style from its details",
+      "meaning": "to identify a building's style from individual features",
+      "translation": "впізнавати стиль за деталями",
+      "example": "I can sometimes recognise a style from its details by looking at the windows."
+    },
+    {
+      "expression": "to take a visitor down a historic street",
+      "meaning": "to take a visitor to see a historic street",
+      "translation": "показувати гостеві стару вулицю",
+      "example": "I take a visitor down a historic street when showing them my hometown."
+    },
+    {
+      "expression": "to look at the original windows",
+      "meaning": "to examine windows that date from the building's earlier years",
+      "translation": "розглядати оригінальні вікна",
+      "example": "I look at the original windows to see the joinery."
+    },
+    {
+      "expression": "to pass an old house on foot",
+      "meaning": "to walk by an older house",
+      "translation": "проходити повз старий будинок",
+      "example": "I pass an old house on foot on my route to work."
+    },
+    {
+      "expression": "to see an old building restored",
+      "meaning": "to see an old building repaired and preserved",
+      "translation": "бачити відреставровану стару будівлю",
+      "example": "It is satisfying to see an old building restored on a familiar street."
+    },
+    {
+      "expression": "to photograph the architecture",
+      "meaning": "to make photographs of a building",
+      "translation": "фотографувати будівлю",
+      "example": "I photograph the architecture when the light catches the stonework."
+    },
+    {
+      "expression": "to notice which features survived a renovation",
+      "meaning": "to identify parts of a building kept during repairs",
+      "translation": "помічати, які риси пережили ремонт",
+      "example": "I notice which features survived a renovation by comparing old and new photos."
+    },
+    {
+      "expression": "to contrast older architecture with newer buildings",
+      "meaning": "to look at differences between old and recent architecture",
+      "translation": "порівнювати старі та сусідні нові будівлі",
+      "example": "I contrast older architecture with newer buildings on my walk through town."
+    },
+    {
+      "expression": "to trace a building's changing purpose",
+      "meaning": "to understand different uses of the same building over time",
+      "translation": "бачити, як змінилося призначення будівлі",
+      "example": "I trace a building's changing purpose through old photographs."
+    },
+    {
+      "expression": "to read a building's information plaque",
+      "meaning": "to read a notice that explains a building's past",
+      "translation": "читати табличку про її історію",
+      "example": "I read a building's information plaque to see who used it first."
+    },
+    {
+      "expression": "to value a building as part of the street's character",
+      "meaning": "to value what a building contributes to its surroundings",
+      "translation": "цінувати будівлю як частину характеру вулиці",
+      "example": "I value a building as part of the street's character rather than judging it in isolation."
+    },
+    {
+      "expression": "to look up at the roofline",
+      "meaning": "to look upwards to see the top of a building",
+      "translation": "підводити погляд до даху",
+      "example": "I look up at the roofline because the detail is easy to miss."
+    },
+    {
+      "expression": "to compare old buildings with nearby modern ones",
+      "meaning": "to look at differences between old and recent architecture",
+      "translation": "порівнювати старі та сусідні нові будівлі",
+      "example": "I compare old buildings with nearby modern ones on my walk through town."
+    },
+    {
+      "expression": "to identify features preserved during renovation",
+      "meaning": "to identify parts of a building kept during repairs",
+      "translation": "помічати, які риси пережили ремонт",
+      "example": "I identify features preserved during renovation by comparing old and new photos."
+    },
+    {
+      "expression": "to walk past an old house",
+      "meaning": "to walk by an older house",
+      "translation": "проходити повз старий будинок",
+      "example": "I walk past an old house on my route to work."
+    },
+    {
+      "expression": "to see how a building has changed use",
+      "meaning": "to understand different uses of the same building over time",
+      "translation": "бачити, як змінилося призначення будівлі",
+      "example": "I see how a building has changed use through old photographs."
+    },
+    {
+      "expression": "to imagine a building in its original form",
+      "meaning": "to picture the building as it looked at the beginning",
+      "translation": "уявляти, якою будівля була після відкриття",
+      "example": "I imagine a building in its original form whenever I visit a former factory."
+    },
+    {
+      "expression": "to see an old building brought back into use",
+      "meaning": "to see an old building repaired and preserved",
+      "translation": "бачити відреставровану стару будівлю",
+      "example": "It is satisfying to see an old building brought back into use on a familiar street."
+    },
+    {
+      "expression": "to show a visitor an old street",
+      "meaning": "to take a visitor to see a historic street",
+      "translation": "показувати гостеві стару вулицю",
+      "example": "I show a visitor an old street when showing them my hometown."
+    },
+    {
+      "expression": "to identify a period style from its features",
+      "meaning": "to identify a building's style from individual features",
+      "translation": "впізнавати стиль за деталями",
+      "example": "I can sometimes identify a period style from its features by looking at the windows."
+    },
+    {
+      "expression": "to read a sign about its history",
+      "meaning": "to read a notice that explains a building's past",
+      "translation": "читати табличку про її історію",
+      "example": "I read a sign about its history to see who used it first."
+    },
+    {
+      "expression": "to examine the original window frames",
+      "meaning": "to examine windows that date from the building's earlier years",
+      "translation": "розглядати оригінальні вікна",
+      "example": "I examine the original window frames to see the joinery."
+    },
+    {
+      "expression": "to go inside a historic church",
+      "meaning": "to go to see a church that has existed for a long time",
+      "translation": "відвідувати стару церкву",
+      "example": "I go inside a historic church when it is open to visitors."
+    },
+    {
+      "expression": "to appreciate traditional craftsmanship",
+      "meaning": "to value the skilled manual work of earlier builders",
+      "translation": "цінувати традиційну майстерність",
+      "example": "I appreciate traditional craftsmanship when I see carved wooden doors."
+    },
+    {
+      "expression": "to look up at the roof",
+      "meaning": "to look upwards to see the top of a building",
+      "translation": "підводити погляд до даху",
+      "example": "I look up at the roof because the detail is easy to miss."
+    },
+    {
+      "expression": "to take a guided walk",
+      "meaning": "to join an organised tour that goes on foot",
+      "translation": "долучатися до пішохідної екскурсії",
+      "example": "I take a guided walk when visiting a historic district."
+    },
+    {
+      "expression": "to take pictures of a building",
+      "meaning": "to make photographs of a building",
+      "translation": "фотографувати будівлю",
+      "example": "I take pictures of a building when the light catches the stonework."
+    },
+    {
+      "expression": "to step inside a museum",
+      "meaning": "to enter a place where objects are displayed",
+      "translation": "заходити в музей",
+      "example": "I step inside a museum to see how the interior has been preserved."
+    },
+    {
+      "expression": "local heritage",
+      "meaning": "places and customs inherited from earlier generations in an area",
+      "translation": "місцева спадщина",
+      "example": "I finally gave some thought to local heritage during a debate about the town hall."
+    },
+    {
+      "expression": "architectural details",
+      "meaning": "small design features of buildings",
+      "translation": "архітектурні деталі",
+      "example": "I realised how little I knew about architectural details when visiting the old station."
+    },
+    {
+      "expression": "restoration work",
+      "meaning": "repairs that bring a building back to its earlier condition",
+      "translation": "реставраційні роботи",
+      "example": "I brought up restoration work when our library reopened."
+    },
+    {
+      "expression": "traditional craftsmanship",
+      "meaning": "skills used to make things by hand in established ways",
+      "translation": "традиційна майстерність",
+      "example": "I learnt a lot about traditional craftsmanship while watching a carpenter restore a door."
+    },
+    {
+      "expression": "to retain original features",
+      "meaning": "to preserve parts of a building from when it was first built",
+      "translation": "зберігати первісні елементи будівлі",
+      "example": "The library has retained its original windows, even though the inside is completely modern."
+    },
+    {
+      "expression": "to fall into disrepair",
+      "meaning": "to gradually become damaged because repairs are neglected",
+      "translation": "поступово занепадати без належного догляду",
+      "example": "The old station fell into disrepair after the last passenger service ended."
+    },
+    {
+      "expression": "to breathe new life into a building",
+      "meaning": "to make an old building useful and lively again",
+      "translation": "вдихнути нове життя в будівлю",
+      "example": "The community theatre breathed new life into the old warehouse."
+    },
+    {
+      "expression": "to be a labour of love",
+      "meaning": "to take a lot of work done mainly for enjoyment",
+      "translation": "бути справою, у яку вкладають душу",
+      "example": "Restoring the old mill was a labour of love for the volunteers."
+    },
+    {
+      "expression": "to steer the conversation towards local heritage",
+      "meaning": "to guide a discussion towards local heritage deliberately",
+      "translation": "перевести розмову на місцеву спадщину",
+      "example": "I steered the conversation towards local heritage during a debate about the town hall."
+    },
+    {
+      "expression": "to be a sticking point",
+      "meaning": "to be the difficulty that prevents progress",
+      "translation": "бути каменем спотикання",
+      "example": "For me, preserving the original features was always the sticking point."
+    },
+    {
+      "expression": "to strike up a conversation about traditional craftsmanship",
+      "meaning": "to start talking to someone about traditional craftsmanship",
+      "translation": "завести розмову про традиційну майстерність",
+      "example": "I struck up a conversation about traditional craftsmanship while watching a carpenter restore a door."
+    },
+    {
+      "expression": "to question my assumptions about architectural details",
+      "meaning": "to check whether my existing beliefs about architectural details are sound",
+      "translation": "поставити під сумнів власні уявлення про архітектурні деталі",
+      "example": "I started to question my assumptions about architectural details when visiting the old station."
+    },
+    {
+      "expression": "to be no mean feat",
+      "meaning": "to require considerable skill or effort",
+      "translation": "бути неабияким досягненням",
+      "example": "Believe me, preserving the original features is no mean feat."
+    },
+    {
+      "expression": "to have mixed feelings about historic buildings",
+      "meaning": "to see both good and bad sides to historic buildings",
+      "translation": "неоднозначно сприймати історичні будівлі",
+      "example": "I found myself having mixed feelings about historic buildings on a walking tour."
+    },
+    {
+      "expression": "to go off on a tangent about architectural details",
+      "meaning": "to leave the main subject and start talking about architectural details",
+      "translation": "відхилитися від теми й заговорити про архітектурні деталі",
+      "example": "I went off on a tangent about architectural details when visiting the old station."
+    },
+    {
+      "expression": "period features",
+      "meaning": "original details typical of an earlier style",
+      "translation": "архітектурні деталі певної епохи",
+      "example": "I love period features like ornate ceilings."
+    },
+    {
+      "expression": "a crumbling facade",
+      "meaning": "the front of a building gradually breaking apart",
+      "translation": "фасад, що обсипається",
+      "example": "The church still has a crumbling facade."
+    },
+    {
+      "expression": "a listed building",
+      "meaning": "a building officially protected for its special interest",
+      "translation": "будівля під охороною держави",
+      "example": "The old town hall is a listed building."
+    },
+    {
+      "expression": "to give someone the full picture",
+      "meaning": "to explain all the relevant circumstances",
+      "translation": "дати комусь повне уявлення про ситуацію",
+      "example": "To give you the full picture, the windows were over a century old."
+    },
+    {
+      "expression": "to look into local heritage",
+      "meaning": "to investigate local heritage more closely",
+      "translation": "дослідити місцеву спадщину",
+      "example": "I decided to look into local heritage during a debate about the town hall."
+    },
+    {
+      "expression": "as it turned out",
+      "meaning": "used to introduce what was eventually discovered",
+      "translation": "як виявилося",
+      "example": "As it turned out, the windows were over a century old."
+    },
+    {
+      "expression": "to be up for visiting a restored theatre",
+      "meaning": "to be willing to try something",
+      "translation": "бути не проти відвідати відреставрований театр",
+      "example": "I'd definitely be up for visiting a restored theatre again."
+    },
+    {
+      "expression": "to put a lot of effort into preserving the original features",
+      "meaning": "to work hard towards a result",
+      "translation": "докладати багато зусиль, щоб зберегти оригінальні деталі",
+      "example": "I've put a lot of effort into preserving the original features."
+    },
+    {
+      "expression": "to be put off by the thought of visiting a restored theatre",
+      "meaning": "to lose interest because a prospect seems unpleasant",
+      "translation": "не хотіти навіть думати про те, щоб відвідати відреставрований театр",
+      "example": "At first I was put off by the thought of visiting a restored theatre."
+    },
+    {
+      "expression": "to give restoration work a second thought",
+      "meaning": "to give restoration work more attention than before",
+      "translation": "ще раз обдумати реставраційні роботи",
+      "example": "I hardly gave restoration work a second thought when our library reopened."
+    },
+    {
+      "expression": "in a nutshell",
+      "meaning": "in a short summary",
+      "translation": "у двох словах",
+      "example": "In a nutshell, the windows were over a century old."
+    },
+    {
+      "expression": "to swap stories about restoration work",
+      "meaning": "to share personal experiences of restoration work",
+      "translation": "обмінятися історіями про реставраційні роботи",
+      "example": "We swapped stories about restoration work when our library reopened."
+    },
+    {
+      "expression": "to spot the worn treads of an old staircase",
+      "meaning": "to recognise marks left by years of use on stone steps",
+      "translation": "помічати сліди зношення на кам’яних сходах",
+      "example": "I spot the worn treads of an old staircase when exploring historic houses."
+    },
+    {
+      "expression": "to see how upkeep extends a building's useful life",
+      "meaning": "to understand how care and repairs allow continued use",
+      "translation": "розуміти, як догляд впливає на можливість далі користуватися будівлею",
+      "example": "I see how upkeep extends a building's useful life when an old warehouse becomes a library."
+    },
+    {
+      "expression": "to see a building as part of the streetscape",
+      "meaning": "to value what a building contributes to its surroundings",
+      "translation": "цінувати будівлю як частину характеру вулиці",
+      "example": "I see a building as part of the streetscape rather than judging it in isolation."
+    },
+    {
+      "expression": "to picture what a building was like when it opened",
+      "meaning": "to picture the building as it looked at the beginning",
+      "translation": "уявляти, якою будівля була після відкриття",
+      "example": "I picture what a building was like when it opened whenever I visit a former factory."
+    },
+    {
+      "expression": "to spot a sympathetic restoration",
+      "meaning": "to recognise repairs that respect the original character",
+      "translation": "помічати реставрацію, яка зберігає характер будівлі",
+      "example": "I spot a sympathetic restoration when new work fits the character of the original."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      26,
+      14,
+      8,
+      38,
+      6,
+      30,
+      4,
+      2,
+      22,
+      36,
+      34,
+      0,
+      10,
+      18,
+      32,
+      20,
+      12,
+      28,
+      24,
+      16
+    ],
+    "5.5": [
+      18,
+      9,
+      40,
+      11,
+      17,
+      3,
+      0,
+      29,
+      30,
+      35,
+      33,
+      15,
+      6,
+      27,
+      21,
+      23,
+      24,
+      41,
+      12,
+      5
+    ],
+    "6.0": [
+      20,
+      8,
+      7,
+      25,
+      32,
+      14,
+      29,
+      31,
+      23,
+      17,
+      19,
+      37,
+      2,
+      39,
+      11,
+      1,
+      26,
+      35,
+      5,
+      13
+    ],
+    "6.5": [
+      27,
+      7,
+      22,
+      16,
+      19,
+      43,
+      4,
+      13,
+      42,
+      10,
+      33,
+      28,
+      1,
+      34,
+      21,
+      9,
+      15,
+      31,
+      3,
+      25
+    ],
+    "7.0": [
+      40,
+      43,
+      24,
+      42,
+      56,
+      50,
+      47,
+      22,
+      20,
+      26,
+      53,
+      58,
+      54,
+      18,
+      55,
+      57,
+      64,
+      28,
+      41,
+      49
+    ],
+    "7.5": [
+      21,
+      15,
+      56,
+      61,
+      48,
+      50,
+      43,
+      67,
+      54,
+      29,
+      51,
+      17,
+      23,
+      42,
+      70,
+      19,
+      35,
+      13,
+      46,
+      57
+    ],
+    "8.0": [
+      45,
+      49,
+      60,
+      51,
+      15,
+      17,
+      33,
+      31,
+      37,
+      66,
+      58,
+      21,
+      69,
+      27,
+      54,
+      23,
+      52,
+      25,
+      55,
+      39
+    ],
+    "8.5": [
+      60,
+      71,
+      53,
+      58,
+      62,
+      61,
+      48,
+      66,
+      44,
+      56,
+      31,
+      29,
+      47,
+      52,
+      59,
+      13,
+      64,
+      33,
+      68,
+      67
+    ],
+    "9.0": [
+      63,
+      47,
+      25,
+      53,
+      65,
+      49,
+      70,
+      44,
+      50,
+      57,
+      71,
+      45,
+      19,
+      55,
+      27,
+      46,
+      59,
+      35,
+      69,
+      68
+    ]
+  }
+}

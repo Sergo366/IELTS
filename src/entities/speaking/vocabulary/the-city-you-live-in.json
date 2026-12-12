@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "the local cultural scene",
+      "meaning": "arts and entertainment available nearby",
+      "translation": "місцеве культурне життя",
+      "example": "I finally gave some thought to the local cultural scene at a local music festival."
+    },
+    {
+      "expression": "to find a sense of community even in a large city",
+      "meaning": "to feel a connection to others in a large urban area",
+      "translation": "відчувати спільноту навіть у великому місті",
+      "example": "I find a sense of community even in a large city because the same people use our local café."
+    },
+    {
+      "expression": "to change my mind about urban green spaces",
+      "meaning": "to form a different opinion of urban green spaces",
+      "translation": "змінити думку про міські зелені зони",
+      "example": "I changed my mind about urban green spaces during a summer heatwave."
+    },
+    {
+      "expression": "to avoid busy roads",
+      "meaning": "to choose routes away from heavy traffic",
+      "translation": "уникати завантажених доріг",
+      "example": "I avoid busy roads when cycling."
+    },
+    {
+      "expression": "to hear about public transport",
+      "meaning": "to be told about public transport",
+      "translation": "почути про громадський транспорт",
+      "example": "I heard quite a bit about public transport when a tram line opened."
+    },
+    {
+      "expression": "to notice how the city changes at rush hour",
+      "meaning": "to observe how the city changes at the busiest commuting times",
+      "translation": "помічати, як місто змінюється в годину пік",
+      "example": "I notice how the city changes at rush hour while walking to work."
+    },
+    {
+      "expression": "to take a closer look at housing prices",
+      "meaning": "to examine housing prices in more detail",
+      "translation": "уважніше розглянути ціни на житло",
+      "example": "I took a closer look at housing prices when my lease ended."
+    },
+    {
+      "expression": "to notice how housing costs affect where people settle",
+      "meaning": "to recognise how housing prices affect the areas people can live in",
+      "translation": "помічати, як вартість житла впливає на вибір району",
+      "example": "I notice how housing costs affect where people settle when friends move further from work."
+    },
+    {
+      "expression": "to find out more about city neighbourhoods",
+      "meaning": "to get more information about city neighbourhoods",
+      "translation": "дізнатися більше про міські райони",
+      "example": "I found out more about city neighbourhoods while looking for a flat."
+    },
+    {
+      "expression": "to meet friends in the centre",
+      "meaning": "to arrange to see your friends in the central area",
+      "translation": "зустрічатися з друзями в центрі",
+      "example": "I meet friends in the centre because the buses all stop there."
+    },
+    {
+      "expression": "to make use of parks and libraries",
+      "meaning": "to use public places provided for city residents",
+      "translation": "користуватися парками й бібліотеками",
+      "example": "I make use of parks and libraries by borrowing books and spending afternoons in the park."
+    },
+    {
+      "expression": "to take public transport",
+      "meaning": "to travel using services shared by the public",
+      "translation": "їздити громадським транспортом",
+      "example": "I take public transport rather than driving to the centre."
+    },
+    {
+      "expression": "to manage without a car",
+      "meaning": "to travel locally without using a private car",
+      "translation": "пересуватися без автомобіля",
+      "example": "I manage without a car because the tram runs late."
+    },
+    {
+      "expression": "to seek out a peaceful corner of the city",
+      "meaning": "to locate a peaceful place in an urban area",
+      "translation": "знаходити тихе місце в місті",
+      "example": "I seek out a peaceful corner of the city when the main square is crowded."
+    },
+    {
+      "expression": "to explore a different district",
+      "meaning": "to visit and learn about an unfamiliar part of town",
+      "translation": "досліджувати інший район",
+      "example": "I explore a different district every month, usually on foot."
+    },
+    {
+      "expression": "to explore the centre on foot",
+      "meaning": "to walk around the main commercial area of a city",
+      "translation": "гуляти центром міста",
+      "example": "I explore the centre on foot when visitors come to stay."
+    },
+    {
+      "expression": "to take a bus across town",
+      "meaning": "to travel from one part of a city to another by bus",
+      "translation": "їхати автобусом через місто",
+      "example": "I take a bus across town to reach my evening class."
+    },
+    {
+      "expression": "to spend time in a city museum",
+      "meaning": "to go to a museum in the area",
+      "translation": "відвідувати місцевий музей",
+      "example": "I spend time in a city museum on rainy weekends."
+    },
+    {
+      "expression": "to learn which districts have a different pace",
+      "meaning": "to discover differences in the pace of life between districts",
+      "translation": "з’ясовувати, які райони мають інший ритм життя",
+      "example": "I learn which districts have a different pace by visiting them at weekends."
+    },
+    {
+      "expression": "to appreciate the blend of old and new architecture",
+      "meaning": "to enjoy seeing historic and newer architecture together",
+      "translation": "насолоджуватися поєднанням старих і нових будівель",
+      "example": "I appreciate the blend of old and new architecture around the railway station."
+    },
+    {
+      "expression": "to have everyday services within easy reach",
+      "meaning": "to live or stay near the services you need",
+      "translation": "мати більшість послуг поблизу",
+      "example": "I have everyday services within easy reach where I live now."
+    },
+    {
+      "expression": "to buy everyday things close to home",
+      "meaning": "to buy things close to where you live",
+      "translation": "купувати щось поблизу квартири",
+      "example": "I buy everyday things close to home because the local shops stay open late."
+    },
+    {
+      "expression": "to appreciate how different communities shape the city",
+      "meaning": "to notice the influence of different groups on city life",
+      "translation": "цінувати внесок різних спільнот у життя міста",
+      "example": "I appreciate how different communities shape the city at neighbourhood festivals."
+    },
+    {
+      "expression": "to spend Friday evening out",
+      "meaning": "to spend a Friday evening away from home for pleasure",
+      "translation": "ходити кудись у п’ятницю ввечері",
+      "example": "I spend Friday evening out when friends are free."
+    },
+    {
+      "expression": "to enjoy the mix of old and new buildings",
+      "meaning": "to enjoy seeing historic and newer architecture together",
+      "translation": "насолоджуватися поєднанням старих і нових будівель",
+      "example": "I enjoy the mix of old and new buildings around the railway station."
+    },
+    {
+      "expression": "to discover which areas move at a different pace",
+      "meaning": "to discover differences in the pace of life between districts",
+      "translation": "з’ясовувати, які райони мають інший ритм життя",
+      "example": "I discover which areas move at a different pace by visiting them at weekends."
+    },
+    {
+      "expression": "to walk through the city centre",
+      "meaning": "to walk around the main commercial area of a city",
+      "translation": "гуляти центром міста",
+      "example": "I walk through the city centre when visitors come to stay."
+    },
+    {
+      "expression": "to find most services close at hand",
+      "meaning": "to live or stay near the services you need",
+      "translation": "мати більшість послуг поблизу",
+      "example": "I find most services close at hand where I live now."
+    },
+    {
+      "expression": "to choose where to live based on my commute",
+      "meaning": "to select a home according to the journey to work",
+      "translation": "обирати житло з огляду на дорогу до роботи",
+      "example": "I choose where to live based on my commute because I start work very early."
+    },
+    {
+      "expression": "to cross the city by bus",
+      "meaning": "to travel from one part of a city to another by bus",
+      "translation": "їхати автобусом через місто",
+      "example": "I cross the city by bus to reach my evening class."
+    },
+    {
+      "expression": "to find a quiet spot in the city",
+      "meaning": "to locate a peaceful place in an urban area",
+      "translation": "знаходити тихе місце в місті",
+      "example": "I find a quiet spot in the city when the main square is crowded."
+    },
+    {
+      "expression": "to get around without a car",
+      "meaning": "to travel locally without using a private car",
+      "translation": "пересуватися без автомобіля",
+      "example": "I get around without a car because the tram runs late."
+    },
+    {
+      "expression": "to shop near my flat",
+      "meaning": "to buy things close to where you live",
+      "translation": "купувати щось поблизу квартири",
+      "example": "I shop near my flat because the local shops stay open late."
+    },
+    {
+      "expression": "to get to know another neighbourhood",
+      "meaning": "to visit and learn about an unfamiliar part of town",
+      "translation": "досліджувати інший район",
+      "example": "I get to know another neighbourhood by taking a different route home."
+    },
+    {
+      "expression": "to use the city's buses and trains",
+      "meaning": "to travel using services shared by the public",
+      "translation": "їздити громадським транспортом",
+      "example": "I use the city's buses and trains rather than driving to the centre."
+    },
+    {
+      "expression": "to enjoy the city's public amenities",
+      "meaning": "to use public places provided for city residents",
+      "translation": "користуватися парками й бібліотеками",
+      "example": "I enjoy the city's public amenities by borrowing books and spending afternoons in the park."
+    },
+    {
+      "expression": "to go out on a Friday night",
+      "meaning": "to spend a Friday evening away from home for pleasure",
+      "translation": "ходити кудись у п’ятницю ввечері",
+      "example": "I go out on a Friday night when friends are free."
+    },
+    {
+      "expression": "to arrange to meet friends in the city centre",
+      "meaning": "to arrange to see your friends in the central area",
+      "translation": "домовлятися про зустріч із друзями в центрі міста",
+      "example": "I arrange to meet friends in the city centre because the buses all stop there."
+    },
+    {
+      "expression": "to visit a local museum",
+      "meaning": "to go to a museum in the area",
+      "translation": "відвідувати місцевий музей",
+      "example": "I visit a local museum on rainy weekends."
+    },
+    {
+      "expression": "to steer clear of congested streets",
+      "meaning": "to choose routes away from heavy traffic",
+      "translation": "уникати завантажених доріг",
+      "example": "I steer clear of congested streets when cycling."
+    },
+    {
+      "expression": "urban green spaces",
+      "meaning": "parks and gardens in built-up areas",
+      "translation": "міські зелені зони",
+      "example": "I brought up urban green spaces during a summer heatwave."
+    },
+    {
+      "expression": "public transport",
+      "meaning": "shared services such as buses and trains",
+      "translation": "громадський транспорт",
+      "example": "I started thinking about public transport when a tram line opened."
+    },
+    {
+      "expression": "housing prices",
+      "meaning": "the amounts people pay to buy homes",
+      "translation": "ціни на житло",
+      "example": "I learnt a lot about housing prices when my lease ended."
+    },
+    {
+      "expression": "city neighbourhoods",
+      "meaning": "distinct areas within a city",
+      "translation": "міські райони",
+      "example": "I realised how little I knew about city neighbourhoods while looking for a flat."
+    },
+    {
+      "expression": "to get around town",
+      "meaning": "to travel between places in a town or city",
+      "translation": "пересуватися містом",
+      "example": "I get around town by tram because parking near the centre is expensive."
+    },
+    {
+      "expression": "to price residents out of an area",
+      "meaning": "to make housing so expensive that residents can no longer afford to live there",
+      "translation": "витісняти мешканців із району через зростання цін на житло",
+      "example": "Rising rents have priced some of my friends out of the neighbourhood where we grew up."
+    },
+    {
+      "expression": "a thriving arts scene",
+      "meaning": "a lively local community of artists, venues and events",
+      "translation": "активне мистецьке життя",
+      "example": "Our city has a thriving arts scene, with tiny galleries opening all over town."
+    },
+    {
+      "expression": "to be within easy reach",
+      "meaning": "to be convenient to get to",
+      "translation": "бути зовсім поруч",
+      "example": "The best thing about my flat is that everything is within easy reach."
+    },
+    {
+      "expression": "to steer the conversation towards urban green spaces",
+      "meaning": "to guide a discussion towards urban green spaces deliberately",
+      "translation": "перевести розмову на міські зелені зони",
+      "example": "I steered the conversation towards urban green spaces during a summer heatwave."
+    },
+    {
+      "expression": "easier said than done",
+      "meaning": "more difficult in practice than it sounds",
+      "translation": "легше сказати, ніж зробити",
+      "example": "It turns out that getting around without a car is easier said than done."
+    },
+    {
+      "expression": "to question my assumptions about city neighbourhoods",
+      "meaning": "to check whether my existing beliefs about city neighbourhoods are sound",
+      "translation": "поставити під сумнів власні уявлення про міські райони",
+      "example": "I started to question my assumptions about city neighbourhoods while looking for a flat."
+    },
+    {
+      "expression": "to see eye to eye on public transport",
+      "meaning": "to agree with someone about public transport",
+      "translation": "мати однакові погляди на громадський транспорт",
+      "example": "We discovered we didn't quite see eye to eye on public transport when a tram line opened."
+    },
+    {
+      "expression": "to be a sticking point",
+      "meaning": "to be the difficulty that prevents progress",
+      "translation": "бути каменем спотикання",
+      "example": "For me, getting around without a car was always the sticking point."
+    },
+    {
+      "expression": "to have mixed feelings about the local cultural scene",
+      "meaning": "to see both good and bad sides to the local cultural scene",
+      "translation": "неоднозначно сприймати місцеве культурне життя",
+      "example": "I found myself having mixed feelings about the local cultural scene at a local music festival."
+    },
+    {
+      "expression": "to go off on a tangent about public transport",
+      "meaning": "to leave the main subject and start talking about public transport",
+      "translation": "відхилитися від теми й заговорити про громадський транспорт",
+      "example": "I went off on a tangent about public transport when a tram line opened."
+    },
+    {
+      "expression": "a sprawling city",
+      "meaning": "a city spread over a wide area",
+      "translation": "місто, що розкинулося на великій площі",
+      "example": "It's a sprawling city, so crossing it takes ages."
+    },
+    {
+      "expression": "a pedestrian zone",
+      "meaning": "an area where most vehicles are excluded",
+      "translation": "пішохідна зона",
+      "example": "The main square is now a pedestrian zone."
+    },
+    {
+      "expression": "the outskirts",
+      "meaning": "the areas along the edge of a town or city",
+      "translation": "околиці міста",
+      "example": "Rent is cheaper on the outskirts."
+    },
+    {
+      "expression": "as it turned out",
+      "meaning": "used to introduce what was eventually discovered",
+      "translation": "як виявилося",
+      "example": "As it turned out, our tram line was closed for repairs."
+    },
+    {
+      "expression": "to touch on urban green spaces",
+      "meaning": "to mention urban green spaces briefly in conversation",
+      "translation": "побіжно згадати про міські зелені зони",
+      "example": "We touched on urban green spaces during a summer heatwave."
+    },
+    {
+      "expression": "to take a while to sink in",
+      "meaning": "to take time to be fully understood",
+      "translation": "потребувати часу для усвідомлення",
+      "example": "It took a while to sink in that our tram line was closed for repairs."
+    },
+    {
+      "expression": "to be dead set on moving to a bigger city",
+      "meaning": "to be completely determined to do something",
+      "translation": "твердо вирішити переїхати до більшого міста",
+      "example": "I was dead set on moving to a bigger city, whatever my friends thought."
+    },
+    {
+      "expression": "to be a breeze",
+      "meaning": "to require very little effort",
+      "translation": "даватися дуже легко",
+      "example": "I thought getting around without a car would be a breeze. I was wrong."
+    },
+    {
+      "expression": "to be put off by the thought of moving to a bigger city",
+      "meaning": "to lose interest because a prospect seems unpleasant",
+      "translation": "не хотіти навіть думати про те, щоб переїхати до більшого міста",
+      "example": "At first I was put off by the thought of moving to a bigger city."
+    },
+    {
+      "expression": "to get a fresh perspective on housing prices",
+      "meaning": "to see housing prices from a different point of view",
+      "translation": "по-новому поглянути на ціни на житло",
+      "example": "I got a fresh perspective on housing prices when my lease ended."
+    },
+    {
+      "expression": "to catch me off guard",
+      "meaning": "to surprise me when I am unprepared",
+      "translation": "застати мене зненацька",
+      "example": "It caught me off guard when I realised that our tram line was closed for repairs."
+    },
+    {
+      "expression": "to swap stories about housing prices",
+      "meaning": "to share personal experiences of housing prices",
+      "translation": "обмінятися історіями про ціни на житло",
+      "example": "We swapped stories about housing prices when my lease ended."
+    },
+    {
+      "expression": "to observe the rush-hour rhythm",
+      "meaning": "to observe how the city changes at the busiest commuting times",
+      "translation": "помічати, як місто змінюється в годину пік",
+      "example": "I observe the rush-hour rhythm while walking to work."
+    },
+    {
+      "expression": "to recognise how rents shape neighbourhoods",
+      "meaning": "to recognise how housing prices affect the areas people can live in",
+      "translation": "помічати, як вартість житла впливає на вибір району",
+      "example": "I recognise how rents shape neighbourhoods when friends move further from work."
+    },
+    {
+      "expression": "to see the city's character through its communities",
+      "meaning": "to notice the influence of different groups on city life",
+      "translation": "цінувати внесок різних спільнот у життя міста",
+      "example": "I see the city's character through its communities at neighbourhood festivals."
+    },
+    {
+      "expression": "to let the commute guide my housing choice",
+      "meaning": "to select a home according to the journey to work",
+      "translation": "обирати житло з огляду на дорогу до роботи",
+      "example": "I let the commute guide my housing choice because I start work very early."
+    },
+    {
+      "expression": "to feel connected in a big city",
+      "meaning": "to feel a connection to others in a large urban area",
+      "translation": "відчувати спільноту навіть у великому місті",
+      "example": "I feel connected in a big city because the same people use our local café."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      20,
+      10,
+      34,
+      22,
+      16,
+      4,
+      32,
+      12,
+      8,
+      28,
+      2,
+      18,
+      24,
+      6,
+      36,
+      30,
+      26,
+      38,
+      14,
+      0
+    ],
+    "5.5": [
+      0,
+      29,
+      23,
+      27,
+      30,
+      17,
+      9,
+      5,
+      18,
+      35,
+      41,
+      33,
+      3,
+      12,
+      15,
+      24,
+      6,
+      11,
+      21,
+      40
+    ],
+    "6.0": [
+      32,
+      31,
+      25,
+      26,
+      14,
+      11,
+      1,
+      35,
+      13,
+      5,
+      23,
+      39,
+      7,
+      37,
+      20,
+      19,
+      8,
+      2,
+      17,
+      29
+    ],
+    "6.5": [
+      33,
+      3,
+      25,
+      19,
+      34,
+      1,
+      16,
+      22,
+      28,
+      10,
+      21,
+      13,
+      31,
+      15,
+      9,
+      7,
+      42,
+      43,
+      27,
+      4
+    ],
+    "7.0": [
+      41,
+      57,
+      55,
+      56,
+      28,
+      26,
+      40,
+      42,
+      49,
+      54,
+      20,
+      64,
+      47,
+      58,
+      53,
+      50,
+      24,
+      18,
+      43,
+      22
+    ],
+    "7.5": [
+      51,
+      35,
+      48,
+      15,
+      67,
+      17,
+      57,
+      56,
+      54,
+      13,
+      50,
+      19,
+      23,
+      61,
+      46,
+      21,
+      70,
+      42,
+      43,
+      29
+    ],
+    "8.0": [
+      21,
+      37,
+      69,
+      45,
+      25,
+      54,
+      17,
+      15,
+      52,
+      39,
+      33,
+      31,
+      27,
+      58,
+      66,
+      55,
+      49,
+      60,
+      23,
+      51
+    ],
+    "8.5": [
+      13,
+      66,
+      64,
+      29,
+      48,
+      68,
+      60,
+      31,
+      71,
+      44,
+      33,
+      52,
+      61,
+      67,
+      53,
+      62,
+      59,
+      47,
+      58,
+      56
+    ],
+    "9.0": [
+      50,
+      44,
+      53,
+      45,
+      55,
+      27,
+      63,
+      46,
+      65,
+      69,
+      47,
+      49,
+      25,
+      35,
+      59,
+      70,
+      68,
+      19,
+      57,
+      71
+    ]
+  }
+}
