@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to turn a dull visit into a game once.",
+      "translation": "Мені якось випала нагода перетворити нудний візит на гру."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to explore the area on foot.",
+      "translation": "Я часто замислювався, як це — оглянути район пішки."
+    },
+    {
+      "example": "I’ve always wanted to know how to keep children interested.",
+      "translation": "Я завжди хотів знати, як підтримувати інтерес дітей."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "The guide read every label aloud.",
+      "translation": "Екскурсовод прочитав уголос кожну табличку."
+    },
+    {
+      "example": "Half the group left early.",
+      "translation": "Половина групи пішла раніше."
+    },
+    {
+      "example": "That day I learnt how to add interactive displays.",
+      "translation": "Того дня я дізнався, як додати інтерактивні експонати."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think children lose interest when they have nothing to do.",
+      "translation": "Я думаю, що діти втрачають інтерес, коли їм нічим зайнятися."
+    },
+    {
+      "example": "I believe even a small museum can be exciting.",
+      "translation": "Я вважаю, що навіть маленький музей може бути захопливим."
+    },
+    {
+      "example": "I think it helps to add interactive displays.",
+      "translation": "Думаю, корисно додати інтерактивні експонати."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to keep children interested.",
+      "translation": "Трохи попрактикувавшись, можна навчитися підтримувати інтерес дітей."
+    },
+    {
+      "example": "You can always ask someone to help you turn a dull visit into a game.",
+      "translation": "Завжди можна попросити когось допомогти перетворити нудний візит на гру."
+    },
+    {
+      "example": "A good example can show people how to find somewhere to sit.",
+      "translation": "Вдалий приклад може показати людям, як знайти місце, де можна сісти."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because the guide read every label aloud.",
+      "translation": "Я пам’ятаю той день, бо екскурсовод прочитав уголос кожну табличку."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day half the group left early.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли половина групи пішла раніше."
+    },
+    {
+      "example": "I say that because children lose interest when they have nothing to do.",
+      "translation": "Я кажу так, тому що діти втрачають інтерес, коли їм нічим зайнятися."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time the guide read every label aloud when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як екскурсовод прочитав уголос кожну табличку, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to add interactive displays.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як додати інтерактивні експонати."
+    },
+    {
+      "example": "I was trying to keep children interested when my friend called.",
+      "translation": "Я саме намагався підтримувати інтерес дітей, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to turn a dull visit into a game, I’ll take it.",
+      "translation": "Якщо мені випаде нагода перетворити нудний візит на гру, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to keep children interested, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як підтримувати інтерес дітей, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to visit on a weekday.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо завітати в будній день."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind asking visitors for feedback now and then.",
+      "translation": "Я не проти час від часу просити відвідувачів поділитися враженнями."
+    },
+    {
+      "example": "I don’t mind helping a friend add interactive displays.",
+      "translation": "Я не проти допомогти другові додати інтерактивні експонати."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to keep children interested.",
+      "translation": "Я не проти, коли мене запитують, як я навчився підтримувати інтерес дітей."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to keep children interested.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як підтримувати інтерес дітей."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to turn a dull visit into a game.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби перетворити нудний візит на гру."
+    },
+    {
+      "example": "We asked around to find out how to add interactive displays.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як додати інтерактивні експонати."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to find somewhere to sit first.",
+      "translation": "Думаю, початківцям слід спершу навчитися знайти місце, де можна сісти."
+    },
+    {
+      "example": "People should have a chance to ask visitors for feedback.",
+      "translation": "Люди повинні мати можливість просити відвідувачів поділитися враженнями."
+    },
+    {
+      "example": "I think people should be encouraged to add interactive displays.",
+      "translation": "Я вважаю, що варто заохочувати людей додати інтерактивні експонати."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about turning a dull visit into a game for a while.",
+      "translation": "Я вже певний час подумую про те, щоб перетворити нудний візит на гру."
+    },
+    {
+      "example": "We’ve been learning how to keep children interested together.",
+      "translation": "Останнім часом ми разом учимося підтримувати інтерес дітей."
+    },
+    {
+      "example": "People have been asking how to add interactive displays.",
+      "translation": "Останнім часом люди запитують, як додати інтерактивні експонати."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to keep children interested.",
+      "translation": "Вона показала мені, як підтримувати інтерес дітей."
+    },
+    {
+      "example": "I’m still figuring out how to find somewhere to sit.",
+      "translation": "Я досі з’ясовую, як знайти місце, де можна сісти."
+    },
+    {
+      "example": "I asked a friend how to add interactive displays.",
+      "translation": "Я запитав друга, як додати інтерактивні експонати."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d turn a dull visit into a game.",
+      "translation": "Якби мені випала нагода, я б спробував перетворити нудний візит на гру."
+    },
+    {
+      "example": "I’d find it easier to keep children interested if I had some guidance.",
+      "translation": "Мені було б легше підтримувати інтерес дітей, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to add interactive displays.",
+      "translation": "На їхньому місці я б спробував додати інтерактивні експонати."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Asking visitors for feedback takes time.",
+      "translation": "Щоб просити відвідувачів поділитися враженнями, потрібен час."
+    },
+    {
+      "example": "Adding interactive displays is a good starting point.",
+      "translation": "Для початку добре було б додати інтерактивні експонати."
+    },
+    {
+      "example": "Learning to keep children interested can make a real difference.",
+      "translation": "Уміння підтримувати інтерес дітей може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When the guide read every label aloud, I was genuinely surprised.",
+      "translation": "Коли екскурсовод прочитав уголос кожну табличку, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when half the group left early.",
+      "translation": "Я пам’ятаю свої відчуття, коли половина групи пішла раніше."
+    },
+    {
+      "example": "When I got the chance to turn a dull visit into a game, I took it.",
+      "translation": "Коли мені випала нагода перетворити нудний візит на гру, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Museum exhibits are usually displayed behind glass.",
+      "translation": "Музейні експонати зазвичай виставляють за склом."
+    },
+    {
+      "example": "In some places, people are encouraged to add interactive displays.",
+      "translation": "Подекуди людей заохочують додати інтерактивні експонати."
+    },
+    {
+      "example": "In our group, time is set aside to add interactive displays.",
+      "translation": "У нашій групі виділяють час на те, щоб додати інтерактивні експонати."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to turn a dull visit into a game before that day.",
+      "translation": "До того дня я ніколи не пробував перетворити нудний візит на гру."
+    },
+    {
+      "example": "By then, we’d already decided to visit on a weekday.",
+      "translation": "На той час ми вже вирішили завітати в будній день."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to find somewhere to sit.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко знайти місце, де можна сісти."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to turn a dull visit into a game.",
+      "translation": "Я знаю людину, якій вдалося перетворити нудний візит на гру."
+    },
+    {
+      "example": "The person who taught me to keep children interested was incredibly patient.",
+      "translation": "Людина, яка навчила мене підтримувати інтерес дітей, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to add interactive displays.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння додати інтерактивні експонати."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "The guide read every label aloud, which took me by surprise.",
+      "translation": "Екскурсовод прочитав уголос кожну табличку, що мене здивувало."
+    },
+    {
+      "example": "Half the group left early, which I still remember clearly.",
+      "translation": "Половина групи пішла раніше, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to explore the area on foot, which was new to me.",
+      "translation": "Мені випала нагода оглянути район пішки, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to keep children interested.",
+      "translation": "Я надто хвилювався, щоб запитати, як підтримувати інтерес дітей."
+    },
+    {
+      "example": "We were lucky enough to turn a dull visit into a game.",
+      "translation": "Нам пощастило перетворити нудний візит на гру."
+    },
+    {
+      "example": "Some people are too busy to ask visitors for feedback regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно просити відвідувачів поділитися враженнями."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to turn a dull visit into a game.",
+      "translation": "Якби я мав більше часу, то спробував би перетворити нудний візит на гру."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to find somewhere to sit.",
+      "translation": "Я почувався б упевненіше, якби знав, як знайти місце, де можна сісти."
+    },
+    {
+      "example": "If someone had offered to show me how to add interactive displays, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як додати інтерактивні експонати, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to keep children interested earlier.",
+      "translation": "Шкода, що я раніше не навчився підтримувати інтерес дітей."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to explore the area on foot.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою оглянути район пішки."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to ask visitors for feedback.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб просити відвідувачів поділитися враженнями."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment the guide read every label aloud.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли екскурсовод прочитав уголос кожну табличку."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to turn a dull visit into a game.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося перетворити нудний візит на гру."
+    },
+    {
+      "example": "Even though it takes effort to find somewhere to sit, I think it’s worth it.",
+      "translation": "Хоча для того, щоб знайти місце, де можна сісти, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to visit on a weekday.",
+      "translation": "Друг заохотив мене завітати в будній день."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to add interactive displays.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися додати інтерактивні експонати."
+    },
+    {
+      "example": "I’d encourage others to learn how to keep children interested.",
+      "translation": "Я б заохотив інших навчитися підтримувати інтерес дітей."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that children lose interest when they have nothing to do.",
+      "translation": "Мені здається, що діти втрачають інтерес, коли їм нічим зайнятися."
+    },
+    {
+      "example": "From what I’ve seen, it appears that even a small museum can be exciting.",
+      "translation": "З того, що я бачив, здається, що навіть маленький музей може бути захопливим."
+    },
+    {
+      "example": "It seems that more people are starting to ask visitors for feedback.",
+      "translation": "Схоже, дедалі більше людей починають просити відвідувачів поділитися враженнями."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you ask visitors for feedback, the easier it gets to keep children interested.",
+      "translation": "Що частіше вдається просити відвідувачів поділитися враженнями, то легше підтримувати інтерес дітей."
+    },
+    {
+      "example": "The more time I spend learning to find somewhere to sit, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися знайти місце, де можна сісти, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to find somewhere to sit, the more independent they become.",
+      "translation": "Що раніше люди навчаються знайти місце, де можна сісти, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me turn a dull visit into a game.",
+      "translation": "Я міг би попросити когось допомогти мені перетворити нудний візит на гру."
+    },
+    {
+      "example": "With more practice, I might have learnt to keep children interested sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б підтримувати інтерес дітей."
+    },
+    {
+      "example": "We could have given people more time to add interactive displays.",
+      "translation": "Ми могли б дати людям більше часу, щоб додати інтерактивні експонати."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to turn a dull visit into a game unless I felt ready.",
+      "translation": "Я б не пробував перетворити нудний візит на гру, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to keep children interested unless you know the basics.",
+      "translation": "Важко підтримувати інтерес дітей, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to ask visitors for feedback regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно просити відвідувачів поділитися враженнями."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to keep children interested, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб підтримувати інтерес дітей, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to turn a dull visit into a game straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу перетворити нудний візит на гру, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to find somewhere to sit by watching, whereas others need practice.",
+      "translation": "Дехто вчиться знайти місце, де можна сісти зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to add interactive displays, but my plans changed.",
+      "translation": "Я збирався додати інтерактивні експонати, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to visit on a weekday, but we ran out of time.",
+      "translation": "Ми збиралися завітати в будній день, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to add interactive displays, but someone beat me to it.",
+      "translation": "Я збирався запитати, як додати інтерактивні експонати, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to keep children interested, I’d still need help today.",
+      "translation": "Якби я не навчився підтримувати інтерес дітей, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to add interactive displays.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як додати інтерактивні експонати."
+    },
+    {
+      "example": "If we’d spent more time learning to find somewhere to sit, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися знайти місце, де можна сісти, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to turn a dull visit into a game.",
+      "translation": "Пам’ятаю, що мені дали можливість перетворити нудний візит на гру."
+    },
+    {
+      "example": "I don’t recall having been taught how to find somewhere to sit.",
+      "translation": "Не пригадую, щоб мене вчили знайти місце, де можна сісти."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to visit on a weekday.",
+      "translation": "Я вдячний за те, що мав можливість завітати в будній день."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to turn a dull visit into a game.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість перетворити нудний візит на гру."
+    },
+    {
+      "example": "People shouldn’t be expected to keep children interested without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть підтримувати інтерес дітей без допомоги."
+    },
+    {
+      "example": "People could be shown how to add interactive displays instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як додати інтерактивні експонати, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that the guide read every label aloud.",
+      "translation": "Мене здивувало саме те, що екскурсовод прочитав уголос кожну табличку."
+    },
+    {
+      "example": "What I remember most clearly is that half the group left early.",
+      "translation": "Найчіткіше я пам’ятаю те, що половина групи пішла раніше."
+    },
+    {
+      "example": "What worries me is how difficult it can be to find somewhere to sit.",
+      "translation": "Мене турбує те, наскільки важко буває знайти місце, де можна сісти."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to keep children interested, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було підтримувати інтерес дітей, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to ask visitors for feedback.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб просити відвідувачів поділитися враженнями."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to add interactive displays.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб додати інтерактивні експонати."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to turn a dull visit into a game.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість перетворити нудний візит на гру."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to find somewhere to sit.",
+      "translation": "Лише згодом я зрозумів, чому було так складно знайти місце, де можна сісти."
+    },
+    {
+      "example": "Only later did it occur to me that children lose interest when they have nothing to do.",
+      "translation": "Лише згодом мені спало на думку, що діти втрачають інтерес, коли їм нічим зайнятися."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to visit on a weekday.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб завітати в будній день."
+    },
+    {
+      "example": "Had someone shown me how to keep children interested, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як підтримувати інтерес дітей, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to turn a dull visit into a game, we’d have taken it.",
+      "translation": "Якби нам дали нагоду перетворити нудний візит на гру, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say children lose interest when they have nothing to do.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що діти втрачають інтерес, коли їм нічим зайнятися."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to keep children interested at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися підтримувати інтерес дітей у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say even a small museum can be exciting.",
+      "translation": "Якби довелося відповісти, я б сказав, що навіть маленький музей може бути захопливим."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to turn a dull visit into a game, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу перетворити нудний візит на гру, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy asking visitors for feedback, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається просити відвідувачів поділитися враженнями, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to visit on a weekday, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу завітати в будній день, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to keep children interested.",
+      "translation": "Вражає, як швидко люди можуть навчитися підтримувати інтерес дітей."
+    },
+    {
+      "example": "It became clear to me that even a small museum can be exciting.",
+      "translation": "Мені стало зрозуміло, що навіть маленький музей може бути захопливим."
+    },
+    {
+      "example": "It’s clear from my experience that children lose interest when they have nothing to do.",
+      "translation": "З мого досвіду очевидно, що діти втрачають інтерес, коли їм нічим зайнятися."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when the guide read every label aloud that I understood what was happening.",
+      "translation": "Лише коли екскурсовод прочитав уголос кожну табличку, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to turn a dull visit into a game.",
+      "translation": "Саме того дня я вперше отримав нагоду перетворити нудний візит на гру."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to add interactive displays.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було додати інтерактивні експонати."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to keep children interested.",
+      "translation": "Схоже, я недооцінив, наскільки важко підтримувати інтерес дітей."
+    },
+    {
+      "example": "More people appear to have started asking visitors for feedback lately.",
+      "translation": "Здається, останнім часом більше людей почали просити відвідувачів поділитися враженнями."
+    },
+    {
+      "example": "We seem to have missed an opportunity to visit on a weekday.",
+      "translation": "Схоже, ми пропустили нагоду завітати в будній день."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to find somewhere to sit.",
+      "translation": "Мені треба було лише запитати когось, як знайти місце, де можна сісти."
+    },
+    {
+      "example": "All we had to do was find out whether we could turn a dull visit into a game.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми перетворити нудний візит на гру."
+    },
+    {
+      "example": "All they had to do was give us a chance to add interactive displays.",
+      "translation": "Їм треба було лише дати нам можливість додати інтерактивні експонати."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to keep children interested myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував підтримувати інтерес дітей, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that half the group left early.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що половина групи пішла раніше."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to add interactive displays.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо додати інтерактивні експонати."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether museum exhibits are still displayed behind glass.",
+      "translation": "Не можу сказати напевно, чи музейні експонати досі виставляють за склом."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to explore the area on foot sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати оглянути район пішки."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to ask visitors for feedback regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно просити відвідувачів поділитися враженнями."
+    }
+  ]
+}

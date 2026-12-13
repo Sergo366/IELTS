@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve printed a document before, but only once or twice.",
+      "translation": "Мені вже доводилося друкувати документ, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to try making recycled paper.",
+      "translation": "Нарешті мені випала нагода спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "I’ve always wanted to sketch ideas on paper.",
+      "translation": "Я завжди хотів замальовувати ідеї на папері."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually write a note on paper.",
+      "translation": "Зазвичай я пишу нотатку на папері."
+    },
+    {
+      "example": "I often print my notes these days.",
+      "translation": "Останнім часом я часто друкую свої нотатки."
+    },
+    {
+      "example": "I hardly ever write a note on paper these days.",
+      "translation": "Останнім часом я майже ніколи не пишу нотатку на папері."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to use a paper notebook, but I don’t anymore.",
+      "translation": "Раніше я мав звичку користуватися паперовим блокнотом, але тепер уже ні."
+    },
+    {
+      "example": "I used to sketch ideas on paper quite regularly.",
+      "translation": "Раніше я мав звичку регулярно замальовувати ідеї на папері."
+    },
+    {
+      "example": "I never used to use both sides of a page until recently.",
+      "translation": "Ще донедавна я не мав звички використовувати обидва боки аркуша."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to try making recycled paper when I get the chance.",
+      "translation": "За першої нагоди я планую спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "I’m going to jot down a reminder next time.",
+      "translation": "Наступного разу я збираюся швидко записувати нагадування."
+    },
+    {
+      "example": "My sister’s going to sketch ideas on paper this summer.",
+      "translation": "Цього літа моя сестра збирається замальовувати ідеї на папері."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I use both sides of a page, my notebooks last longer.",
+      "translation": "Якщо я використовую обидва боки аркуша, мені на довше вистачає блокнотів."
+    },
+    {
+      "example": "If I have a bit of free time, I usually print my notes.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай друкую свої нотатки."
+    },
+    {
+      "example": "If I write a note on paper too often, I get tired of it.",
+      "translation": "Якщо я надто часто пишу нотатку на папері, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m writing a note on paper more often these days.",
+      "translation": "Останнім часом я частіше пишу нотатку на папері."
+    },
+    {
+      "example": "I’m printing my notes less often this month.",
+      "translation": "Цього місяця я рідше друкую свої нотатки."
+    },
+    {
+      "example": "I’m trying to sketch ideas on paper more often this year.",
+      "translation": "Цього року я намагаюся частіше замальовувати ідеї на папері."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind reading a printed book now and then.",
+      "translation": "Я не проти час від часу читати друковану книжку."
+    },
+    {
+      "example": "I don’t mind using a paper notebook as long as I’m not rushed.",
+      "translation": "Я не проти користуватися паперовим блокнотом, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind sketching ideas on paper, but he prefers other things.",
+      "translation": "Мій брат не проти замальовувати ідеї на папері, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to print a document, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода друкувати документ, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll try making recycled paper.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "If you show me how to cut back on printing, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як менше друкувати, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to try making recycled paper at some point.",
+      "translation": "Колись я планую спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "I plan to sketch ideas on paper again next month.",
+      "translation": "Наступного місяця я планую знову замальовувати ідеї на папері."
+    },
+    {
+      "example": "I plan to print a document before the end of the month.",
+      "translation": "До кінця місяця я планую друкувати документ."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might make a shopping list next time.",
+      "translation": "Можливо, наступного разу я вирішу складати список покупок."
+    },
+    {
+      "example": "I might try making recycled paper this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "I might try to sketch ideas on paper again soon.",
+      "translation": "Можливо, невдовзі я знову спробую замальовувати ідеї на папері."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been writing a note on paper a lot lately.",
+      "translation": "Останнім часом я часто пишу нотатку на папері."
+    },
+    {
+      "example": "I’ve been printing my notes more often since last month.",
+      "translation": "З минулого місяця я частіше друкую свої нотатки."
+    },
+    {
+      "example": "We’ve been talking about trying making recycled paper for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб спробувати зробити папір із вторсировини."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to cut back on printing.",
+      "translation": "Я досі намагаюся зрозуміти, як менше друкувати."
+    },
+    {
+      "example": "My friend showed me how to jot down a reminder.",
+      "translation": "Друг показав мені, як швидко записувати нагадування."
+    },
+    {
+      "example": "I’ve been looking up how to keep printed copies of important documents.",
+      "translation": "Останнім часом я шукаю інформацію про те, як зберігати друковані копії важливих документів."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d try making recycled paper.",
+      "translation": "Якби в мене була нагода, я б спробував спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "If I had more free time, I’d sketch ideas on paper more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би замальовувати ідеї на папері."
+    },
+    {
+      "example": "I’d find it easier to cut back on printing if someone showed me how.",
+      "translation": "Мені було б легше менше друкувати, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Writing a note on paper has become second nature to me.",
+      "translation": "Я вже звик писати нотатку на папері і роблю це автоматично."
+    },
+    {
+      "example": "Printing my notes has become a habit of mine.",
+      "translation": "Я взяв за звичку друкувати свої нотатки."
+    },
+    {
+      "example": "Sketching ideas on paper is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати замальовувати ідеї на папері."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to keep printed copies of important documents.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся зберігати друковані копії важливих документів."
+    },
+    {
+      "example": "Whenever I print my notes, I notice something new.",
+      "translation": "Щоразу, коли я друкую свої нотатки, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I write a note on paper, I think of my dad.",
+      "translation": "Щоразу, коли я пишу нотатку на папері, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Receipts are usually printed on request.",
+      "translation": "Чеки зазвичай друкують на вимогу."
+    },
+    {
+      "example": "Documents are printed on both sides.",
+      "translation": "Документи друкують з обох боків аркуша."
+    },
+    {
+      "example": "Old newspapers are generally collected for recycling.",
+      "translation": "Старі газети зазвичай збирають для переробки."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to try making recycled paper.",
+      "translation": "До того я навіть не пробував спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "Before that, I’d never had a reason to jot down a reminder.",
+      "translation": "До того в мене не було причин швидко записувати нагадування."
+    },
+    {
+      "example": "Before that, I’d never thought of sketching ideas on paper.",
+      "translation": "До того мені навіть не спадало на думку замальовувати ідеї на папері."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to using a paper notebook, so it feels quite natural.",
+      "translation": "Я звик користуватися паперовим блокнотом, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to writing a note on paper.",
+      "translation": "Я досі не звик писати нотатку на папері."
+    },
+    {
+      "example": "My friends are used to sketching ideas on paper, but I’m not.",
+      "translation": "Мої друзі звикли замальовувати ідеї на папері, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I write a note on paper, which is a habit I picked up years ago.",
+      "translation": "Я пишу нотатку на папері — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often print my notes, which my friends find surprising.",
+      "translation": "Я часто друкую свої нотатки, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to try making recycled paper, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду спробувати зробити папір із вторсировини, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to make a shopping list.",
+      "translation": "Іноді я просто надто втомлений, щоб складати список покупок."
+    },
+    {
+      "example": "I was too busy to print a document last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу друкувати документ."
+    },
+    {
+      "example": "My evenings are usually too short to sketch ideas on paper as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб замальовувати ідеї на папері так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to keep printed copies of important documents sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би зберігати друковані копії важливих документів."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to try making recycled paper.",
+      "translation": "Якби я мав більше часу, то зміг би спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to cut back on printing.",
+      "translation": "Я б менше хвилювався, якби знав, як менше друкувати."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could cut back on printing more easily.",
+      "translation": "Хотілося б, щоб мені було легше менше друкувати."
+    },
+    {
+      "example": "I wish I could try making recycled paper this year.",
+      "translation": "Хотілося б мати змогу спробувати зробити папір із вторсировини цього року."
+    },
+    {
+      "example": "Sometimes I wish I could sketch ideas on paper as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу замальовувати ідеї на папері так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to keep printed copies of important documents.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся зберігати друковані копії важливих документів."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually print my notes.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай друкую свої нотатки."
+    },
+    {
+      "example": "I still try to use both sides of a page even though I sometimes forget.",
+      "translation": "Я все одно намагаюся використовувати обидва боки аркуша, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on printing a document.",
+      "translation": "Спочатку мені не дуже хотілося друкувати документ."
+    },
+    {
+      "example": "My friends are really keen on sketching ideas on paper.",
+      "translation": "Мої друзі дуже люблять замальовувати ідеї на папері."
+    },
+    {
+      "example": "I’m not particularly keen on using a paper notebook anymore.",
+      "translation": "Мені вже не дуже подобається користуватися паперовим блокнотом."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I switched to digital notes, I’ve been more inclined to use both sides of a page.",
+      "translation": "Відтоді як я перейшов на електронні нотатки, я частіше намагаюся використовувати обидва боки аркуша."
+    },
+    {
+      "example": "Ever since I switched to digital notes, I’ve wanted to try making recycled paper.",
+      "translation": "Відтоді як я перейшов на електронні нотатки, я хочу спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "I’ve found it easier to cut back on printing ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше менше друкувати."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more I write by hand, the better I remember things.",
+      "translation": "Що більше я пишу від руки, то краще запам’ятовую."
+    },
+    {
+      "example": "The more often I print my notes, the more paper I use.",
+      "translation": "Що частіше я друкую свої нотатки, то більше паперу використовую."
+    },
+    {
+      "example": "The thicker the paper, the less ink bleeds through.",
+      "translation": "Що товстіший папір, то менше чорнила просочується на зворотний бік."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have printed a document, but the idea never crossed my mind.",
+      "translation": "Я міг би друкувати документ, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me cut back on printing.",
+      "translation": "Я міг би попросити когось допомогти мені менше друкувати."
+    },
+    {
+      "example": "I could have chosen to sketch ideas on paper, but I decided against it.",
+      "translation": "Я міг би замальовувати ідеї на папері, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely write a note on paper unless I have a good reason to.",
+      "translation": "Я рідко пишу нотатку на папері, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to try making recycled paper unless I make time for it.",
+      "translation": "Мені не вдасться спробувати зробити папір із вторсировини, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually use both sides of a page.",
+      "translation": "Якщо я не поспішаю, то зазвичай використовую обидва боки аркуша."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to try making recycled paper rather than wait another year.",
+      "translation": "Я волів би спробувати зробити папір із вторсировини, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to sketch ideas on paper rather than spend all day watching videos about it.",
+      "translation": "Я волів би замальовувати ідеї на папері, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to cut back on printing rather than rely on someone else.",
+      "translation": "Я волів би навчитися менше друкувати, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of using both sides of a page.",
+      "translation": "Мені знадобився час, щоб виробити звичку використовувати обидва боки аркуша."
+    },
+    {
+      "example": "It took me a few tries to learn how to cut back on printing.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися менше друкувати."
+    },
+    {
+      "example": "It took me a while to decide whether to sketch ideas on paper.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто замальовувати ідеї на папері."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to cut back on printing, I’d still need help with it today.",
+      "translation": "Якби я не навчився менше друкувати, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to cut back on printing earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився менше друкувати, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to sketch ideas on paper now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб замальовувати ідеї на папері, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having printed a document more than once.",
+      "translation": "Не пригадую, щоб мені доводилося друкувати документ більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to try making recycled paper before that.",
+      "translation": "Не пригадую, щоб до того я пробував спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "I don’t recall having ever been asked to jot down a reminder.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили швидко записувати нагадування."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, receipts are supposed to be printed on request.",
+      "translation": "Наскільки я знаю, за правилами чеки друкують на вимогу."
+    },
+    {
+      "example": "Documents are supposed to be printed on both sides, at least in theory.",
+      "translation": "Принаймні за задумом, документи друкують з обох боків аркуша."
+    },
+    {
+      "example": "I’m told old newspapers are supposed to be collected for recycling.",
+      "translation": "Мені кажуть, що за правилами старі газети збирають для переробки."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to cut back on printing over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало менше друкувати."
+    },
+    {
+      "example": "What struck me was how little time it took to jot down a reminder.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб швидко записувати нагадування."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to cut back on printing.",
+      "translation": "Мене вразило, як швидко мій друг навчився менше друкувати."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of jotting down a reminder.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся швидко записувати нагадування."
+    },
+    {
+      "example": "However tired I am, I still try to use both sides of a page.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся використовувати обидва боки аркуша."
+    },
+    {
+      "example": "However tempting it is to print a document, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться друкувати документ, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to cut back on printing.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти менше друкувати."
+    },
+    {
+      "example": "Only recently have I had the chance to try making recycled paper.",
+      "translation": "Лише нещодавно мені випала нагода спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "Only recently have I got into the habit of printing my notes.",
+      "translation": "Лише нещодавно я взяв за звичку друкувати свої нотатки."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to jot down a reminder.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб швидко записувати нагадування."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to try making recycled paper last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "Had someone shown me how to cut back on printing, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як менше друкувати, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest using both sides of a page.",
+      "translation": "Якби в мене попросили поради, я б запропонував використовувати обидва боки аркуша."
+    },
+    {
+      "example": "If given the opportunity, I’d love to try making recycled paper.",
+      "translation": "Якби випала нагода, я б залюбки спробував спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to cut back on printing.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися менше друкувати."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to try making recycled paper, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б спробувати зробити папір із вторсировини, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to sketch ideas on paper more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше замальовувати ідеї на папері, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to cut back on printing, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти менше друкувати, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to use both sides of a page when you’re in a rush.",
+      "translation": "Дивно, як легко забути використовувати обидва боки аркуша, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I print my notes these days.",
+      "translation": "Цікаво, як часто я тепер друкую свої нотатки."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to cut back on printing with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше менше друкувати, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I switched to digital notes that I began to appreciate how important it is to use both sides of a page.",
+      "translation": "Лише після того, як я перейшов на електронні нотатки, я почав розуміти, наскільки важливо використовувати обидва боки аркуша."
+    },
+    {
+      "example": "It was back when I switched to digital notes that I first thought about trying making recycled paper.",
+      "translation": "Саме тоді, коли я перейшов на електронні нотатки, я вперше замислився над тим, щоб спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "It was only last year that I finally got to sketch ideas on paper.",
+      "translation": "Лише торік мені нарешті випала нагода замальовувати ідеї на папері."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "Digital tickets seem to have replaced paper ones almost entirely.",
+      "translation": "Схоже, електронні квитки майже повністю замінили паперові."
+    },
+    {
+      "example": "I seem to have got into the habit of printing my notes without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку друкувати свої нотатки."
+    },
+    {
+      "example": "My friend appears to have found a way to cut back on printing without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб менше друкувати без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was use both sides of a page.",
+      "translation": "Зрештою мені треба було лише використовувати обидва боки аркуша."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to cut back on printing.",
+      "translation": "Мені треба було лише попросити когось показати, як менше друкувати."
+    },
+    {
+      "example": "All I had to do was find out whether I could sketch ideas on paper.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я замальовувати ідеї на папері."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to cut back on printing myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував менше друкувати, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I switched to digital notes did I seriously consider trying making recycled paper.",
+      "translation": "Лише коли я перейшов на електронні нотатки, я всерйоз замислився над тим, щоб спробувати зробити папір із вторсировини."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I write a note on paper.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто пишу нотатку на папері."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether receipts are still printed on request.",
+      "translation": "Не можу сказати напевно, чи чеки досі друкують на вимогу."
+    },
+    {
+      "example": "I can’t say whether documents are always printed on both sides.",
+      "translation": "Не можу сказати, чи завжди документи друкують з обох боків аркуша."
+    },
+    {
+      "example": "I can’t say for sure whether old newspapers are collected for recycling here as well.",
+      "translation": "Не можу сказати напевно, чи тут також старі газети збирають для переробки."
+    }
+  ]
+}

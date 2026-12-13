@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to organise a move without outside help once.",
+      "translation": "Мені якось випала нагода організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to plan the week ahead.",
+      "translation": "Я часто замислювався, як це — планувати тиждень наперед."
+    },
+    {
+      "example": "I’ve always wanted to know how to meet deadlines.",
+      "translation": "Я завжди хотів знати, як вкладатися у визначені терміни."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "She planned the whole move on her phone.",
+      "translation": "Вона спланувала весь переїзд у телефоні."
+    },
+    {
+      "example": "Nothing got lost in the move.",
+      "translation": "Під час переїзду нічого не загубилося."
+    },
+    {
+      "example": "That day I learnt how to set reminders for meetings.",
+      "translation": "Того дня я дізнався, як налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think a clear plan reduces stress.",
+      "translation": "Я думаю, що чіткий план зменшує стрес."
+    },
+    {
+      "example": "I believe too much planning can be stressful.",
+      "translation": "Я вважаю, що надмірне планування може викликати стрес."
+    },
+    {
+      "example": "I think it helps to set reminders for meetings.",
+      "translation": "Думаю, корисно налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to meet deadlines.",
+      "translation": "Трохи попрактикувавшись, можна навчитися вкладатися у визначені терміни."
+    },
+    {
+      "example": "You can always ask someone to help you organise a move without outside help.",
+      "translation": "Завжди можна попросити когось допомогти організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "A good example can show people how to set clear priorities.",
+      "translation": "Вдалий приклад може показати людям, як визначати чіткі пріоритети."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because she planned the whole move on her phone.",
+      "translation": "Я пам’ятаю той день, бо вона спланувала весь переїзд у телефоні."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day nothing got lost in the move.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли під час переїзду нічого не загубилося."
+    },
+    {
+      "example": "I say that because a clear plan reduces stress.",
+      "translation": "Я кажу так, тому що чіткий план зменшує стрес."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time she planned the whole move on her phone when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як вона спланувала весь переїзд у телефоні, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to set reminders for meetings.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як налаштовувати нагадування про зустрічі."
+    },
+    {
+      "example": "I was trying to meet deadlines when my friend called.",
+      "translation": "Я саме намагався вкладатися у визначені терміни, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to organise a move without outside help, I’ll take it.",
+      "translation": "Якщо мені випаде нагода організувати переїзд без сторонньої допомоги, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to meet deadlines, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як вкладатися у визначені терміни, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to leave time for unexpected delays.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо залишати час на непередбачені затримки."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind planning each morning now and then.",
+      "translation": "Я не проти час від часу складати план щоранку."
+    },
+    {
+      "example": "I don’t mind helping a friend set reminders for meetings.",
+      "translation": "Я не проти допомогти другові налаштовувати нагадування про зустрічі."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to meet deadlines.",
+      "translation": "Я не проти, коли мене запитують, як я навчився вкладатися у визначені терміни."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to meet deadlines.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як вкладатися у визначені терміни."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to organise a move without outside help.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "We asked around to find out how to set reminders for meetings.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to set clear priorities first.",
+      "translation": "Думаю, початківцям слід спершу навчитися визначати чіткі пріоритети."
+    },
+    {
+      "example": "People should have a chance to plan each morning.",
+      "translation": "Люди повинні мати можливість складати план щоранку."
+    },
+    {
+      "example": "I think people should be encouraged to set reminders for meetings.",
+      "translation": "Я вважаю, що варто заохочувати людей налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about organising a move without outside help for a while.",
+      "translation": "Я вже певний час подумую про те, щоб організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "We’ve been learning how to meet deadlines together.",
+      "translation": "Останнім часом ми разом учимося вкладатися у визначені терміни."
+    },
+    {
+      "example": "People have been asking how to set reminders for meetings.",
+      "translation": "Останнім часом люди запитують, як налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to meet deadlines.",
+      "translation": "Вона показала мені, як вкладатися у визначені терміни."
+    },
+    {
+      "example": "I’m still figuring out how to set clear priorities.",
+      "translation": "Я досі з’ясовую, як визначати чіткі пріоритети."
+    },
+    {
+      "example": "I asked a friend how to set reminders for meetings.",
+      "translation": "Я запитав друга, як налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d organise a move without outside help.",
+      "translation": "Якби мені випала нагода, я б спробував організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "I’d find it easier to meet deadlines if I had some guidance.",
+      "translation": "Мені було б легше вкладатися у визначені терміни, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to set reminders for meetings.",
+      "translation": "На їхньому місці я б спробував налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Planning each morning takes time.",
+      "translation": "Щоб складати план щоранку, потрібен час."
+    },
+    {
+      "example": "Setting reminders for meetings is a good starting point.",
+      "translation": "Для початку добре було б налаштовувати нагадування про зустрічі."
+    },
+    {
+      "example": "Learning to meet deadlines can make a real difference.",
+      "translation": "Уміння вкладатися у визначені терміни може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When she planned the whole move on her phone, I was genuinely surprised.",
+      "translation": "Коли вона спланувала весь переїзд у телефоні, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when nothing got lost in the move.",
+      "translation": "Я пам’ятаю свої відчуття, коли під час переїзду нічого не загубилося."
+    },
+    {
+      "example": "When I got the chance to organise a move without outside help, I took it.",
+      "translation": "Коли мені випала нагода організувати переїзд без сторонньої допомоги, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Appointments are usually added to a shared calendar.",
+      "translation": "Зустрічі зазвичай додають у спільний календар."
+    },
+    {
+      "example": "In some places, people are encouraged to set reminders for meetings.",
+      "translation": "Подекуди людей заохочують налаштовувати нагадування про зустрічі."
+    },
+    {
+      "example": "In our group, time is set aside to set reminders for meetings.",
+      "translation": "У нашій групі виділяють час на те, щоб налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to organise a move without outside help before that day.",
+      "translation": "До того дня я ніколи не пробував організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "By then, we’d already decided to leave time for unexpected delays.",
+      "translation": "На той час ми вже вирішили залишати час на непередбачені затримки."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to set clear priorities.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко визначати чіткі пріоритети."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to organise a move without outside help.",
+      "translation": "Я знаю людину, якій вдалося організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "The person who taught me to meet deadlines was incredibly patient.",
+      "translation": "Людина, яка навчила мене вкладатися у визначені терміни, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to set reminders for meetings.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "She planned the whole move on her phone, which took me by surprise.",
+      "translation": "Вона спланувала весь переїзд у телефоні, що мене здивувало."
+    },
+    {
+      "example": "Nothing got lost in the move, which I still remember clearly.",
+      "translation": "Під час переїзду нічого не загубилося, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to plan the week ahead, which was new to me.",
+      "translation": "Мені випала нагода планувати тиждень наперед, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to meet deadlines.",
+      "translation": "Я надто хвилювався, щоб запитати, як вкладатися у визначені терміни."
+    },
+    {
+      "example": "We were lucky enough to organise a move without outside help.",
+      "translation": "Нам пощастило організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "Some people are too busy to plan each morning regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно складати план щоранку."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to organise a move without outside help.",
+      "translation": "Якби я мав більше часу, то спробував би організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to set clear priorities.",
+      "translation": "Я почувався б упевненіше, якби знав, як визначати чіткі пріоритети."
+    },
+    {
+      "example": "If someone had offered to show me how to set reminders for meetings, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як налаштовувати нагадування про зустрічі, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to meet deadlines earlier.",
+      "translation": "Шкода, що я раніше не навчився вкладатися у визначені терміни."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to plan the week ahead.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою планувати тиждень наперед."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to plan each morning.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб складати план щоранку."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment she planned the whole move on her phone.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли вона спланувала весь переїзд у телефоні."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to organise a move without outside help.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "Even though it takes effort to set clear priorities, I think it’s worth it.",
+      "translation": "Хоча для того, щоб визначати чіткі пріоритети, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to leave time for unexpected delays.",
+      "translation": "Друг заохотив мене залишати час на непередбачені затримки."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to set reminders for meetings.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися налаштовувати нагадування про зустрічі."
+    },
+    {
+      "example": "I’d encourage others to learn how to meet deadlines.",
+      "translation": "Я б заохотив інших навчитися вкладатися у визначені терміни."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that a clear plan reduces stress.",
+      "translation": "Мені здається, що чіткий план зменшує стрес."
+    },
+    {
+      "example": "From what I’ve seen, it appears that too much planning can be stressful.",
+      "translation": "З того, що я бачив, здається, що надмірне планування може викликати стрес."
+    },
+    {
+      "example": "It seems that more people are starting to plan each morning.",
+      "translation": "Схоже, дедалі більше людей починають складати план щоранку."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you plan each morning, the easier it gets to meet deadlines.",
+      "translation": "Що частіше вдається складати план щоранку, то легше вкладатися у визначені терміни."
+    },
+    {
+      "example": "The more time I spend learning to set clear priorities, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися визначати чіткі пріоритети, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to set clear priorities, the more independent they become.",
+      "translation": "Що раніше люди навчаються визначати чіткі пріоритети, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me organise a move without outside help.",
+      "translation": "Я міг би попросити когось допомогти мені організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "With more practice, I might have learnt to meet deadlines sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б вкладатися у визначені терміни."
+    },
+    {
+      "example": "We could have given people more time to set reminders for meetings.",
+      "translation": "Ми могли б дати людям більше часу, щоб налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to organise a move without outside help unless I felt ready.",
+      "translation": "Я б не пробував організувати переїзд без сторонньої допомоги, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to meet deadlines unless you know the basics.",
+      "translation": "Важко вкладатися у визначені терміни, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to plan each morning regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно складати план щоранку."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to meet deadlines, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб вкладатися у визначені терміни, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to organise a move without outside help straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу організувати переїзд без сторонньої допомоги, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to set clear priorities by watching, whereas others need practice.",
+      "translation": "Дехто вчиться визначати чіткі пріоритети зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to set reminders for meetings, but my plans changed.",
+      "translation": "Я збирався налаштовувати нагадування про зустрічі, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to leave time for unexpected delays, but we ran out of time.",
+      "translation": "Ми збиралися залишати час на непередбачені затримки, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to set reminders for meetings, but someone beat me to it.",
+      "translation": "Я збирався запитати, як налаштовувати нагадування про зустрічі, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to meet deadlines, I’d still need help today.",
+      "translation": "Якби я не навчився вкладатися у визначені терміни, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to set reminders for meetings.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як налаштовувати нагадування про зустрічі."
+    },
+    {
+      "example": "If we’d spent more time learning to set clear priorities, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися визначати чіткі пріоритети, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to organise a move without outside help.",
+      "translation": "Пам’ятаю, що мені дали можливість організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "I don’t recall having been taught how to set clear priorities.",
+      "translation": "Не пригадую, щоб мене вчили визначати чіткі пріоритети."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to leave time for unexpected delays.",
+      "translation": "Я вдячний за те, що мав можливість залишати час на непередбачені затримки."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to organise a move without outside help.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "People shouldn’t be expected to meet deadlines without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть вкладатися у визначені терміни без допомоги."
+    },
+    {
+      "example": "People could be shown how to set reminders for meetings instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як налаштовувати нагадування про зустрічі, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that she planned the whole move on her phone.",
+      "translation": "Мене здивувало саме те, що вона спланувала весь переїзд у телефоні."
+    },
+    {
+      "example": "What I remember most clearly is that nothing got lost in the move.",
+      "translation": "Найчіткіше я пам’ятаю те, що під час переїзду нічого не загубилося."
+    },
+    {
+      "example": "What worries me is how difficult it can be to set clear priorities.",
+      "translation": "Мене турбує те, наскільки важко буває визначати чіткі пріоритети."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to meet deadlines, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було вкладатися у визначені терміни, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to plan each morning.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб складати план щоранку."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to set reminders for meetings.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to organise a move without outside help.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to set clear priorities.",
+      "translation": "Лише згодом я зрозумів, чому було так складно визначати чіткі пріоритети."
+    },
+    {
+      "example": "Only later did it occur to me that a clear plan reduces stress.",
+      "translation": "Лише згодом мені спало на думку, що чіткий план зменшує стрес."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to leave time for unexpected delays.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб залишати час на непередбачені затримки."
+    },
+    {
+      "example": "Had someone shown me how to meet deadlines, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як вкладатися у визначені терміни, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to organise a move without outside help, we’d have taken it.",
+      "translation": "Якби нам дали нагоду організувати переїзд без сторонньої допомоги, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say a clear plan reduces stress.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що чіткий план зменшує стрес."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to meet deadlines at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися вкладатися у визначені терміни у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say too much planning can be stressful.",
+      "translation": "Якби довелося відповісти, я б сказав, що надмірне планування може викликати стрес."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to organise a move without outside help, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу організувати переїзд без сторонньої допомоги, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy planning each morning, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається складати план щоранку, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to leave time for unexpected delays, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу залишати час на непередбачені затримки, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to meet deadlines.",
+      "translation": "Вражає, як швидко люди можуть навчитися вкладатися у визначені терміни."
+    },
+    {
+      "example": "It became clear to me that too much planning can be stressful.",
+      "translation": "Мені стало зрозуміло, що надмірне планування може викликати стрес."
+    },
+    {
+      "example": "It’s clear from my experience that a clear plan reduces stress.",
+      "translation": "З мого досвіду очевидно, що чіткий план зменшує стрес."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when she planned the whole move on her phone that I understood what was happening.",
+      "translation": "Лише коли вона спланувала весь переїзд у телефоні, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to organise a move without outside help.",
+      "translation": "Саме того дня я вперше отримав нагоду організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to set reminders for meetings.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to meet deadlines.",
+      "translation": "Схоже, я недооцінив, наскільки важко вкладатися у визначені терміни."
+    },
+    {
+      "example": "More people appear to have started planning each morning lately.",
+      "translation": "Здається, останнім часом більше людей почали складати план щоранку."
+    },
+    {
+      "example": "We seem to have missed an opportunity to leave time for unexpected delays.",
+      "translation": "Схоже, ми пропустили нагоду залишати час на непередбачені затримки."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to set clear priorities.",
+      "translation": "Мені треба було лише запитати когось, як визначати чіткі пріоритети."
+    },
+    {
+      "example": "All we had to do was find out whether we could organise a move without outside help.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми організувати переїзд без сторонньої допомоги."
+    },
+    {
+      "example": "All they had to do was give us a chance to set reminders for meetings.",
+      "translation": "Їм треба було лише дати нам можливість налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to meet deadlines myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував вкладатися у визначені терміни, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that nothing got lost in the move.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що під час переїзду нічого не загубилося."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to set reminders for meetings.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо налаштовувати нагадування про зустрічі."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether appointments are still added to a shared calendar.",
+      "translation": "Не можу сказати напевно, чи зустрічі досі додають у спільний календар."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to plan the week ahead sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати планувати тиждень наперед."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to plan each morning regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно складати план щоранку."
+    }
+  ]
+}

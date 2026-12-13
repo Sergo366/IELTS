@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve left a comment before, but only once or twice.",
+      "translation": "Мені вже доводилося залишати коментар, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to take a week off social media.",
+      "translation": "Нарешті мені випала нагода відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "I’ve always wanted to share short videos.",
+      "translation": "Я завжди хотів ділитися короткими відео."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually check my feed.",
+      "translation": "Зазвичай я переглядаю стрічку."
+    },
+    {
+      "example": "I often post updates these days.",
+      "translation": "Останнім часом я часто публікую новини."
+    },
+    {
+      "example": "I hardly ever check my feed these days.",
+      "translation": "Останнім часом я майже ніколи не переглядаю стрічку."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to watch short videos, but I don’t anymore.",
+      "translation": "Раніше я мав звичку дивитися короткі відео, але тепер уже ні."
+    },
+    {
+      "example": "I used to share short videos quite regularly.",
+      "translation": "Раніше я мав звичку регулярно ділитися короткими відео."
+    },
+    {
+      "example": "I never used to double-check a claim before sharing it until recently.",
+      "translation": "Ще донедавна я не мав звички перевіряти твердження перед поширенням."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to take a week off social media when I get the chance.",
+      "translation": "За першої нагоди я планую відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "I’m going to set limits on how long I scroll next time.",
+      "translation": "Наступного разу я збираюся обмежувати час гортання стрічки."
+    },
+    {
+      "example": "My sister’s going to share short videos this summer.",
+      "translation": "Цього літа моя сестра збирається ділитися короткими відео."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I double-check a claim before sharing it, I’m less likely to spread rumours.",
+      "translation": "Якщо я перевіряю твердження перед поширенням, я рідше поширюю чутки."
+    },
+    {
+      "example": "If I have a bit of free time, I usually post updates.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай публікую новини."
+    },
+    {
+      "example": "If I check my feed too often, I get tired of it.",
+      "translation": "Якщо я надто часто переглядаю стрічку, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m checking my feed more often these days.",
+      "translation": "Останнім часом я частіше переглядаю стрічку."
+    },
+    {
+      "example": "I’m posting updates less often this month.",
+      "translation": "Цього місяця я рідше публікую новини."
+    },
+    {
+      "example": "I’m trying to share short videos more often this year.",
+      "translation": "Цього року я намагаюся частіше ділитися короткими відео."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind sharing news with family now and then.",
+      "translation": "Я не проти час від часу ділитися новинами з родиною."
+    },
+    {
+      "example": "I don’t mind watching short videos as long as I’m not rushed.",
+      "translation": "Я не проти дивитися короткі відео, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind sharing short videos, but he prefers other things.",
+      "translation": "Мій брат не проти ділитися короткими відео, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to leave a comment, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода залишати коментар, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll take a week off social media.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "If you show me how to recognise when an account is selling something, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як розуміти, коли акаунт щось продає, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to take a week off social media at some point.",
+      "translation": "Колись я планую відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "I plan to share short videos again next month.",
+      "translation": "Наступного місяця я планую знову ділитися короткими відео."
+    },
+    {
+      "example": "I plan to leave a comment before the end of the month.",
+      "translation": "До кінця місяця я планую залишати коментар."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might post a photo next time.",
+      "translation": "Можливо, наступного разу я вирішу публікувати фото."
+    },
+    {
+      "example": "I might take a week off social media this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "I might try to share short videos again soon.",
+      "translation": "Можливо, невдовзі я знову спробую ділитися короткими відео."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been checking my feed a lot lately.",
+      "translation": "Останнім часом я часто переглядаю стрічку."
+    },
+    {
+      "example": "I’ve been posting updates more often since last month.",
+      "translation": "З минулого місяця я частіше публікую новини."
+    },
+    {
+      "example": "We’ve been talking about taking a week off social media for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб відпочити тиждень від соцмереж."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to recognise when an account is selling something.",
+      "translation": "Я досі намагаюся зрозуміти, як розуміти, коли акаунт щось продає."
+    },
+    {
+      "example": "My friend showed me how to set limits on how long I scroll.",
+      "translation": "Друг показав мені, як обмежувати час гортання стрічки."
+    },
+    {
+      "example": "I’ve been looking up how to turn off notifications.",
+      "translation": "Останнім часом я шукаю інформацію про те, як вимикати сповіщення."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d take a week off social media.",
+      "translation": "Якби в мене була нагода, я б спробував відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "If I had more free time, I’d share short videos more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би ділитися короткими відео."
+    },
+    {
+      "example": "I’d find it easier to recognise when an account is selling something if someone showed me how.",
+      "translation": "Мені було б легше розуміти, коли акаунт щось продає, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Checking my feed has become second nature to me.",
+      "translation": "Я вже звик переглядати свою стрічку і роблю це автоматично."
+    },
+    {
+      "example": "Posting updates has become a habit of mine.",
+      "translation": "Я взяв за звичку публікувати новини."
+    },
+    {
+      "example": "Sharing short videos is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати ділитися короткими відео."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to turn off notifications.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся вимикати сповіщення."
+    },
+    {
+      "example": "Whenever I post updates, I notice something new.",
+      "translation": "Щоразу, коли я публікую новини, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I check my feed, I think of my dad.",
+      "translation": "Щоразу, коли я переглядаю стрічку, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Private posts are usually shared only with friends.",
+      "translation": "Приватні дописи зазвичай показують лише друзям."
+    },
+    {
+      "example": "Comments are checked by moderators.",
+      "translation": "Коментарі перевіряють модератори."
+    },
+    {
+      "example": "Videos are generally recommended based on viewing history.",
+      "translation": "Відео зазвичай рекомендують на основі історії переглядів."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to take a week off social media.",
+      "translation": "До того я навіть не пробував відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "Before that, I’d never had a reason to set limits on how long I scroll.",
+      "translation": "До того в мене не було причин обмежувати час гортання стрічки."
+    },
+    {
+      "example": "Before that, I’d never thought of sharing short videos.",
+      "translation": "До того мені навіть не спадало на думку ділитися короткими відео."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to watching short videos, so it feels quite natural.",
+      "translation": "Я звик дивитися короткі відео, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to checking my feed.",
+      "translation": "Я досі не звик переглядати свою стрічку."
+    },
+    {
+      "example": "My friends are used to sharing short videos, but I’m not.",
+      "translation": "Мої друзі звикли ділитися короткими відео, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I check my feed, which is a habit I picked up years ago.",
+      "translation": "Я переглядаю стрічку — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often post updates, which my friends find surprising.",
+      "translation": "Я часто публікую новини, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to take a week off social media, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду відпочити тиждень від соцмереж, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to post a photo.",
+      "translation": "Іноді я просто надто втомлений, щоб публікувати фото."
+    },
+    {
+      "example": "I was too busy to leave a comment last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу залишати коментар."
+    },
+    {
+      "example": "My evenings are usually too short to share short videos as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб ділитися короткими відео так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to turn off notifications sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би вимикати сповіщення."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to take a week off social media.",
+      "translation": "Якби я мав більше часу, то зміг би відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to recognise when an account is selling something.",
+      "translation": "Я б менше хвилювався, якби знав, як розуміти, коли акаунт щось продає."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could recognise when an account is selling something more easily.",
+      "translation": "Хотілося б, щоб мені було легше розуміти, коли акаунт щось продає."
+    },
+    {
+      "example": "I wish I could take a week off social media this year.",
+      "translation": "Хотілося б мати змогу відпочити тиждень від соцмереж цього року."
+    },
+    {
+      "example": "Sometimes I wish I could share short videos as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу ділитися короткими відео так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to turn off notifications.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся вимикати сповіщення."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually post updates.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай публікую новини."
+    },
+    {
+      "example": "I still try to double-check a claim before sharing it even though I sometimes forget.",
+      "translation": "Я все одно намагаюся перевіряти твердження перед поширенням, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on leaving a comment.",
+      "translation": "Спочатку мені не дуже хотілося залишати коментар."
+    },
+    {
+      "example": "My friends are really keen on sharing short videos.",
+      "translation": "Мої друзі дуже люблять ділитися короткими відео."
+    },
+    {
+      "example": "I’m not particularly keen on watching short videos anymore.",
+      "translation": "Мені вже не дуже подобається дивитися короткі відео."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I turned off notifications, I’ve been more inclined to double-check a claim before sharing it.",
+      "translation": "Відтоді як я вимкнув сповіщення, я частіше намагаюся перевіряти твердження перед поширенням."
+    },
+    {
+      "example": "Ever since I turned off notifications, I’ve wanted to take a week off social media.",
+      "translation": "Відтоді як я вимкнув сповіщення, я хочу відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "I’ve found it easier to recognise when an account is selling something ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше розуміти, коли акаунт щось продає."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The less I scroll, the better I sleep.",
+      "translation": "Що менше я гортаю стрічку, то краще сплю."
+    },
+    {
+      "example": "The more often I post updates, the more messages I receive.",
+      "translation": "Що частіше я публікую новини, то більше повідомлень отримую."
+    },
+    {
+      "example": "The more accounts I follow, the busier my feed gets.",
+      "translation": "Що на більше акаунтів я підписуюся, то більше дописів у моїй стрічці."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have left a comment, but the idea never crossed my mind.",
+      "translation": "Я міг би залишати коментар, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me recognise when an account is selling something.",
+      "translation": "Я міг би попросити когось допомогти мені розуміти, коли акаунт щось продає."
+    },
+    {
+      "example": "I could have chosen to share short videos, but I decided against it.",
+      "translation": "Я міг би ділитися короткими відео, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely check my feed unless I have a good reason to.",
+      "translation": "Я рідко переглядаю стрічку, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to take a week off social media unless I make time for it.",
+      "translation": "Мені не вдасться відпочити тиждень від соцмереж, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually double-check a claim before sharing it.",
+      "translation": "Якщо я не поспішаю, то зазвичай перевіряю твердження перед поширенням."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to take a week off social media rather than wait another year.",
+      "translation": "Я волів би відпочити тиждень від соцмереж, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to share short videos rather than spend all day watching videos about it.",
+      "translation": "Я волів би ділитися короткими відео, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to recognise when an account is selling something rather than rely on someone else.",
+      "translation": "Я волів би навчитися розуміти, коли акаунт щось продає, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of double-checking a claim before sharing it.",
+      "translation": "Мені знадобився час, щоб виробити звичку перевіряти твердження перед поширенням."
+    },
+    {
+      "example": "It took me a few tries to learn how to recognise when an account is selling something.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися розуміти, коли акаунт щось продає."
+    },
+    {
+      "example": "It took me a while to decide whether to share short videos.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто ділитися короткими відео."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to recognise when an account is selling something, I’d still need help with it today.",
+      "translation": "Якби я не навчився розуміти, коли акаунт щось продає, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to recognise when an account is selling something earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився розуміти, коли акаунт щось продає, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to share short videos now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб ділитися короткими відео, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having left a comment more than once.",
+      "translation": "Не пригадую, щоб мені доводилося залишати коментар більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to take a week off social media before that.",
+      "translation": "Не пригадую, щоб до того я пробував відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "I don’t recall having ever been asked to set limits on how long I scroll.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили обмежувати час гортання стрічки."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, private posts are supposed to be shared only with friends.",
+      "translation": "Наскільки я знаю, за правилами приватні дописи показують лише друзям."
+    },
+    {
+      "example": "Comments are supposed to be checked by moderators, at least in theory.",
+      "translation": "Принаймні за задумом, коментарі перевіряють модератори."
+    },
+    {
+      "example": "I’m told videos are supposed to be recommended based on viewing history.",
+      "translation": "Мені кажуть, що за правилами відео рекомендують на основі історії переглядів."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to recognise when an account is selling something over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало розуміти, коли акаунт щось продає."
+    },
+    {
+      "example": "What struck me was how little time it took to set limits on how long I scroll.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб обмежувати час гортання стрічки."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to recognise when an account is selling something.",
+      "translation": "Мене вразило, як швидко мій друг навчився розуміти, коли акаунт щось продає."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of setting limits on how long I scroll.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся обмежувати час гортання стрічки."
+    },
+    {
+      "example": "However tired I am, I still try to double-check a claim before sharing it.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся перевіряти твердження перед поширенням."
+    },
+    {
+      "example": "However tempting it is to leave a comment, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться залишати коментар, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to recognise when an account is selling something.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти розуміти, коли акаунт щось продає."
+    },
+    {
+      "example": "Only recently have I had the chance to take a week off social media.",
+      "translation": "Лише нещодавно мені випала нагода відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "Only recently have I got into the habit of posting updates.",
+      "translation": "Лише нещодавно я взяв за звичку публікувати новини."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to set limits on how long I scroll.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб обмежувати час гортання стрічки."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to take a week off social media last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "Had someone shown me how to recognise when an account is selling something, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як розуміти, коли акаунт щось продає, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest double-checking a claim before sharing it.",
+      "translation": "Якби в мене попросили поради, я б запропонував перевіряти твердження перед поширенням."
+    },
+    {
+      "example": "If given the opportunity, I’d love to take a week off social media.",
+      "translation": "Якби випала нагода, я б залюбки спробував відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to recognise when an account is selling something.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися розуміти, коли акаунт щось продає."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to take a week off social media, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б відпочити тиждень від соцмереж, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to share short videos more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше ділитися короткими відео, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to recognise when an account is selling something, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти розуміти, коли акаунт щось продає, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to double-check a claim before sharing it when you’re in a rush.",
+      "translation": "Дивно, як легко забути перевіряти твердження перед поширенням, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I post updates these days.",
+      "translation": "Цікаво, як часто я тепер публікую новини."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to recognise when an account is selling something with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше розуміти, коли акаунт щось продає, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I turned off notifications that I began to appreciate how important it is to double-check a claim before sharing it.",
+      "translation": "Лише після того, як я вимкнув сповіщення, я почав розуміти, наскільки важливо перевіряти твердження перед поширенням."
+    },
+    {
+      "example": "It was back when I turned off notifications that I first thought about taking a week off social media.",
+      "translation": "Саме тоді, коли я вимкнув сповіщення, я вперше замислився над тим, щоб відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "It was only last year that I finally got to share short videos.",
+      "translation": "Лише торік мені нарешті випала нагода ділитися короткими відео."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "My feed seems to have turned into one long advert.",
+      "translation": "Схоже, моя стрічка перетворилася на суцільну рекламу."
+    },
+    {
+      "example": "I seem to have got into the habit of posting updates without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку публікувати новини."
+    },
+    {
+      "example": "My friend appears to have found a way to recognise when an account is selling something without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб розуміти, коли акаунт щось продає без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was double-check a claim before sharing it.",
+      "translation": "Зрештою мені треба було лише перевіряти твердження перед поширенням."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to recognise when an account is selling something.",
+      "translation": "Мені треба було лише попросити когось показати, як розуміти, коли акаунт щось продає."
+    },
+    {
+      "example": "All I had to do was find out whether I could share short videos.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я ділитися короткими відео."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to recognise when an account is selling something myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував розуміти, коли акаунт щось продає, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I turned off notifications did I seriously consider taking a week off social media.",
+      "translation": "Лише коли я вимкнув сповіщення, я всерйоз замислився над тим, щоб відпочити тиждень від соцмереж."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I check my feed.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто переглядаю стрічку."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether private posts are still shared only with friends.",
+      "translation": "Не можу сказати напевно, чи приватні дописи досі показують лише друзям."
+    },
+    {
+      "example": "I can’t say whether comments are always checked by moderators.",
+      "translation": "Не можу сказати, чи завжди коментарі перевіряють модератори."
+    },
+    {
+      "example": "I can’t say for sure whether videos are recommended based on viewing history here as well.",
+      "translation": "Не можу сказати напевно, чи тут також відео рекомендують на основі історії переглядів."
+    }
+  ]
+}

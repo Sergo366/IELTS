@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to wait patiently for exam results once.",
+      "translation": "Мені якось випала нагода терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to set a challenging goal.",
+      "translation": "Я часто замислювався, як це — поставити амбітну мету."
+    },
+    {
+      "example": "I’ve always wanted to know how to deal with uncertainty.",
+      "translation": "Я завжди хотів знати, як давати раду невизначеності."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "The acceptance email finally arrived.",
+      "translation": "Лист про зарахування нарешті надійшов."
+    },
+    {
+      "example": "I called my parents straight away.",
+      "translation": "Я одразу зателефонував батькам."
+    },
+    {
+      "example": "That day I learnt how to keep busy while waiting.",
+      "translation": "Того дня я дізнався, як знайти заняття на час очікування."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think uncertainty makes waiting harder.",
+      "translation": "Я думаю, що невизначеність ускладнює очікування."
+    },
+    {
+      "example": "I believe children learn patience through everyday experiences.",
+      "translation": "Я вважаю, що діти вчаться терпіння в повсякденних ситуаціях."
+    },
+    {
+      "example": "I think it helps to keep busy while waiting.",
+      "translation": "Думаю, корисно знайти заняття на час очікування."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to deal with uncertainty.",
+      "translation": "Трохи попрактикувавшись, можна навчитися давати раду невизначеності."
+    },
+    {
+      "example": "You can always ask someone to help you wait patiently for exam results.",
+      "translation": "Завжди можна попросити когось допомогти терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "A good example can show people how to overcome a setback.",
+      "translation": "Вдалий приклад може показати людям, як подолати наслідки невдачі."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because the acceptance email finally arrived.",
+      "translation": "Я пам’ятаю той день, бо лист про зарахування нарешті надійшов."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day I called my parents straight away.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли я одразу зателефонував батькам."
+    },
+    {
+      "example": "I say that because uncertainty makes waiting harder.",
+      "translation": "Я кажу так, тому що невизначеність ускладнює очікування."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time the acceptance email finally arrived when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як лист про зарахування нарешті надійшов, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to keep busy while waiting.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як знайти заняття на час очікування."
+    },
+    {
+      "example": "I was trying to deal with uncertainty when my friend called.",
+      "translation": "Я саме намагався давати раду невизначеності, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to wait patiently for exam results, I’ll take it.",
+      "translation": "Якщо мені випаде нагода терпляче чекати на результати іспитів, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to deal with uncertainty, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як давати раду невизначеності, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to stay focused under pressure.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо зберігати зосередженість під тиском."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind practising staying calm now and then.",
+      "translation": "Я не проти час від часу тренуватися зберігати спокій."
+    },
+    {
+      "example": "I don’t mind helping a friend keep busy while waiting.",
+      "translation": "Я не проти допомогти другові знайти заняття на час очікування."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to deal with uncertainty.",
+      "translation": "Я не проти, коли мене запитують, як я навчився давати раду невизначеності."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to deal with uncertainty.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як давати раду невизначеності."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to wait patiently for exam results.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "We asked around to find out how to keep busy while waiting.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як знайти заняття на час очікування."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to overcome a setback first.",
+      "translation": "Думаю, початківцям слід спершу навчитися подолати наслідки невдачі."
+    },
+    {
+      "example": "People should have a chance to practise staying calm.",
+      "translation": "Люди повинні мати можливість тренуватися зберігати спокій."
+    },
+    {
+      "example": "I think people should be encouraged to keep busy while waiting.",
+      "translation": "Я вважаю, що варто заохочувати людей знайти заняття на час очікування."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about waiting patiently for exam results for a while.",
+      "translation": "Я вже певний час подумую про те, щоб терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "We’ve been learning how to deal with uncertainty together.",
+      "translation": "Останнім часом ми разом учимося давати раду невизначеності."
+    },
+    {
+      "example": "People have been asking how to keep busy while waiting.",
+      "translation": "Останнім часом люди запитують, як знайти заняття на час очікування."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to deal with uncertainty.",
+      "translation": "Вона показала мені, як давати раду невизначеності."
+    },
+    {
+      "example": "I’m still figuring out how to overcome a setback.",
+      "translation": "Я досі з’ясовую, як подолати наслідки невдачі."
+    },
+    {
+      "example": "I asked a friend how to keep busy while waiting.",
+      "translation": "Я запитав друга, як знайти заняття на час очікування."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d wait patiently for exam results.",
+      "translation": "Якби мені випала нагода, я б спробував терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "I’d find it easier to deal with uncertainty if I had some guidance.",
+      "translation": "Мені було б легше давати раду невизначеності, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to keep busy while waiting.",
+      "translation": "На їхньому місці я б спробував знайти заняття на час очікування."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Practising staying calm takes time.",
+      "translation": "Щоб тренуватися зберігати спокій, потрібен час."
+    },
+    {
+      "example": "Keeping busy while waiting is a good starting point.",
+      "translation": "Для початку добре було б знайти заняття на час очікування."
+    },
+    {
+      "example": "Learning to deal with uncertainty can make a real difference.",
+      "translation": "Уміння давати раду невизначеності може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When the acceptance email finally arrived, I was genuinely surprised.",
+      "translation": "Коли лист про зарахування нарешті надійшов, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when I called my parents straight away.",
+      "translation": "Я пам’ятаю свої відчуття, коли я одразу зателефонував батькам."
+    },
+    {
+      "example": "When I got the chance to wait patiently for exam results, I took it.",
+      "translation": "Коли мені випала нагода терпляче чекати на результати іспитів, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Exam results are usually released online.",
+      "translation": "Результати іспитів зазвичай оприлюднюють онлайн."
+    },
+    {
+      "example": "In some places, people are encouraged to keep busy while waiting.",
+      "translation": "Подекуди людей заохочують знайти заняття на час очікування."
+    },
+    {
+      "example": "In our group, time is set aside to keep busy while waiting.",
+      "translation": "У нашій групі виділяють час на те, щоб знайти заняття на час очікування."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to wait patiently for exam results before that day.",
+      "translation": "До того дня я ніколи не пробував терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "By then, we’d already decided to stay focused under pressure.",
+      "translation": "На той час ми вже вирішили зберігати зосередженість під тиском."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to overcome a setback.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко подолати наслідки невдачі."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to wait patiently for exam results.",
+      "translation": "Я знаю людину, якій вдалося терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "The person who taught me to deal with uncertainty was incredibly patient.",
+      "translation": "Людина, яка навчила мене давати раду невизначеності, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to keep busy while waiting.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння знайти заняття на час очікування."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "The acceptance email finally arrived, which took me by surprise.",
+      "translation": "Лист про зарахування нарешті надійшов, що мене здивувало."
+    },
+    {
+      "example": "I called my parents straight away, which I still remember clearly.",
+      "translation": "Я одразу зателефонував батькам, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to set a challenging goal, which was new to me.",
+      "translation": "Мені випала нагода поставити амбітну мету, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to deal with uncertainty.",
+      "translation": "Я надто хвилювався, щоб запитати, як давати раду невизначеності."
+    },
+    {
+      "example": "We were lucky enough to wait patiently for exam results.",
+      "translation": "Нам пощастило терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "Some people are too busy to practise staying calm regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно тренуватися зберігати спокій."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to wait patiently for exam results.",
+      "translation": "Якби я мав більше часу, то спробував би терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to overcome a setback.",
+      "translation": "Я почувався б упевненіше, якби знав, як подолати наслідки невдачі."
+    },
+    {
+      "example": "If someone had offered to show me how to keep busy while waiting, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як знайти заняття на час очікування, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to deal with uncertainty earlier.",
+      "translation": "Шкода, що я раніше не навчився давати раду невизначеності."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to set a challenging goal.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою поставити амбітну мету."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to practise staying calm.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб тренуватися зберігати спокій."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment the acceptance email finally arrived.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли лист про зарахування нарешті надійшов."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to wait patiently for exam results.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "Even though it takes effort to overcome a setback, I think it’s worth it.",
+      "translation": "Хоча для того, щоб подолати наслідки невдачі, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to stay focused under pressure.",
+      "translation": "Друг заохотив мене зберігати зосередженість під тиском."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to keep busy while waiting.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися знайти заняття на час очікування."
+    },
+    {
+      "example": "I’d encourage others to learn how to deal with uncertainty.",
+      "translation": "Я б заохотив інших навчитися давати раду невизначеності."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that uncertainty makes waiting harder.",
+      "translation": "Мені здається, що невизначеність ускладнює очікування."
+    },
+    {
+      "example": "From what I’ve seen, it appears that children learn patience through everyday experiences.",
+      "translation": "З того, що я бачив, здається, що діти вчаться терпіння в повсякденних ситуаціях."
+    },
+    {
+      "example": "It seems that more people are starting to practise staying calm.",
+      "translation": "Схоже, дедалі більше людей починають тренуватися зберігати спокій."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you practise staying calm, the easier it gets to deal with uncertainty.",
+      "translation": "Що частіше вдається тренуватися зберігати спокій, то легше давати раду невизначеності."
+    },
+    {
+      "example": "The more time I spend learning to overcome a setback, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися подолати наслідки невдачі, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to overcome a setback, the more independent they become.",
+      "translation": "Що раніше люди навчаються подолати наслідки невдачі, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me wait patiently for exam results.",
+      "translation": "Я міг би попросити когось допомогти мені терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "With more practice, I might have learnt to deal with uncertainty sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б давати раду невизначеності."
+    },
+    {
+      "example": "We could have given people more time to keep busy while waiting.",
+      "translation": "Ми могли б дати людям більше часу, щоб знайти заняття на час очікування."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to wait patiently for exam results unless I felt ready.",
+      "translation": "Я б не пробував терпляче чекати на результати іспитів, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to deal with uncertainty unless you know the basics.",
+      "translation": "Важко давати раду невизначеності, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to practise staying calm regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно тренуватися зберігати спокій."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to deal with uncertainty, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб давати раду невизначеності, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to wait patiently for exam results straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу терпляче чекати на результати іспитів, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to overcome a setback by watching, whereas others need practice.",
+      "translation": "Дехто вчиться подолати наслідки невдачі зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to keep busy while waiting, but my plans changed.",
+      "translation": "Я збирався знайти заняття на час очікування, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to stay focused under pressure, but we ran out of time.",
+      "translation": "Ми збиралися зберігати зосередженість під тиском, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to keep busy while waiting, but someone beat me to it.",
+      "translation": "Я збирався запитати, як знайти заняття на час очікування, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to deal with uncertainty, I’d still need help today.",
+      "translation": "Якби я не навчився давати раду невизначеності, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to keep busy while waiting.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як знайти заняття на час очікування."
+    },
+    {
+      "example": "If we’d spent more time learning to overcome a setback, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися подолати наслідки невдачі, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to wait patiently for exam results.",
+      "translation": "Пам’ятаю, що мені дали можливість терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "I don’t recall having been taught how to overcome a setback.",
+      "translation": "Не пригадую, щоб мене вчили подолати наслідки невдачі."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to stay focused under pressure.",
+      "translation": "Я вдячний за те, що мав можливість зберігати зосередженість під тиском."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to wait patiently for exam results.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "People shouldn’t be expected to deal with uncertainty without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть давати раду невизначеності без допомоги."
+    },
+    {
+      "example": "People could be shown how to keep busy while waiting instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як знайти заняття на час очікування, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that the acceptance email finally arrived.",
+      "translation": "Мене здивувало саме те, що лист про зарахування нарешті надійшов."
+    },
+    {
+      "example": "What I remember most clearly is that I called my parents straight away.",
+      "translation": "Найчіткіше я пам’ятаю те, що я одразу зателефонував батькам."
+    },
+    {
+      "example": "What worries me is how difficult it can be to overcome a setback.",
+      "translation": "Мене турбує те, наскільки важко буває подолати наслідки невдачі."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to deal with uncertainty, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було давати раду невизначеності, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to practise staying calm.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб тренуватися зберігати спокій."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to keep busy while waiting.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб знайти заняття на час очікування."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to wait patiently for exam results.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to overcome a setback.",
+      "translation": "Лише згодом я зрозумів, чому було так складно подолати наслідки невдачі."
+    },
+    {
+      "example": "Only later did it occur to me that uncertainty makes waiting harder.",
+      "translation": "Лише згодом мені спало на думку, що невизначеність ускладнює очікування."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to stay focused under pressure.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб зберігати зосередженість під тиском."
+    },
+    {
+      "example": "Had someone shown me how to deal with uncertainty, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як давати раду невизначеності, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to wait patiently for exam results, we’d have taken it.",
+      "translation": "Якби нам дали нагоду терпляче чекати на результати іспитів, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say uncertainty makes waiting harder.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що невизначеність ускладнює очікування."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to deal with uncertainty at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися давати раду невизначеності у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say children learn patience through everyday experiences.",
+      "translation": "Якби довелося відповісти, я б сказав, що діти вчаться терпіння в повсякденних ситуаціях."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to wait patiently for exam results, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу терпляче чекати на результати іспитів, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy practising staying calm, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається тренуватися зберігати спокій, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to stay focused under pressure, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу зберігати зосередженість під тиском, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to deal with uncertainty.",
+      "translation": "Вражає, як швидко люди можуть навчитися давати раду невизначеності."
+    },
+    {
+      "example": "It became clear to me that children learn patience through everyday experiences.",
+      "translation": "Мені стало зрозуміло, що діти вчаться терпіння в повсякденних ситуаціях."
+    },
+    {
+      "example": "It’s clear from my experience that uncertainty makes waiting harder.",
+      "translation": "З мого досвіду очевидно, що невизначеність ускладнює очікування."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when the acceptance email finally arrived that I understood what was happening.",
+      "translation": "Лише коли лист про зарахування нарешті надійшов, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to wait patiently for exam results.",
+      "translation": "Саме того дня я вперше отримав нагоду терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to keep busy while waiting.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було знайти заняття на час очікування."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to deal with uncertainty.",
+      "translation": "Схоже, я недооцінив, наскільки важко давати раду невизначеності."
+    },
+    {
+      "example": "More people appear to have started practising staying calm lately.",
+      "translation": "Здається, останнім часом більше людей почали тренуватися зберігати спокій."
+    },
+    {
+      "example": "We seem to have missed an opportunity to stay focused under pressure.",
+      "translation": "Схоже, ми пропустили нагоду зберігати зосередженість під тиском."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to overcome a setback.",
+      "translation": "Мені треба було лише запитати когось, як подолати наслідки невдачі."
+    },
+    {
+      "example": "All we had to do was find out whether we could wait patiently for exam results.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми терпляче чекати на результати іспитів."
+    },
+    {
+      "example": "All they had to do was give us a chance to keep busy while waiting.",
+      "translation": "Їм треба було лише дати нам можливість знайти заняття на час очікування."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to deal with uncertainty myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував давати раду невизначеності, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that I called my parents straight away.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що я одразу зателефонував батькам."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to keep busy while waiting.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо знайти заняття на час очікування."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether exam results are still released online.",
+      "translation": "Не можу сказати напевно, чи результати іспитів досі оприлюднюють онлайн."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to set a challenging goal sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати поставити амбітну мету."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to practise staying calm regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно тренуватися зберігати спокій."
+    }
+  ]
+}

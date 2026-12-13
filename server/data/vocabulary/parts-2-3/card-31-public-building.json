@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a local custom",
+      "translation": "місцевий звичай",
+      "meaning": "a practice common in one area",
+      "example": "Sharing bread is a local custom here."
+    },
+    {
+      "expression": "a nearby café",
+      "translation": "кафе неподалік",
+      "meaning": "a café a short distance away",
+      "example": "We stopped at a nearby café for lunch."
+    },
+    {
+      "expression": "a main entrance",
+      "translation": "головний вхід",
+      "meaning": "the principal way into a building",
+      "example": "There's a main entrance facing the square."
+    },
+    {
+      "expression": "local residents",
+      "translation": "місцеві мешканці",
+      "meaning": "people living in the area",
+      "example": "The plans surprised local residents."
+    },
+    {
+      "expression": "to manage without a car",
+      "meaning": "to travel locally without using a private car",
+      "translation": "пересуватися без автомобіля",
+      "example": "I manage without a car because the tram runs late."
+    },
+    {
+      "expression": "historic buildings",
+      "meaning": "structures with a significant past",
+      "translation": "історичні будівлі",
+      "example": "I started thinking about historic buildings on a walking tour."
+    },
+    {
+      "expression": "to recognise a style from its details",
+      "meaning": "to identify a building's style from individual features",
+      "translation": "впізнавати стиль за деталями",
+      "example": "I can sometimes recognise a style from its details by looking at the windows."
+    },
+    {
+      "expression": "easy to reach",
+      "translation": "легкодоступний",
+      "meaning": "simple to get to",
+      "example": "It's easy to reach by bus."
+    },
+    {
+      "expression": "the local cultural scene",
+      "meaning": "arts and entertainment available nearby",
+      "translation": "місцеве культурне життя",
+      "example": "I finally gave some thought to the local cultural scene at a local music festival."
+    },
+    {
+      "expression": "a wide staircase",
+      "translation": "широкі сходи",
+      "meaning": "a broad flight of steps",
+      "example": "We climbed a wide staircase to the gallery."
+    },
+    {
+      "expression": "a folk song",
+      "translation": "народна пісня",
+      "meaning": "a traditional song from a community",
+      "example": "My aunt taught us a folk song."
+    },
+    {
+      "expression": "a public space",
+      "translation": "громадський простір",
+      "meaning": "a place open to everyone",
+      "example": "The courtyard became a public space."
+    },
+    {
+      "expression": "to notice how the city changes at rush hour",
+      "meaning": "to observe how the city changes at the busiest commuting times",
+      "translation": "помічати, як місто змінюється в годину пік",
+      "example": "I notice how the city changes at rush hour while walking to work."
+    },
+    {
+      "expression": "to notice which features survived a renovation",
+      "meaning": "to identify parts of a building kept during repairs",
+      "translation": "помічати, які риси пережили ремонт",
+      "example": "I notice which features survived a renovation by comparing old and new photos."
+    },
+    {
+      "expression": "to make use of parks and libraries",
+      "meaning": "to use public places provided for city residents",
+      "translation": "користуватися парками й бібліотеками",
+      "example": "I make use of parks and libraries by borrowing books and spending afternoons in the park."
+    },
+    {
+      "expression": "to visit an old church",
+      "meaning": "to go to see a church that has existed for a long time",
+      "translation": "відвідувати стару церкву",
+      "example": "I visit an old church when it is open to visitors."
+    },
+    {
+      "expression": "to see an old building restored",
+      "meaning": "to see an old building repaired and preserved",
+      "translation": "бачити відреставровану стару будівлю",
+      "example": "It is satisfying to see an old building restored on a familiar street."
+    },
+    {
+      "expression": "to admire the work of skilled craftspeople",
+      "meaning": "to value the skilled manual work of earlier builders",
+      "translation": "цінувати традиційну майстерність",
+      "example": "I admire the work of skilled craftspeople when I see carved wooden doors."
+    },
+    {
+      "expression": "a meeting point",
+      "translation": "місце зустрічі",
+      "meaning": "a spot where people arrange to meet",
+      "example": "The entrance is a meeting point for students."
+    },
+    {
+      "expression": "a local council",
+      "translation": "місцева рада",
+      "meaning": "a body responsible for local services",
+      "example": "I think a local council should consult residents first."
+    },
+    {
+      "expression": "to trace a building's changing purpose",
+      "meaning": "to understand different uses of the same building over time",
+      "translation": "бачити, як змінилося призначення будівлі",
+      "example": "I trace a building's changing purpose through old photographs."
+    },
+    {
+      "expression": "a top floor",
+      "translation": "верхній поверх",
+      "meaning": "the highest level in a building",
+      "example": "The hotel has a top floor with a terrace."
+    },
+    {
+      "expression": "to go inside a museum",
+      "meaning": "to enter a place where objects are displayed",
+      "translation": "заходити в музей",
+      "example": "I go inside a museum to see how the interior has been preserved."
+    },
+    {
+      "expression": "a national holiday",
+      "translation": "національне свято",
+      "meaning": "a day celebrated across a country",
+      "example": "The parade takes place on a national holiday."
+    },
+    {
+      "expression": "to meet friends in the centre",
+      "meaning": "to arrange to see your friends in the central area",
+      "translation": "зустрічатися з друзями в центрі",
+      "example": "I meet friends in the centre because the buses all stop there."
+    },
+    {
+      "expression": "architectural details",
+      "meaning": "small design features of buildings",
+      "translation": "архітектурні деталі",
+      "example": "I realised how little I knew about architectural details when visiting the old station."
+    },
+    {
+      "expression": "to join a walking tour",
+      "meaning": "to join an organised tour that goes on foot",
+      "translation": "долучатися до пішохідної екскурсії",
+      "example": "I join a walking tour when visiting a historic district."
+    },
+    {
+      "expression": "to imagine a building in its original form",
+      "meaning": "to picture the building as it looked at the beginning",
+      "translation": "уявляти, якою будівля була після відкриття",
+      "example": "I imagine a building in its original form whenever I visit a former factory."
+    },
+    {
+      "expression": "local heritage",
+      "meaning": "places and customs inherited from earlier generations in an area",
+      "translation": "місцева спадщина",
+      "example": "I finally gave some thought to local heritage during a debate about the town hall."
+    },
+    {
+      "expression": "to notice when a restoration preserves the character of a place",
+      "meaning": "to recognise repairs that respect the original character",
+      "translation": "помічати, коли реставрація зберігає характер місця",
+      "example": "I notice when a restoration preserves the character of a place, especially if the old shopfront survives."
+    },
+    {
+      "expression": "urban green spaces",
+      "meaning": "parks and gardens in built-up areas",
+      "translation": "міські зелені зони",
+      "example": "I brought up urban green spaces during a summer heatwave."
+    },
+    {
+      "expression": "to see how maintenance affects whether a building can stay in use",
+      "meaning": "to understand how care and repairs allow continued use",
+      "translation": "розуміти, як догляд впливає на можливість далі користуватися будівлею",
+      "example": "I see how maintenance affects whether a building can stay in use when an old warehouse becomes a library."
+    },
+    {
+      "expression": "an open-plan layout",
+      "translation": "відкрите планування",
+      "meaning": "a design with few dividing walls",
+      "example": "I prefer an open-plan layout for small flats."
+    },
+    {
+      "expression": "a community centre",
+      "translation": "громадський центр",
+      "meaning": "a place for local groups and activities",
+      "example": "We meet at a community centre near the school."
+    },
+    {
+      "expression": "a change of scenery",
+      "translation": "зміна обстановки",
+      "meaning": "a break from familiar surroundings",
+      "example": "We needed a change of scenery after a week indoors."
+    },
+    {
+      "expression": "to look up at the roofline",
+      "meaning": "to look upwards to see the top of a building",
+      "translation": "підводити погляд до даху",
+      "example": "I look up at the roofline because the detail is easy to miss."
+    },
+    {
+      "expression": "to photograph the architecture",
+      "meaning": "to make photographs of a building",
+      "translation": "фотографувати будівлю",
+      "example": "I photograph the architecture when the light catches the stonework."
+    },
+    {
+      "expression": "a traditional costume",
+      "translation": "традиційне вбрання",
+      "meaning": "clothing associated with a cultural tradition",
+      "example": "My cousin wore a traditional costume for the dance."
+    },
+    {
+      "expression": "floor-to-ceiling windows",
+      "translation": "вікна від підлоги до стелі",
+      "meaning": "windows extending the full height of a wall",
+      "example": "The lounge has floor-to-ceiling windows."
+    },
+    {
+      "expression": "a relaxed atmosphere",
+      "translation": "невимушена атмосфера",
+      "meaning": "a setting where people feel comfortable",
+      "example": "The outdoor tables create a relaxed atmosphere."
+    },
+    {
+      "expression": "traditional craftsmanship",
+      "meaning": "skills used to make things by hand in established ways",
+      "translation": "традиційна майстерність",
+      "example": "I learnt a lot about traditional craftsmanship while watching a carpenter restore a door."
+    },
+    {
+      "expression": "to pass an old house on foot",
+      "meaning": "to walk by an older house",
+      "translation": "проходити повз старий будинок",
+      "example": "I pass an old house on foot on my route to work."
+    },
+    {
+      "expression": "to read a building's information plaque",
+      "meaning": "to read a notice that explains a building's past",
+      "translation": "читати табличку про її історію",
+      "example": "I read a building's information plaque to see who used it first."
+    },
+    {
+      "expression": "to buy everyday things close to home",
+      "meaning": "to buy things close to where you live",
+      "translation": "купувати щось поблизу квартири",
+      "example": "I buy everyday things close to home because the local shops stay open late."
+    },
+    {
+      "expression": "to arrange to meet friends in the city centre",
+      "meaning": "to arrange to see your friends in the central area",
+      "translation": "домовлятися про зустріч із друзями в центрі міста",
+      "example": "I arrange to meet friends in the city centre because the buses all stop there."
+    },
+    {
+      "expression": "to bring people together",
+      "translation": "об’єднувати людей",
+      "meaning": "to encourage people to connect",
+      "example": "The project helped to bring people together."
+    },
+    {
+      "expression": "a striking design",
+      "translation": "виразний дизайн",
+      "meaning": "a design that immediately attracts attention",
+      "example": "It has a striking design inspired by sails."
+    },
+    {
+      "expression": "from generation to generation",
+      "translation": "з покоління в покоління",
+      "meaning": "passed from older people to younger ones",
+      "example": "The recipe travels from generation to generation."
+    },
+    {
+      "expression": "a sense of belonging",
+      "translation": "відчуття належності",
+      "meaning": "the feeling of being accepted in a group",
+      "example": "Volunteering gave me a sense of belonging."
+    },
+    {
+      "expression": "out of the way",
+      "translation": "осторонь звичних маршрутів",
+      "meaning": "far from busy areas",
+      "example": "It's a bit out of the way but worth the journey."
+    },
+    {
+      "expression": "a neighbourhood initiative",
+      "translation": "районна ініціатива",
+      "meaning": "a project started by local people",
+      "example": "The garden began as a neighbourhood initiative."
+    },
+    {
+      "expression": "to keep a tradition alive",
+      "translation": "підтримувати традицію",
+      "meaning": "to continue practising a custom",
+      "example": "Families meet each year to keep a tradition alive."
+    },
+    {
+      "expression": "to dominate the skyline",
+      "translation": "височіти над містом",
+      "meaning": "to stand out above surrounding buildings",
+      "example": "The tower seems to dominate the skyline from every angle."
+    },
+    {
+      "expression": "period features",
+      "meaning": "original details typical of an earlier style",
+      "translation": "архітектурні деталі певної епохи",
+      "example": "I love period features like ornate ceilings."
+    },
+    {
+      "expression": "a sense of space",
+      "translation": "відчуття простору",
+      "meaning": "the impression of having plenty of room",
+      "example": "High ceilings give the hall a sense of space."
+    },
+    {
+      "expression": "the outskirts",
+      "meaning": "the areas along the edge of a town or city",
+      "translation": "околиці міста",
+      "example": "Rent is cheaper on the outskirts."
+    },
+    {
+      "expression": "a spacious reading room",
+      "translation": "простора читальна зала",
+      "meaning": "a large room where visitors can read",
+      "example": "Our library has a spacious reading room overlooking the square."
+    },
+    {
+      "expression": "to breathe new life into a building",
+      "meaning": "to make an old building useful and lively again",
+      "translation": "вдихнути нове життя в будівлю",
+      "example": "The community theatre breathed new life into the old warehouse."
+    },
+    {
+      "expression": "as it turned out",
+      "meaning": "used to introduce what was eventually discovered",
+      "translation": "як виявилося",
+      "example": "As it turned out, the windows were over a century old."
+    },
+    {
+      "expression": "to live up to expectations",
+      "translation": "виправдати очікування",
+      "meaning": "to be as good as anticipated",
+      "example": "The venue failed to live up to expectations."
+    },
+    {
+      "expression": "to be no mean feat",
+      "meaning": "to require considerable skill or effort",
+      "translation": "бути неабияким досягненням",
+      "example": "Believe me, preserving the original features is no mean feat."
+    },
+    {
+      "expression": "cultural identity",
+      "translation": "культурна ідентичність",
+      "meaning": "a sense of connection to a culture",
+      "example": "Music is part of our cultural identity."
+    },
+    {
+      "expression": "public funding",
+      "translation": "державне фінансування",
+      "meaning": "money provided by government bodies",
+      "example": "The project depends on public funding."
+    },
+    {
+      "expression": "to price residents out of an area",
+      "meaning": "to make housing so expensive that residents can no longer afford to live there",
+      "translation": "витісняти мешканців із району через зростання цін на житло",
+      "example": "Rising rents have priced some of my friends out of the neighbourhood where we grew up."
+    },
+    {
+      "expression": "to blend in",
+      "translation": "гармонійно вписуватися",
+      "meaning": "to fit naturally into the surroundings",
+      "example": "The brickwork helps the extension to blend in."
+    },
+    {
+      "expression": "to get around town",
+      "meaning": "to travel between places in a town or city",
+      "translation": "пересуватися містом",
+      "example": "I get around town by tram because parking near the centre is expensive."
+    },
+    {
+      "expression": "to retain original features",
+      "meaning": "to preserve parts of a building from when it was first built",
+      "translation": "зберігати первісні елементи будівлі",
+      "example": "The library has retained its original windows, even though the inside is completely modern."
+    },
+    {
+      "expression": "to spot a sympathetic restoration",
+      "meaning": "to recognise repairs that respect the original character",
+      "translation": "помічати реставрацію, яка зберігає характер будівлі",
+      "example": "I spot a sympathetic restoration when new work fits the character of the original."
+    },
+    {
+      "expression": "to have a say",
+      "translation": "мати право голосу",
+      "meaning": "to influence a decision",
+      "example": "Residents deserve to have a say in local planning."
+    },
+    {
+      "expression": "a feat of engineering",
+      "translation": "інженерне досягнення",
+      "meaning": "an impressive example of technical construction",
+      "example": "The unsupported roof is a feat of engineering."
+    },
+    {
+      "expression": "deeply rooted",
+      "translation": "глибоко вкорінений",
+      "meaning": "firmly established over a long period",
+      "example": "The custom is deeply rooted in village life."
+    },
+    {
+      "expression": "a far cry from",
+      "translation": "зовсім не схожий на",
+      "meaning": "very different from",
+      "example": "The square today is a far cry from the one I remember."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      1,
+      17,
+      13,
+      4,
+      5,
+      11,
+      2,
+      22,
+      9,
+      16,
+      18,
+      7,
+      0,
+      21,
+      3,
+      12,
+      14,
+      6,
+      19,
+      8
+    ],
+    "5.5": [
+      15,
+      28,
+      20,
+      23,
+      26,
+      38,
+      5,
+      3,
+      2,
+      16,
+      39,
+      29,
+      10,
+      25,
+      32,
+      30,
+      33,
+      31,
+      17,
+      4
+    ],
+    "6.0": [
+      7,
+      41,
+      6,
+      23,
+      29,
+      18,
+      28,
+      8,
+      42,
+      31,
+      19,
+      15,
+      35,
+      9,
+      34,
+      40,
+      27,
+      43,
+      30,
+      24
+    ],
+    "6.5": [
+      21,
+      36,
+      13,
+      43,
+      37,
+      12,
+      38,
+      14,
+      40,
+      22,
+      42,
+      20,
+      26,
+      24,
+      32,
+      27,
+      39,
+      41,
+      33,
+      11
+    ],
+    "7.0": [
+      27,
+      53,
+      52,
+      21,
+      18,
+      45,
+      49,
+      23,
+      55,
+      19,
+      22,
+      16,
+      50,
+      47,
+      54,
+      26,
+      44,
+      48,
+      17,
+      25
+    ],
+    "7.5": [
+      56,
+      29,
+      31,
+      41,
+      51,
+      58,
+      36,
+      33,
+      40,
+      44,
+      45,
+      48,
+      46,
+      59,
+      28,
+      30,
+      32,
+      49,
+      57,
+      37
+    ],
+    "8.0": [
+      34,
+      61,
+      64,
+      42,
+      39,
+      60,
+      28,
+      62,
+      44,
+      33,
+      38,
+      43,
+      35,
+      52,
+      63,
+      50,
+      29,
+      46,
+      53,
+      32
+    ],
+    "8.5": [
+      41,
+      55,
+      68,
+      65,
+      47,
+      51,
+      69,
+      38,
+      30,
+      43,
+      31,
+      67,
+      45,
+      39,
+      42,
+      50,
+      66,
+      40,
+      54,
+      60
+    ],
+    "9.0": [
+      56,
+      69,
+      62,
+      53,
+      67,
+      49,
+      48,
+      52,
+      64,
+      70,
+      59,
+      54,
+      55,
+      63,
+      71,
+      68,
+      61,
+      58,
+      57,
+      66
+    ]
+  }
+}

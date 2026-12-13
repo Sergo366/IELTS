@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a friendly chat",
+      "translation": "дружня розмова",
+      "meaning": "a relaxed informal conversation",
+      "example": "We had a friendly chat over coffee."
+    },
+    {
+      "expression": "two options",
+      "translation": "два варіанти",
+      "meaning": "two possible courses of action",
+      "example": "I had two options left by Friday."
+    },
+    {
+      "expression": "a fresh start",
+      "translation": "новий початок",
+      "meaning": "a chance to begin again",
+      "example": "Moving gave me a fresh start."
+    },
+    {
+      "expression": "a clear reason",
+      "translation": "чітка причина",
+      "meaning": "an explanation that is easy to understand",
+      "example": "She gave me a clear reason for changing her mind."
+    },
+    {
+      "expression": "the main benefit",
+      "translation": "головна перевага",
+      "meaning": "the most important advantage",
+      "example": "For me, the main benefit was having more free time."
+    },
+    {
+      "expression": "to help someone with their phone",
+      "meaning": "to show someone how to use a feature on their mobile",
+      "translation": "допомагати комусь розібратися з телефоном",
+      "example": "I often help my grandfather with his phone after an update moves the icons."
+    },
+    {
+      "expression": "work experience",
+      "meaning": "practical knowledge gained in a workplace",
+      "translation": "досвід роботи",
+      "example": "I finally gave some thought to work experience during the school holidays."
+    },
+    {
+      "expression": "to listen carefully",
+      "translation": "слухати уважно",
+      "meaning": "to pay close attention to what is said",
+      "example": "I tried to listen carefully despite the noise."
+    },
+    {
+      "expression": "to try something different",
+      "translation": "спробувати щось інше",
+      "meaning": "to choose an unfamiliar approach",
+      "example": "I wanted to try something different after years in one role."
+    },
+    {
+      "expression": "to share a meal and talk",
+      "meaning": "to eat together and have a conversation",
+      "translation": "розмовляти за спільною трапезою",
+      "example": "We share a meal and talk instead of rushing straight home."
+    },
+    {
+      "expression": "to think it over",
+      "translation": "обміркувати це",
+      "meaning": "to consider something before deciding",
+      "example": "I asked for a day to think it over."
+    },
+    {
+      "expression": "to find out about a programme",
+      "meaning": "to seek details of a programme",
+      "translation": "дізнаватися про програму",
+      "example": "I want to find out about a programme that a classmate recommended."
+    },
+    {
+      "expression": "to talk to my grandparents",
+      "meaning": "to have a conversation with your grandparents",
+      "translation": "розмовляти з бабусею й дідусем",
+      "example": "I talk to my grandparents on Sunday afternoons."
+    },
+    {
+      "expression": "to listen without interrupting",
+      "meaning": "to let a person speak without cutting in",
+      "translation": "слухати, не перебиваючи",
+      "example": "I listen without interrupting before offering my own story."
+    },
+    {
+      "expression": "a possible drawback",
+      "translation": "можливий недолік",
+      "meaning": "something that could make an option less attractive",
+      "example": "Cost is a possible drawback for students."
+    },
+    {
+      "expression": "to try something new",
+      "meaning": "to attempt an activity you have not done before",
+      "translation": "пробувати щось нове",
+      "example": "I like to try something new when the stakes are low."
+    },
+    {
+      "expression": "to visit an older neighbour",
+      "meaning": "to go to see an older person who lives nearby",
+      "translation": "відвідувати літнього сусіда",
+      "example": "I visit an older neighbour on my way back from the shops."
+    },
+    {
+      "expression": "to change the subject",
+      "translation": "змінити тему",
+      "meaning": "to start talking about something different",
+      "example": "I decided to change the subject when he looked uncomfortable."
+    },
+    {
+      "expression": "a backup plan",
+      "translation": "запасний план",
+      "meaning": "another arrangement in case the first fails",
+      "example": "We needed a backup plan in case it rained."
+    },
+    {
+      "expression": "a clear choice",
+      "translation": "очевидний вибір",
+      "meaning": "an option that obviously suits you",
+      "example": "The cheaper course seemed like a clear choice."
+    },
+    {
+      "expression": "to watch for new openings",
+      "meaning": "to watch for work or other opportunities that become available",
+      "translation": "стежити за новими можливостями",
+      "example": "I watch for new openings on our department noticeboard."
+    },
+    {
+      "expression": "to ask for a second opinion",
+      "translation": "звернутися по іншу думку",
+      "meaning": "to seek another person's judgement",
+      "example": "I decided to ask for a second opinion before signing."
+    },
+    {
+      "expression": "to find out how things have changed",
+      "meaning": "to learn how life differs from earlier times",
+      "translation": "дізнаватися, як усе змінилося",
+      "example": "I find out how things have changed when neighbours compare the area then and now."
+    },
+    {
+      "expression": "new openings",
+      "meaning": "recent opportunities to apply for a position",
+      "translation": "нові можливості",
+      "example": "I started thinking about new openings while looking for my first job."
+    },
+    {
+      "expression": "to change course",
+      "translation": "змінити напрям",
+      "meaning": "to take a different approach",
+      "example": "New information persuaded me to change course."
+    },
+    {
+      "expression": "a personal preference",
+      "translation": "особисте вподобання",
+      "meaning": "a choice based on individual taste",
+      "example": "For me it's a personal preference rather than a rule."
+    },
+    {
+      "expression": "to think over an offer",
+      "meaning": "to consider whether to accept a proposal",
+      "translation": "обмірковувати пропозицію",
+      "example": "I need time to think over an offer before I commit."
+    },
+    {
+      "expression": "to take turns",
+      "translation": "говорити по черзі",
+      "meaning": "to let each person speak in order",
+      "example": "We agreed to take turns during the discussion."
+    },
+    {
+      "expression": "to make myself easy to understand",
+      "meaning": "to speak so the listener can easily understand you",
+      "translation": "говорити чітко",
+      "example": "I slow down to make myself easy to understand when the room is noisy."
+    },
+    {
+      "expression": "to weigh my options",
+      "translation": "зважити свої варіанти",
+      "meaning": "to compare possible choices carefully",
+      "example": "I needed a weekend to weigh my options."
+    },
+    {
+      "expression": "an awkward pause",
+      "translation": "незручна пауза",
+      "meaning": "an uncomfortable silence in conversation",
+      "example": "There was an awkward pause after my question."
+    },
+    {
+      "expression": "to learn from a more experienced colleague",
+      "meaning": "to gain knowledge from someone with more experience",
+      "translation": "навчатися в досвідченої людини",
+      "example": "My placement let me learn from a more experienced colleague."
+    },
+    {
+      "expression": "a convincing argument",
+      "translation": "переконливий аргумент",
+      "meaning": "a reason strong enough to change a view",
+      "example": "My friend made a convincing argument for waiting."
+    },
+    {
+      "expression": "to enquire about a vacancy",
+      "meaning": "to request information about a possible job",
+      "translation": "питати про роботу",
+      "example": "I stopped by the café to enquire about a vacancy."
+    },
+    {
+      "expression": "to hear a story from the family",
+      "meaning": "to listen to something that happened in your family",
+      "translation": "слухати родинну історію",
+      "example": "I hear a story from the family whenever we look at old photos."
+    },
+    {
+      "expression": "to show someone how to use their phone",
+      "meaning": "to help someone perform a task on their phone",
+      "translation": "допомагати з телефоном",
+      "example": "I show someone how to use their phone when an update changes the menus."
+    },
+    {
+      "expression": "to find common ground",
+      "translation": "знайти щось спільне",
+      "meaning": "to discover shared interests or views",
+      "example": "Sport helped us to find common ground."
+    },
+    {
+      "expression": "to look at both sides",
+      "translation": "розглянути обидві сторони",
+      "meaning": "to consider opposing views",
+      "example": "I tried to look at both sides before answering."
+    },
+    {
+      "expression": "a job offer",
+      "meaning": "an invitation to take a paid position",
+      "translation": "пропозиція роботи",
+      "example": "I learnt a lot about a job offer after a second interview."
+    },
+    {
+      "expression": "a gradual shift",
+      "translation": "поступова зміна",
+      "meaning": "a change happening in small stages",
+      "example": "I noticed a gradual shift in my attitude."
+    },
+    {
+      "expression": "a tough call",
+      "translation": "непросте рішення",
+      "meaning": "a difficult choice between alternatives",
+      "example": "Leaving my job was a tough call."
+    },
+    {
+      "expression": "a training course",
+      "meaning": "a series of lessons to develop skills",
+      "translation": "навчальний курс",
+      "example": "I realised how little I knew about a training course when my manager suggested one."
+    },
+    {
+      "expression": "to put myself forward",
+      "meaning": "to offer yourself as a candidate",
+      "translation": "висувати свою кандидатуру",
+      "example": "I decided to put myself forward for the student committee."
+    },
+    {
+      "expression": "to avoid talking down to someone",
+      "meaning": "to avoid speaking as if the other person were inferior",
+      "translation": "не говорити з людиною зверхньо",
+      "example": "I avoid talking down to someone by asking what help they'd like first."
+    },
+    {
+      "expression": "to trust my instincts",
+      "translation": "довіритися інтуїції",
+      "meaning": "to rely on my natural judgement",
+      "example": "I chose to trust my instincts on this occasion."
+    },
+    {
+      "expression": "to keep an open mind",
+      "translation": "залишатися відкритим до інших думок",
+      "meaning": "to consider new ideas without prejudice",
+      "example": "I try to keep an open mind when someone disagrees."
+    },
+    {
+      "expression": "to make adjustments",
+      "translation": "внести корективи",
+      "meaning": "to change details to improve a situation",
+      "example": "We had to make adjustments after the first week."
+    },
+    {
+      "expression": "to get a word in",
+      "translation": "вставити слово",
+      "meaning": "to find a chance to speak",
+      "example": "It was hard to get a word in because he talked so quickly."
+    },
+    {
+      "expression": "a fresh pair of eyes",
+      "meaning": "someone who can see a problem differently",
+      "translation": "свіжий погляд",
+      "example": "My grandfather is a fresh pair of eyes on my designs."
+    },
+    {
+      "expression": "to take it in my stride",
+      "translation": "спокійно поставитися до цього",
+      "meaning": "to cope calmly with something unexpected",
+      "example": "I tried to take it in my stride when the date changed."
+    },
+    {
+      "expression": "a stepping stone",
+      "meaning": "something that helps you reach a bigger goal",
+      "translation": "сходинка до мети",
+      "example": "My first job was a stepping stone to a career in design."
+    },
+    {
+      "expression": "a long shot",
+      "meaning": "an attempt with little chance of success",
+      "translation": "малоймовірний шанс",
+      "example": "The scholarship was a long shot but I applied anyway."
+    },
+    {
+      "expression": "a trade-off",
+      "translation": "компроміс між перевагами та втратами",
+      "meaning": "a balance between gaining one thing and losing another",
+      "example": "There was a trade-off between cost and comfort."
+    },
+    {
+      "expression": "to jump to conclusions",
+      "translation": "робити поспішні висновки",
+      "meaning": "to form a judgement without enough evidence",
+      "example": "It's tempting to jump to conclusions after one bad experience."
+    },
+    {
+      "expression": "a generation gap",
+      "meaning": "differences in attitudes between age groups",
+      "translation": "розрив між поколіннями",
+      "example": "The generation gap is most obvious when we discuss work."
+    },
+    {
+      "expression": "a change of heart",
+      "translation": "зміна рішення через зміну почуттів",
+      "meaning": "a shift in feelings that leads to a different decision",
+      "example": "I had a change of heart after visiting the campus."
+    },
+    {
+      "expression": "to hear someone out",
+      "translation": "вислухати когось до кінця",
+      "meaning": "to listen until someone has finished",
+      "example": "It's polite to hear someone out before disagreeing."
+    },
+    {
+      "expression": "a deciding factor",
+      "translation": "вирішальний чинник",
+      "meaning": "something that determines the final choice",
+      "example": "The distance was a deciding factor for us."
+    },
+    {
+      "expression": "to rule something out",
+      "translation": "відкинути варіант",
+      "meaning": "to remove an option from consideration",
+      "example": "I hate having to rule something out just because of the price."
+    },
+    {
+      "expression": "to pick someone's brain",
+      "meaning": "to ask a knowledgeable person for ideas or advice",
+      "translation": "розпитати когось, щоб скористатися його досвідом",
+      "example": "I often pick my grandad's brain about growing vegetables."
+    },
+    {
+      "expression": "a lucky break",
+      "meaning": "an unexpected chance that helps you succeed",
+      "translation": "щасливий випадок",
+      "example": "My lucky break came when a local studio needed an assistant."
+    },
+    {
+      "expression": "a turning point in my life",
+      "translation": "поворотний момент у моєму житті",
+      "meaning": "an event that sent my life in a new direction",
+      "example": "That conversation was a turning point in my life."
+    },
+    {
+      "expression": "to make an informed decision",
+      "translation": "ухвалити обґрунтоване рішення",
+      "meaning": "to choose after considering relevant evidence",
+      "example": "I read several reviews to make an informed decision."
+    },
+    {
+      "expression": "to invite someone to share a treasured memory",
+      "meaning": "to ask a person to tell you about a valued experience",
+      "translation": "питати про важливий для людини спогад",
+      "example": "I invite someone to share a treasured memory when we have a quiet moment."
+    },
+    {
+      "expression": "to read between the lines",
+      "translation": "читати між рядками",
+      "meaning": "to understand what is implied indirectly",
+      "example": "Sometimes you need to read between the lines to understand a reply."
+    },
+    {
+      "expression": "to take someone up on an offer",
+      "meaning": "to accept help or an opportunity that someone has proposed",
+      "translation": "приймати чиюсь пропозицію",
+      "example": "A neighbour offered to teach me pottery, and this summer I finally took her up on the offer."
+    },
+    {
+      "expression": "to get a foot in the door",
+      "meaning": "to gain a first opportunity that may lead to others",
+      "translation": "отримати перший шанс закріпитися у певній сфері",
+      "example": "That summer internship helped me get a foot in the door at a design studio."
+    },
+    {
+      "expression": "to outweigh the risks",
+      "translation": "переважати ризики",
+      "meaning": "to matter more than possible harm",
+      "example": "The benefits seemed to outweigh the risks."
+    },
+    {
+      "expression": "to strike a chord",
+      "translation": "знайти відгук",
+      "meaning": "to connect with someone's own experience",
+      "example": "Her story seemed to strike a chord with the audience."
+    },
+    {
+      "expression": "to second-guess myself",
+      "translation": "сумніватися у власному рішенні",
+      "meaning": "to question whether my judgement was right",
+      "example": "I began to second-guess myself after speaking to my friends."
+    },
+    {
+      "expression": "to go back to square one",
+      "translation": "починати знову з нуля",
+      "meaning": "to start again after an unsuccessful attempt",
+      "example": "We had to go back to square one when funding fell through."
+    },
+    {
+      "expression": "to put things in perspective",
+      "translation": "подивитися на ситуацію в ширшому контексті",
+      "meaning": "to judge importance by considering the wider situation",
+      "example": "A conversation with my sister helped me to put things in perspective."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      22,
+      13,
+      21,
+      12,
+      9,
+      17,
+      6,
+      3,
+      19,
+      18,
+      0,
+      5,
+      1,
+      2,
+      8,
+      7,
+      16,
+      4,
+      14,
+      11
+    ],
+    "5.5": [
+      3,
+      16,
+      20,
+      29,
+      25,
+      2,
+      23,
+      10,
+      30,
+      31,
+      5,
+      39,
+      38,
+      26,
+      15,
+      33,
+      28,
+      4,
+      32,
+      17
+    ],
+    "6.0": [
+      28,
+      42,
+      18,
+      41,
+      8,
+      43,
+      23,
+      35,
+      30,
+      34,
+      7,
+      19,
+      6,
+      29,
+      31,
+      40,
+      9,
+      15,
+      24,
+      27
+    ],
+    "6.5": [
+      33,
+      39,
+      38,
+      24,
+      11,
+      20,
+      22,
+      32,
+      13,
+      21,
+      26,
+      41,
+      27,
+      36,
+      40,
+      37,
+      42,
+      12,
+      43,
+      14
+    ],
+    "7.0": [
+      55,
+      52,
+      26,
+      21,
+      44,
+      23,
+      25,
+      45,
+      48,
+      50,
+      27,
+      22,
+      54,
+      18,
+      53,
+      49,
+      47,
+      17,
+      19,
+      16
+    ],
+    "7.5": [
+      28,
+      32,
+      46,
+      44,
+      49,
+      48,
+      37,
+      56,
+      58,
+      57,
+      30,
+      33,
+      40,
+      51,
+      29,
+      31,
+      45,
+      41,
+      36,
+      59
+    ],
+    "8.0": [
+      63,
+      53,
+      44,
+      38,
+      64,
+      35,
+      39,
+      42,
+      62,
+      46,
+      50,
+      43,
+      29,
+      32,
+      61,
+      52,
+      28,
+      60,
+      34,
+      33
+    ],
+    "8.5": [
+      55,
+      51,
+      42,
+      68,
+      65,
+      50,
+      38,
+      67,
+      41,
+      39,
+      60,
+      40,
+      45,
+      54,
+      69,
+      66,
+      47,
+      30,
+      31,
+      43
+    ],
+    "9.0": [
+      55,
+      67,
+      48,
+      63,
+      71,
+      52,
+      61,
+      62,
+      69,
+      58,
+      64,
+      68,
+      59,
+      49,
+      56,
+      66,
+      53,
+      70,
+      54,
+      57
+    ]
+  }
+}

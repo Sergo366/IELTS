@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to help a friend get back in shape once.",
+      "translation": "Мені якось випала нагода допомогти другові повернутися у форму."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to join a fitness class.",
+      "translation": "Я часто замислювався, як це — записатися на заняття з фітнесу."
+    },
+    {
+      "example": "I’ve always wanted to know how to stay motivated.",
+      "translation": "Я завжди хотів знати, як підтримувати мотивацію."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "We started taking walks during our lunch break.",
+      "translation": "Ми почали гуляти в обідню перерву."
+    },
+    {
+      "example": "My friend bought walking shoes.",
+      "translation": "Мій друг купив взуття для прогулянок."
+    },
+    {
+      "example": "That day I learnt how to set realistic fitness goals.",
+      "translation": "Того дня я дізнався, як ставити реалістичні спортивні цілі."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think company can make exercise less intimidating.",
+      "translation": "Я думаю, що у компанії не так страшно починати тренування."
+    },
+    {
+      "example": "I believe stress can disrupt sleep.",
+      "translation": "Я вважаю, що стрес може порушувати сон."
+    },
+    {
+      "example": "I think it helps to set realistic fitness goals.",
+      "translation": "Думаю, корисно ставити реалістичні спортивні цілі."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to stay motivated.",
+      "translation": "Трохи попрактикувавшись, можна навчитися підтримувати мотивацію."
+    },
+    {
+      "example": "You can always ask someone to help you help a friend get back in shape.",
+      "translation": "Завжди можна попросити когось допомогти допомогти другові повернутися у форму."
+    },
+    {
+      "example": "A good example can show people how to exercise regularly.",
+      "translation": "Вдалий приклад може показати людям, як регулярно тренуватися."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because we started taking walks during our lunch break.",
+      "translation": "Я пам’ятаю той день, бо ми почали гуляти в обідню перерву."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day my friend bought walking shoes.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли мій друг купив взуття для прогулянок."
+    },
+    {
+      "example": "I say that because company can make exercise less intimidating.",
+      "translation": "Я кажу так, тому що у компанії не так страшно починати тренування."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time we started taking walks during our lunch break when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як ми почали гуляти в обідню перерву, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to set realistic fitness goals.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як ставити реалістичні спортивні цілі."
+    },
+    {
+      "example": "I was trying to stay motivated when my friend called.",
+      "translation": "Я саме намагався підтримувати мотивацію, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to help a friend get back in shape, I’ll take it.",
+      "translation": "Якщо мені випаде нагода допомогти другові повернутися у форму, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to stay motivated, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як підтримувати мотивацію, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to build up stamina.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо розвивати витривалість."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind exercising with friends now and then.",
+      "translation": "Я не проти час від часу тренуватися з друзями."
+    },
+    {
+      "example": "I don’t mind helping a friend set realistic fitness goals.",
+      "translation": "Я не проти допомогти другові ставити реалістичні спортивні цілі."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to stay motivated.",
+      "translation": "Я не проти, коли мене запитують, як я навчився підтримувати мотивацію."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to stay motivated.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як підтримувати мотивацію."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to help a friend get back in shape.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби допомогти другові повернутися у форму."
+    },
+    {
+      "example": "We asked around to find out how to set realistic fitness goals.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як ставити реалістичні спортивні цілі."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to exercise regularly first.",
+      "translation": "Думаю, початківцям слід спершу навчитися регулярно тренуватися."
+    },
+    {
+      "example": "People should have a chance to exercise with friends.",
+      "translation": "Люди повинні мати можливість тренуватися з друзями."
+    },
+    {
+      "example": "I think people should be encouraged to set realistic fitness goals.",
+      "translation": "Я вважаю, що варто заохочувати людей ставити реалістичні спортивні цілі."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about helping a friend get back in shape for a while.",
+      "translation": "Я вже певний час подумую про те, щоб допомогти другові повернутися у форму."
+    },
+    {
+      "example": "We’ve been learning how to stay motivated together.",
+      "translation": "Останнім часом ми разом учимося підтримувати мотивацію."
+    },
+    {
+      "example": "People have been asking how to set realistic fitness goals.",
+      "translation": "Останнім часом люди запитують, як ставити реалістичні спортивні цілі."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to stay motivated.",
+      "translation": "Вона показала мені, як підтримувати мотивацію."
+    },
+    {
+      "example": "I’m still figuring out how to exercise regularly.",
+      "translation": "Я досі з’ясовую, як регулярно тренуватися."
+    },
+    {
+      "example": "I asked a friend how to set realistic fitness goals.",
+      "translation": "Я запитав друга, як ставити реалістичні спортивні цілі."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d help a friend get back in shape.",
+      "translation": "Якби мені випала нагода, я б спробував допомогти другові повернутися у форму."
+    },
+    {
+      "example": "I’d find it easier to stay motivated if I had some guidance.",
+      "translation": "Мені було б легше підтримувати мотивацію, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to set realistic fitness goals.",
+      "translation": "На їхньому місці я б спробував ставити реалістичні спортивні цілі."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Exercising with friends takes time.",
+      "translation": "Щоб тренуватися з друзями, потрібен час."
+    },
+    {
+      "example": "Setting realistic fitness goals is a good starting point.",
+      "translation": "Для початку добре було б ставити реалістичні спортивні цілі."
+    },
+    {
+      "example": "Learning to stay motivated can make a real difference.",
+      "translation": "Уміння підтримувати мотивацію може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When we started taking walks during our lunch break, I was genuinely surprised.",
+      "translation": "Коли ми почали гуляти в обідню перерву, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when my friend bought walking shoes.",
+      "translation": "Я пам’ятаю свої відчуття, коли мій друг купив взуття для прогулянок."
+    },
+    {
+      "example": "When I got the chance to help a friend get back in shape, I took it.",
+      "translation": "Коли мені випала нагода допомогти другові повернутися у форму, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Group walks are usually organised at lunchtime.",
+      "translation": "Групові прогулянки зазвичай організовують в обідню перерву."
+    },
+    {
+      "example": "In some places, people are encouraged to set realistic fitness goals.",
+      "translation": "Подекуди людей заохочують ставити реалістичні спортивні цілі."
+    },
+    {
+      "example": "In our group, time is set aside to set realistic fitness goals.",
+      "translation": "У нашій групі виділяють час на те, щоб ставити реалістичні спортивні цілі."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to help a friend get back in shape before that day.",
+      "translation": "До того дня я ніколи не пробував допомогти другові повернутися у форму."
+    },
+    {
+      "example": "By then, we’d already decided to build up stamina.",
+      "translation": "На той час ми вже вирішили розвивати витривалість."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to exercise regularly.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко регулярно тренуватися."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to help a friend get back in shape.",
+      "translation": "Я знаю людину, якій вдалося допомогти другові повернутися у форму."
+    },
+    {
+      "example": "The person who taught me to stay motivated was incredibly patient.",
+      "translation": "Людина, яка навчила мене підтримувати мотивацію, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to set realistic fitness goals.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння ставити реалістичні спортивні цілі."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "We started taking walks during our lunch break, which took me by surprise.",
+      "translation": "Ми почали гуляти в обідню перерву, що мене здивувало."
+    },
+    {
+      "example": "My friend bought walking shoes, which I still remember clearly.",
+      "translation": "Мій друг купив взуття для прогулянок, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to join a fitness class, which was new to me.",
+      "translation": "Мені випала нагода записатися на заняття з фітнесу, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to stay motivated.",
+      "translation": "Я надто хвилювався, щоб запитати, як підтримувати мотивацію."
+    },
+    {
+      "example": "We were lucky enough to help a friend get back in shape.",
+      "translation": "Нам пощастило допомогти другові повернутися у форму."
+    },
+    {
+      "example": "Some people are too busy to exercise with friends regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно тренуватися з друзями."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to help a friend get back in shape.",
+      "translation": "Якби я мав більше часу, то спробував би допомогти другові повернутися у форму."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to exercise regularly.",
+      "translation": "Я почувався б упевненіше, якби знав, як регулярно тренуватися."
+    },
+    {
+      "example": "If someone had offered to show me how to set realistic fitness goals, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як ставити реалістичні спортивні цілі, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to stay motivated earlier.",
+      "translation": "Шкода, що я раніше не навчився підтримувати мотивацію."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to join a fitness class.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою записатися на заняття з фітнесу."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to exercise with friends.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб тренуватися з друзями."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment we started taking walks during our lunch break.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли ми почали гуляти в обідню перерву."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to help a friend get back in shape.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося допомогти другові повернутися у форму."
+    },
+    {
+      "example": "Even though it takes effort to exercise regularly, I think it’s worth it.",
+      "translation": "Хоча для того, щоб регулярно тренуватися, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to build up stamina.",
+      "translation": "Друг заохотив мене розвивати витривалість."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to set realistic fitness goals.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися ставити реалістичні спортивні цілі."
+    },
+    {
+      "example": "I’d encourage others to learn how to stay motivated.",
+      "translation": "Я б заохотив інших навчитися підтримувати мотивацію."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that company can make exercise less intimidating.",
+      "translation": "Мені здається, що у компанії не так страшно починати тренування."
+    },
+    {
+      "example": "From what I’ve seen, it appears that stress can disrupt sleep.",
+      "translation": "З того, що я бачив, здається, що стрес може порушувати сон."
+    },
+    {
+      "example": "It seems that more people are starting to exercise with friends.",
+      "translation": "Схоже, дедалі більше людей починають тренуватися з друзями."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you exercise with friends, the easier it gets to stay motivated.",
+      "translation": "Що частіше вдається тренуватися з друзями, то легше підтримувати мотивацію."
+    },
+    {
+      "example": "The more time I spend learning to exercise regularly, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися регулярно тренуватися, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to exercise regularly, the more independent they become.",
+      "translation": "Що раніше люди навчаються регулярно тренуватися, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me help a friend get back in shape.",
+      "translation": "Я міг би попросити когось допомогти мені допомогти другові повернутися у форму."
+    },
+    {
+      "example": "With more practice, I might have learnt to stay motivated sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б підтримувати мотивацію."
+    },
+    {
+      "example": "We could have given people more time to set realistic fitness goals.",
+      "translation": "Ми могли б дати людям більше часу, щоб ставити реалістичні спортивні цілі."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to help a friend get back in shape unless I felt ready.",
+      "translation": "Я б не пробував допомогти другові повернутися у форму, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to stay motivated unless you know the basics.",
+      "translation": "Важко підтримувати мотивацію, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to exercise with friends regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно тренуватися з друзями."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to stay motivated, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб підтримувати мотивацію, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to help a friend get back in shape straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу допомогти другові повернутися у форму, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to exercise regularly by watching, whereas others need practice.",
+      "translation": "Дехто вчиться регулярно тренуватися зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to set realistic fitness goals, but my plans changed.",
+      "translation": "Я збирався ставити реалістичні спортивні цілі, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to build up stamina, but we ran out of time.",
+      "translation": "Ми збиралися розвивати витривалість, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to set realistic fitness goals, but someone beat me to it.",
+      "translation": "Я збирався запитати, як ставити реалістичні спортивні цілі, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to stay motivated, I’d still need help today.",
+      "translation": "Якби я не навчився підтримувати мотивацію, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to set realistic fitness goals.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як ставити реалістичні спортивні цілі."
+    },
+    {
+      "example": "If we’d spent more time learning to exercise regularly, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися регулярно тренуватися, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to help a friend get back in shape.",
+      "translation": "Пам’ятаю, що мені дали можливість допомогти другові повернутися у форму."
+    },
+    {
+      "example": "I don’t recall having been taught how to exercise regularly.",
+      "translation": "Не пригадую, щоб мене вчили регулярно тренуватися."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to build up stamina.",
+      "translation": "Я вдячний за те, що мав можливість розвивати витривалість."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to help a friend get back in shape.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість допомогти другові повернутися у форму."
+    },
+    {
+      "example": "People shouldn’t be expected to stay motivated without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть підтримувати мотивацію без допомоги."
+    },
+    {
+      "example": "People could be shown how to set realistic fitness goals instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як ставити реалістичні спортивні цілі, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that we started taking walks during our lunch break.",
+      "translation": "Мене здивувало саме те, що ми почали гуляти в обідню перерву."
+    },
+    {
+      "example": "What I remember most clearly is that my friend bought walking shoes.",
+      "translation": "Найчіткіше я пам’ятаю те, що мій друг купив взуття для прогулянок."
+    },
+    {
+      "example": "What worries me is how difficult it can be to exercise regularly.",
+      "translation": "Мене турбує те, наскільки важко буває регулярно тренуватися."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to stay motivated, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було підтримувати мотивацію, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to exercise with friends.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб тренуватися з друзями."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to set realistic fitness goals.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб ставити реалістичні спортивні цілі."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to help a friend get back in shape.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість допомогти другові повернутися у форму."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to exercise regularly.",
+      "translation": "Лише згодом я зрозумів, чому було так складно регулярно тренуватися."
+    },
+    {
+      "example": "Only later did it occur to me that company can make exercise less intimidating.",
+      "translation": "Лише згодом мені спало на думку, що у компанії не так страшно починати тренування."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to build up stamina.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб розвивати витривалість."
+    },
+    {
+      "example": "Had someone shown me how to stay motivated, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як підтримувати мотивацію, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to help a friend get back in shape, we’d have taken it.",
+      "translation": "Якби нам дали нагоду допомогти другові повернутися у форму, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say company can make exercise less intimidating.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що у компанії не так страшно починати тренування."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to stay motivated at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися підтримувати мотивацію у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say stress can disrupt sleep.",
+      "translation": "Якби довелося відповісти, я б сказав, що стрес може порушувати сон."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to help a friend get back in shape, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу допомогти другові повернутися у форму, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy exercising with friends, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається тренуватися з друзями, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to build up stamina, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу розвивати витривалість, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to stay motivated.",
+      "translation": "Вражає, як швидко люди можуть навчитися підтримувати мотивацію."
+    },
+    {
+      "example": "It became clear to me that stress can disrupt sleep.",
+      "translation": "Мені стало зрозуміло, що стрес може порушувати сон."
+    },
+    {
+      "example": "It’s clear from my experience that company can make exercise less intimidating.",
+      "translation": "З мого досвіду очевидно, що у компанії не так страшно починати тренування."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when we started taking walks during our lunch break that I understood what was happening.",
+      "translation": "Лише коли ми почали гуляти в обідню перерву, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to help a friend get back in shape.",
+      "translation": "Саме того дня я вперше отримав нагоду допомогти другові повернутися у форму."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to set realistic fitness goals.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було ставити реалістичні спортивні цілі."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to stay motivated.",
+      "translation": "Схоже, я недооцінив, наскільки важко підтримувати мотивацію."
+    },
+    {
+      "example": "More people appear to have started exercising with friends lately.",
+      "translation": "Здається, останнім часом більше людей почали тренуватися з друзями."
+    },
+    {
+      "example": "We seem to have missed an opportunity to build up stamina.",
+      "translation": "Схоже, ми пропустили нагоду розвивати витривалість."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to exercise regularly.",
+      "translation": "Мені треба було лише запитати когось, як регулярно тренуватися."
+    },
+    {
+      "example": "All we had to do was find out whether we could help a friend get back in shape.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми допомогти другові повернутися у форму."
+    },
+    {
+      "example": "All they had to do was give us a chance to set realistic fitness goals.",
+      "translation": "Їм треба було лише дати нам можливість ставити реалістичні спортивні цілі."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to stay motivated myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував підтримувати мотивацію, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that my friend bought walking shoes.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що мій друг купив взуття для прогулянок."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to set realistic fitness goals.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо ставити реалістичні спортивні цілі."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether group walks are still organised at lunchtime.",
+      "translation": "Не можу сказати напевно, чи групові прогулянки досі організовують в обідню перерву."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to join a fitness class sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати записатися на заняття з фітнесу."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to exercise with friends regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно тренуватися з друзями."
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve gone out for dinner before, but only once or twice.",
+      "translation": "Мені вже доводилося вечеряти поза домом, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to take an evening photography class.",
+      "translation": "Нарешті мені випала нагода піти на вечірні курси фотографії."
+    },
+    {
+      "example": "I’ve always wanted to spend the evening offline.",
+      "translation": "Я завжди хотів проводити вечір без інтернету."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually cook dinner.",
+      "translation": "Зазвичай я готую вечерю."
+    },
+    {
+      "example": "I often walk after dinner these days.",
+      "translation": "Останнім часом я часто гуляю після вечері."
+    },
+    {
+      "example": "I hardly ever cook dinner these days.",
+      "translation": "Останнім часом я майже ніколи не готую вечерю."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to watch a series, but I don’t anymore.",
+      "translation": "Раніше я мав звичку дивитися серіал, але тепер уже ні."
+    },
+    {
+      "example": "I used to spend the evening offline quite regularly.",
+      "translation": "Раніше я мав звичку регулярно проводити вечір без інтернету."
+    },
+    {
+      "example": "I never used to put my phone away until recently.",
+      "translation": "Ще донедавна я не мав звички відкладати телефон."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to take an evening photography class when I get the chance.",
+      "translation": "За першої нагоди я планую піти на вечірні курси фотографії."
+    },
+    {
+      "example": "I’m going to set aside time to relax next time.",
+      "translation": "Наступного разу я збираюся виділяти час на відпочинок."
+    },
+    {
+      "example": "My sister’s going to spend the evening offline this summer.",
+      "translation": "Цього літа моя сестра збирається проводити вечір без інтернету."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I put my phone away, I fall asleep faster.",
+      "translation": "Якщо я відкладаю телефон, я швидше засинаю."
+    },
+    {
+      "example": "If I have a bit of free time, I usually walk after dinner.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай гуляю після вечері."
+    },
+    {
+      "example": "If I cook dinner too often, I get tired of it.",
+      "translation": "Якщо я надто часто готую вечерю, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m cooking dinner more often these days.",
+      "translation": "Останнім часом я частіше готую вечерю."
+    },
+    {
+      "example": "I’m walking after dinner less often this month.",
+      "translation": "Цього місяця я рідше гуляю після вечері."
+    },
+    {
+      "example": "I’m trying to spend the evening offline more often this year.",
+      "translation": "Цього року я намагаюся частіше проводити вечір без інтернету."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind reading before bed now and then.",
+      "translation": "Я не проти час від часу читати перед сном."
+    },
+    {
+      "example": "I don’t mind watching a series as long as I’m not rushed.",
+      "translation": "Я не проти дивитися серіал, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind spending the evening offline, but he prefers other things.",
+      "translation": "Мій брат не проти проводити вечір без інтернету, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to go out for dinner, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода вечеряти поза домом, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll take an evening photography class.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую піти на вечірні курси фотографії."
+    },
+    {
+      "example": "If you show me how to switch off from work, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як перемикатися з роботи на відпочинок, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to take an evening photography class at some point.",
+      "translation": "Колись я планую піти на вечірні курси фотографії."
+    },
+    {
+      "example": "I plan to spend the evening offline again next month.",
+      "translation": "Наступного місяця я планую знову проводити вечір без інтернету."
+    },
+    {
+      "example": "I plan to go out for dinner before the end of the month.",
+      "translation": "До кінця місяця я планую вечеряти поза домом."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might call a friend next time.",
+      "translation": "Можливо, наступного разу я вирішу телефонувати другові."
+    },
+    {
+      "example": "I might take an evening photography class this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі піти на вечірні курси фотографії."
+    },
+    {
+      "example": "I might try to spend the evening offline again soon.",
+      "translation": "Можливо, невдовзі я знову спробую проводити вечір без інтернету."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been cooking dinner a lot lately.",
+      "translation": "Останнім часом я часто готую вечерю."
+    },
+    {
+      "example": "I’ve been walking after dinner more often since last month.",
+      "translation": "З минулого місяця я частіше гуляю після вечері."
+    },
+    {
+      "example": "We’ve been talking about taking an evening photography class for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб піти на вечірні курси фотографії."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to switch off from work.",
+      "translation": "Я досі намагаюся зрозуміти, як перемикатися з роботи на відпочинок."
+    },
+    {
+      "example": "My friend showed me how to set aside time to relax.",
+      "translation": "Друг показав мені, як виділяти час на відпочинок."
+    },
+    {
+      "example": "I’ve been looking up how to spend time with my family.",
+      "translation": "Останнім часом я шукаю інформацію про те, як проводити час із родиною."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d take an evening photography class.",
+      "translation": "Якби в мене була нагода, я б спробував піти на вечірні курси фотографії."
+    },
+    {
+      "example": "If I had more free time, I’d spend the evening offline more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би проводити вечір без інтернету."
+    },
+    {
+      "example": "I’d find it easier to switch off from work if someone showed me how.",
+      "translation": "Мені було б легше перемикатися з роботи на відпочинок, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Cooking dinner has become second nature to me.",
+      "translation": "Я вже звик готувати вечерю і роблю це автоматично."
+    },
+    {
+      "example": "Walking after dinner has become a habit of mine.",
+      "translation": "Я взяв за звичку гуляти після вечері."
+    },
+    {
+      "example": "Spending the evening offline is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати проводити вечір без інтернету."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to spend time with my family.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся проводити час із родиною."
+    },
+    {
+      "example": "Whenever I walk after dinner, I notice something new.",
+      "translation": "Щоразу, коли я гуляю після вечері, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I cook dinner, I think of my dad.",
+      "translation": "Щоразу, коли я готую вечерю, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Evening classes are usually held twice a week.",
+      "translation": "Вечірні заняття зазвичай проводять двічі на тиждень."
+    },
+    {
+      "example": "Lights are dimmed after dinner.",
+      "translation": "Світло приглушують після вечері."
+    },
+    {
+      "example": "Work messages are generally muted after six.",
+      "translation": "Сповіщення про робочі повідомлення зазвичай вимикають після шостої."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to take an evening photography class.",
+      "translation": "До того я навіть не пробував піти на вечірні курси фотографії."
+    },
+    {
+      "example": "Before that, I’d never had a reason to set aside time to relax.",
+      "translation": "До того в мене не було причин виділяти час на відпочинок."
+    },
+    {
+      "example": "Before that, I’d never thought of spending the evening offline.",
+      "translation": "До того мені навіть не спадало на думку проводити вечір без інтернету."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to watching a series, so it feels quite natural.",
+      "translation": "Я звик дивитися серіал, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to cooking dinner.",
+      "translation": "Я досі не звик готувати вечерю."
+    },
+    {
+      "example": "My friends are used to spending the evening offline, but I’m not.",
+      "translation": "Мої друзі звикли проводити вечір без інтернету, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I cook dinner, which is a habit I picked up years ago.",
+      "translation": "Я готую вечерю — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often walk after dinner, which my friends find surprising.",
+      "translation": "Я часто гуляю після вечері, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to take an evening photography class, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду піти на вечірні курси фотографії, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to call a friend.",
+      "translation": "Іноді я просто надто втомлений, щоб телефонувати другові."
+    },
+    {
+      "example": "I was too busy to go out for dinner last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу вечеряти поза домом."
+    },
+    {
+      "example": "My evenings are usually too short to spend the evening offline as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб проводити вечір без інтернету так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to spend time with my family sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би проводити час із родиною."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to take an evening photography class.",
+      "translation": "Якби я мав більше часу, то зміг би піти на вечірні курси фотографії."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to switch off from work.",
+      "translation": "Я б менше хвилювався, якби знав, як перемикатися з роботи на відпочинок."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could switch off from work more easily.",
+      "translation": "Хотілося б, щоб мені було легше перемикатися з роботи на відпочинок."
+    },
+    {
+      "example": "I wish I could take an evening photography class this year.",
+      "translation": "Хотілося б мати змогу піти на вечірні курси фотографії цього року."
+    },
+    {
+      "example": "Sometimes I wish I could spend the evening offline as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу проводити вечір без інтернету так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to spend time with my family.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся проводити час із родиною."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually walk after dinner.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай гуляю після вечері."
+    },
+    {
+      "example": "I still try to put my phone away even though I sometimes forget.",
+      "translation": "Я все одно намагаюся відкладати телефон, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on going out for dinner.",
+      "translation": "Спочатку мені не дуже хотілося вечеряти поза домом."
+    },
+    {
+      "example": "My friends are really keen on spending the evening offline.",
+      "translation": "Мої друзі дуже люблять проводити вечір без інтернету."
+    },
+    {
+      "example": "I’m not particularly keen on watching a series anymore.",
+      "translation": "Мені вже не дуже подобається дивитися серіал."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I stopped working overtime, I’ve been more inclined to put my phone away.",
+      "translation": "Відтоді як я перестав працювати понаднормово, я частіше намагаюся відкладати телефон."
+    },
+    {
+      "example": "Ever since I stopped working overtime, I’ve wanted to take an evening photography class.",
+      "translation": "Відтоді як я перестав працювати понаднормово, я хочу піти на вечірні курси фотографії."
+    },
+    {
+      "example": "I’ve found it easier to switch off from work ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше перемикатися з роботи на відпочинок."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The later I eat, the worse I sleep.",
+      "translation": "Що пізніше я вечеряю, то гірше сплю."
+    },
+    {
+      "example": "The more often I walk after dinner, the better I sleep.",
+      "translation": "Що частіше я гуляю після вечері, то краще сплю."
+    },
+    {
+      "example": "The quieter the evening, the easier it is to unwind.",
+      "translation": "Що спокійніший вечір, то легше розслабитися."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have gone out for dinner, but the idea never crossed my mind.",
+      "translation": "Я міг би вечеряти поза домом, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me switch off from work.",
+      "translation": "Я міг би попросити когось допомогти мені перемикатися з роботи на відпочинок."
+    },
+    {
+      "example": "I could have chosen to spend the evening offline, but I decided against it.",
+      "translation": "Я міг би проводити вечір без інтернету, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely cook dinner unless I have a good reason to.",
+      "translation": "Я рідко готую вечерю, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to take an evening photography class unless I make time for it.",
+      "translation": "Мені не вдасться піти на вечірні курси фотографії, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually put my phone away.",
+      "translation": "Якщо я не поспішаю, то зазвичай відкладаю телефон."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to take an evening photography class rather than wait another year.",
+      "translation": "Я волів би піти на вечірні курси фотографії, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to spend the evening offline rather than spend all day watching videos about it.",
+      "translation": "Я волів би проводити вечір без інтернету, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to switch off from work rather than rely on someone else.",
+      "translation": "Я волів би навчитися перемикатися з роботи на відпочинок, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of putting my phone away.",
+      "translation": "Мені знадобився час, щоб виробити звичку відкладати телефон."
+    },
+    {
+      "example": "It took me a few tries to learn how to switch off from work.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися перемикатися з роботи на відпочинок."
+    },
+    {
+      "example": "It took me a while to decide whether to spend the evening offline.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто проводити вечір без інтернету."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to switch off from work, I’d still need help with it today.",
+      "translation": "Якби я не навчився перемикатися з роботи на відпочинок, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to switch off from work earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився перемикатися з роботи на відпочинок, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to spend the evening offline now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб проводити вечір без інтернету, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having gone out for dinner more than once.",
+      "translation": "Не пригадую, щоб мені доводилося вечеряти поза домом більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to take an evening photography class before that.",
+      "translation": "Не пригадую, щоб до того я пробував піти на вечірні курси фотографії."
+    },
+    {
+      "example": "I don’t recall having ever been asked to set aside time to relax.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили виділяти час на відпочинок."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, evening classes are supposed to be held twice a week.",
+      "translation": "Наскільки я знаю, за правилами вечірні заняття проводять двічі на тиждень."
+    },
+    {
+      "example": "Lights are supposed to be dimmed after dinner, at least in theory.",
+      "translation": "Принаймні за задумом, світло приглушують після вечері."
+    },
+    {
+      "example": "I’m told work messages are supposed to be muted after six.",
+      "translation": "Мені кажуть, що за правилами сповіщення про робочі повідомлення вимикають після шостої."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to switch off from work over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало перемикатися з роботи на відпочинок."
+    },
+    {
+      "example": "What struck me was how little time it took to set aside time to relax.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб виділяти час на відпочинок."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to switch off from work.",
+      "translation": "Мене вразило, як швидко мій друг навчився перемикатися з роботи на відпочинок."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of setting aside time to relax.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся виділяти час на відпочинок."
+    },
+    {
+      "example": "However tired I am, I still try to put my phone away.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся відкладати телефон."
+    },
+    {
+      "example": "However tempting it is to go out for dinner, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться вечеряти поза домом, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to switch off from work.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти перемикатися з роботи на відпочинок."
+    },
+    {
+      "example": "Only recently have I had the chance to take an evening photography class.",
+      "translation": "Лише нещодавно мені випала нагода піти на вечірні курси фотографії."
+    },
+    {
+      "example": "Only recently have I got into the habit of walking after dinner.",
+      "translation": "Лише нещодавно я взяв за звичку гуляти після вечері."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to set aside time to relax.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб виділяти час на відпочинок."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to take an evening photography class last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би піти на вечірні курси фотографії."
+    },
+    {
+      "example": "Had someone shown me how to switch off from work, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як перемикатися з роботи на відпочинок, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest putting my phone away.",
+      "translation": "Якби в мене попросили поради, я б запропонував відкладати телефон."
+    },
+    {
+      "example": "If given the opportunity, I’d love to take an evening photography class.",
+      "translation": "Якби випала нагода, я б залюбки спробував піти на вечірні курси фотографії."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to switch off from work.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися перемикатися з роботи на відпочинок."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to take an evening photography class, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б піти на вечірні курси фотографії, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to spend the evening offline more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше проводити вечір без інтернету, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to switch off from work, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти перемикатися з роботи на відпочинок, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to put my phone away when you’re in a rush.",
+      "translation": "Дивно, як легко забути відкладати телефон, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I walk after dinner these days.",
+      "translation": "Цікаво, як часто я тепер гуляю після вечері."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to switch off from work with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше перемикатися з роботи на відпочинок, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I stopped working overtime that I began to appreciate how important it is to put my phone away.",
+      "translation": "Лише після того, як я перестав працювати понаднормово, я почав розуміти, наскільки важливо відкладати телефон."
+    },
+    {
+      "example": "It was back when I stopped working overtime that I first thought about taking an evening photography class.",
+      "translation": "Саме тоді, коли я перестав працювати понаднормово, я вперше замислився над тим, щоб піти на вечірні курси фотографії."
+    },
+    {
+      "example": "It was only last year that I finally got to spend the evening offline.",
+      "translation": "Лише торік мені нарешті випала нагода проводити вечір без інтернету."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "Our evening walks seem to have become a family ritual.",
+      "translation": "Здається, вечірні прогулянки стали нашим сімейним ритуалом."
+    },
+    {
+      "example": "I seem to have got into the habit of walking after dinner without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку гуляти після вечері."
+    },
+    {
+      "example": "My friend appears to have found a way to switch off from work without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб перемикатися з роботи на відпочинок без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was put my phone away.",
+      "translation": "Зрештою мені треба було лише відкладати телефон."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to switch off from work.",
+      "translation": "Мені треба було лише попросити когось показати, як перемикатися з роботи на відпочинок."
+    },
+    {
+      "example": "All I had to do was find out whether I could spend the evening offline.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я проводити вечір без інтернету."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to switch off from work myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував перемикатися з роботи на відпочинок, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I stopped working overtime did I seriously consider taking an evening photography class.",
+      "translation": "Лише коли я перестав працювати понаднормово, я всерйоз замислився над тим, щоб піти на вечірні курси фотографії."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I cook dinner.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто готую вечерю."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether evening classes are still held twice a week.",
+      "translation": "Не можу сказати напевно, чи вечірні заняття досі проводять двічі на тиждень."
+    },
+    {
+      "example": "I can’t say whether lights are always dimmed after dinner.",
+      "translation": "Не можу сказати, чи завжди світло приглушують після вечері."
+    },
+    {
+      "example": "I can’t say for sure whether work messages are muted after six here as well.",
+      "translation": "Не можу сказати напевно, чи тут також сповіщення про робочі повідомлення вимикають після шостої."
+    }
+  ]
+}

@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "to check how much time I have left",
+      "meaning": "to look at a clock to learn the time",
+      "translation": "перевіряти, скільки часу в мене залишилося",
+      "example": "I check how much time I have left before leaving the office."
+    },
+    {
+      "expression": "a daily habit",
+      "translation": "щоденна звичка",
+      "meaning": "something you do every day",
+      "example": "Reading before bed became a daily habit."
+    },
+    {
+      "expression": "a short break",
+      "translation": "коротка перерва",
+      "meaning": "a brief pause in an activity",
+      "example": "We took a short break before continuing."
+    },
+    {
+      "expression": "a checklist",
+      "translation": "контрольний список",
+      "meaning": "a list used to make sure nothing is forgotten",
+      "example": "I keep a checklist on my phone."
+    },
+    {
+      "expression": "a simple solution",
+      "translation": "просте рішення",
+      "meaning": "an easy way to resolve a problem",
+      "example": "She found a simple solution within minutes."
+    },
+    {
+      "expression": "a full-time job",
+      "translation": "робота на повну ставку",
+      "meaning": "work covering the usual working week",
+      "example": "I wanted a full-time job after graduation."
+    },
+    {
+      "expression": "to arrive early",
+      "translation": "приїхати завчасно",
+      "meaning": "to get somewhere before the expected time",
+      "example": "I prefer to arrive early for appointments."
+    },
+    {
+      "expression": "being on time",
+      "meaning": "arriving at the agreed time",
+      "translation": "пунктуальність",
+      "example": "I started thinking about being on time when I started working shifts."
+    },
+    {
+      "expression": "a flexible schedule",
+      "translation": "гнучкий розклад",
+      "meaning": "working hours that can be adjusted",
+      "example": "She appreciates a flexible schedule during the school holidays."
+    },
+    {
+      "expression": "to allow extra time for delays",
+      "meaning": "to plan for extra time in case of delays",
+      "translation": "залишати запас часу на затримки",
+      "example": "I allow extra time for delays whenever I travel across town."
+    },
+    {
+      "expression": "a reminder",
+      "translation": "нагадування",
+      "meaning": "a note or alert to help you remember",
+      "example": "I set a reminder for the booking."
+    },
+    {
+      "expression": "a new approach",
+      "translation": "новий підхід",
+      "meaning": "a different method of handling something",
+      "example": "Our team tried a new approach after lunch."
+    },
+    {
+      "expression": "to leave myself some leeway",
+      "meaning": "to leave spare minutes between planned activities",
+      "translation": "закладати резерв часу",
+      "example": "I leave myself some leeway between classes and appointments."
+    },
+    {
+      "expression": "a regular break",
+      "translation": "регулярна перерва",
+      "meaning": "a pause taken at set intervals",
+      "example": "I take a regular break from my screen."
+    },
+    {
+      "expression": "to share ideas with colleagues",
+      "meaning": "to discuss possible approaches with coworkers",
+      "translation": "ділитися ідеями з колегами",
+      "example": "I share ideas with colleagues when I'm stuck on a design."
+    },
+    {
+      "expression": "to get there before a meeting starts",
+      "meaning": "to get to a meeting before its starting time",
+      "translation": "приходити до початку зустрічі",
+      "example": "I like to get there before a meeting starts so I can get settled."
+    },
+    {
+      "expression": "a time slot",
+      "translation": "проміжок часу",
+      "meaning": "a period reserved for a particular activity",
+      "example": "We found a time slot that suited everyone."
+    },
+    {
+      "expression": "a team meeting",
+      "translation": "командна нарада",
+      "meaning": "a discussion between people working together",
+      "example": "We start Monday with a team meeting."
+    },
+    {
+      "expression": "a spare hour",
+      "translation": "вільна година",
+      "meaning": "an hour with no commitments",
+      "example": "I had a spare hour before lunch."
+    },
+    {
+      "expression": "to respect other people's time",
+      "meaning": "to show that you value the time of others",
+      "translation": "поважати чужий час",
+      "example": "I respect other people's time by turning up promptly."
+    },
+    {
+      "expression": "to divide up the work",
+      "translation": "розподілити роботу",
+      "meaning": "to give different tasks to different people",
+      "example": "We met to divide up the work fairly."
+    },
+    {
+      "expression": "to test an idea",
+      "translation": "перевірити ідею",
+      "meaning": "to find out whether a suggestion works",
+      "example": "I built a small model to test an idea."
+    },
+    {
+      "expression": "to start small",
+      "translation": "починати з малого",
+      "meaning": "to begin with a manageable step",
+      "example": "I decided to start small with ten minutes a day."
+    },
+    {
+      "expression": "to wait for a friend",
+      "meaning": "to remain somewhere until a friend arrives",
+      "translation": "чекати на друга",
+      "example": "I often wait for a friend outside the station."
+    },
+    {
+      "expression": "to be ready at short notice",
+      "meaning": "to be prepared to go with very little warning",
+      "translation": "бути готовим без довгого попередження",
+      "example": "I keep my bag packed so I can be ready at short notice."
+    },
+    {
+      "expression": "to run out of time",
+      "translation": "не встигнути через брак часу",
+      "meaning": "to have no time left to finish",
+      "example": "I didn't want to run out of time halfway through."
+    },
+    {
+      "expression": "to leave my workspace ready for tomorrow",
+      "meaning": "to leave your work area organised for your next session",
+      "translation": "готувати робоче місце до наступного дня",
+      "example": "I leave my workspace ready for tomorrow before shutting down my laptop."
+    },
+    {
+      "expression": "to spot a pattern",
+      "translation": "помітити закономірність",
+      "meaning": "to notice how events or details repeat",
+      "example": "Looking at the dates helped me to spot a pattern."
+    },
+    {
+      "expression": "a steady income",
+      "translation": "стабільний дохід",
+      "meaning": "money earned on a regular basis",
+      "example": "I value a steady income more than occasional bonuses."
+    },
+    {
+      "expression": "to plan ahead",
+      "translation": "планувати заздалегідь",
+      "meaning": "to arrange things before they are needed",
+      "example": "I prefer to plan ahead for busy weeks."
+    },
+    {
+      "expression": "to set priorities",
+      "translation": "визначати пріоритети",
+      "meaning": "to decide which tasks matter most",
+      "example": "I learnt to set priorities when my workload increased."
+    },
+    {
+      "expression": "to set aside time",
+      "translation": "виділити час",
+      "meaning": "to reserve time for a purpose",
+      "example": "I try to set aside time for planning on Sundays."
+    },
+    {
+      "expression": "to glance at the clock",
+      "meaning": "to look at a clock to learn the time",
+      "translation": "перевіряти час",
+      "example": "I glance at the clock before leaving the office."
+    },
+    {
+      "expression": "to stick to a routine",
+      "translation": "дотримуватися режиму",
+      "meaning": "to follow the same pattern regularly",
+      "example": "It's harder to stick to a routine when I travel."
+    },
+    {
+      "expression": "to gain experience",
+      "translation": "набути досвіду",
+      "meaning": "to develop knowledge through practice",
+      "example": "I volunteered to gain experience before applying."
+    },
+    {
+      "expression": "to rearrange an appointment",
+      "translation": "перенести зустріч",
+      "meaning": "to move a meeting to a different time",
+      "example": "I had to rearrange an appointment because of a delay."
+    },
+    {
+      "expression": "to think on my feet",
+      "translation": "швидко знаходити рішення",
+      "meaning": "to respond quickly without preparation",
+      "example": "The unexpected question forced me to think on my feet."
+    },
+    {
+      "expression": "to fall behind schedule",
+      "translation": "відстати від графіка",
+      "meaning": "to progress more slowly than planned",
+      "example": "A delay caused us to fall behind schedule."
+    },
+    {
+      "expression": "out of habit",
+      "translation": "за звичкою",
+      "meaning": "automatically through repetition",
+      "example": "I still check my phone out of habit."
+    },
+    {
+      "expression": "a tight schedule",
+      "meaning": "a timetable with little room for delays",
+      "translation": "напружений графік",
+      "example": "I brought up a tight schedule during exam week."
+    },
+    {
+      "expression": "practical experience",
+      "meaning": "knowledge gained by doing things yourself",
+      "translation": "практичний досвід",
+      "example": "I finally gave some thought to practical experience during a summer internship."
+    },
+    {
+      "expression": "to work remotely from home",
+      "meaning": "to do your job from your own home",
+      "translation": "працювати з дому",
+      "example": "I work remotely from home twice a week to save commuting time."
+    },
+    {
+      "expression": "to warn someone about a delay",
+      "meaning": "to tell someone that something has slowed you down",
+      "translation": "повідомляти про затримку",
+      "example": "I warn someone about a delay rather than leaving them guessing."
+    },
+    {
+      "expression": "a practical alternative",
+      "translation": "практична альтернатива",
+      "meaning": "another option that works in real life",
+      "example": "My colleague suggested a practical alternative."
+    },
+    {
+      "expression": "job satisfaction",
+      "translation": "задоволення від роботи",
+      "meaning": "a feeling of fulfilment at work",
+      "example": "For me, job satisfaction depends on seeing results."
+    },
+    {
+      "expression": "a tight deadline",
+      "translation": "стислий термін",
+      "meaning": "a time limit that is hard to meet",
+      "example": "We were working to a tight deadline."
+    },
+    {
+      "expression": "to allow for delays",
+      "translation": "передбачити можливі затримки",
+      "meaning": "to include extra time in case of problems",
+      "example": "I leave early to allow for delays."
+    },
+    {
+      "expression": "to delegate tasks",
+      "translation": "делегувати завдання",
+      "meaning": "to give others responsibility for specific jobs",
+      "example": "Our manager knows when to delegate tasks."
+    },
+    {
+      "expression": "a real time-saver",
+      "translation": "те, що справді заощаджує час",
+      "meaning": "something that makes a task much quicker",
+      "example": "Preparing lunch ahead has been a real time-saver."
+    },
+    {
+      "expression": "flexitime",
+      "meaning": "a system that lets you choose when to start and finish work",
+      "translation": "гнучкий графік",
+      "example": "Flexitime means I can get to lectures after work."
+    },
+    {
+      "expression": "to run behind",
+      "meaning": "to be later than planned",
+      "translation": "відставати від графіка",
+      "example": "I text my friends if I'm running behind."
+    },
+    {
+      "expression": "to slip back into old habits",
+      "translation": "повернутися до старих звичок",
+      "meaning": "to resume previous patterns of behaviour",
+      "example": "It's easy to slip back into old habits during the holidays."
+    },
+    {
+      "expression": "to double-check the details",
+      "translation": "повторно перевірити деталі",
+      "meaning": "to verify important information a second time",
+      "example": "I called the venue to double-check the details."
+    },
+    {
+      "expression": "to bear in mind",
+      "meaning": "to remember a relevant detail when judging a situation",
+      "translation": "мати на увазі",
+      "example": "You have to bear in mind that the bus was already ten minutes late."
+    },
+    {
+      "expression": "to get to the root of a problem",
+      "translation": "дістатися суті проблеми",
+      "meaning": "to identify the underlying cause of a difficulty",
+      "example": "It takes patience to get to the root of a problem."
+    },
+    {
+      "expression": "to cram",
+      "meaning": "to study a lot just before a test",
+      "translation": "зубрити перед іспитом",
+      "example": "I used to cram the night before every exam."
+    },
+    {
+      "expression": "to free up time",
+      "translation": "вивільнити час",
+      "meaning": "to make more time available",
+      "example": "I changed my routine to free up time in the evening."
+    },
+    {
+      "expression": "to keep myself on track",
+      "translation": "не збиватися з наміченого шляху",
+      "meaning": "to maintain progress towards my aim",
+      "example": "I use reminders to keep myself on track."
+    },
+    {
+      "expression": "in the nick of time",
+      "meaning": "just before it would have been too late",
+      "translation": "в останню мить",
+      "example": "We reached the gate in the nick of time."
+    },
+    {
+      "expression": "to take the lead",
+      "translation": "взяти на себе керівництво",
+      "meaning": "to guide others on a task",
+      "example": "I volunteered to take the lead on the presentation."
+    },
+    {
+      "expression": "to lose track of time",
+      "translation": "втратити відчуття часу",
+      "meaning": "to forget how much time has passed",
+      "example": "It's easy to lose track of time when you're busy."
+    },
+    {
+      "expression": "a stroke of genius",
+      "translation": "блискуча ідея",
+      "meaning": "a remarkably clever idea",
+      "example": "Using the empty classroom was a stroke of genius."
+    },
+    {
+      "expression": "to leave it to the last minute",
+      "meaning": "to wait until very little time remains before doing something",
+      "translation": "відкладати до останньої хвилини",
+      "example": "I used to leave it to the last minute and then sprint for the bus."
+    },
+    {
+      "expression": "a steep learning curve",
+      "meaning": "having to master a lot very quickly",
+      "translation": "потреба швидко опанувати багато нового",
+      "example": "There was a steep learning curve in my first job, especially with the booking software."
+    },
+    {
+      "expression": "a scheduling conflict",
+      "translation": "збіг у розкладі",
+      "meaning": "two commitments happening at the same time",
+      "example": "I missed the meeting because of a scheduling conflict."
+    },
+    {
+      "expression": "to cut it fine",
+      "meaning": "to leave barely enough time to arrive or finish on time",
+      "translation": "залишати собі обмаль часу",
+      "example": "I caught the train with seconds to spare. I really cut it fine."
+    },
+    {
+      "expression": "staff turnover",
+      "translation": "плинність кадрів",
+      "meaning": "the rate at which employees leave and are replaced",
+      "example": "Better working hours helped reduce staff turnover."
+    },
+    {
+      "expression": "with time to spare",
+      "translation": "із запасом часу",
+      "meaning": "before the deadline with time left over",
+      "example": "We got there with time to spare."
+    },
+    {
+      "expression": "a contingency plan",
+      "translation": "план дій на випадок непередбачених обставин",
+      "meaning": "a course of action prepared for possible problems",
+      "example": "We had a contingency plan in case the venue closed."
+    },
+    {
+      "expression": "a hard habit to break",
+      "translation": "звичка, якої важко позбутися",
+      "meaning": "a behaviour that is difficult to stop",
+      "example": "Late-night scrolling is a hard habit to break."
+    },
+    {
+      "expression": "to challenge assumptions",
+      "translation": "ставити під сумнів припущення",
+      "meaning": "to question beliefs people take for granted",
+      "example": "Students should be encouraged to challenge assumptions."
+    },
+    {
+      "expression": "to pull together",
+      "translation": "діяти спільно",
+      "meaning": "to cooperate towards a common aim",
+      "example": "We had to pull together to finish on time."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      3,
+      6,
+      19,
+      9,
+      13,
+      22,
+      0,
+      2,
+      11,
+      18,
+      12,
+      7,
+      21,
+      1,
+      4,
+      14,
+      16,
+      17,
+      5,
+      8
+    ],
+    "5.5": [
+      33,
+      3,
+      29,
+      2,
+      26,
+      32,
+      20,
+      38,
+      31,
+      10,
+      15,
+      4,
+      17,
+      39,
+      5,
+      16,
+      23,
+      25,
+      30,
+      28
+    ],
+    "6.0": [
+      31,
+      35,
+      34,
+      6,
+      8,
+      7,
+      30,
+      41,
+      23,
+      40,
+      9,
+      24,
+      27,
+      28,
+      29,
+      18,
+      42,
+      19,
+      43,
+      15
+    ],
+    "6.5": [
+      38,
+      32,
+      41,
+      24,
+      21,
+      42,
+      43,
+      36,
+      11,
+      22,
+      39,
+      33,
+      40,
+      13,
+      12,
+      26,
+      27,
+      37,
+      14,
+      20
+    ],
+    "7.0": [
+      48,
+      21,
+      55,
+      52,
+      22,
+      53,
+      47,
+      23,
+      26,
+      49,
+      25,
+      19,
+      45,
+      44,
+      17,
+      27,
+      18,
+      54,
+      50,
+      16
+    ],
+    "7.5": [
+      48,
+      59,
+      49,
+      37,
+      32,
+      41,
+      46,
+      36,
+      57,
+      45,
+      31,
+      33,
+      51,
+      28,
+      56,
+      58,
+      30,
+      29,
+      44,
+      40
+    ],
+    "8.0": [
+      35,
+      46,
+      44,
+      43,
+      62,
+      63,
+      32,
+      33,
+      42,
+      60,
+      53,
+      34,
+      52,
+      61,
+      28,
+      50,
+      29,
+      39,
+      64,
+      38
+    ],
+    "8.5": [
+      38,
+      66,
+      69,
+      31,
+      40,
+      30,
+      45,
+      54,
+      42,
+      60,
+      39,
+      51,
+      47,
+      41,
+      43,
+      50,
+      67,
+      55,
+      68,
+      65
+    ],
+    "9.0": [
+      48,
+      59,
+      68,
+      71,
+      64,
+      61,
+      69,
+      62,
+      56,
+      58,
+      54,
+      63,
+      67,
+      57,
+      49,
+      66,
+      52,
+      53,
+      55,
+      70
+    ]
+  }
+}

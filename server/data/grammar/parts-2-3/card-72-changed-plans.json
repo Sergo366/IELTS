@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to rearrange a trip at short notice once.",
+      "translation": "Мені якось випала нагода швидко змінити план подорожі."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to book accommodation in advance.",
+      "translation": "Я часто замислювався, як це — забронювати житло заздалегідь."
+    },
+    {
+      "example": "I’ve always wanted to know how to cope with cancellations.",
+      "translation": "Я завжди хотів знати, як давати раду скасуванням рейсів."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "Our flight was cancelled overnight.",
+      "translation": "Уночі наш рейс скасували."
+    },
+    {
+      "example": "We booked a train instead.",
+      "translation": "Натомість ми забронювали квитки на потяг."
+    },
+    {
+      "example": "That day I learnt how to keep a backup plan ready.",
+      "translation": "Того дня я дізнався, як мати напоготові запасний план."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think flexible plans make travel less stressful.",
+      "translation": "Я думаю, що гнучкі плани зменшують стрес під час подорожей."
+    },
+    {
+      "example": "I believe planning too far ahead can be limiting.",
+      "translation": "Я вважаю, що надто раннє планування може обмежувати можливості."
+    },
+    {
+      "example": "I think it helps to keep a backup plan ready.",
+      "translation": "Думаю, корисно мати напоготові запасний план."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to cope with cancellations.",
+      "translation": "Трохи попрактикувавшись, можна навчитися давати раду скасуванням рейсів."
+    },
+    {
+      "example": "You can always ask someone to help you rearrange a trip at short notice.",
+      "translation": "Завжди можна попросити когось допомогти швидко змінити план подорожі."
+    },
+    {
+      "example": "A good example can show people how to plan a route.",
+      "translation": "Вдалий приклад може показати людям, як спланувати маршрут."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because our flight was cancelled overnight.",
+      "translation": "Я пам’ятаю той день, бо уночі наш рейс скасували."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day we booked a train instead.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли натомість ми забронювали квитки на потяг."
+    },
+    {
+      "example": "I say that because flexible plans make travel less stressful.",
+      "translation": "Я кажу так, тому що гнучкі плани зменшують стрес під час подорожей."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time our flight was cancelled overnight when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як уночі наш рейс скасували, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to keep a backup plan ready.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як мати напоготові запасний план."
+    },
+    {
+      "example": "I was trying to cope with cancellations when my friend called.",
+      "translation": "Я саме намагався давати раду скасуванням рейсів, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to rearrange a trip at short notice, I’ll take it.",
+      "translation": "Якщо мені випаде нагода швидко змінити план подорожі, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to cope with cancellations, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як давати раду скасуванням рейсів, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to travel on a budget.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо подорожувати з обмеженим бюджетом."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind travelling with flexible tickets now and then.",
+      "translation": "Я не проти час від часу подорожувати з гнучкими квитками."
+    },
+    {
+      "example": "I don’t mind helping a friend keep a backup plan ready.",
+      "translation": "Я не проти допомогти другові мати напоготові запасний план."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to cope with cancellations.",
+      "translation": "Я не проти, коли мене запитують, як я навчився давати раду скасуванням рейсів."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to cope with cancellations.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як давати раду скасуванням рейсів."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to rearrange a trip at short notice.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби швидко змінити план подорожі."
+    },
+    {
+      "example": "We asked around to find out how to keep a backup plan ready.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як мати напоготові запасний план."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to plan a route first.",
+      "translation": "Думаю, початківцям слід спершу навчитися спланувати маршрут."
+    },
+    {
+      "example": "People should have a chance to travel with flexible tickets.",
+      "translation": "Люди повинні мати можливість подорожувати з гнучкими квитками."
+    },
+    {
+      "example": "I think people should be encouraged to keep a backup plan ready.",
+      "translation": "Я вважаю, що варто заохочувати людей мати напоготові запасний план."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about rearranging a trip at short notice for a while.",
+      "translation": "Я вже певний час подумую про те, щоб швидко змінити план подорожі."
+    },
+    {
+      "example": "We’ve been learning how to cope with cancellations together.",
+      "translation": "Останнім часом ми разом учимося давати раду скасуванням рейсів."
+    },
+    {
+      "example": "People have been asking how to keep a backup plan ready.",
+      "translation": "Останнім часом люди запитують, як мати напоготові запасний план."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to cope with cancellations.",
+      "translation": "Вона показала мені, як давати раду скасуванням рейсів."
+    },
+    {
+      "example": "I’m still figuring out how to plan a route.",
+      "translation": "Я досі з’ясовую, як спланувати маршрут."
+    },
+    {
+      "example": "I asked a friend how to keep a backup plan ready.",
+      "translation": "Я запитав друга, як мати напоготові запасний план."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d rearrange a trip at short notice.",
+      "translation": "Якби мені випала нагода, я б спробував швидко змінити план подорожі."
+    },
+    {
+      "example": "I’d find it easier to cope with cancellations if I had some guidance.",
+      "translation": "Мені було б легше давати раду скасуванням рейсів, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to keep a backup plan ready.",
+      "translation": "На їхньому місці я б спробував мати напоготові запасний план."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Travelling with flexible tickets takes time.",
+      "translation": "Щоб подорожувати з гнучкими квитками, потрібен час."
+    },
+    {
+      "example": "Keeping a backup plan ready is a good starting point.",
+      "translation": "Для початку добре було б мати напоготові запасний план."
+    },
+    {
+      "example": "Learning to cope with cancellations can make a real difference.",
+      "translation": "Уміння давати раду скасуванням рейсів може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When our flight was cancelled overnight, I was genuinely surprised.",
+      "translation": "Коли уночі наш рейс скасували, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when we booked a train instead.",
+      "translation": "Я пам’ятаю свої відчуття, коли натомість ми забронювали квитки на потяг."
+    },
+    {
+      "example": "When I got the chance to rearrange a trip at short notice, I took it.",
+      "translation": "Коли мені випала нагода швидко змінити план подорожі, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Passengers are usually notified by text.",
+      "translation": "Пасажирам зазвичай надсилають повідомлення."
+    },
+    {
+      "example": "In some places, people are encouraged to keep a backup plan ready.",
+      "translation": "Подекуди людей заохочують мати напоготові запасний план."
+    },
+    {
+      "example": "In our group, time is set aside to keep a backup plan ready.",
+      "translation": "У нашій групі виділяють час на те, щоб мати напоготові запасний план."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to rearrange a trip at short notice before that day.",
+      "translation": "До того дня я ніколи не пробував швидко змінити план подорожі."
+    },
+    {
+      "example": "By then, we’d already decided to travel on a budget.",
+      "translation": "На той час ми вже вирішили подорожувати з обмеженим бюджетом."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to plan a route.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко спланувати маршрут."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to rearrange a trip at short notice.",
+      "translation": "Я знаю людину, якій вдалося швидко змінити план подорожі."
+    },
+    {
+      "example": "The person who taught me to cope with cancellations was incredibly patient.",
+      "translation": "Людина, яка навчила мене давати раду скасуванням рейсів, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to keep a backup plan ready.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння мати напоготові запасний план."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "Our flight was cancelled overnight, which took me by surprise.",
+      "translation": "Уночі наш рейс скасували, що мене здивувало."
+    },
+    {
+      "example": "We booked a train instead, which I still remember clearly.",
+      "translation": "Натомість ми забронювали квитки на потяг, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to book accommodation in advance, which was new to me.",
+      "translation": "Мені випала нагода забронювати житло заздалегідь, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to cope with cancellations.",
+      "translation": "Я надто хвилювався, щоб запитати, як давати раду скасуванням рейсів."
+    },
+    {
+      "example": "We were lucky enough to rearrange a trip at short notice.",
+      "translation": "Нам пощастило швидко змінити план подорожі."
+    },
+    {
+      "example": "Some people are too busy to travel with flexible tickets regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно подорожувати з гнучкими квитками."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to rearrange a trip at short notice.",
+      "translation": "Якби я мав більше часу, то спробував би швидко змінити план подорожі."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to plan a route.",
+      "translation": "Я почувався б упевненіше, якби знав, як спланувати маршрут."
+    },
+    {
+      "example": "If someone had offered to show me how to keep a backup plan ready, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як мати напоготові запасний план, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to cope with cancellations earlier.",
+      "translation": "Шкода, що я раніше не навчився давати раду скасуванням рейсів."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to book accommodation in advance.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою забронювати житло заздалегідь."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to travel with flexible tickets.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб подорожувати з гнучкими квитками."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment our flight was cancelled overnight.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли уночі наш рейс скасували."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to rearrange a trip at short notice.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося швидко змінити план подорожі."
+    },
+    {
+      "example": "Even though it takes effort to plan a route, I think it’s worth it.",
+      "translation": "Хоча для того, щоб спланувати маршрут, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to travel on a budget.",
+      "translation": "Друг заохотив мене подорожувати з обмеженим бюджетом."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to keep a backup plan ready.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися мати напоготові запасний план."
+    },
+    {
+      "example": "I’d encourage others to learn how to cope with cancellations.",
+      "translation": "Я б заохотив інших навчитися давати раду скасуванням рейсів."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that flexible plans make travel less stressful.",
+      "translation": "Мені здається, що гнучкі плани зменшують стрес під час подорожей."
+    },
+    {
+      "example": "From what I’ve seen, it appears that planning too far ahead can be limiting.",
+      "translation": "З того, що я бачив, здається, що надто раннє планування може обмежувати можливості."
+    },
+    {
+      "example": "It seems that more people are starting to travel with flexible tickets.",
+      "translation": "Схоже, дедалі більше людей починають подорожувати з гнучкими квитками."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you travel with flexible tickets, the easier it gets to cope with cancellations.",
+      "translation": "Що частіше вдається подорожувати з гнучкими квитками, то легше давати раду скасуванням рейсів."
+    },
+    {
+      "example": "The more time I spend learning to plan a route, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися спланувати маршрут, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to plan a route, the more independent they become.",
+      "translation": "Що раніше люди навчаються спланувати маршрут, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me rearrange a trip at short notice.",
+      "translation": "Я міг би попросити когось допомогти мені швидко змінити план подорожі."
+    },
+    {
+      "example": "With more practice, I might have learnt to cope with cancellations sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б давати раду скасуванням рейсів."
+    },
+    {
+      "example": "We could have given people more time to keep a backup plan ready.",
+      "translation": "Ми могли б дати людям більше часу, щоб мати напоготові запасний план."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to rearrange a trip at short notice unless I felt ready.",
+      "translation": "Я б не пробував швидко змінити план подорожі, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to cope with cancellations unless you know the basics.",
+      "translation": "Важко давати раду скасуванням рейсів, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to travel with flexible tickets regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно подорожувати з гнучкими квитками."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to cope with cancellations, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб давати раду скасуванням рейсів, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to rearrange a trip at short notice straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу швидко змінити план подорожі, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to plan a route by watching, whereas others need practice.",
+      "translation": "Дехто вчиться спланувати маршрут зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to keep a backup plan ready, but my plans changed.",
+      "translation": "Я збирався мати напоготові запасний план, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to travel on a budget, but we ran out of time.",
+      "translation": "Ми збиралися подорожувати з обмеженим бюджетом, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to keep a backup plan ready, but someone beat me to it.",
+      "translation": "Я збирався запитати, як мати напоготові запасний план, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to cope with cancellations, I’d still need help today.",
+      "translation": "Якби я не навчився давати раду скасуванням рейсів, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to keep a backup plan ready.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як мати напоготові запасний план."
+    },
+    {
+      "example": "If we’d spent more time learning to plan a route, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися спланувати маршрут, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to rearrange a trip at short notice.",
+      "translation": "Пам’ятаю, що мені дали можливість швидко змінити план подорожі."
+    },
+    {
+      "example": "I don’t recall having been taught how to plan a route.",
+      "translation": "Не пригадую, щоб мене вчили спланувати маршрут."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to travel on a budget.",
+      "translation": "Я вдячний за те, що мав можливість подорожувати з обмеженим бюджетом."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to rearrange a trip at short notice.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість швидко змінити план подорожі."
+    },
+    {
+      "example": "People shouldn’t be expected to cope with cancellations without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть давати раду скасуванням рейсів без допомоги."
+    },
+    {
+      "example": "People could be shown how to keep a backup plan ready instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як мати напоготові запасний план, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that our flight was cancelled overnight.",
+      "translation": "Мене здивувало саме те, що уночі наш рейс скасували."
+    },
+    {
+      "example": "What I remember most clearly is that we booked a train instead.",
+      "translation": "Найчіткіше я пам’ятаю те, що натомість ми забронювали квитки на потяг."
+    },
+    {
+      "example": "What worries me is how difficult it can be to plan a route.",
+      "translation": "Мене турбує те, наскільки важко буває спланувати маршрут."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to cope with cancellations, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було давати раду скасуванням рейсів, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to travel with flexible tickets.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб подорожувати з гнучкими квитками."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to keep a backup plan ready.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб мати напоготові запасний план."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to rearrange a trip at short notice.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість швидко змінити план подорожі."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to plan a route.",
+      "translation": "Лише згодом я зрозумів, чому було так складно спланувати маршрут."
+    },
+    {
+      "example": "Only later did it occur to me that flexible plans make travel less stressful.",
+      "translation": "Лише згодом мені спало на думку, що гнучкі плани зменшують стрес під час подорожей."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to travel on a budget.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб подорожувати з обмеженим бюджетом."
+    },
+    {
+      "example": "Had someone shown me how to cope with cancellations, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як давати раду скасуванням рейсів, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to rearrange a trip at short notice, we’d have taken it.",
+      "translation": "Якби нам дали нагоду швидко змінити план подорожі, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say flexible plans make travel less stressful.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що гнучкі плани зменшують стрес під час подорожей."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to cope with cancellations at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися давати раду скасуванням рейсів у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say planning too far ahead can be limiting.",
+      "translation": "Якби довелося відповісти, я б сказав, що надто раннє планування може обмежувати можливості."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to rearrange a trip at short notice, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу швидко змінити план подорожі, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy travelling with flexible tickets, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається подорожувати з гнучкими квитками, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to travel on a budget, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу подорожувати з обмеженим бюджетом, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to cope with cancellations.",
+      "translation": "Вражає, як швидко люди можуть навчитися давати раду скасуванням рейсів."
+    },
+    {
+      "example": "It became clear to me that planning too far ahead can be limiting.",
+      "translation": "Мені стало зрозуміло, що надто раннє планування може обмежувати можливості."
+    },
+    {
+      "example": "It’s clear from my experience that flexible plans make travel less stressful.",
+      "translation": "З мого досвіду очевидно, що гнучкі плани зменшують стрес під час подорожей."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when our flight was cancelled overnight that I understood what was happening.",
+      "translation": "Лише коли уночі наш рейс скасували, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to rearrange a trip at short notice.",
+      "translation": "Саме того дня я вперше отримав нагоду швидко змінити план подорожі."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to keep a backup plan ready.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було мати напоготові запасний план."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to cope with cancellations.",
+      "translation": "Схоже, я недооцінив, наскільки важко давати раду скасуванням рейсів."
+    },
+    {
+      "example": "More people appear to have started travelling with flexible tickets lately.",
+      "translation": "Здається, останнім часом більше людей почали подорожувати з гнучкими квитками."
+    },
+    {
+      "example": "We seem to have missed an opportunity to travel on a budget.",
+      "translation": "Схоже, ми пропустили нагоду подорожувати з обмеженим бюджетом."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to plan a route.",
+      "translation": "Мені треба було лише запитати когось, як спланувати маршрут."
+    },
+    {
+      "example": "All we had to do was find out whether we could rearrange a trip at short notice.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми швидко змінити план подорожі."
+    },
+    {
+      "example": "All they had to do was give us a chance to keep a backup plan ready.",
+      "translation": "Їм треба було лише дати нам можливість мати напоготові запасний план."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to cope with cancellations myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував давати раду скасуванням рейсів, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that we booked a train instead.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що натомість ми забронювали квитки на потяг."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to keep a backup plan ready.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо мати напоготові запасний план."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether passengers are still notified by text.",
+      "translation": "Не можу сказати напевно, чи пасажирам досі надсилають повідомлення."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to book accommodation in advance sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати забронювати житло заздалегідь."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to travel with flexible tickets regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно подорожувати з гнучкими квитками."
+    }
+  ]
+}

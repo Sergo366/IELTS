@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a flexible itinerary",
+      "meaning": "a travel plan that can change",
+      "translation": "гнучкий маршрут",
+      "example": "I brought up a flexible itinerary after a train cancellation."
+    },
+    {
+      "expression": "to spend enough time somewhere to get a feel for it",
+      "meaning": "to stay long enough to understand a place's atmosphere",
+      "translation": "проводити в місці достатньо часу, щоб його відчути",
+      "example": "I try to spend enough time somewhere to get a feel for it, even on a short trip."
+    },
+    {
+      "expression": "to take a closer look at the low season",
+      "meaning": "to examine the low season in more detail",
+      "translation": "уважніше розглянути низький сезон",
+      "example": "I took a closer look at the low season when comparing accommodation prices."
+    },
+    {
+      "expression": "to take photos on a trip",
+      "meaning": "to make photographs while travelling",
+      "translation": "фотографувати під час поїздки",
+      "example": "I take photos on a trip so I can remember small details."
+    },
+    {
+      "expression": "to find out more about light packing",
+      "meaning": "to get more information about light packing",
+      "translation": "дізнатися більше про подорожі з мінімумом речей",
+      "example": "I found out more about light packing before a weekend rail trip."
+    },
+    {
+      "expression": "to book somewhere close to public transport",
+      "meaning": "to reserve accommodation near a transport service",
+      "translation": "бронювати житло поруч із громадським транспортом",
+      "example": "I book somewhere close to public transport to avoid expensive taxis."
+    },
+    {
+      "expression": "to talk about public transport abroad",
+      "meaning": "to discuss public transport abroad with someone",
+      "translation": "говорити про громадський транспорт за кордоном",
+      "example": "We ended up talking about public transport abroad when planning a budget trip."
+    },
+    {
+      "expression": "to notice how places feel different away from the centre",
+      "meaning": "to notice how places outside the central area differ",
+      "translation": "помічати, як відрізняються місця поза центром",
+      "example": "I notice how places feel different away from the centre to see how residents spend their day."
+    },
+    {
+      "expression": "to change my mind about local food",
+      "meaning": "to form a different opinion of local food",
+      "translation": "змінити думку про місцеву їжу",
+      "example": "I changed my mind about local food on my first evening abroad."
+    },
+    {
+      "expression": "to ask for directions",
+      "meaning": "to ask someone to explain the route",
+      "translation": "питати дорогу",
+      "example": "I ask for directions when the map is unclear."
+    },
+    {
+      "expression": "to go somewhere outside peak season",
+      "meaning": "to travel outside the busiest holiday period",
+      "translation": "їздити кудись поза високим сезоном",
+      "example": "I go somewhere outside peak season for lower prices and quieter streets."
+    },
+    {
+      "expression": "to pack a small bag",
+      "meaning": "to prepare a small amount of luggage",
+      "translation": "пакувати невелику сумку",
+      "example": "I pack a small bag for a weekend away."
+    },
+    {
+      "expression": "to pack the bare essentials",
+      "meaning": "to travel with very little luggage",
+      "translation": "подорожувати з мінімумом речей",
+      "example": "I pack the bare essentials so I can carry everything myself."
+    },
+    {
+      "expression": "to carry a map",
+      "meaning": "to bring a map for navigation",
+      "translation": "брати карту",
+      "example": "I carry a map when the mobile signal is unreliable."
+    },
+    {
+      "expression": "to travel with friends",
+      "meaning": "to make a journey with friends",
+      "translation": "подорожувати з друзями",
+      "example": "I prefer to travel with friends on longer trips."
+    },
+    {
+      "expression": "to reserve a hotel room",
+      "meaning": "to arrange to have a hotel room",
+      "translation": "бронювати готель",
+      "example": "I reserve a hotel room near the station on short trips."
+    },
+    {
+      "expression": "to try local food",
+      "meaning": "to taste dishes associated with the place you are visiting",
+      "translation": "куштувати місцеву їжу",
+      "example": "I try local food on my first evening in a new place."
+    },
+    {
+      "expression": "to travel overseas by rail",
+      "meaning": "to use a train to travel in or to another country",
+      "translation": "їхати за кордон потягом",
+      "example": "I hope to travel overseas by rail next summer."
+    },
+    {
+      "expression": "to work out a rough itinerary",
+      "meaning": "to make a general plan of the places you will visit",
+      "translation": "складати приблизний маршрут",
+      "example": "I work out a rough itinerary without planning every hour."
+    },
+    {
+      "expression": "to get off the main tourist route",
+      "meaning": "to visit places away from the busiest tourist routes",
+      "translation": "сходити з основних туристичних маршрутів",
+      "example": "I get off the main tourist route when time allows."
+    },
+    {
+      "expression": "to keep my itinerary flexible",
+      "meaning": "to allow time for places you discover on the way",
+      "translation": "залишати час на незаплановані зупинки",
+      "example": "I keep my itinerary flexible in case somebody recommends a stop."
+    },
+    {
+      "expression": "to buy my ticket at the station",
+      "meaning": "to purchase your travel ticket at the railway station",
+      "translation": "купувати квиток на вокзалі",
+      "example": "I buy my ticket at the station when my plans are uncertain."
+    },
+    {
+      "expression": "to find a way around without relying on taxis",
+      "meaning": "to travel around without depending on taxis",
+      "translation": "орієнтуватися без таксі",
+      "example": "I find a way around without relying on taxis with local buses and trains."
+    },
+    {
+      "expression": "to explore an unfamiliar city",
+      "meaning": "to go to a city you have not visited before",
+      "translation": "відвідувати нове місто",
+      "example": "I like to explore an unfamiliar city on foot."
+    },
+    {
+      "expression": "to venture off the beaten track",
+      "meaning": "to visit places away from the busiest tourist routes",
+      "translation": "сходити з основних туристичних маршрутів",
+      "example": "I venture off the beaten track when time allows."
+    },
+    {
+      "expression": "to sketch out an itinerary",
+      "meaning": "to make a general plan of the places you will visit",
+      "translation": "складати приблизний маршрут",
+      "example": "I sketch out an itinerary without planning every hour."
+    },
+    {
+      "expression": "to book a hotel",
+      "meaning": "to arrange to have a hotel room",
+      "translation": "бронювати готель",
+      "example": "I book a hotel near the station on short trips."
+    },
+    {
+      "expression": "to leave room for unplanned stops",
+      "meaning": "to allow time for places you discover on the way",
+      "translation": "залишати час на незаплановані зупинки",
+      "example": "I leave room for unplanned stops in case somebody recommends a stop."
+    },
+    {
+      "expression": "to deal with an unexpected delay",
+      "meaning": "to manage a delay you did not expect",
+      "translation": "давати раду несподіваній затримці",
+      "example": "I deal with an unexpected delay by keeping my booking details handy."
+    },
+    {
+      "expression": "to sample the local cuisine",
+      "meaning": "to taste dishes associated with the place you are visiting",
+      "translation": "куштувати місцеву їжу",
+      "example": "I sample the local cuisine on my first evening in a new place."
+    },
+    {
+      "expression": "to bring a map",
+      "meaning": "to bring a map for navigation",
+      "translation": "брати карту",
+      "example": "I bring a map when the mobile signal is unreliable."
+    },
+    {
+      "expression": "to travel light",
+      "meaning": "to travel with very little luggage",
+      "translation": "подорожувати без зайвого багажу",
+      "example": "I travel light on weekend trips so I can walk straight from the station to the museum."
+    },
+    {
+      "expression": "to get a ticket at the station",
+      "meaning": "to purchase your travel ticket at the railway station",
+      "translation": "купувати квиток на вокзалі",
+      "example": "I get a ticket at the station when my plans are uncertain."
+    },
+    {
+      "expression": "to set off with friends",
+      "meaning": "to make a journey with friends",
+      "translation": "подорожувати з друзями",
+      "example": "I prefer to set off with friends on longer trips."
+    },
+    {
+      "expression": "to pack only a small bag",
+      "meaning": "to prepare a small amount of luggage",
+      "translation": "пакувати невелику сумку",
+      "example": "I pack only a small bag for a weekend away."
+    },
+    {
+      "expression": "to travel off-season",
+      "meaning": "to travel outside the busiest holiday period",
+      "translation": "їздити кудись поза високим сезоном",
+      "example": "I travel off-season for lower prices and quieter streets."
+    },
+    {
+      "expression": "to visit a new city",
+      "meaning": "to go to a city you have not visited before",
+      "translation": "відвідувати нове місто",
+      "example": "I like to visit a new city on foot."
+    },
+    {
+      "expression": "to ask someone the way",
+      "meaning": "to ask someone to explain the route",
+      "translation": "питати дорогу",
+      "example": "I ask someone the way when the map is unclear."
+    },
+    {
+      "expression": "to take a train abroad",
+      "meaning": "to use a train to travel in or to another country",
+      "translation": "їхати потягом за кордон",
+      "example": "I hope to take a train abroad next summer."
+    },
+    {
+      "expression": "to photograph places I visit",
+      "meaning": "to make photographs while travelling",
+      "translation": "фотографувати під час поїздки",
+      "example": "I photograph places I visit so I can remember small details."
+    },
+    {
+      "expression": "the low season",
+      "meaning": "the less busy time of year for tourism",
+      "translation": "низький сезон",
+      "example": "I finally gave some thought to the low season when comparing accommodation prices."
+    },
+    {
+      "expression": "light packing",
+      "meaning": "taking very little luggage",
+      "translation": "подорожі з мінімумом речей",
+      "example": "I started thinking about light packing before a weekend rail trip."
+    },
+    {
+      "expression": "public transport abroad",
+      "meaning": "buses and trains used in another country",
+      "translation": "громадський транспорт за кордоном",
+      "example": "I learnt a lot about public transport abroad when planning a budget trip."
+    },
+    {
+      "expression": "local food",
+      "meaning": "dishes typical of an area",
+      "translation": "місцева їжа",
+      "example": "I realised how little I knew about local food on my first evening abroad."
+    },
+    {
+      "expression": "to catch a connecting train",
+      "meaning": "to get the next train needed to continue a journey",
+      "translation": "встигати на потяг для пересадки",
+      "example": "I left extra time in Lyon so I could catch my connecting train without rushing."
+    },
+    {
+      "expression": "to take a detour",
+      "meaning": "to leave the direct route to visit somewhere or avoid a problem",
+      "translation": "зробити гак",
+      "example": "We took a detour to see a village on the coast."
+    },
+    {
+      "expression": "to travel on a shoestring",
+      "meaning": "to travel with very little money",
+      "translation": "подорожувати з мінімальним бюджетом",
+      "example": "As students we travelled on a shoestring and stayed in hostels."
+    },
+    {
+      "expression": "to get my bearings",
+      "meaning": "to work out where I am in unfamiliar surroundings",
+      "translation": "зорієнтуватися на місцевості",
+      "example": "I use the river to get my bearings."
+    },
+    {
+      "expression": "to steer the conversation towards the low season",
+      "meaning": "to guide a discussion towards the low season deliberately",
+      "translation": "перевести розмову на низький сезон",
+      "example": "I steered the conversation towards the low season when comparing accommodation prices."
+    },
+    {
+      "expression": "a tall order",
+      "meaning": "something that is particularly difficult to achieve",
+      "translation": "непросте завдання",
+      "example": "At first, finding my way around a new city seemed like a tall order."
+    },
+    {
+      "expression": "to give local food a second thought",
+      "meaning": "to give local food more attention than before",
+      "translation": "ще раз обдумати місцеву їжу",
+      "example": "I hardly gave local food a second thought on my first evening abroad."
+    },
+    {
+      "expression": "to get a fresh perspective on light packing",
+      "meaning": "to see light packing from a different point of view",
+      "translation": "по-новому поглянути на подорожі з мінімумом речей",
+      "example": "I got a fresh perspective on light packing before a weekend rail trip."
+    },
+    {
+      "expression": "to be no mean feat",
+      "meaning": "to require considerable skill or effort",
+      "translation": "бути неабияким досягненням",
+      "example": "Believe me, finding my way around a new city is no mean feat."
+    },
+    {
+      "expression": "to strike up a conversation about a flexible itinerary",
+      "meaning": "to start talking to someone about a flexible itinerary",
+      "translation": "завести розмову про гнучкий маршрут",
+      "example": "I struck up a conversation about a flexible itinerary after a train cancellation."
+    },
+    {
+      "expression": "to go off on a tangent about light packing",
+      "meaning": "to leave the main subject and start talking about light packing",
+      "translation": "відхилитися від теми й заговорити про подорожі з мінімумом речей",
+      "example": "I went off on a tangent about light packing before a weekend rail trip."
+    },
+    {
+      "expression": "a hidden gem",
+      "meaning": "a lovely place few visitors know about",
+      "translation": "маловідоме чудове місце",
+      "example": "That little seaside village was a hidden gem."
+    },
+    {
+      "expression": "to touch on the low season",
+      "meaning": "to mention the low season briefly in conversation",
+      "translation": "побіжно згадати про низький сезон",
+      "example": "We touched on the low season when comparing accommodation prices."
+    },
+    {
+      "expression": "a layover",
+      "meaning": "a wait between two stages of a journey",
+      "translation": "перерва між рейсами",
+      "example": "We had a six-hour layover in Rome."
+    },
+    {
+      "expression": "to tell the whole story",
+      "meaning": "to give a complete account of a situation",
+      "translation": "розкрити всю суть справи",
+      "example": "That doesn't tell the whole story, though. What mattered was that my connecting train was cancelled."
+    },
+    {
+      "expression": "to question my assumptions about the low season",
+      "meaning": "to check whether my existing beliefs about the low season are sound",
+      "translation": "поставити під сумнів власні уявлення про низький сезон",
+      "example": "I started to question my assumptions about the low season when comparing accommodation prices."
+    },
+    {
+      "expression": "as it turned out",
+      "meaning": "used to introduce what was eventually discovered",
+      "translation": "як виявилося",
+      "example": "As it turned out, my connecting train was cancelled."
+    },
+    {
+      "expression": "to be up for travelling on my own",
+      "meaning": "to be willing to try something",
+      "translation": "бути не проти подорожувати самостійно",
+      "example": "I'd definitely be up for travelling on my own again."
+    },
+    {
+      "expression": "to be second nature",
+      "meaning": "to feel automatic after lots of practice",
+      "translation": "бути чимось цілком природним",
+      "example": "By now, finding my way around a new city is second nature to me."
+    },
+    {
+      "expression": "to go off the idea of travelling on my own",
+      "meaning": "to lose interest in a plan",
+      "translation": "передумати й відмовитися від ідеї подорожувати самостійно",
+      "example": "I've gone off the idea of travelling on my own for now."
+    },
+    {
+      "expression": "to get into a debate about public transport abroad",
+      "meaning": "to start discussing opposing views on public transport abroad",
+      "translation": "вступити в дискусію про громадський транспорт за кордоном",
+      "example": "We got into a debate about public transport abroad when planning a budget trip."
+    },
+    {
+      "expression": "to put it mildly",
+      "meaning": "used when a stronger description would also be accurate",
+      "translation": "м’яко кажучи",
+      "example": "I was surprised, to put it mildly, when I found out that my connecting train was cancelled."
+    },
+    {
+      "expression": "to swap stories about public transport abroad",
+      "meaning": "to share personal experiences of public transport abroad",
+      "translation": "обмінятися історіями про громадський транспорт за кордоном",
+      "example": "We swapped stories about public transport abroad when planning a budget trip."
+    },
+    {
+      "expression": "to stay near a transport link",
+      "meaning": "to reserve accommodation near a transport service",
+      "translation": "бронювати житло поруч із громадським транспортом",
+      "example": "I stay near a transport link to avoid expensive taxis."
+    },
+    {
+      "expression": "to explore beyond the tourist centre",
+      "meaning": "to notice how places outside the central area differ",
+      "translation": "помічати, як відрізняються місця поза центром",
+      "example": "I explore beyond the tourist centre to see how residents spend their day."
+    },
+    {
+      "expression": "to get around independently of taxis",
+      "meaning": "to travel around without depending on taxis",
+      "translation": "орієнтуватися без таксі",
+      "example": "I get around independently of taxis with local buses and trains."
+    },
+    {
+      "expression": "to cope with a travel hold-up",
+      "meaning": "to manage a delay you did not expect",
+      "translation": "давати раду несподіваній затримці",
+      "example": "I cope with a travel hold-up by keeping my booking details handy."
+    },
+    {
+      "expression": "to get a feel for a destination by staying longer",
+      "meaning": "to stay long enough to understand a place's atmosphere",
+      "translation": "проводити в місці достатньо часу, щоб його відчути",
+      "example": "I get a feel for a destination by staying longer when I can spend a week in one town."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      26,
+      6,
+      30,
+      38,
+      0,
+      16,
+      20,
+      18,
+      12,
+      2,
+      4,
+      10,
+      24,
+      34,
+      28,
+      22,
+      14,
+      8,
+      36,
+      32
+    ],
+    "5.5": [
+      21,
+      15,
+      3,
+      40,
+      24,
+      6,
+      12,
+      35,
+      5,
+      11,
+      9,
+      17,
+      29,
+      27,
+      30,
+      33,
+      23,
+      41,
+      18,
+      0
+    ],
+    "6.0": [
+      23,
+      20,
+      11,
+      31,
+      35,
+      37,
+      39,
+      1,
+      29,
+      26,
+      13,
+      8,
+      7,
+      32,
+      2,
+      19,
+      14,
+      17,
+      5,
+      25
+    ],
+    "6.5": [
+      28,
+      13,
+      4,
+      25,
+      43,
+      21,
+      9,
+      27,
+      33,
+      34,
+      31,
+      1,
+      7,
+      15,
+      3,
+      22,
+      19,
+      16,
+      42,
+      10
+    ],
+    "7.0": [
+      26,
+      41,
+      18,
+      40,
+      49,
+      53,
+      54,
+      24,
+      55,
+      64,
+      58,
+      47,
+      22,
+      56,
+      20,
+      42,
+      28,
+      57,
+      43,
+      50
+    ],
+    "7.5": [
+      70,
+      21,
+      43,
+      13,
+      15,
+      48,
+      46,
+      51,
+      57,
+      19,
+      56,
+      17,
+      67,
+      50,
+      35,
+      42,
+      29,
+      23,
+      54,
+      61
+    ],
+    "8.0": [
+      15,
+      55,
+      54,
+      60,
+      31,
+      23,
+      69,
+      58,
+      21,
+      66,
+      33,
+      37,
+      49,
+      17,
+      51,
+      27,
+      45,
+      52,
+      25,
+      39
+    ],
+    "8.5": [
+      29,
+      71,
+      44,
+      33,
+      62,
+      67,
+      60,
+      68,
+      64,
+      53,
+      66,
+      58,
+      52,
+      48,
+      56,
+      13,
+      59,
+      31,
+      47,
+      61
+    ],
+    "9.0": [
+      57,
+      47,
+      50,
+      27,
+      44,
+      25,
+      59,
+      69,
+      63,
+      70,
+      71,
+      49,
+      65,
+      53,
+      19,
+      55,
+      46,
+      35,
+      68,
+      45
+    ]
+  }
+}

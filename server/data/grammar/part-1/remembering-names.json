@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve written a name down before, but only once or twice.",
+      "translation": "Мені вже доводилося записувати ім’я, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to try a memory technique for names.",
+      "translation": "Нарешті мені випала нагода випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "I’ve always wanted to use name tags.",
+      "translation": "Я завжди хотів користуватися бейджами з іменами."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually introduce myself first.",
+      "translation": "Зазвичай я представляюся першим."
+    },
+    {
+      "example": "I often repeat a new name these days.",
+      "translation": "Останнім часом я часто повторюю нове ім’я."
+    },
+    {
+      "example": "I hardly ever introduce myself first these days.",
+      "translation": "Останнім часом я майже ніколи не представляюся першим."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to say a name twice, but I don’t anymore.",
+      "translation": "Раніше я мав звичку двічі повторювати ім’я, але тепер уже ні."
+    },
+    {
+      "example": "I used to use name tags quite regularly.",
+      "translation": "Раніше я мав звичку регулярно користуватися бейджами з іменами."
+    },
+    {
+      "example": "I never used to ask how to spell a name until recently.",
+      "translation": "Ще донедавна я не мав звички питати, як пишеться ім’я."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to try a memory technique for names when I get the chance.",
+      "translation": "За першої нагоди я планую випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "I’m going to save a name in my phone next time.",
+      "translation": "Наступного разу я збираюся зберігати ім’я в телефоні."
+    },
+    {
+      "example": "My sister’s going to use name tags this summer.",
+      "translation": "Цього літа моя сестра збирається користуватися бейджами з іменами."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I ask how to spell a name, the name sticks in my mind.",
+      "translation": "Якщо я питаю, як пишеться ім’я, ім’я закарбовується в пам’яті."
+    },
+    {
+      "example": "If I have a bit of free time, I usually repeat a new name.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай повторюю нове ім’я."
+    },
+    {
+      "example": "If I introduce myself first too often, I get tired of it.",
+      "translation": "Якщо я надто часто представляюся першим, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m introducing myself first more often these days.",
+      "translation": "Останнім часом я частіше представляюся першим."
+    },
+    {
+      "example": "I’m repeating a new name less often this month.",
+      "translation": "Цього місяця я рідше повторюю нове ім’я."
+    },
+    {
+      "example": "I’m trying to use name tags more often this year.",
+      "translation": "Цього року я намагаюся частіше користуватися бейджами з іменами."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind using a name in conversation now and then.",
+      "translation": "Я не проти час від часу вживати ім’я в розмові."
+    },
+    {
+      "example": "I don’t mind saying a name twice as long as I’m not rushed.",
+      "translation": "Я не проти двічі повторювати ім’я, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind using name tags, but he prefers other things.",
+      "translation": "Мій брат не проти користуватися бейджами з іменами, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to write a name down, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода записувати ім’я, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll try a memory technique for names.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "If you show me how to get the pronunciation right, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як правильно вимовляти ім’я, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to try a memory technique for names at some point.",
+      "translation": "Колись я планую випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "I plan to use name tags again next month.",
+      "translation": "Наступного місяця я планую знову користуватися бейджами з іменами."
+    },
+    {
+      "example": "I plan to write a name down before the end of the month.",
+      "translation": "До кінця місяця я планую записувати ім’я."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might look at a name badge next time.",
+      "translation": "Можливо, наступного разу я вирішу дивитися на іменний бейдж."
+    },
+    {
+      "example": "I might try a memory technique for names this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "I might try to use name tags again soon.",
+      "translation": "Можливо, невдовзі я знову спробую користуватися бейджами з іменами."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been introducing myself first a lot lately.",
+      "translation": "Останнім часом я часто представляюся першим."
+    },
+    {
+      "example": "I’ve been repeating a new name more often since last month.",
+      "translation": "З минулого місяця я частіше повторюю нове ім’я."
+    },
+    {
+      "example": "We’ve been talking about trying a memory technique for names for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб випробувати техніку запам’ятовування імен."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to get the pronunciation right.",
+      "translation": "Я досі намагаюся зрозуміти, як правильно вимовляти ім’я."
+    },
+    {
+      "example": "My friend showed me how to save a name in my phone.",
+      "translation": "Друг показав мені, як зберігати ім’я в телефоні."
+    },
+    {
+      "example": "I’ve been looking up how to put a name to a face.",
+      "translation": "Останнім часом я шукаю інформацію про те, як пригадувати ім’я за обличчям."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d try a memory technique for names.",
+      "translation": "Якби в мене була нагода, я б спробував випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "If I had more free time, I’d use name tags more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би користуватися бейджами з іменами."
+    },
+    {
+      "example": "I’d find it easier to get the pronunciation right if someone showed me how.",
+      "translation": "Мені було б легше правильно вимовляти ім’я, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Introducing myself first has become second nature to me.",
+      "translation": "Я вже звик представлятися першим і роблю це автоматично."
+    },
+    {
+      "example": "Repeating a new name has become a habit of mine.",
+      "translation": "Я взяв за звичку повторювати нове ім’я."
+    },
+    {
+      "example": "Using name tags is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати користуватися бейджами з іменами."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to put a name to a face.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся пригадувати ім’я за обличчям."
+    },
+    {
+      "example": "Whenever I repeat a new name, I notice something new.",
+      "translation": "Щоразу, коли я повторюю нове ім’я, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I introduce myself first, I think of my dad.",
+      "translation": "Щоразу, коли я представляюся першим, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "First names are usually printed on badges.",
+      "translation": "Імена зазвичай друкують на бейджах."
+    },
+    {
+      "example": "New colleagues are introduced at team meetings.",
+      "translation": "Нових колег представляють на нарадах."
+    },
+    {
+      "example": "Surnames are generally listed alphabetically.",
+      "translation": "Прізвища зазвичай подають за абеткою."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to try a memory technique for names.",
+      "translation": "До того я навіть не пробував випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "Before that, I’d never had a reason to save a name in my phone.",
+      "translation": "До того в мене не було причин зберігати ім’я в телефоні."
+    },
+    {
+      "example": "Before that, I’d never thought of using name tags.",
+      "translation": "До того мені навіть не спадало на думку користуватися бейджами з іменами."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to saying a name twice, so it feels quite natural.",
+      "translation": "Я звик двічі повторювати ім’я, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to introducing myself first.",
+      "translation": "Я досі не звик представлятися першим."
+    },
+    {
+      "example": "My friends are used to using name tags, but I’m not.",
+      "translation": "Мої друзі звикли користуватися бейджами з іменами, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I introduce myself first, which is a habit I picked up years ago.",
+      "translation": "Я представляюся першим — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often repeat a new name, which my friends find surprising.",
+      "translation": "Я часто повторюю нове ім’я, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to try a memory technique for names, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду випробувати техніку запам’ятовування імен, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to look at a name badge.",
+      "translation": "Іноді я просто надто втомлений, щоб дивитися на іменний бейдж."
+    },
+    {
+      "example": "I was too busy to write a name down last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу записувати ім’я."
+    },
+    {
+      "example": "My evenings are usually too short to use name tags as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб користуватися бейджами з іменами так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to put a name to a face sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би пригадувати ім’я за обличчям."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to try a memory technique for names.",
+      "translation": "Якби я мав більше часу, то зміг би випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to get the pronunciation right.",
+      "translation": "Я б менше хвилювався, якби знав, як правильно вимовляти ім’я."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could get the pronunciation right more easily.",
+      "translation": "Хотілося б, щоб мені було легше правильно вимовляти ім’я."
+    },
+    {
+      "example": "I wish I could try a memory technique for names this year.",
+      "translation": "Хотілося б мати змогу випробувати техніку запам’ятовування імен цього року."
+    },
+    {
+      "example": "Sometimes I wish I could use name tags as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу користуватися бейджами з іменами так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to put a name to a face.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся пригадувати ім’я за обличчям."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually repeat a new name.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай повторюю нове ім’я."
+    },
+    {
+      "example": "I still try to ask how to spell a name even though I sometimes forget.",
+      "translation": "Я все одно намагаюся питати, як пишеться ім’я, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on writing a name down.",
+      "translation": "Спочатку мені не дуже хотілося записувати ім’я."
+    },
+    {
+      "example": "My friends are really keen on using name tags.",
+      "translation": "Мої друзі дуже люблять користуватися бейджами з іменами."
+    },
+    {
+      "example": "I’m not particularly keen on saying a name twice anymore.",
+      "translation": "Мені вже не дуже подобається двічі повторювати ім’я."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I met my whole team in one day, I’ve been more inclined to ask how to spell a name.",
+      "translation": "Відтоді як я познайомився з усією командою за один день, я частіше намагаюся питати, як пишеться ім’я."
+    },
+    {
+      "example": "Ever since I met my whole team in one day, I’ve wanted to try a memory technique for names.",
+      "translation": "Відтоді як я познайомився з усією командою за один день, я хочу випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "I’ve found it easier to get the pronunciation right ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше правильно вимовляти ім’я."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often I use a name, the longer I remember it.",
+      "translation": "Що частіше я вживаю ім’я, то довше його пам’ятаю."
+    },
+    {
+      "example": "The more often I repeat a new name, the less likely I am to forget it.",
+      "translation": "Що частіше я повторюю нове ім’я, то менше ризикую його забути."
+    },
+    {
+      "example": "The larger the group, the more names I forget.",
+      "translation": "Що більша група, то більше імен я забуваю."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have written a name down, but the idea never crossed my mind.",
+      "translation": "Я міг би записувати ім’я, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me get the pronunciation right.",
+      "translation": "Я міг би попросити когось допомогти мені правильно вимовляти ім’я."
+    },
+    {
+      "example": "I could have chosen to use name tags, but I decided against it.",
+      "translation": "Я міг би користуватися бейджами з іменами, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely introduce myself first unless I have a good reason to.",
+      "translation": "Я рідко представляюся першим, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to try a memory technique for names unless I make time for it.",
+      "translation": "Мені не вдасться випробувати техніку запам’ятовування імен, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually ask how to spell a name.",
+      "translation": "Якщо я не поспішаю, то зазвичай питаю, як пишеться ім’я."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to try a memory technique for names rather than wait another year.",
+      "translation": "Я волів би випробувати техніку запам’ятовування імен, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to use name tags rather than spend all day watching videos about it.",
+      "translation": "Я волів би користуватися бейджами з іменами, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to get the pronunciation right rather than rely on someone else.",
+      "translation": "Я волів би навчитися правильно вимовляти ім’я, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of asking how to spell a name.",
+      "translation": "Мені знадобився час, щоб виробити звичку питати, як пишеться ім’я."
+    },
+    {
+      "example": "It took me a few tries to learn how to get the pronunciation right.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися правильно вимовляти ім’я."
+    },
+    {
+      "example": "It took me a while to decide whether to use name tags.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто користуватися бейджами з іменами."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to get the pronunciation right, I’d still need help with it today.",
+      "translation": "Якби я не навчився правильно вимовляти ім’я, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to get the pronunciation right earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився правильно вимовляти ім’я, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to use name tags now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб користуватися бейджами з іменами, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having written a name down more than once.",
+      "translation": "Не пригадую, щоб мені доводилося записувати ім’я більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to try a memory technique for names before that.",
+      "translation": "Не пригадую, щоб до того я пробував випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "I don’t recall having ever been asked to save a name in my phone.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили зберігати ім’я в телефоні."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, first names are supposed to be printed on badges.",
+      "translation": "Наскільки я знаю, за правилами імена друкують на бейджах."
+    },
+    {
+      "example": "New colleagues are supposed to be introduced at team meetings, at least in theory.",
+      "translation": "Принаймні за задумом, нових колег представляють на нарадах."
+    },
+    {
+      "example": "I’m told surnames are supposed to be listed alphabetically.",
+      "translation": "Мені кажуть, що за правилами прізвища подають за абеткою."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to get the pronunciation right over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало правильно вимовляти ім’я."
+    },
+    {
+      "example": "What struck me was how little time it took to save a name in my phone.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб зберігати ім’я в телефоні."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to get the pronunciation right.",
+      "translation": "Мене вразило, як швидко мій друг навчився правильно вимовляти ім’я."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of saving a name in my phone.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся зберігати ім’я в телефоні."
+    },
+    {
+      "example": "However tired I am, I still try to ask how to spell a name.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся питати, як пишеться ім’я."
+    },
+    {
+      "example": "However tempting it is to write a name down, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться записувати ім’я, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to get the pronunciation right.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти правильно вимовляти ім’я."
+    },
+    {
+      "example": "Only recently have I had the chance to try a memory technique for names.",
+      "translation": "Лише нещодавно мені випала нагода випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "Only recently have I got into the habit of repeating a new name.",
+      "translation": "Лише нещодавно я взяв за звичку повторювати нове ім’я."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to save a name in my phone.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб зберігати ім’я в телефоні."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to try a memory technique for names last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "Had someone shown me how to get the pronunciation right, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як правильно вимовляти ім’я, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest asking how to spell a name.",
+      "translation": "Якби в мене попросили поради, я б запропонував питати, як пишеться ім’я."
+    },
+    {
+      "example": "If given the opportunity, I’d love to try a memory technique for names.",
+      "translation": "Якби випала нагода, я б залюбки спробував випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to get the pronunciation right.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися правильно вимовляти ім’я."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to try a memory technique for names, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б випробувати техніку запам’ятовування імен, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to use name tags more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше користуватися бейджами з іменами, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to get the pronunciation right, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти правильно вимовляти ім’я, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to ask how to spell a name when you’re in a rush.",
+      "translation": "Дивно, як легко забути питати, як пишеться ім’я, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I repeat a new name these days.",
+      "translation": "Цікаво, як часто я тепер повторюю нове ім’я."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to get the pronunciation right with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше правильно вимовляти ім’я, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I met my whole team in one day that I began to appreciate how important it is to ask how to spell a name.",
+      "translation": "Лише після того, як я познайомився з усією командою за один день, я почав розуміти, наскільки важливо питати, як пишеться ім’я."
+    },
+    {
+      "example": "It was back when I met my whole team in one day that I first thought about trying a memory technique for names.",
+      "translation": "Саме тоді, коли я познайомився з усією командою за один день, я вперше замислився над тим, щоб випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "It was only last year that I finally got to use name tags.",
+      "translation": "Лише торік мені нарешті випала нагода користуватися бейджами з іменами."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "Her name seems to have slipped my mind again.",
+      "translation": "Здається, її ім’я знову вилетіло в мене з голови."
+    },
+    {
+      "example": "I seem to have got into the habit of repeating a new name without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку повторювати нове ім’я."
+    },
+    {
+      "example": "My friend appears to have found a way to get the pronunciation right without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб правильно вимовляти ім’я без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was ask how to spell a name.",
+      "translation": "Зрештою мені треба було лише питати, як пишеться ім’я."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to get the pronunciation right.",
+      "translation": "Мені треба було лише попросити когось показати, як правильно вимовляти ім’я."
+    },
+    {
+      "example": "All I had to do was find out whether I could use name tags.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я користуватися бейджами з іменами."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to get the pronunciation right myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував правильно вимовляти ім’я, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I met my whole team in one day did I seriously consider trying a memory technique for names.",
+      "translation": "Лише коли я познайомився з усією командою за один день, я всерйоз замислився над тим, щоб випробувати техніку запам’ятовування імен."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I introduce myself first.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто представляюся першим."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether first names are still printed on badges.",
+      "translation": "Не можу сказати напевно, чи імена досі друкують на бейджах."
+    },
+    {
+      "example": "I can’t say whether new colleagues are always introduced at team meetings.",
+      "translation": "Не можу сказати, чи завжди нових колег представляють на нарадах."
+    },
+    {
+      "example": "I can’t say for sure whether surnames are listed alphabetically here as well.",
+      "translation": "Не можу сказати напевно, чи тут також прізвища подають за абеткою."
+    }
+  ]
+}

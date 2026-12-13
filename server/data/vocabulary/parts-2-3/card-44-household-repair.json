@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a charging cable",
+      "translation": "кабель для заряджання",
+      "meaning": "a lead used to supply power",
+      "example": "I keep a charging cable in my bag."
+    },
+    {
+      "expression": "a blank screen",
+      "translation": "порожній екран",
+      "meaning": "a display showing nothing",
+      "example": "I was staring at a blank screen for five minutes."
+    },
+    {
+      "expression": "a shop assistant",
+      "translation": "продавець-консультант",
+      "meaning": "someone who helps customers in a shop",
+      "example": "I asked a shop assistant for help."
+    },
+    {
+      "expression": "a broken handle",
+      "translation": "зламана ручка",
+      "meaning": "a grip that no longer works",
+      "example": "Our washing machine had a broken handle."
+    },
+    {
+      "expression": "a small amount",
+      "translation": "невелика сума",
+      "meaning": "a little money",
+      "example": "I put aside a small amount each week."
+    },
+    {
+      "expression": "a repair shop",
+      "translation": "ремонтна майстерня",
+      "meaning": "a place where broken things are fixed",
+      "example": "I took the lamp to a repair shop."
+    },
+    {
+      "expression": "a basic model",
+      "translation": "базова модель",
+      "meaning": "a version with standard features only",
+      "example": "I bought a basic model for my parents."
+    },
+    {
+      "expression": "to compare prices",
+      "translation": "порівнювати ціни",
+      "meaning": "to check which option costs less",
+      "example": "I use my phone to compare prices."
+    },
+    {
+      "expression": "a loose connection",
+      "translation": "ненадійний контакт",
+      "meaning": "a connection that does not stay firmly in place",
+      "example": "The problem turned out to be a loose connection."
+    },
+    {
+      "expression": "a household appliance",
+      "translation": "побутовий прилад",
+      "meaning": "a machine used for everyday tasks at home",
+      "example": "I'd never repaired a household appliance before."
+    },
+    {
+      "expression": "a long queue",
+      "translation": "довга черга",
+      "meaning": "many people waiting in line",
+      "example": "There was a long queue at the counter."
+    },
+    {
+      "expression": "a power button",
+      "translation": "кнопка живлення",
+      "meaning": "a switch for turning a device on or off",
+      "example": "There's a power button on the side."
+    },
+    {
+      "expression": "a toolbox",
+      "translation": "ящик для інструментів",
+      "meaning": "a container for tools",
+      "example": "My neighbour brought a toolbox round."
+    },
+    {
+      "expression": "to protect my account with a password",
+      "meaning": "to use a password to prevent others entering your account",
+      "translation": "захищати обліковий запис паролем",
+      "example": "I protect my account with a password before saving private documents."
+    },
+    {
+      "expression": "a monthly budget",
+      "translation": "місячний бюджет",
+      "meaning": "a spending plan for one month",
+      "example": "I stick to a monthly budget for clothes."
+    },
+    {
+      "expression": "a faulty charger",
+      "translation": "несправний зарядний пристрій",
+      "meaning": "a charger that does not work properly",
+      "example": "The cause was a faulty charger."
+    },
+    {
+      "expression": "to turn on my laptop",
+      "meaning": "to start up a portable computer",
+      "translation": "вмикати ноутбук",
+      "example": "I turn on my laptop before my first lecture."
+    },
+    {
+      "expression": "to stop working",
+      "translation": "перестати працювати",
+      "meaning": "to no longer function",
+      "example": "I didn't expect the fan to stop working so soon."
+    },
+    {
+      "expression": "a repair estimate",
+      "translation": "попередня вартість ремонту",
+      "meaning": "an approximate price for fixing something",
+      "example": "I asked for a repair estimate before agreeing."
+    },
+    {
+      "expression": "a user manual",
+      "translation": "інструкція користувача",
+      "meaning": "a guide explaining how something works",
+      "example": "The device came with a user manual."
+    },
+    {
+      "expression": "a receipt",
+      "translation": "чек",
+      "meaning": "written proof of payment",
+      "example": "I asked for a receipt just in case."
+    },
+    {
+      "expression": "cloud storage",
+      "meaning": "space for saving files online",
+      "translation": "хмарне сховище",
+      "example": "I realised how little I knew about cloud storage after losing a draft essay."
+    },
+    {
+      "expression": "to join a video call",
+      "meaning": "to take part in a meeting by video",
+      "translation": "долучатися до відеодзвінка",
+      "example": "I join a video call from my laptop."
+    },
+    {
+      "expression": "to use a shared document",
+      "meaning": "to work on a file accessible to several people",
+      "translation": "працювати зі спільним документом",
+      "example": "We use a shared document while preparing group presentations."
+    },
+    {
+      "expression": "to choose a device based on the task",
+      "meaning": "to pick hardware that suits the task",
+      "translation": "вибирати пристрій відповідно до завдання",
+      "example": "I choose a device based on the task rather than buying the largest screen."
+    },
+    {
+      "expression": "to run out of battery",
+      "translation": "розрядитися",
+      "meaning": "to use up stored power",
+      "example": "My tablet tends to run out of battery on long trips."
+    },
+    {
+      "expression": "a weak signal",
+      "translation": "слабкий сигнал",
+      "meaning": "a poor connection to a network",
+      "example": "We had a weak signal on the train."
+    },
+    {
+      "expression": "to save up",
+      "translation": "накопичувати гроші",
+      "meaning": "to gradually collect money for something",
+      "example": "It took months to save up for a bicycle."
+    },
+    {
+      "expression": "a call-out fee",
+      "translation": "плата за виїзд майстра",
+      "meaning": "money charged for a visit to your home",
+      "example": "The company charges a call-out fee even for small jobs."
+    },
+    {
+      "expression": "within my budget",
+      "translation": "у межах мого бюджету",
+      "meaning": "affordable with the money available",
+      "example": "The smaller model was within my budget."
+    },
+    {
+      "expression": "technical support",
+      "translation": "технічна підтримка",
+      "meaning": "help with using or repairing equipment",
+      "example": "I contacted technical support as soon as the screen froze."
+    },
+    {
+      "expression": "a spare part",
+      "translation": "запчастина",
+      "meaning": "a component kept for repairs",
+      "example": "We ordered a spare part online."
+    },
+    {
+      "expression": "to stream videos in bed",
+      "meaning": "to watch recordings while lying in bed",
+      "translation": "дивитися відео в ліжку",
+      "example": "I sometimes stream videos in bed on my tablet."
+    },
+    {
+      "expression": "a software update",
+      "translation": "оновлення програмного забезпечення",
+      "meaning": "a newer version of a program",
+      "example": "I installed a software update yesterday."
+    },
+    {
+      "expression": "a polite greeting",
+      "translation": "ввічливе привітання",
+      "meaning": "a courteous welcome",
+      "example": "I appreciated a polite greeting when I walked in."
+    },
+    {
+      "expression": "a skilled technician",
+      "translation": "кваліфікований майстер",
+      "meaning": "a worker trained in specialist repairs",
+      "example": "We needed a skilled technician to identify the fault."
+    },
+    {
+      "expression": "computer skills",
+      "meaning": "the ability to use digital tools",
+      "translation": "комп’ютерні навички",
+      "example": "I learnt a lot about computer skills when applying for my first job."
+    },
+    {
+      "expression": "to reset the settings",
+      "translation": "скинути налаштування",
+      "meaning": "to return options to their original values",
+      "example": "The assistant showed me how to reset the settings."
+    },
+    {
+      "expression": "under warranty",
+      "translation": "на гарантії",
+      "meaning": "covered by a promise to repair certain faults",
+      "example": "Luckily the machine was still under warranty."
+    },
+    {
+      "expression": "an unexpected expense",
+      "translation": "непередбачена витрата",
+      "meaning": "a cost you had not planned for",
+      "example": "A broken laptop was an unexpected expense."
+    },
+    {
+      "expression": "after-sales service",
+      "translation": "післяпродажне обслуговування",
+      "meaning": "help available following a purchase",
+      "example": "I chose the shop for its after-sales service."
+    },
+    {
+      "expression": "to track down a part",
+      "translation": "розшукати деталь",
+      "meaning": "to find a component that is hard to obtain",
+      "example": "It took days to track down a part for our old fridge."
+    },
+    {
+      "expression": "a handy feature",
+      "translation": "зручна функція",
+      "meaning": "a particularly useful function",
+      "example": "Voice control is a handy feature when I'm cooking."
+    },
+    {
+      "expression": "a repair bill",
+      "translation": "рахунок за ремонт",
+      "meaning": "the amount charged for fixing something",
+      "example": "We received a repair bill for fifty euros."
+    },
+    {
+      "expression": "a system crash",
+      "translation": "аварійне завершення роботи системи",
+      "meaning": "a sudden failure that stops a computer working",
+      "example": "I lost a paragraph after a system crash."
+    },
+    {
+      "expression": "as good as new",
+      "translation": "як новенький",
+      "meaning": "in excellent condition after repair",
+      "example": "The table looked as good as new afterwards."
+    },
+    {
+      "expression": "to cut back on spending",
+      "translation": "скоротити витрати",
+      "meaning": "to spend less than before",
+      "example": "I started cooking at home to cut back on spending."
+    },
+    {
+      "expression": "to restart a device",
+      "translation": "перезавантажити пристрій",
+      "meaning": "to switch equipment off and back on",
+      "example": "I learnt how to restart a device without losing my settings."
+    },
+    {
+      "expression": "a built-in feature",
+      "translation": "вбудована функція",
+      "meaning": "a function already included in a product",
+      "example": "The timer is a built-in feature."
+    },
+    {
+      "expression": "a sluggish laptop",
+      "meaning": "a computer that responds slowly",
+      "translation": "повільний ноутбук",
+      "example": "I replaced my sluggish laptop before starting university."
+    },
+    {
+      "expression": "to handle a complaint",
+      "translation": "розглянути скаргу",
+      "meaning": "to deal with a dissatisfied customer",
+      "example": "She knew how to handle a complaint calmly."
+    },
+    {
+      "expression": "to make ends meet",
+      "translation": "зводити кінці з кінцями",
+      "meaning": "to cover basic living costs",
+      "example": "Some students work weekends to make ends meet."
+    },
+    {
+      "expression": "a replacement part",
+      "translation": "запасна деталь",
+      "meaning": "a new component fitted in place of a damaged one",
+      "example": "The washing machine just needed a replacement part."
+    },
+    {
+      "expression": "wear and tear",
+      "translation": "природний знос",
+      "meaning": "gradual damage caused by ordinary use",
+      "example": "The marks were just normal wear and tear."
+    },
+    {
+      "expression": "cost-effective",
+      "translation": "економічно доцільний",
+      "meaning": "giving good results for the money spent",
+      "example": "Repairing it was more cost-effective than replacing it."
+    },
+    {
+      "expression": "a compatibility issue",
+      "translation": "проблема сумісності",
+      "meaning": "a problem caused by two things not working together",
+      "example": "My old printer had a compatibility issue with the laptop."
+    },
+    {
+      "expression": "user-friendly",
+      "translation": "зручний у користуванні",
+      "meaning": "easy to understand and operate",
+      "example": "The controls are surprisingly user-friendly."
+    },
+    {
+      "expression": "to put money aside",
+      "translation": "відкладати гроші",
+      "meaning": "to reserve money for later",
+      "example": "I try to put money aside as soon as I get paid."
+    },
+    {
+      "expression": "a quick turnaround",
+      "translation": "швидке виконання роботи",
+      "meaning": "a short time between receiving and completing a job",
+      "example": "The shop promised a quick turnaround on the repair."
+    },
+    {
+      "expression": "a goodwill gesture",
+      "translation": "жест доброї волі",
+      "meaning": "something offered voluntarily to restore trust",
+      "example": "They offered free delivery as a goodwill gesture."
+    },
+    {
+      "expression": "to pick up where I left off on another device",
+      "meaning": "to continue the same task on another device without starting again",
+      "translation": "продовжувати роботу на іншому пристрої з того місця, де зупинився",
+      "example": "Cloud storage lets me pick up where I left off on another device."
+    },
+    {
+      "expression": "a short-term solution",
+      "translation": "короткострокове рішення",
+      "meaning": "a way to deal with something for a limited time",
+      "example": "Borrowing a charger was only a short-term solution."
+    },
+    {
+      "expression": "a temporary fix",
+      "translation": "тимчасове вирішення проблеми",
+      "meaning": "a solution that works for a limited time",
+      "example": "The tape was only a temporary fix."
+    },
+    {
+      "expression": "worth every penny",
+      "translation": "вартий кожної витраченої копійки",
+      "meaning": "fully deserving the money spent",
+      "example": "The course was expensive but worth every penny."
+    },
+    {
+      "expression": "to pinpoint the cause",
+      "translation": "точно визначити причину",
+      "meaning": "to identify the exact source of a problem",
+      "example": "It took a technician an hour to pinpoint the cause."
+    },
+    {
+      "expression": "a recurring fault",
+      "translation": "повторювана несправність",
+      "meaning": "a problem that keeps coming back",
+      "example": "The technician confirmed it was a recurring fault."
+    },
+    {
+      "expression": "to become obsolete",
+      "translation": "застаріти",
+      "meaning": "to stop being useful because newer options exist",
+      "example": "I worry that expensive gadgets will soon start to become obsolete."
+    },
+    {
+      "expression": "to exceed expectations",
+      "translation": "перевершити очікування",
+      "meaning": "to do better than anticipated",
+      "example": "Good service can still manage to exceed expectations."
+    },
+    {
+      "expression": "a design flaw",
+      "translation": "недолік конструкції",
+      "meaning": "a problem in the way something was designed",
+      "example": "The awkward button placement is a design flaw."
+    },
+    {
+      "expression": "beyond repair",
+      "translation": "такий, що не підлягає ремонту",
+      "meaning": "too damaged to be fixed",
+      "example": "I thought the screen was beyond repair."
+    },
+    {
+      "expression": "a false economy",
+      "translation": "оманлива економія",
+      "meaning": "a saving that leads to greater costs later",
+      "example": "Buying the cheapest part turned out to be a false economy."
+    },
+    {
+      "expression": "a shoestring budget",
+      "translation": "дуже скромний бюджет",
+      "meaning": "very little money available to spend",
+      "example": "We planned the outing on a shoestring budget."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      3,
+      21,
+      11,
+      9,
+      7,
+      17,
+      14,
+      13,
+      22,
+      18,
+      12,
+      8,
+      19,
+      16,
+      1,
+      2,
+      0,
+      6,
+      5,
+      4
+    ],
+    "5.5": [
+      28,
+      10,
+      15,
+      38,
+      29,
+      17,
+      31,
+      25,
+      20,
+      26,
+      30,
+      4,
+      33,
+      5,
+      32,
+      16,
+      3,
+      2,
+      23,
+      39
+    ],
+    "6.0": [
+      6,
+      31,
+      7,
+      34,
+      18,
+      9,
+      41,
+      35,
+      43,
+      29,
+      28,
+      8,
+      19,
+      30,
+      40,
+      27,
+      15,
+      24,
+      42,
+      23
+    ],
+    "6.5": [
+      13,
+      11,
+      43,
+      21,
+      26,
+      37,
+      22,
+      32,
+      14,
+      27,
+      20,
+      33,
+      40,
+      12,
+      24,
+      41,
+      36,
+      39,
+      38,
+      42
+    ],
+    "7.0": [
+      52,
+      50,
+      22,
+      54,
+      47,
+      18,
+      44,
+      19,
+      49,
+      17,
+      23,
+      55,
+      26,
+      21,
+      16,
+      27,
+      53,
+      48,
+      25,
+      45
+    ],
+    "7.5": [
+      40,
+      36,
+      45,
+      48,
+      37,
+      29,
+      58,
+      46,
+      33,
+      31,
+      30,
+      32,
+      56,
+      57,
+      41,
+      28,
+      51,
+      49,
+      59,
+      44
+    ],
+    "8.0": [
+      52,
+      64,
+      46,
+      63,
+      32,
+      60,
+      38,
+      39,
+      44,
+      29,
+      61,
+      42,
+      62,
+      28,
+      34,
+      53,
+      35,
+      33,
+      50,
+      43
+    ],
+    "8.5": [
+      31,
+      38,
+      69,
+      66,
+      40,
+      41,
+      54,
+      42,
+      47,
+      68,
+      30,
+      65,
+      45,
+      51,
+      55,
+      43,
+      60,
+      50,
+      67,
+      39
+    ],
+    "9.0": [
+      52,
+      63,
+      68,
+      62,
+      54,
+      55,
+      48,
+      66,
+      67,
+      53,
+      61,
+      58,
+      59,
+      57,
+      56,
+      49,
+      64,
+      69,
+      70,
+      71
+    ]
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "plant care",
+      "meaning": "looking after plants so they stay healthy",
+      "translation": "догляд за рослинами",
+      "example": "I learnt a lot about plant care after my first fern wilted."
+    },
+    {
+      "expression": "to keep a plant healthy by adjusting its care through the year",
+      "meaning": "to vary care across seasons to keep a plant in good condition",
+      "translation": "підтримувати здоров’я рослини, змінюючи догляд протягом року",
+      "example": "I keep a plant healthy by adjusting its care through the year by watering less often in winter."
+    },
+    {
+      "expression": "to talk about seasonal blooms",
+      "meaning": "to discuss seasonal blooms with someone",
+      "translation": "говорити про сезонне цвітіння",
+      "example": "We ended up talking about seasonal blooms during a spring garden visit."
+    },
+    {
+      "expression": "to smell flowers in spring",
+      "meaning": "to notice the scent of flowers during spring",
+      "translation": "вдихати аромат квітів навесні",
+      "example": "I smell flowers in spring on my walk through the garden."
+    },
+    {
+      "expression": "to hear about houseplants",
+      "meaning": "to be told about houseplants",
+      "translation": "почути про кімнатні рослини",
+      "example": "I heard quite a bit about houseplants when I moved into my flat."
+    },
+    {
+      "expression": "to look after plants while someone is away",
+      "meaning": "to care for another person's plants during their absence",
+      "translation": "доглядати за рослинами під час чиєїсь відсутності",
+      "example": "I'm happy to look after plants while someone is away, provided they leave me watering instructions."
+    },
+    {
+      "expression": "to take a closer look at indoor growing",
+      "meaning": "to examine indoor growing in more detail",
+      "translation": "уважніше розглянути вирощування рослин у приміщенні",
+      "example": "I took a closer look at indoor growing while growing basil on my windowsill."
+    },
+    {
+      "expression": "to choose cut flowers grown in season",
+      "meaning": "to choose cut flowers at their natural time of year",
+      "translation": "обирати сезонні зрізані квіти",
+      "example": "I choose cut flowers grown in season when they're available at the market."
+    },
+    {
+      "expression": "to find out more about cut flowers",
+      "meaning": "to get more information about cut flowers",
+      "translation": "дізнатися більше про зрізані квіти",
+      "example": "I found out more about cut flowers when choosing a birthday gift."
+    },
+    {
+      "expression": "to visit a flower shop",
+      "meaning": "to go to a shop that sells flowers",
+      "translation": "відвідувати квітковий магазин",
+      "example": "I visit a flower shop on the way to a birthday party."
+    },
+    {
+      "expression": "to repot a plant",
+      "meaning": "to transfer a plant to a larger container",
+      "translation": "пересаджувати рослину в більший горщик",
+      "example": "I repot a plant when roots begin growing through the bottom."
+    },
+    {
+      "expression": "to water a houseplant",
+      "meaning": "to give water to a plant that grows inside",
+      "translation": "поливати кімнатну рослину",
+      "example": "I water a houseplant when the soil feels dry."
+    },
+    {
+      "expression": "to check the soil before watering",
+      "meaning": "to see how moist the soil is before adding water",
+      "translation": "перевіряти ґрунт перед поливом",
+      "example": "I check the soil before watering instead of following a fixed schedule."
+    },
+    {
+      "expression": "to trim off dead leaves",
+      "meaning": "to take dead or dried leaves off a plant",
+      "translation": "прибирати сухе листя",
+      "example": "I trim off dead leaves with a clean pair of scissors."
+    },
+    {
+      "expression": "to pick a plant for my room",
+      "meaning": "to select a plant for a room where you live",
+      "translation": "вибирати рослину для своєї кімнати",
+      "example": "I pick a plant for my room that can cope with a little shade."
+    },
+    {
+      "expression": "to pick out flowers for a friend",
+      "meaning": "to purchase flowers to give to a friend",
+      "translation": "купувати квіти другові",
+      "example": "I pick out flowers for a friend on their birthday."
+    },
+    {
+      "expression": "to move a pot into the light",
+      "meaning": "to place a potted plant where it gets more light",
+      "translation": "переставляти горщик ближче до світла",
+      "example": "I move a pot into the light if the stems start leaning."
+    },
+    {
+      "expression": "to arrange cut flowers in a vase",
+      "meaning": "to place cut flowers in a container of water",
+      "translation": "ставити квіти у вазу",
+      "example": "I arrange cut flowers in a vase on the kitchen table."
+    },
+    {
+      "expression": "to recognise the signs of too much water",
+      "meaning": "to recognise that a plant has received too much water",
+      "translation": "розпізнавати ознаки надмірного поливу",
+      "example": "I recognise the signs of too much water when the leaves turn yellow despite wet soil."
+    },
+    {
+      "expression": "to find out which plants thrive in shade",
+      "meaning": "to discover which plants grow well with little direct sun",
+      "translation": "дізнаватися, які рослини люблять затінок",
+      "example": "I find out which plants thrive in shade before buying anything for the hallway."
+    },
+    {
+      "expression": "to choose flowers that last well",
+      "meaning": "to select cut flowers that stay fresh for a long time",
+      "translation": "вибирати квіти, що довго стоять",
+      "example": "I choose flowers that last well when taking a bouquet on the train."
+    },
+    {
+      "expression": "to raise a plant from seed",
+      "meaning": "to start a plant by planting a seed",
+      "translation": "вирощувати рослину з насіння",
+      "example": "I like to raise a plant from seed so I can watch every stage."
+    },
+    {
+      "expression": "to notice how different flowers change the feel of a room",
+      "meaning": "to recognise how different flowers affect a room's atmosphere",
+      "translation": "помічати, як різні квіти змінюють атмосферу кімнати",
+      "example": "I notice how different flowers change the feel of a room when I move a bright bouquet into the hall."
+    },
+    {
+      "expression": "to keep a potted plant on the sill",
+      "meaning": "to grow or display a plant beside a window",
+      "translation": "тримати рослину на підвіконні",
+      "example": "I keep a potted plant on the sill because it gets morning light."
+    },
+    {
+      "expression": "to learn which plants prefer shade",
+      "meaning": "to discover which plants grow well with little direct sun",
+      "translation": "дізнаватися, які рослини люблять затінок",
+      "example": "I learn which plants prefer shade before buying anything for the hallway."
+    },
+    {
+      "expression": "to spot signs of overwatering",
+      "meaning": "to recognise that a plant has received too much water",
+      "translation": "розпізнавати ознаки надмірного поливу",
+      "example": "I spot signs of overwatering when the leaves turn yellow despite wet soil."
+    },
+    {
+      "expression": "to buy flowers for a friend",
+      "meaning": "to purchase flowers to give to a friend",
+      "translation": "купувати квіти другові",
+      "example": "I buy flowers for a friend on their birthday."
+    },
+    {
+      "expression": "to choose long-lasting cut flowers",
+      "meaning": "to select cut flowers that stay fresh for a long time",
+      "translation": "вибирати квіти, що довго стоять",
+      "example": "I choose long-lasting cut flowers when taking a bouquet on the train."
+    },
+    {
+      "expression": "to grow something that suits the conditions indoors",
+      "meaning": "to grow a plant that can thrive inside your home",
+      "translation": "вирощувати рослину, якій підходять кімнатні умови",
+      "example": "I grow something that suits the conditions indoors because my flat gets very little direct sun."
+    },
+    {
+      "expression": "to shift a pot towards the light",
+      "meaning": "to place a potted plant where it gets more light",
+      "translation": "переставляти горщик ближче до світла",
+      "example": "I shift a pot towards the light if the stems start leaning."
+    },
+    {
+      "expression": "to remove dry leaves",
+      "meaning": "to take dead or dried leaves off a plant",
+      "translation": "прибирати сухе листя",
+      "example": "I remove dry leaves with a clean pair of scissors."
+    },
+    {
+      "expression": "to feel the soil before watering",
+      "meaning": "to see how moist the soil is before adding water",
+      "translation": "перевіряти ґрунт перед поливом",
+      "example": "I feel the soil before watering instead of following a fixed schedule."
+    },
+    {
+      "expression": "to grow a plant from seed",
+      "meaning": "to start a plant by planting a seed",
+      "translation": "вирощувати рослину з насіння",
+      "example": "I like to grow a plant from seed so I can watch every stage."
+    },
+    {
+      "expression": "to select a plant for my bedroom",
+      "meaning": "to select a plant for a room where you live",
+      "translation": "вибирати рослину для своєї кімнати",
+      "example": "I select a plant for my bedroom that can cope with a little shade."
+    },
+    {
+      "expression": "to give a houseplant some water",
+      "meaning": "to give water to a plant that grows inside",
+      "translation": "поливати кімнатну рослину",
+      "example": "I give a houseplant some water when the soil feels dry."
+    },
+    {
+      "expression": "to move a plant into a bigger pot",
+      "meaning": "to transfer a plant to a larger container",
+      "translation": "пересаджувати рослину в більший горщик",
+      "example": "I move a plant into a bigger pot when roots begin growing through the bottom."
+    },
+    {
+      "expression": "to keep a plant on the windowsill",
+      "meaning": "to grow or display a plant beside a window",
+      "translation": "тримати рослину на підвіконні",
+      "example": "I keep a plant on the windowsill because it gets morning light."
+    },
+    {
+      "expression": "to call in at the florist's",
+      "meaning": "to go to a shop that sells flowers",
+      "translation": "відвідувати квітковий магазин",
+      "example": "I call in at the florist's on the way to a birthday party."
+    },
+    {
+      "expression": "to put flowers in a vase",
+      "meaning": "to place cut flowers in a container of water",
+      "translation": "ставити квіти у вазу",
+      "example": "I put flowers in a vase on the kitchen table."
+    },
+    {
+      "expression": "to enjoy the scent of spring flowers",
+      "meaning": "to notice the scent of flowers during spring",
+      "translation": "вдихати аромат квітів навесні",
+      "example": "I enjoy the scent of spring flowers on my walk through the garden."
+    },
+    {
+      "expression": "seasonal blooms",
+      "meaning": "flowers that appear at a particular time of year",
+      "translation": "сезонне цвітіння",
+      "example": "I brought up seasonal blooms during a spring garden visit."
+    },
+    {
+      "expression": "houseplants",
+      "meaning": "plants grown inside the home",
+      "translation": "кімнатні рослини",
+      "example": "I started thinking about houseplants when I moved into my flat."
+    },
+    {
+      "expression": "indoor growing",
+      "meaning": "raising plants inside a building",
+      "translation": "вирощування рослин у приміщенні",
+      "example": "I finally gave some thought to indoor growing while growing basil on my windowsill."
+    },
+    {
+      "expression": "cut flowers",
+      "meaning": "flowers removed from the plant for display",
+      "translation": "зрізані квіти",
+      "example": "I realised how little I knew about cut flowers when choosing a birthday gift."
+    },
+    {
+      "expression": "to take a cutting",
+      "meaning": "to remove part of a plant to grow a new one",
+      "translation": "зрізати живець",
+      "example": "I took a cutting from my aunt's mint plant and put it in a glass of water."
+    },
+    {
+      "expression": "to come into bloom",
+      "meaning": "to start producing open flowers",
+      "translation": "розквітати",
+      "example": "The cherry trees outside my flat came into bloom earlier than usual this year."
+    },
+    {
+      "expression": "to have green fingers",
+      "meaning": "to be naturally good at growing plants",
+      "translation": "мати хист до вирощування рослин",
+      "example": "My mum has green fingers and can bring an almost dead fern back to life."
+    },
+    {
+      "expression": "to perk up",
+      "meaning": "to look healthier again after drooping",
+      "translation": "ожити й посвіжішати",
+      "example": "My basil perks up within an hour of being watered."
+    },
+    {
+      "expression": "to steer the conversation towards seasonal blooms",
+      "meaning": "to guide a discussion towards seasonal blooms deliberately",
+      "translation": "перевести розмову на сезонне цвітіння",
+      "example": "I steered the conversation towards seasonal blooms during a spring garden visit."
+    },
+    {
+      "expression": "to be my strong suit",
+      "meaning": "to be something you do particularly well",
+      "translation": "бути моєю сильною стороною",
+      "example": "I wouldn't say keeping orchids alive is my strong suit."
+    },
+    {
+      "expression": "to question my assumptions about cut flowers",
+      "meaning": "to check whether my existing beliefs about cut flowers are sound",
+      "translation": "поставити під сумнів власні уявлення про зрізані квіти",
+      "example": "I started to question my assumptions about cut flowers when choosing a birthday gift."
+    },
+    {
+      "expression": "to touch on houseplants",
+      "meaning": "to mention houseplants briefly in conversation",
+      "translation": "побіжно згадати про кімнатні рослини",
+      "example": "We touched on houseplants when I moved into my flat."
+    },
+    {
+      "expression": "to take the guesswork out of keeping orchids alive",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of keeping orchids alive."
+    },
+    {
+      "expression": "to trade views on plant care",
+      "meaning": "to exchange opinions about plant care",
+      "translation": "обмінятися думками про догляд за рослинами",
+      "example": "A friend and I traded views on plant care after my first fern wilted."
+    },
+    {
+      "expression": "to go off on a tangent about houseplants",
+      "meaning": "to leave the main subject and start talking about houseplants",
+      "translation": "відхилитися від теми й заговорити про кімнатні рослини",
+      "example": "I went off on a tangent about houseplants when I moved into my flat."
+    },
+    {
+      "expression": "low-maintenance",
+      "meaning": "needing little attention",
+      "translation": "невибагливий у догляді",
+      "example": "I prefer low-maintenance plants because I travel a lot."
+    },
+    {
+      "expression": "a cutting",
+      "meaning": "a piece of a plant used to grow another one",
+      "translation": "живець",
+      "example": "I grew this mint from a cutting."
+    },
+    {
+      "expression": "to wilt",
+      "meaning": "to become limp through heat or lack of water",
+      "translation": "в’янути",
+      "example": "My roses wilt in the afternoon sun."
+    },
+    {
+      "expression": "to tell the whole story",
+      "meaning": "to give a complete account of a situation",
+      "translation": "розкрити всю суть справи",
+      "example": "That doesn't tell the whole story, though. What mattered was that the leaves were turning yellow."
+    },
+    {
+      "expression": "to get a fresh perspective on seasonal blooms",
+      "meaning": "to see seasonal blooms from a different point of view",
+      "translation": "по-новому поглянути на сезонне цвітіння",
+      "example": "I got a fresh perspective on seasonal blooms during a spring garden visit."
+    },
+    {
+      "expression": "to take a while to sink in",
+      "meaning": "to take time to be fully understood",
+      "translation": "потребувати часу для усвідомлення",
+      "example": "It took a while to sink in that the leaves were turning yellow."
+    },
+    {
+      "expression": "to be up for looking after a neighbour's plants",
+      "meaning": "to be willing to try something",
+      "translation": "бути не проти доглядати за рослинами сусіда",
+      "example": "I'd definitely be up for looking after a neighbour's plants again."
+    },
+    {
+      "expression": "to be a breeze",
+      "meaning": "to require very little effort",
+      "translation": "даватися дуже легко",
+      "example": "I thought keeping orchids alive would be a breeze. I was wrong."
+    },
+    {
+      "expression": "to be on the fence about looking after a neighbour's plants",
+      "meaning": "to have no firm opinion either way",
+      "translation": "ще не вирішити, чи варто доглядати за рослинами сусіда",
+      "example": "I'm still on the fence about looking after a neighbour's plants."
+    },
+    {
+      "expression": "to see eye to eye on indoor growing",
+      "meaning": "to agree with someone about indoor growing",
+      "translation": "мати однакові погляди на вирощування рослин у приміщенні",
+      "example": "We discovered we didn't quite see eye to eye on indoor growing while growing basil on my windowsill."
+    },
+    {
+      "expression": "in a nutshell",
+      "meaning": "in a short summary",
+      "translation": "у двох словах",
+      "example": "In a nutshell, the leaves were turning yellow."
+    },
+    {
+      "expression": "to swap stories about indoor growing",
+      "meaning": "to share personal experiences of indoor growing",
+      "translation": "обмінятися історіями про вирощування рослин у приміщенні",
+      "example": "We swapped stories about indoor growing while growing basil on my windowsill."
+    },
+    {
+      "expression": "to plant-sit for a friend",
+      "meaning": "to care for another person's plants during their absence",
+      "translation": "доглядати за рослинами під час чиєїсь відсутності",
+      "example": "I plant-sit for a friend when my neighbour goes away."
+    },
+    {
+      "expression": "to buy locally seasonal cut flowers",
+      "meaning": "to choose cut flowers at their natural time of year",
+      "translation": "обирати сезонні зрізані квіти",
+      "example": "I buy locally seasonal cut flowers when they're available at the market."
+    },
+    {
+      "expression": "to see how flowers alter a room's atmosphere",
+      "meaning": "to recognise how different flowers affect a room's atmosphere",
+      "translation": "помічати, як різні квіти змінюють атмосферу кімнати",
+      "example": "I see how flowers alter a room's atmosphere when I move a bright bouquet into the hall."
+    },
+    {
+      "expression": "to choose plants suited to indoor conditions",
+      "meaning": "to grow a plant that can thrive inside your home",
+      "translation": "вирощувати рослину, якій підходять кімнатні умови",
+      "example": "I choose plants suited to indoor conditions because my flat gets very little direct sun."
+    },
+    {
+      "expression": "to adapt plant care to the changing seasons",
+      "meaning": "to vary care across seasons to keep a plant in good condition",
+      "translation": "підтримувати здоров’я рослини, змінюючи догляд протягом року",
+      "example": "I adapt plant care to the changing seasons by watering less often in winter."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      14,
+      8,
+      24,
+      36,
+      4,
+      30,
+      18,
+      2,
+      16,
+      34,
+      28,
+      38,
+      0,
+      12,
+      26,
+      22,
+      10,
+      32,
+      6,
+      20
+    ],
+    "5.5": [
+      12,
+      9,
+      41,
+      0,
+      3,
+      40,
+      17,
+      5,
+      15,
+      11,
+      18,
+      27,
+      21,
+      6,
+      33,
+      24,
+      35,
+      23,
+      29,
+      30
+    ],
+    "6.0": [
+      7,
+      8,
+      20,
+      25,
+      39,
+      1,
+      2,
+      32,
+      14,
+      13,
+      17,
+      5,
+      26,
+      23,
+      29,
+      35,
+      11,
+      37,
+      19,
+      31
+    ],
+    "6.5": [
+      16,
+      27,
+      21,
+      4,
+      1,
+      28,
+      33,
+      9,
+      43,
+      34,
+      3,
+      31,
+      15,
+      13,
+      25,
+      42,
+      19,
+      22,
+      7,
+      10
+    ],
+    "7.0": [
+      56,
+      40,
+      43,
+      24,
+      42,
+      22,
+      41,
+      54,
+      64,
+      49,
+      50,
+      53,
+      55,
+      58,
+      26,
+      28,
+      57,
+      20,
+      47,
+      18
+    ],
+    "7.5": [
+      56,
+      61,
+      50,
+      21,
+      54,
+      57,
+      29,
+      46,
+      43,
+      42,
+      67,
+      15,
+      48,
+      70,
+      51,
+      13,
+      17,
+      19,
+      23,
+      35
+    ],
+    "8.0": [
+      23,
+      25,
+      54,
+      49,
+      45,
+      31,
+      27,
+      55,
+      15,
+      60,
+      33,
+      39,
+      52,
+      21,
+      66,
+      51,
+      37,
+      69,
+      58,
+      17
+    ],
+    "8.5": [
+      58,
+      48,
+      61,
+      59,
+      44,
+      31,
+      64,
+      29,
+      56,
+      71,
+      13,
+      62,
+      47,
+      60,
+      66,
+      52,
+      33,
+      53,
+      68,
+      67
+    ],
+    "9.0": [
+      70,
+      50,
+      47,
+      53,
+      57,
+      19,
+      71,
+      69,
+      65,
+      68,
+      49,
+      59,
+      27,
+      63,
+      55,
+      35,
+      46,
+      44,
+      45,
+      25
+    ]
+  }
+}

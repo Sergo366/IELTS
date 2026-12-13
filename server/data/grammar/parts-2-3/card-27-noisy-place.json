@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to find a quiet table at a concert once.",
+      "translation": "Мені якось випала нагода знайти тихий столик на концерті."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to explore the area on foot.",
+      "translation": "Я часто замислювався, як це — оглянути район пішки."
+    },
+    {
+      "example": "I’ve always wanted to know how to pick a quieter spot.",
+      "translation": "Я завжди хотів знати, як вибрати тихіше місце."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "The band started playing right beside our table.",
+      "translation": "Гурт почав грати просто біля нашого столика."
+    },
+    {
+      "example": "We moved outside to talk.",
+      "translation": "Ми вийшли надвір поговорити."
+    },
+    {
+      "example": "That day I learnt how to keep the volume down.",
+      "translation": "Того дня я дізнався, як не вмикати звук надто голосно."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think constant noise makes conversation difficult.",
+      "translation": "Я думаю, що через постійний шум важко розмовляти."
+    },
+    {
+      "example": "I believe children need places to play freely.",
+      "translation": "Я вважаю, що дітям потрібні місця для вільної гри."
+    },
+    {
+      "example": "I think it helps to keep the volume down.",
+      "translation": "Думаю, корисно не вмикати звук надто голосно."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to pick a quieter spot.",
+      "translation": "Трохи попрактикувавшись, можна навчитися вибрати тихіше місце."
+    },
+    {
+      "example": "You can always ask someone to help you find a quiet table at a concert.",
+      "translation": "Завжди можна попросити когось допомогти знайти тихий столик на концерті."
+    },
+    {
+      "example": "A good example can show people how to find somewhere to sit.",
+      "translation": "Вдалий приклад може показати людям, як знайти місце, де можна сісти."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because the band started playing right beside our table.",
+      "translation": "Я пам’ятаю той день, бо гурт почав грати просто біля нашого столика."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day we moved outside to talk.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли ми вийшли надвір поговорити."
+    },
+    {
+      "example": "I say that because constant noise makes conversation difficult.",
+      "translation": "Я кажу так, тому що через постійний шум важко розмовляти."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time the band started playing right beside our table when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як гурт почав грати просто біля нашого столика, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to keep the volume down.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як не вмикати звук надто голосно."
+    },
+    {
+      "example": "I was trying to pick a quieter spot when my friend called.",
+      "translation": "Я саме намагався вибрати тихіше місце, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to find a quiet table at a concert, I’ll take it.",
+      "translation": "Якщо мені випаде нагода знайти тихий столик на концерті, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to pick a quieter spot, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як вибрати тихіше місце, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to visit on a weekday.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо завітати в будній день."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind visiting crowded venues now and then.",
+      "translation": "Я не проти час від часу відвідувати багатолюдні заклади."
+    },
+    {
+      "example": "I don’t mind helping a friend keep the volume down.",
+      "translation": "Я не проти допомогти другові не вмикати звук надто голосно."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to pick a quieter spot.",
+      "translation": "Я не проти, коли мене запитують, як я навчився вибрати тихіше місце."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to pick a quieter spot.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як вибрати тихіше місце."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to find a quiet table at a concert.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби знайти тихий столик на концерті."
+    },
+    {
+      "example": "We asked around to find out how to keep the volume down.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як не вмикати звук надто голосно."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to find somewhere to sit first.",
+      "translation": "Думаю, початківцям слід спершу навчитися знайти місце, де можна сісти."
+    },
+    {
+      "example": "People should have a chance to visit crowded venues.",
+      "translation": "Люди повинні мати можливість відвідувати багатолюдні заклади."
+    },
+    {
+      "example": "I think people should be encouraged to keep the volume down.",
+      "translation": "Я вважаю, що варто заохочувати людей не вмикати звук надто голосно."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about finding a quiet table at a concert for a while.",
+      "translation": "Я вже певний час подумую про те, щоб знайти тихий столик на концерті."
+    },
+    {
+      "example": "We’ve been learning how to pick a quieter spot together.",
+      "translation": "Останнім часом ми разом учимося вибрати тихіше місце."
+    },
+    {
+      "example": "People have been asking how to keep the volume down.",
+      "translation": "Останнім часом люди запитують, як не вмикати звук надто голосно."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to pick a quieter spot.",
+      "translation": "Вона показала мені, як вибрати тихіше місце."
+    },
+    {
+      "example": "I’m still figuring out how to find somewhere to sit.",
+      "translation": "Я досі з’ясовую, як знайти місце, де можна сісти."
+    },
+    {
+      "example": "I asked a friend how to keep the volume down.",
+      "translation": "Я запитав друга, як не вмикати звук надто голосно."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d find a quiet table at a concert.",
+      "translation": "Якби мені випала нагода, я б спробував знайти тихий столик на концерті."
+    },
+    {
+      "example": "I’d find it easier to pick a quieter spot if I had some guidance.",
+      "translation": "Мені було б легше вибрати тихіше місце, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to keep the volume down.",
+      "translation": "На їхньому місці я б спробував не вмикати звук надто голосно."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Visiting crowded venues takes time.",
+      "translation": "Щоб відвідувати багатолюдні заклади, потрібен час."
+    },
+    {
+      "example": "Keeping the volume down is a good starting point.",
+      "translation": "Для початку добре було б не вмикати звук надто голосно."
+    },
+    {
+      "example": "Learning to pick a quieter spot can make a real difference.",
+      "translation": "Уміння вибрати тихіше місце може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When the band started playing right beside our table, I was genuinely surprised.",
+      "translation": "Коли гурт почав грати просто біля нашого столика, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when we moved outside to talk.",
+      "translation": "Я пам’ятаю свої відчуття, коли ми вийшли надвір поговорити."
+    },
+    {
+      "example": "When I got the chance to find a quiet table at a concert, I took it.",
+      "translation": "Коли мені випала нагода знайти тихий столик на концерті, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Noise levels are usually monitored during concerts.",
+      "translation": "Рівень шуму зазвичай контролюють під час концертів."
+    },
+    {
+      "example": "In some places, people are encouraged to keep the volume down.",
+      "translation": "Подекуди людей заохочують не вмикати звук надто голосно."
+    },
+    {
+      "example": "In our group, time is set aside to keep the volume down.",
+      "translation": "У нашій групі виділяють час на те, щоб не вмикати звук надто голосно."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to find a quiet table at a concert before that day.",
+      "translation": "До того дня я ніколи не пробував знайти тихий столик на концерті."
+    },
+    {
+      "example": "By then, we’d already decided to visit on a weekday.",
+      "translation": "На той час ми вже вирішили завітати в будній день."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to find somewhere to sit.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко знайти місце, де можна сісти."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to find a quiet table at a concert.",
+      "translation": "Я знаю людину, якій вдалося знайти тихий столик на концерті."
+    },
+    {
+      "example": "The person who taught me to pick a quieter spot was incredibly patient.",
+      "translation": "Людина, яка навчила мене вибрати тихіше місце, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to keep the volume down.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння не вмикати звук надто голосно."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "The band started playing right beside our table, which took me by surprise.",
+      "translation": "Гурт почав грати просто біля нашого столика, що мене здивувало."
+    },
+    {
+      "example": "We moved outside to talk, which I still remember clearly.",
+      "translation": "Ми вийшли надвір поговорити, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to explore the area on foot, which was new to me.",
+      "translation": "Мені випала нагода оглянути район пішки, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to pick a quieter spot.",
+      "translation": "Я надто хвилювався, щоб запитати, як вибрати тихіше місце."
+    },
+    {
+      "example": "We were lucky enough to find a quiet table at a concert.",
+      "translation": "Нам пощастило знайти тихий столик на концерті."
+    },
+    {
+      "example": "Some people are too busy to visit crowded venues regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно відвідувати багатолюдні заклади."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to find a quiet table at a concert.",
+      "translation": "Якби я мав більше часу, то спробував би знайти тихий столик на концерті."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to find somewhere to sit.",
+      "translation": "Я почувався б упевненіше, якби знав, як знайти місце, де можна сісти."
+    },
+    {
+      "example": "If someone had offered to show me how to keep the volume down, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як не вмикати звук надто голосно, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to pick a quieter spot earlier.",
+      "translation": "Шкода, що я раніше не навчився вибрати тихіше місце."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to explore the area on foot.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою оглянути район пішки."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to visit crowded venues.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб відвідувати багатолюдні заклади."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment the band started playing right beside our table.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли гурт почав грати просто біля нашого столика."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to find a quiet table at a concert.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося знайти тихий столик на концерті."
+    },
+    {
+      "example": "Even though it takes effort to find somewhere to sit, I think it’s worth it.",
+      "translation": "Хоча для того, щоб знайти місце, де можна сісти, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to visit on a weekday.",
+      "translation": "Друг заохотив мене завітати в будній день."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to keep the volume down.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися не вмикати звук надто голосно."
+    },
+    {
+      "example": "I’d encourage others to learn how to pick a quieter spot.",
+      "translation": "Я б заохотив інших навчитися вибрати тихіше місце."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that constant noise makes conversation difficult.",
+      "translation": "Мені здається, що через постійний шум важко розмовляти."
+    },
+    {
+      "example": "From what I’ve seen, it appears that children need places to play freely.",
+      "translation": "З того, що я бачив, здається, що дітям потрібні місця для вільної гри."
+    },
+    {
+      "example": "It seems that more people are starting to visit crowded venues.",
+      "translation": "Схоже, дедалі більше людей починають відвідувати багатолюдні заклади."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you visit crowded venues, the easier it gets to pick a quieter spot.",
+      "translation": "Що частіше вдається відвідувати багатолюдні заклади, то легше вибрати тихіше місце."
+    },
+    {
+      "example": "The more time I spend learning to find somewhere to sit, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися знайти місце, де можна сісти, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to find somewhere to sit, the more independent they become.",
+      "translation": "Що раніше люди навчаються знайти місце, де можна сісти, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me find a quiet table at a concert.",
+      "translation": "Я міг би попросити когось допомогти мені знайти тихий столик на концерті."
+    },
+    {
+      "example": "With more practice, I might have learnt to pick a quieter spot sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б вибрати тихіше місце."
+    },
+    {
+      "example": "We could have given people more time to keep the volume down.",
+      "translation": "Ми могли б дати людям більше часу, щоб не вмикати звук надто голосно."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to find a quiet table at a concert unless I felt ready.",
+      "translation": "Я б не пробував знайти тихий столик на концерті, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to pick a quieter spot unless you know the basics.",
+      "translation": "Важко вибрати тихіше місце, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to visit crowded venues regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно відвідувати багатолюдні заклади."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to pick a quieter spot, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб вибрати тихіше місце, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to find a quiet table at a concert straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу знайти тихий столик на концерті, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to find somewhere to sit by watching, whereas others need practice.",
+      "translation": "Дехто вчиться знайти місце, де можна сісти зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to keep the volume down, but my plans changed.",
+      "translation": "Я збирався не вмикати звук надто голосно, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to visit on a weekday, but we ran out of time.",
+      "translation": "Ми збиралися завітати в будній день, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to keep the volume down, but someone beat me to it.",
+      "translation": "Я збирався запитати, як не вмикати звук надто голосно, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to pick a quieter spot, I’d still need help today.",
+      "translation": "Якби я не навчився вибрати тихіше місце, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to keep the volume down.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як не вмикати звук надто голосно."
+    },
+    {
+      "example": "If we’d spent more time learning to find somewhere to sit, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися знайти місце, де можна сісти, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to find a quiet table at a concert.",
+      "translation": "Пам’ятаю, що мені дали можливість знайти тихий столик на концерті."
+    },
+    {
+      "example": "I don’t recall having been taught how to find somewhere to sit.",
+      "translation": "Не пригадую, щоб мене вчили знайти місце, де можна сісти."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to visit on a weekday.",
+      "translation": "Я вдячний за те, що мав можливість завітати в будній день."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to find a quiet table at a concert.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість знайти тихий столик на концерті."
+    },
+    {
+      "example": "People shouldn’t be expected to pick a quieter spot without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть вибрати тихіше місце без допомоги."
+    },
+    {
+      "example": "People could be shown how to keep the volume down instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як не вмикати звук надто голосно, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that the band started playing right beside our table.",
+      "translation": "Мене здивувало саме те, що гурт почав грати просто біля нашого столика."
+    },
+    {
+      "example": "What I remember most clearly is that we moved outside to talk.",
+      "translation": "Найчіткіше я пам’ятаю те, що ми вийшли надвір поговорити."
+    },
+    {
+      "example": "What worries me is how difficult it can be to find somewhere to sit.",
+      "translation": "Мене турбує те, наскільки важко буває знайти місце, де можна сісти."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to pick a quieter spot, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було вибрати тихіше місце, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to visit crowded venues.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб відвідувати багатолюдні заклади."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to keep the volume down.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб не вмикати звук надто голосно."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to find a quiet table at a concert.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість знайти тихий столик на концерті."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to find somewhere to sit.",
+      "translation": "Лише згодом я зрозумів, чому було так складно знайти місце, де можна сісти."
+    },
+    {
+      "example": "Only later did it occur to me that constant noise makes conversation difficult.",
+      "translation": "Лише згодом мені спало на думку, що через постійний шум важко розмовляти."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to visit on a weekday.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб завітати в будній день."
+    },
+    {
+      "example": "Had someone shown me how to pick a quieter spot, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як вибрати тихіше місце, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to find a quiet table at a concert, we’d have taken it.",
+      "translation": "Якби нам дали нагоду знайти тихий столик на концерті, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say constant noise makes conversation difficult.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що через постійний шум важко розмовляти."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to pick a quieter spot at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися вибрати тихіше місце у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say children need places to play freely.",
+      "translation": "Якби довелося відповісти, я б сказав, що дітям потрібні місця для вільної гри."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to find a quiet table at a concert, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу знайти тихий столик на концерті, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy visiting crowded venues, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається відвідувати багатолюдні заклади, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to visit on a weekday, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу завітати в будній день, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to pick a quieter spot.",
+      "translation": "Вражає, як швидко люди можуть навчитися вибрати тихіше місце."
+    },
+    {
+      "example": "It became clear to me that children need places to play freely.",
+      "translation": "Мені стало зрозуміло, що дітям потрібні місця для вільної гри."
+    },
+    {
+      "example": "It’s clear from my experience that constant noise makes conversation difficult.",
+      "translation": "З мого досвіду очевидно, що через постійний шум важко розмовляти."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when the band started playing right beside our table that I understood what was happening.",
+      "translation": "Лише коли гурт почав грати просто біля нашого столика, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to find a quiet table at a concert.",
+      "translation": "Саме того дня я вперше отримав нагоду знайти тихий столик на концерті."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to keep the volume down.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було не вмикати звук надто голосно."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to pick a quieter spot.",
+      "translation": "Схоже, я недооцінив, наскільки важко вибрати тихіше місце."
+    },
+    {
+      "example": "More people appear to have started visiting crowded venues lately.",
+      "translation": "Здається, останнім часом більше людей почали відвідувати багатолюдні заклади."
+    },
+    {
+      "example": "We seem to have missed an opportunity to visit on a weekday.",
+      "translation": "Схоже, ми пропустили нагоду завітати в будній день."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to find somewhere to sit.",
+      "translation": "Мені треба було лише запитати когось, як знайти місце, де можна сісти."
+    },
+    {
+      "example": "All we had to do was find out whether we could find a quiet table at a concert.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми знайти тихий столик на концерті."
+    },
+    {
+      "example": "All they had to do was give us a chance to keep the volume down.",
+      "translation": "Їм треба було лише дати нам можливість не вмикати звук надто голосно."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to pick a quieter spot myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував вибрати тихіше місце, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that we moved outside to talk.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що ми вийшли надвір поговорити."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to keep the volume down.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо не вмикати звук надто голосно."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether noise levels are still monitored during concerts.",
+      "translation": "Не можу сказати напевно, чи рівень шуму досі контролюють під час концертів."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to explore the area on foot sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати оглянути район пішки."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to visit crowded venues regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно відвідувати багатолюдні заклади."
+    }
+  ]
+}

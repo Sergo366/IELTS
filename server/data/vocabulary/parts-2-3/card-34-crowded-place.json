@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a nearby café",
+      "translation": "кафе неподалік",
+      "meaning": "a café a short distance away",
+      "example": "We stopped at a nearby café for lunch."
+    },
+    {
+      "expression": "a bus fare",
+      "translation": "вартість проїзду автобусом",
+      "meaning": "the cost of a bus ride",
+      "example": "A single coffee costs more than a bus fare here."
+    },
+    {
+      "expression": "local produce",
+      "meaning": "fruit and vegetables grown nearby",
+      "translation": "місцеві продукти",
+      "example": "I learnt a lot about local produce when buying tomatoes."
+    },
+    {
+      "expression": "a busy street",
+      "translation": "жвава вулиця",
+      "meaning": "a road with plenty of activity",
+      "example": "Our hotel faced a busy street."
+    },
+    {
+      "expression": "to manage without a car",
+      "meaning": "to travel locally without using a private car",
+      "translation": "пересуватися без автомобіля",
+      "example": "I manage without a car because the tram runs late."
+    },
+    {
+      "expression": "to get there before the crowds",
+      "meaning": "to reach the market before it gets very busy",
+      "translation": "приходити раніше за основний потік покупців",
+      "example": "I get there before the crowds for the best choice of vegetables."
+    },
+    {
+      "expression": "the city centre",
+      "translation": "центр міста",
+      "meaning": "the main central area of a city",
+      "example": "I usually walk around the city centre."
+    },
+    {
+      "expression": "easy to reach",
+      "translation": "легкодоступний",
+      "meaning": "simple to get to",
+      "example": "It's easy to reach by bus."
+    },
+    {
+      "expression": "to explore a different district",
+      "meaning": "to visit and learn about an unfamiliar part of town",
+      "translation": "досліджувати інший район",
+      "example": "I explore a different district every month, usually on foot."
+    },
+    {
+      "expression": "to take a bus across town",
+      "meaning": "to travel from one part of a city to another by bus",
+      "translation": "їхати автобусом через місто",
+      "example": "I take a bus across town to reach my evening class."
+    },
+    {
+      "expression": "a rush-hour journey",
+      "translation": "поїздка в годину пік",
+      "meaning": "travel during the busiest time of day",
+      "example": "I try to avoid a rush-hour journey across town."
+    },
+    {
+      "expression": "to try a sample",
+      "meaning": "to taste a small amount before buying",
+      "translation": "куштувати зразок",
+      "example": "I try a sample before choosing cheese."
+    },
+    {
+      "expression": "to buy fruit from a stall",
+      "meaning": "to purchase fruit from a small market stand",
+      "translation": "купувати фрукти в ятці",
+      "example": "I buy fruit from a stall on my way home."
+    },
+    {
+      "expression": "a road closure",
+      "translation": "перекриття дороги",
+      "meaning": "a temporary ban on using a road",
+      "example": "We were delayed by a road closure."
+    },
+    {
+      "expression": "to take public transport",
+      "meaning": "to travel using services shared by the public",
+      "translation": "їздити громадським транспортом",
+      "example": "I take public transport rather than driving to the centre."
+    },
+    {
+      "expression": "to buy freshly picked produce",
+      "meaning": "to purchase fresh fruit or vegetables",
+      "translation": "купувати свіжі овочі й фрукти",
+      "example": "I buy freshly picked produce from the farmer who grows it."
+    },
+    {
+      "expression": "a meeting point",
+      "translation": "місце зустрічі",
+      "meaning": "a spot where people arrange to meet",
+      "example": "The entrance is a meeting point for students."
+    },
+    {
+      "expression": "a residential area",
+      "translation": "житловий район",
+      "meaning": "a district mainly made up of homes",
+      "example": "We stayed in a residential area near the station."
+    },
+    {
+      "expression": "to have everyday services within easy reach",
+      "meaning": "to live or stay near the services you need",
+      "translation": "мати більшість послуг поблизу",
+      "example": "I have everyday services within easy reach where I live now."
+    },
+    {
+      "expression": "to find something I would not see in a supermarket",
+      "meaning": "to find goods that large food shops do not usually stock",
+      "translation": "знаходити те, чого не буває в супермаркеті",
+      "example": "I find something I would not see in a supermarket at the handmade jewellery stalls."
+    },
+    {
+      "expression": "to meet friends in the centre",
+      "meaning": "to arrange to see your friends in the central area",
+      "translation": "зустрічатися з друзями в центрі",
+      "example": "I meet friends in the centre because the buses all stop there."
+    },
+    {
+      "expression": "to ask where the produce comes from",
+      "meaning": "to find out where fruit or vegetables were grown",
+      "translation": "питати, звідки привезли овочі й фрукти",
+      "example": "I ask where the produce comes from before buying something labelled local."
+    },
+    {
+      "expression": "to find my way through a busy market",
+      "meaning": "to move through a crowded market without getting lost",
+      "translation": "орієнтуватися на переповненому ринку",
+      "example": "I find my way through a busy market by avoiding the busiest aisle."
+    },
+    {
+      "expression": "independent sellers",
+      "meaning": "people selling goods outside large retail chains",
+      "translation": "незалежні продавці",
+      "example": "I finally gave some thought to independent sellers when my neighbour opened a stall."
+    },
+    {
+      "expression": "to appreciate how different communities shape the city",
+      "meaning": "to notice the influence of different groups on city life",
+      "translation": "цінувати внесок різних спільнот у життя міста",
+      "example": "I appreciate how different communities shape the city at neighbourhood festivals."
+    },
+    {
+      "expression": "public transport",
+      "meaning": "shared services such as buses and trains",
+      "translation": "громадський транспорт",
+      "example": "I started thinking about public transport when a tram line opened."
+    },
+    {
+      "expression": "to find a sense of community even in a large city",
+      "meaning": "to feel a connection to others in a large urban area",
+      "translation": "відчувати спільноту навіть у великому місті",
+      "example": "I find a sense of community even in a large city because the same people use our local café."
+    },
+    {
+      "expression": "to buy straight from the maker",
+      "meaning": "to purchase an item from the person who made it",
+      "translation": "купувати безпосередньо у виробника",
+      "example": "I buy straight from the maker because I can ask how the item was made."
+    },
+    {
+      "expression": "a daily commute",
+      "translation": "щоденна дорога на роботу",
+      "meaning": "a regular journey between home and work",
+      "example": "I have a daily commute of forty minutes."
+    },
+    {
+      "expression": "a shopping district",
+      "translation": "торговий квартал",
+      "meaning": "an area with many shops",
+      "example": "The old port is now a shopping district."
+    },
+    {
+      "expression": "a change of scenery",
+      "translation": "зміна обстановки",
+      "meaning": "a break from familiar surroundings",
+      "example": "We needed a change of scenery after a week indoors."
+    },
+    {
+      "expression": "to seek out a street-food stand",
+      "meaning": "to look for food served at outdoor stalls",
+      "translation": "шукати вуличну їжу",
+      "example": "I seek out a street-food stand when I'm hungry at the market."
+    },
+    {
+      "expression": "a cycle lane",
+      "translation": "велосмуга",
+      "meaning": "a section of road reserved for bikes",
+      "example": "They added a cycle lane beside the pavement."
+    },
+    {
+      "expression": "to use cash at the stall",
+      "meaning": "to pay using physical money",
+      "translation": "платити готівкою",
+      "example": "I use cash at the stall because some sellers don't take cards."
+    },
+    {
+      "expression": "to spend Friday evening out",
+      "meaning": "to spend a Friday evening away from home for pleasure",
+      "translation": "ходити кудись у п’ятницю ввечері",
+      "example": "I spend Friday evening out when friends are free."
+    },
+    {
+      "expression": "to ask how much something costs",
+      "meaning": "to ask a seller what an item costs",
+      "translation": "питати про ціну",
+      "example": "I ask how much something costs if there isn't a price tag."
+    },
+    {
+      "expression": "to buy everyday things close to home",
+      "meaning": "to buy things close to where you live",
+      "translation": "купувати щось поблизу квартири",
+      "example": "I buy everyday things close to home because the local shops stay open late."
+    },
+    {
+      "expression": "to chat to a stallholder",
+      "meaning": "to have an informal conversation with a market seller",
+      "translation": "розмовляти з продавцем",
+      "example": "I chat to a stallholder to ask where the honey comes from."
+    },
+    {
+      "expression": "to explore the centre on foot",
+      "meaning": "to walk around the main commercial area of a city",
+      "translation": "гуляти центром міста",
+      "example": "I explore the centre on foot when visitors come to stay."
+    },
+    {
+      "expression": "city neighbourhoods",
+      "meaning": "distinct areas within a city",
+      "translation": "міські райони",
+      "example": "I realised how little I knew about city neighbourhoods while looking for a flat."
+    },
+    {
+      "expression": "a bottleneck",
+      "translation": "вузьке місце",
+      "meaning": "a point where traffic slows down",
+      "example": "The bridge creates a bottleneck every morning."
+    },
+    {
+      "expression": "to seek out a peaceful corner of the city",
+      "meaning": "to locate a peaceful place in an urban area",
+      "translation": "знаходити тихе місце в місті",
+      "example": "I seek out a peaceful corner of the city when the main square is crowded."
+    },
+    {
+      "expression": "housing prices",
+      "meaning": "the amounts people pay to buy homes",
+      "translation": "ціни на житло",
+      "example": "I learnt a lot about housing prices when my lease ended."
+    },
+    {
+      "expression": "to get there before the rush",
+      "meaning": "to reach the market before it gets very busy",
+      "translation": "приходити до того, як збереться натовп",
+      "example": "I get there before the rush for the best choice of vegetables."
+    },
+    {
+      "expression": "a relaxed atmosphere",
+      "translation": "невимушена атмосфера",
+      "meaning": "a setting where people feel comfortable",
+      "example": "The outdoor tables create a relaxed atmosphere."
+    },
+    {
+      "expression": "to appreciate the blend of old and new architecture",
+      "meaning": "to enjoy seeing historic and newer architecture together",
+      "translation": "насолоджуватися поєднанням старих і нових будівель",
+      "example": "I appreciate the blend of old and new architecture around the railway station."
+    },
+    {
+      "expression": "to discover items unavailable in chain stores",
+      "meaning": "to find goods that large food shops do not usually stock",
+      "translation": "знаходити речі, яких немає в мережевих магазинах",
+      "example": "I discover items unavailable in chain stores at the handmade jewellery stalls."
+    },
+    {
+      "expression": "out of the way",
+      "translation": "осторонь звичних маршрутів",
+      "meaning": "far from busy areas",
+      "example": "It's a bit out of the way but worth the journey."
+    },
+    {
+      "expression": "to eat street food cooked to order",
+      "meaning": "to try food prepared for you at the stall",
+      "translation": "куштувати перекус, приготований на місці",
+      "example": "I eat street food cooked to order at the Saturday market."
+    },
+    {
+      "expression": "densely populated",
+      "translation": "густонаселений",
+      "meaning": "having many residents in a small area",
+      "example": "The centre is densely populated."
+    },
+    {
+      "expression": "a reliable service",
+      "translation": "надійне транспортне сполучення",
+      "meaning": "transport that runs as expected",
+      "example": "People need a reliable service before they'll leave cars at home."
+    },
+    {
+      "expression": "to haggle",
+      "meaning": "to negotiate a lower price with a seller",
+      "translation": "торгуватися",
+      "example": "I only haggle when I'm buying several things."
+    },
+    {
+      "expression": "a pedestrian zone",
+      "meaning": "an area where most vehicles are excluded",
+      "translation": "пішохідна зона",
+      "example": "The main square is now a pedestrian zone."
+    },
+    {
+      "expression": "packed shoulder to shoulder",
+      "translation": "вщерть заповнений людьми",
+      "meaning": "so crowded that people are touching",
+      "example": "The market was packed shoulder to shoulder by noon."
+    },
+    {
+      "expression": "to grind to a standstill",
+      "translation": "повністю зупинитися",
+      "meaning": "to gradually stop moving",
+      "example": "Traffic began to grind to a standstill near the junction."
+    },
+    {
+      "expression": "a sprawling city",
+      "meaning": "a city spread over a wide area",
+      "translation": "місто, що розкинулося на великій площі",
+      "example": "It's a sprawling city, so crossing it takes ages."
+    },
+    {
+      "expression": "to be my strong suit",
+      "meaning": "to be something you do particularly well",
+      "translation": "бути моєю сильною стороною",
+      "example": "I wouldn't say negotiating a fair price is my strong suit."
+    },
+    {
+      "expression": "urban sprawl",
+      "translation": "розростання міста",
+      "meaning": "the spread of a city into surrounding land",
+      "example": "I noticed urban sprawl beyond the ring road."
+    },
+    {
+      "expression": "to be within easy reach",
+      "meaning": "to be convenient to get to",
+      "translation": "бути зовсім поруч",
+      "example": "The best thing about my flat is that everything is within easy reach."
+    },
+    {
+      "expression": "a bustling market",
+      "meaning": "a busy market full of people and activity",
+      "translation": "гамірний ринок",
+      "example": "There's a bustling market behind the station."
+    },
+    {
+      "expression": "a sense of space",
+      "translation": "відчуття простору",
+      "meaning": "the impression of having plenty of room",
+      "example": "High ceilings give the hall a sense of space."
+    },
+    {
+      "expression": "a thriving arts scene",
+      "meaning": "a lively local community of artists, venues and events",
+      "translation": "активне мистецьке життя",
+      "example": "Our city has a thriving arts scene, with tiny galleries opening all over town."
+    },
+    {
+      "expression": "to price residents out of an area",
+      "meaning": "to make housing so expensive that residents can no longer afford to live there",
+      "translation": "витісняти мешканців із району через зростання цін на житло",
+      "example": "Rising rents have priced some of my friends out of the neighbourhood where we grew up."
+    },
+    {
+      "expression": "to have my work cut out",
+      "meaning": "to face a task that will take considerable effort",
+      "translation": "мати попереду непросте завдання",
+      "example": "I had my work cut out for me just negotiating a fair price."
+    },
+    {
+      "expression": "to cut across town",
+      "translation": "перетнути місто коротшим шляхом",
+      "meaning": "to take a direct route through town",
+      "example": "I use side streets to cut across town."
+    },
+    {
+      "expression": "to ease congestion",
+      "translation": "зменшити затори",
+      "meaning": "to reduce overcrowding on roads",
+      "example": "The council added trams to ease congestion."
+    },
+    {
+      "expression": "to live up to expectations",
+      "translation": "виправдати очікування",
+      "meaning": "to be as good as anticipated",
+      "example": "The venue failed to live up to expectations."
+    },
+    {
+      "expression": "to get around town",
+      "meaning": "to travel between places in a town or city",
+      "translation": "пересуватися містом",
+      "example": "I get around town by tram because parking near the centre is expensive."
+    },
+    {
+      "expression": "to catch me off guard",
+      "meaning": "to surprise me when I am unprepared",
+      "translation": "застати мене зненацька",
+      "example": "It caught me off guard when I realised that our tram line was closed for repairs."
+    },
+    {
+      "expression": "a far cry from",
+      "translation": "зовсім не схожий на",
+      "meaning": "very different from",
+      "example": "The square today is a far cry from the one I remember."
+    },
+    {
+      "expression": "a knock-on effect",
+      "translation": "ланцюгова реакція",
+      "meaning": "an indirect consequence of an earlier event",
+      "example": "One delayed train had a knock-on effect on several connections."
+    },
+    {
+      "expression": "a pedestrian-friendly layout",
+      "translation": "зручне для пішоходів планування",
+      "meaning": "a design that makes walking safe and convenient",
+      "example": "The old centre has a pedestrian-friendly layout."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      18,
+      14,
+      16,
+      12,
+      3,
+      2,
+      4,
+      19,
+      6,
+      21,
+      22,
+      17,
+      0,
+      7,
+      8,
+      13,
+      5,
+      9,
+      11,
+      1
+    ],
+    "5.5": [
+      3,
+      4,
+      17,
+      10,
+      39,
+      33,
+      26,
+      32,
+      29,
+      31,
+      16,
+      25,
+      20,
+      38,
+      2,
+      15,
+      23,
+      30,
+      5,
+      28
+    ],
+    "6.0": [
+      31,
+      40,
+      27,
+      43,
+      35,
+      34,
+      42,
+      30,
+      24,
+      29,
+      9,
+      18,
+      15,
+      6,
+      28,
+      7,
+      23,
+      41,
+      8,
+      19
+    ],
+    "6.5": [
+      20,
+      38,
+      41,
+      36,
+      39,
+      22,
+      27,
+      43,
+      21,
+      37,
+      13,
+      11,
+      12,
+      14,
+      24,
+      33,
+      32,
+      40,
+      42,
+      26
+    ],
+    "7.0": [
+      53,
+      44,
+      25,
+      17,
+      23,
+      48,
+      16,
+      19,
+      47,
+      49,
+      54,
+      55,
+      27,
+      45,
+      52,
+      50,
+      18,
+      21,
+      26,
+      22
+    ],
+    "7.5": [
+      40,
+      57,
+      37,
+      51,
+      28,
+      49,
+      32,
+      33,
+      48,
+      58,
+      29,
+      44,
+      59,
+      45,
+      41,
+      36,
+      46,
+      31,
+      30,
+      56
+    ],
+    "8.0": [
+      53,
+      60,
+      28,
+      61,
+      34,
+      35,
+      44,
+      46,
+      50,
+      64,
+      33,
+      62,
+      52,
+      32,
+      39,
+      38,
+      29,
+      63,
+      42,
+      43
+    ],
+    "8.5": [
+      65,
+      41,
+      55,
+      42,
+      51,
+      66,
+      67,
+      30,
+      69,
+      45,
+      43,
+      68,
+      40,
+      60,
+      31,
+      39,
+      47,
+      54,
+      38,
+      50
+    ],
+    "9.0": [
+      53,
+      69,
+      62,
+      68,
+      58,
+      54,
+      52,
+      55,
+      63,
+      66,
+      61,
+      49,
+      70,
+      57,
+      59,
+      67,
+      64,
+      71,
+      56,
+      48
+    ]
+  }
+}

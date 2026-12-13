@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a friendly chat",
+      "translation": "дружня розмова",
+      "meaning": "a relaxed informal conversation",
+      "example": "We had a friendly chat over coffee."
+    },
+    {
+      "expression": "a nearby café",
+      "translation": "кафе неподалік",
+      "meaning": "a café a short distance away",
+      "example": "We stopped at a nearby café for lunch."
+    },
+    {
+      "expression": "in a good mood",
+      "translation": "у гарному настрої",
+      "meaning": "feeling happy at the time",
+      "example": "I was in a good mood all morning."
+    },
+    {
+      "expression": "school uniforms",
+      "meaning": "clothes pupils are required to wear",
+      "translation": "шкільна форма",
+      "example": "I started thinking about school uniforms on my first day at a new school."
+    },
+    {
+      "expression": "to find ways to pass the time",
+      "meaning": "to find something to do while waiting",
+      "translation": "знаходити, як згаяти час",
+      "example": "I bring a book to find ways to pass the time on long journeys."
+    },
+    {
+      "expression": "easy to reach",
+      "translation": "легкодоступний",
+      "meaning": "simple to get to",
+      "example": "It's easy to reach by bus."
+    },
+    {
+      "expression": "idle time",
+      "meaning": "time with nothing to do",
+      "translation": "час без занять",
+      "example": "I realised how little I knew about idle time while waiting for a delayed train."
+    },
+    {
+      "expression": "to join an after-school club",
+      "meaning": "to become a member of a group that meets after lessons",
+      "translation": "відвідувати позашкільний гурток",
+      "example": "I decided to join an after-school club to meet people outside my class."
+    },
+    {
+      "expression": "to try a new activity",
+      "meaning": "to do something you have not tried before",
+      "translation": "пробувати нове заняття",
+      "example": "I try a new activity if my weekends start feeling repetitive."
+    },
+    {
+      "expression": "to listen carefully",
+      "translation": "слухати уважно",
+      "meaning": "to pay close attention to what is said",
+      "example": "I tried to listen carefully despite the noise."
+    },
+    {
+      "expression": "to tune out during monotonous work",
+      "meaning": "to stop paying attention during repetitive work",
+      "translation": "відключатися від монотонних завдань",
+      "example": "I tune out during monotonous work unless I take regular breaks."
+    },
+    {
+      "expression": "to have nothing to do",
+      "meaning": "to have time to spare without anything planned",
+      "translation": "не мати чим зайнятися",
+      "example": "I sometimes have nothing to do when plans are cancelled."
+    },
+    {
+      "expression": "to wear a school uniform",
+      "meaning": "to wear the clothes required by a school",
+      "translation": "носити шкільну форму",
+      "example": "I used to wear a school uniform even on exam days."
+    },
+    {
+      "expression": "a pleasant surprise",
+      "translation": "приємна несподіванка",
+      "meaning": "something unexpected that brings joy",
+      "example": "The invitation was a pleasant surprise."
+    },
+    {
+      "expression": "to get restless when I have to wait",
+      "meaning": "to become impatient or unable to sit still while waiting",
+      "translation": "не знаходити собі місця в очікуванні",
+      "example": "I get restless when I have to wait in a queue with nothing to read."
+    },
+    {
+      "expression": "to get used to heavier schoolwork",
+      "meaning": "to adjust to having more schoolwork than before",
+      "translation": "звикати до більшого навчального навантаження",
+      "example": "It took me a term to get used to heavier schoolwork."
+    },
+    {
+      "expression": "to change the subject",
+      "translation": "змінити тему",
+      "meaning": "to start talking about something different",
+      "example": "I decided to change the subject when he looked uncomfortable."
+    },
+    {
+      "expression": "a bit nervous",
+      "translation": "трохи схвильований",
+      "meaning": "slightly anxious",
+      "example": "I felt a bit nervous at first."
+    },
+    {
+      "expression": "a meeting point",
+      "translation": "місце зустрічі",
+      "meaning": "a spot where people arrange to meet",
+      "example": "The entrance is a meeting point for students."
+    },
+    {
+      "expression": "to eat lunch with classmates",
+      "meaning": "to eat the midday meal with other pupils",
+      "translation": "обідати з однокласниками",
+      "example": "I liked to eat lunch with classmates outside on warm days."
+    },
+    {
+      "expression": "to pick subjects for my final years",
+      "meaning": "to select the subjects you will study near the end of school",
+      "translation": "вибирати предмети на останні роки школи",
+      "example": "I asked my teacher for advice before I had to pick subjects for my final years."
+    },
+    {
+      "expression": "to fall into the same routine",
+      "meaning": "to start repeating an uninteresting pattern of activities",
+      "translation": "застрягати в одноманітній рутині",
+      "example": "I fall into the same routine if I spend every evening online."
+    },
+    {
+      "expression": "to settle into a new school",
+      "meaning": "to become comfortable at an unfamiliar school",
+      "translation": "освоюватися в новій школі",
+      "example": "Joining the choir helped me settle into a new school."
+    },
+    {
+      "expression": "to turn spare time into something useful",
+      "meaning": "to do something worthwhile with free time",
+      "translation": "проводити вільний час із користю",
+      "example": "I turn spare time into something useful by practising a little Spanish."
+    },
+    {
+      "expression": "to sit through a long lesson",
+      "meaning": "to stay until a lengthy lesson ends",
+      "translation": "висиджувати довге заняття",
+      "example": "I find it difficult to sit through a long lesson without taking notes."
+    },
+    {
+      "expression": "to look back on my school years fondly",
+      "meaning": "to remember the years you spent at school with pleasure",
+      "translation": "з теплом згадувати шкільні роки",
+      "example": "I look back on my school years fondly because of the people I met."
+    },
+    {
+      "expression": "repetitive tasks",
+      "meaning": "jobs that involve the same actions over and over",
+      "translation": "монотонні завдання",
+      "example": "I finally gave some thought to repetitive tasks at my first office job."
+    },
+    {
+      "expression": "to take turns",
+      "translation": "говорити по черзі",
+      "meaning": "to let each person speak in order",
+      "example": "We agreed to take turns during the discussion."
+    },
+    {
+      "expression": "to go out for a walk",
+      "meaning": "to leave the house for a walk",
+      "translation": "виходити на прогулянку",
+      "example": "I go out for a walk when I get restless."
+    },
+    {
+      "expression": "to break up a dull afternoon",
+      "meaning": "to make a dull afternoon more interesting",
+      "translation": "урізноманітнювати нудний день",
+      "example": "I break up a dull afternoon by inviting a friend over."
+    },
+    {
+      "expression": "to stay on track across several subjects",
+      "meaning": "to maintain your progress in several classes",
+      "translation": "встигати з кількох предметів",
+      "example": "A weekly planner helped me stay on track across several subjects."
+    },
+    {
+      "expression": "endless scrolling",
+      "meaning": "moving through online content without stopping",
+      "translation": "нескінченне гортання стрічки",
+      "example": "I learnt a lot about endless scrolling after checking my phone usage."
+    },
+    {
+      "expression": "to use boredom as a reason to try things",
+      "meaning": "to respond to boredom by exploring a new activity",
+      "translation": "використовувати нудьгу як привід спробувати щось нове",
+      "example": "I try to use boredom as a reason to try things rather than reaching for my phone."
+    },
+    {
+      "expression": "a huge relief",
+      "translation": "величезне полегшення",
+      "meaning": "a strong feeling that worry has ended",
+      "example": "Hearing the news was a huge relief."
+    },
+    {
+      "expression": "a change of scenery",
+      "translation": "зміна обстановки",
+      "meaning": "a break from familiar surroundings",
+      "example": "We needed a change of scenery after a week indoors."
+    },
+    {
+      "expression": "to fill a few minutes with a game",
+      "meaning": "to spend a short time playing a game",
+      "translation": "зіграти в коротку гру",
+      "example": "I fill a few minutes with a game while my coffee cools."
+    },
+    {
+      "expression": "to flick through my feed",
+      "meaning": "to move through content on a phone screen",
+      "translation": "гортати стрічку на телефоні",
+      "example": "I flick through my feed while waiting for the bus."
+    },
+    {
+      "expression": "to take a formal test",
+      "meaning": "to take an examination",
+      "translation": "складати іспит",
+      "example": "We had to take a formal test at the end of term."
+    },
+    {
+      "expression": "an awkward pause",
+      "translation": "незручна пауза",
+      "meaning": "an uncomfortable silence in conversation",
+      "example": "There was an awkward pause after my question."
+    },
+    {
+      "expression": "to put on a podcast",
+      "meaning": "to listen to a recorded audio programme",
+      "translation": "слухати подкаст",
+      "example": "I put on a podcast to make the journey less dull."
+    },
+    {
+      "expression": "to lift my spirits",
+      "translation": "підняти мені настрій",
+      "meaning": "to make me feel more cheerful",
+      "example": "A quiet walk is enough to lift my spirits."
+    },
+    {
+      "expression": "dull routines",
+      "meaning": "uninteresting patterns of activity",
+      "translation": "одноманітні звички",
+      "example": "I started thinking about dull routines during a long placement."
+    },
+    {
+      "expression": "a relaxed atmosphere",
+      "translation": "невимушена атмосфера",
+      "meaning": "a setting where people feel comfortable",
+      "example": "The outdoor tables create a relaxed atmosphere."
+    },
+    {
+      "expression": "to invent a game",
+      "meaning": "to invent a game to play",
+      "translation": "вигадувати гру",
+      "example": "I invent a game with my little brother when it rains."
+    },
+    {
+      "expression": "to develop independent study habits",
+      "meaning": "to develop the ability to study without constant supervision",
+      "translation": "вчитися працювати самостійно",
+      "example": "Secondary school helped me develop independent study habits."
+    },
+    {
+      "expression": "school rules",
+      "meaning": "standards of behaviour pupils must follow",
+      "translation": "шкільні правила",
+      "example": "I brought up school rules at a school council meeting."
+    },
+    {
+      "expression": "to find common ground",
+      "translation": "знайти щось спільне",
+      "meaning": "to discover shared interests or views",
+      "example": "Sport helped us to find common ground."
+    },
+    {
+      "expression": "to get bored easily",
+      "meaning": "to stop finding something interesting soon after starting",
+      "translation": "швидко втрачати інтерес",
+      "example": "I get bored easily when a task never changes."
+    },
+    {
+      "expression": "to get to know pupils in my year",
+      "meaning": "to form friendships with students in the same school year",
+      "translation": "дружити з ровесниками зі школи",
+      "example": "Group work helped me get to know pupils in my year."
+    },
+    {
+      "expression": "a sense of anticipation",
+      "translation": "відчуття передчуття",
+      "meaning": "excitement about something approaching",
+      "example": "There was a sense of anticipation in the room."
+    },
+    {
+      "expression": "to get a word in",
+      "translation": "вставити слово",
+      "meaning": "to find a chance to speak",
+      "example": "It was hard to get a word in because he talked so quickly."
+    },
+    {
+      "expression": "out of the way",
+      "translation": "осторонь звичних маршрутів",
+      "meaning": "far from busy areas",
+      "example": "It's a bit out of the way but worth the journey."
+    },
+    {
+      "expression": "a dreary atmosphere",
+      "translation": "похмура атмосфера",
+      "meaning": "a dull and depressing feeling in a place",
+      "example": "The waiting room had a dreary atmosphere and no windows."
+    },
+    {
+      "expression": "tedious",
+      "meaning": "boring because something takes too long",
+      "translation": "нудний і виснажливий",
+      "example": "I find filing receipts incredibly tedious."
+    },
+    {
+      "expression": "to feel overwhelmed",
+      "translation": "почуватися перевантаженим",
+      "meaning": "to feel unable to handle everything at once",
+      "example": "I began to feel overwhelmed by all the attention."
+    },
+    {
+      "expression": "a sense of space",
+      "translation": "відчуття простору",
+      "meaning": "the impression of having plenty of room",
+      "example": "High ceilings give the hall a sense of space."
+    },
+    {
+      "expression": "to bunk off school",
+      "meaning": "to miss school without permission",
+      "translation": "прогуляти школу",
+      "example": "I never dared to bunk off school."
+    },
+    {
+      "expression": "to tell the whole story",
+      "meaning": "to give a complete account of a situation",
+      "translation": "розкрити всю суть справи",
+      "example": "That doesn't tell the whole story, though. What mattered was that my phone had run out of battery."
+    },
+    {
+      "expression": "restless",
+      "meaning": "unable to relax or sit still",
+      "translation": "непосидючий",
+      "example": "I get restless on long train journeys."
+    },
+    {
+      "expression": "to take the guesswork out of keeping myself entertained",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of keeping myself entertained."
+    },
+    {
+      "expression": "to hear someone out",
+      "translation": "вислухати когось до кінця",
+      "meaning": "to listen until someone has finished",
+      "example": "It's polite to hear someone out before disagreeing."
+    },
+    {
+      "expression": "to kill time",
+      "meaning": "to occupy yourself while waiting",
+      "translation": "згаяти час",
+      "example": "I do puzzles to kill time at airports."
+    },
+    {
+      "expression": "a welcome distraction",
+      "translation": "приємна нагода відволіктися",
+      "meaning": "something pleasant that takes your mind off a worry",
+      "example": "The conversation was a welcome distraction."
+    },
+    {
+      "expression": "to watch the clock",
+      "meaning": "to keep checking the time because you want an activity to end",
+      "translation": "раз у раз поглядати на годинник в очікуванні кінця",
+      "example": "I caught myself watching the clock during a talk that covered nothing new."
+    },
+    {
+      "expression": "to read between the lines",
+      "translation": "читати між рядками",
+      "meaning": "to understand what is implied indirectly",
+      "example": "Sometimes you need to read between the lines to understand a reply."
+    },
+    {
+      "expression": "to live up to expectations",
+      "translation": "виправдати очікування",
+      "meaning": "to be as good as anticipated",
+      "example": "The venue failed to live up to expectations."
+    },
+    {
+      "expression": "to scrape through",
+      "meaning": "to pass by a very small margin",
+      "translation": "ледве скласти іспит",
+      "example": "I scraped through chemistry but did well in languages."
+    },
+    {
+      "expression": "to knuckle down to revision",
+      "meaning": "to start concentrating seriously on preparing for an exam",
+      "translation": "серйозно братися за повторення матеріалу до іспиту",
+      "example": "I finally knuckled down to revision when the exam timetable came out."
+    },
+    {
+      "expression": "a bittersweet moment",
+      "translation": "момент радості й смутку водночас",
+      "meaning": "a time of mixed happiness and sadness",
+      "example": "Saying goodbye was a bittersweet moment."
+    },
+    {
+      "expression": "a far cry from",
+      "translation": "зовсім не схожий на",
+      "meaning": "very different from",
+      "example": "The square today is a far cry from the one I remember."
+    },
+    {
+      "expression": "to strike a chord",
+      "translation": "знайти відгук",
+      "meaning": "to connect with someone's own experience",
+      "example": "Her story seemed to strike a chord with the audience."
+    },
+    {
+      "expression": "to catch me off guard",
+      "meaning": "to surprise me when I am unprepared",
+      "translation": "застати мене зненацька",
+      "example": "It caught me off guard when I realised that our exams fell in the same week as the finals."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      14,
+      19,
+      17,
+      2,
+      9,
+      12,
+      21,
+      18,
+      16,
+      3,
+      22,
+      13,
+      4,
+      0,
+      8,
+      1,
+      7,
+      5,
+      11,
+      6
+    ],
+    "5.5": [
+      26,
+      15,
+      5,
+      33,
+      17,
+      30,
+      32,
+      25,
+      4,
+      10,
+      39,
+      29,
+      28,
+      2,
+      16,
+      20,
+      3,
+      31,
+      38,
+      23
+    ],
+    "6.0": [
+      18,
+      40,
+      35,
+      8,
+      29,
+      9,
+      23,
+      41,
+      27,
+      30,
+      31,
+      24,
+      42,
+      7,
+      15,
+      34,
+      19,
+      28,
+      6,
+      43
+    ],
+    "6.5": [
+      40,
+      38,
+      11,
+      13,
+      42,
+      14,
+      41,
+      21,
+      33,
+      24,
+      32,
+      12,
+      43,
+      20,
+      27,
+      26,
+      37,
+      22,
+      39,
+      36
+    ],
+    "7.0": [
+      52,
+      47,
+      50,
+      22,
+      23,
+      26,
+      18,
+      19,
+      44,
+      17,
+      49,
+      55,
+      16,
+      54,
+      48,
+      21,
+      45,
+      25,
+      53,
+      27
+    ],
+    "7.5": [
+      32,
+      58,
+      59,
+      45,
+      37,
+      57,
+      56,
+      49,
+      28,
+      46,
+      44,
+      48,
+      31,
+      41,
+      29,
+      40,
+      30,
+      33,
+      36,
+      51
+    ],
+    "8.0": [
+      52,
+      43,
+      50,
+      39,
+      35,
+      28,
+      64,
+      61,
+      38,
+      32,
+      29,
+      44,
+      60,
+      34,
+      33,
+      42,
+      62,
+      53,
+      63,
+      46
+    ],
+    "8.5": [
+      39,
+      31,
+      68,
+      38,
+      43,
+      54,
+      45,
+      42,
+      55,
+      30,
+      60,
+      66,
+      50,
+      41,
+      69,
+      67,
+      65,
+      51,
+      40,
+      47
+    ],
+    "9.0": [
+      52,
+      69,
+      53,
+      61,
+      48,
+      70,
+      63,
+      67,
+      64,
+      56,
+      55,
+      58,
+      59,
+      71,
+      66,
+      49,
+      68,
+      54,
+      57,
+      62
+    ]
+  }
+}

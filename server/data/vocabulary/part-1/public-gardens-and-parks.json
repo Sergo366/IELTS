@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "walking paths",
+      "meaning": "routes intended for people on foot",
+      "translation": "прогулянкові доріжки",
+      "example": "I realised how little I knew about walking paths when we planned a family walk."
+    },
+    {
+      "expression": "to appreciate learning about plants in a public garden",
+      "meaning": "to enjoy learning about plant life in a shared garden",
+      "translation": "цінувати можливість дізнаватися про рослини в громадському саду",
+      "example": "I appreciate learning about plants in a public garden by reading the labels next to the beds."
+    },
+    {
+      "expression": "to hear about shaded areas",
+      "meaning": "to be told about shaded areas",
+      "translation": "почути про затінені зони",
+      "example": "I heard quite a bit about shaded areas during a heatwave."
+    },
+    {
+      "expression": "to play outside with friends",
+      "meaning": "to play outdoors with people you know",
+      "translation": "гратися надворі з друзями",
+      "example": "I play outside with friends on dry weekends."
+    },
+    {
+      "expression": "to talk about park accessibility",
+      "meaning": "to discuss park accessibility with someone",
+      "translation": "говорити про доступність парків",
+      "example": "We ended up talking about park accessibility when a friend visited with a wheelchair."
+    },
+    {
+      "expression": "to find a secluded corner",
+      "meaning": "to locate a place with fewer people around",
+      "translation": "знаходити місце подалі від натовпу",
+      "example": "I find a secluded corner away from the playground."
+    },
+    {
+      "expression": "to take a closer look at public gardens",
+      "meaning": "to examine public gardens in more detail",
+      "translation": "уважніше розглянути громадські сади",
+      "example": "I took a closer look at public gardens on a spring afternoon."
+    },
+    {
+      "expression": "to see how benches and shade affect who can use a park",
+      "meaning": "to understand how seats and shade help different people visit",
+      "translation": "бачити, як лавки й затінок впливають на доступність парку",
+      "example": "I see how benches and shade affect who can use a park when I take my grandmother along."
+    },
+    {
+      "expression": "to find out more about seasonal planting",
+      "meaning": "to get more information about seasonal planting",
+      "translation": "дізнатися більше про сезонні насадження",
+      "example": "I found out more about seasonal planting while chatting to a park gardener."
+    },
+    {
+      "expression": "to cycle along a park path",
+      "meaning": "to ride a bicycle along a path in a park",
+      "translation": "їхати велосипедом парковою доріжкою",
+      "example": "I cycle along a park path instead of cycling beside traffic."
+    },
+    {
+      "expression": "to enjoy having open space close to home",
+      "meaning": "to appreciate having an open area nearby",
+      "translation": "радіти відкритому простору біля дому",
+      "example": "I enjoy having open space close to home most during a busy week."
+    },
+    {
+      "expression": "to go for a walk in the park",
+      "meaning": "to walk for pleasure in a public green space",
+      "translation": "гуляти в парку",
+      "example": "I go for a walk in the park on my lunch break."
+    },
+    {
+      "expression": "to use a park to break up a busy day",
+      "meaning": "to divide a busy day with a visit to a green space",
+      "translation": "відпочивати в парку посеред напруженого дня",
+      "example": "I use a park to break up a busy day when I can take a longer lunch."
+    },
+    {
+      "expression": "to sit out of the sun",
+      "meaning": "to enjoy an area protected from direct sunlight",
+      "translation": "насолоджуватися затінком",
+      "example": "I sit out of the sun under the big trees."
+    },
+    {
+      "expression": "to watch a park football game",
+      "meaning": "to watch other people playing a football game",
+      "translation": "дивитися, як люди грають у футбол",
+      "example": "I watch a park football game from the bench by the pitch."
+    },
+    {
+      "expression": "to rest on a park bench",
+      "meaning": "to rest on a long outdoor seat",
+      "translation": "сидіти на лавці",
+      "example": "I rest on a park bench when my legs get tired."
+    },
+    {
+      "expression": "to take a book to the park",
+      "meaning": "to bring something to read while visiting the park",
+      "translation": "брати книжку до парку",
+      "example": "I take a book to the park if I'm spending the afternoon there."
+    },
+    {
+      "expression": "to have a picnic outdoors",
+      "meaning": "to bring food for a meal outdoors",
+      "translation": "влаштовувати пікнік",
+      "example": "We have a picnic outdoors when the grass is dry."
+    },
+    {
+      "expression": "to avoid crowded paths at peak times",
+      "meaning": "to choose less crowded routes at popular times",
+      "translation": "уникати переповнених доріжок у години пік",
+      "example": "I avoid crowded paths at peak times on Sunday afternoons."
+    },
+    {
+      "expression": "to exercise without a gym membership",
+      "meaning": "to be physically active without paying to join a gym",
+      "translation": "тренуватися без оплати спортзалу",
+      "example": "I exercise without a gym membership by running the park loop."
+    },
+    {
+      "expression": "to see how planting changes through the seasons",
+      "meaning": "to observe how different plants appear throughout the year",
+      "translation": "бачити зміну насаджень у різні пори року",
+      "example": "I see how planting changes through the seasons because I walk past them daily."
+    },
+    {
+      "expression": "to take my dog out",
+      "meaning": "to take a dog outside for exercise",
+      "translation": "вигулювати собаку",
+      "example": "I take my dog out before breakfast."
+    },
+    {
+      "expression": "to visit a garden for its seasonal displays",
+      "meaning": "to visit a garden for plants displayed at a particular time of year",
+      "translation": "відвідувати сад заради сезонних експозицій",
+      "example": "I visit a garden for its seasonal displays in early spring."
+    },
+    {
+      "expression": "to see the spring flowers",
+      "meaning": "to look at flowers that appear in spring",
+      "translation": "бачити квіти навесні",
+      "example": "I see the spring flowers on the walk to work."
+    },
+    {
+      "expression": "to get some exercise without paying for a gym",
+      "meaning": "to be physically active without paying to join a gym",
+      "translation": "тренуватися без оплати спортзалу",
+      "example": "I get some exercise without paying for a gym by running the park loop."
+    },
+    {
+      "expression": "to avoid the busiest park routes",
+      "meaning": "to choose less crowded routes at popular times",
+      "translation": "уникати переповнених доріжок у години пік",
+      "example": "I avoid the busiest park routes on Sunday afternoons."
+    },
+    {
+      "expression": "to sit on a bench",
+      "meaning": "to rest on a long outdoor seat",
+      "translation": "сидіти на лавці",
+      "example": "I sit on a bench when my legs get tired."
+    },
+    {
+      "expression": "to follow the seasonal changes in the flower beds",
+      "meaning": "to observe how different plants appear throughout the year",
+      "translation": "бачити зміну насаджень у різні пори року",
+      "example": "I follow the seasonal changes in the flower beds because I walk past them daily."
+    },
+    {
+      "expression": "to notice whether a park is easy to reach on foot",
+      "meaning": "to assess whether people can walk to a park easily",
+      "translation": "помічати, чи легко дістатися парку пішки",
+      "example": "I notice whether a park is easy to reach on foot when visiting with my grandparents."
+    },
+    {
+      "expression": "to bring a book to read outside",
+      "meaning": "to bring something to read while visiting the park",
+      "translation": "брати книжку до парку",
+      "example": "I bring a book to read outside if I'm spending the afternoon there."
+    },
+    {
+      "expression": "to enjoy the shade",
+      "meaning": "to enjoy an area protected from direct sunlight",
+      "translation": "насолоджуватися затінком",
+      "example": "I enjoy the shade under the big trees."
+    },
+    {
+      "expression": "to break up my workday with a park visit",
+      "meaning": "to divide a busy day with a visit to a green space",
+      "translation": "відпочивати в парку посеред напруженого дня",
+      "example": "I break up my workday with a park visit when I can take a longer lunch."
+    },
+    {
+      "expression": "to walk the dog",
+      "meaning": "to take a dog outside for exercise",
+      "translation": "вигулювати собаку",
+      "example": "I walk the dog before breakfast."
+    },
+    {
+      "expression": "to watch people play football",
+      "meaning": "to watch other people playing a football game",
+      "translation": "дивитися, як люди грають у футбол",
+      "example": "I watch people play football from the bench by the pitch."
+    },
+    {
+      "expression": "to stroll through the park",
+      "meaning": "to walk for pleasure in a public green space",
+      "translation": "гуляти в парку",
+      "example": "I stroll through the park on my lunch break."
+    },
+    {
+      "expression": "to value a green space on my doorstep",
+      "meaning": "to appreciate having an open area nearby",
+      "translation": "радіти відкритому простору біля дому",
+      "example": "I value a green space on my doorstep most during a busy week."
+    },
+    {
+      "expression": "to see flowers in spring",
+      "meaning": "to look at flowers that appear in spring",
+      "translation": "бачити квіти навесні",
+      "example": "I see flowers in spring on the walk to work."
+    },
+    {
+      "expression": "to ride along a park trail",
+      "meaning": "to ride a bicycle along a path in a park",
+      "translation": "їхати велосипедом парковою доріжкою",
+      "example": "I ride along a park trail instead of cycling beside traffic."
+    },
+    {
+      "expression": "to have a picnic in the park",
+      "meaning": "to bring food for a meal outdoors",
+      "translation": "влаштовувати пікнік",
+      "example": "We have a picnic in the park when the grass is dry."
+    },
+    {
+      "expression": "to meet friends for outdoor games",
+      "meaning": "to play outdoors with people you know",
+      "translation": "гратися надворі з друзями",
+      "example": "I meet friends for outdoor games on dry weekends."
+    },
+    {
+      "expression": "shaded areas",
+      "meaning": "places sheltered from direct sunlight",
+      "translation": "затінені зони",
+      "example": "I learnt a lot about shaded areas during a heatwave."
+    },
+    {
+      "expression": "park accessibility",
+      "meaning": "how easy it is for different people to enter and use a park",
+      "translation": "доступність парків",
+      "example": "I brought up park accessibility when a friend visited with a wheelchair."
+    },
+    {
+      "expression": "public gardens",
+      "meaning": "gardens open to everyone",
+      "translation": "громадські сади",
+      "example": "I started thinking about public gardens on a spring afternoon."
+    },
+    {
+      "expression": "seasonal planting",
+      "meaning": "choosing what to grow at different times of year",
+      "translation": "сезонні насадження",
+      "example": "I finally gave some thought to seasonal planting while chatting to a park gardener."
+    },
+    {
+      "expression": "to take the scenic route",
+      "meaning": "to choose a route for its views even if it takes longer",
+      "translation": "обирати мальовничий шлях",
+      "example": "I take the scenic route through the park when I'm not in a hurry."
+    },
+    {
+      "expression": "to ramble along a winding path",
+      "meaning": "to walk leisurely along a path with many bends",
+      "translation": "неспішно прогулюватися звивистою стежкою",
+      "example": "I ramble along the winding path by the lake when I have a free afternoon."
+    },
+    {
+      "expression": "a haven of peace",
+      "meaning": "a quiet place where you can escape noise and activity",
+      "translation": "оаза спокою",
+      "example": "The rose garden is a haven of peace just off a busy road."
+    },
+    {
+      "expression": "a welcome respite",
+      "meaning": "a pleasant break from something tiring",
+      "translation": "довгоочікуваний перепочинок",
+      "example": "The riverside gardens offer a welcome respite from the traffic."
+    },
+    {
+      "expression": "to steer the conversation towards shaded areas",
+      "meaning": "to guide a discussion towards shaded areas deliberately",
+      "translation": "перевести розмову на затінені зони",
+      "example": "I steered the conversation towards shaded areas during a heatwave."
+    },
+    {
+      "expression": "to be my strong suit",
+      "meaning": "to be something you do particularly well",
+      "translation": "бути моєю сильною стороною",
+      "example": "I wouldn't say finding a shady spot is my strong suit."
+    },
+    {
+      "expression": "to have mixed feelings about seasonal planting",
+      "meaning": "to see both good and bad sides to seasonal planting",
+      "translation": "неоднозначно сприймати сезонні насадження",
+      "example": "I found myself having mixed feelings about seasonal planting while chatting to a park gardener."
+    },
+    {
+      "expression": "to question my assumptions about park accessibility",
+      "meaning": "to check whether my existing beliefs about park accessibility are sound",
+      "translation": "поставити під сумнів власні уявлення про доступність парків",
+      "example": "I started to question my assumptions about park accessibility when a friend visited with a wheelchair."
+    },
+    {
+      "expression": "to get the hang of finding a shady spot",
+      "meaning": "to learn how to do something through practice",
+      "translation": "навчитися знайти місце в затінку",
+      "example": "It took me a while to get the hang of finding a shady spot."
+    },
+    {
+      "expression": "to see eye to eye on walking paths",
+      "meaning": "to agree with someone about walking paths",
+      "translation": "мати однакові погляди на прогулянкові доріжки",
+      "example": "We discovered we didn't quite see eye to eye on walking paths when we planned a family walk."
+    },
+    {
+      "expression": "to go off on a tangent about park accessibility",
+      "meaning": "to leave the main subject and start talking about park accessibility",
+      "translation": "відхилитися від теми й заговорити про доступність парків",
+      "example": "I went off on a tangent about park accessibility when a friend visited with a wheelchair."
+    },
+    {
+      "expression": "well-kept grounds",
+      "meaning": "outdoor areas maintained in good condition",
+      "translation": "доглянута територія",
+      "example": "We chose that park for its well-kept grounds."
+    },
+    {
+      "expression": "a shady spot",
+      "meaning": "a place sheltered from direct sunlight",
+      "translation": "затінок",
+      "example": "We found a shady spot under an oak."
+    },
+    {
+      "expression": "a winding path",
+      "meaning": "a route with several bends",
+      "translation": "звивиста стежка",
+      "example": "A winding path leads down to the lake."
+    },
+    {
+      "expression": "as it turned out",
+      "meaning": "used to introduce what was eventually discovered",
+      "translation": "як виявилося",
+      "example": "As it turned out, the park was packed with families."
+    },
+    {
+      "expression": "to trade views on shaded areas",
+      "meaning": "to exchange opinions about shaded areas",
+      "translation": "обмінятися думками про затінені зони",
+      "example": "A friend and I traded views on shaded areas during a heatwave."
+    },
+    {
+      "expression": "to tell the whole story",
+      "meaning": "to give a complete account of a situation",
+      "translation": "розкрити всю суть справи",
+      "example": "That doesn't tell the whole story, though. What mattered was that the park was packed with families."
+    },
+    {
+      "expression": "to stop short of walking through the gardens",
+      "meaning": "to almost do something but decide against the final step",
+      "translation": "так і не наважитися прогулятися садами",
+      "example": "I considered it, but I stopped short of walking through the gardens."
+    },
+    {
+      "expression": "to make light work of finding a shady spot",
+      "meaning": "to finish a difficult task surprisingly easily",
+      "translation": "з легкістю знайти місце в затінку",
+      "example": "My brother makes light work of finding a shady spot."
+    },
+    {
+      "expression": "to warm to the idea of walking through the gardens",
+      "meaning": "to gradually start liking a possibility",
+      "translation": "поступово схилятися до того, щоб прогулятися садами",
+      "example": "I'm slowly warming to the idea of walking through the gardens."
+    },
+    {
+      "expression": "to read up on public gardens",
+      "meaning": "to learn about public gardens by doing some reading",
+      "translation": "почитати про громадські сади",
+      "example": "I decided to read up on public gardens on a spring afternoon."
+    },
+    {
+      "expression": "to hit home",
+      "meaning": "to finally be fully understood on a personal level",
+      "translation": "дійти до свідомості",
+      "example": "That was when it really hit home that the park was packed with families."
+    },
+    {
+      "expression": "to swap stories about public gardens",
+      "meaning": "to share personal experiences of public gardens",
+      "translation": "обмінятися історіями про громадські сади",
+      "example": "We swapped stories about public gardens on a spring afternoon."
+    },
+    {
+      "expression": "to find a spot away from the crowds",
+      "meaning": "to locate a place with fewer people around",
+      "translation": "знаходити місце подалі від натовпу",
+      "example": "I find a spot away from the crowds by following the path behind the lake."
+    },
+    {
+      "expression": "to notice who benefits from seating and shade",
+      "meaning": "to understand how seats and shade help different people visit",
+      "translation": "бачити, як лавки й затінок впливають на доступність парку",
+      "example": "I notice who benefits from seating and shade when I take my grandmother along."
+    },
+    {
+      "expression": "to go to see the seasonal flower displays",
+      "meaning": "to visit a garden for plants displayed at a particular time of year",
+      "translation": "відвідувати сад заради сезонних експозицій",
+      "example": "I go to see the seasonal flower displays in early spring."
+    },
+    {
+      "expression": "to judge how accessible a park is on foot",
+      "meaning": "to assess whether people can walk to a park easily",
+      "translation": "помічати, чи легко дістатися парку пішки",
+      "example": "I judge how accessible a park is on foot when visiting with my grandparents."
+    },
+    {
+      "expression": "to enjoy discovering plants in a public garden",
+      "meaning": "to enjoy learning about plant life in a shared garden",
+      "translation": "цінувати можливість дізнаватися про рослини в громадському саду",
+      "example": "I enjoy discovering plants in a public garden by reading the labels next to the beds."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      26,
+      16,
+      10,
+      28,
+      30,
+      2,
+      36,
+      14,
+      8,
+      34,
+      18,
+      20,
+      12,
+      4,
+      38,
+      6,
+      0,
+      24,
+      32,
+      22
+    ],
+    "5.5": [
+      21,
+      5,
+      40,
+      29,
+      12,
+      41,
+      9,
+      27,
+      35,
+      0,
+      33,
+      24,
+      17,
+      3,
+      18,
+      15,
+      23,
+      6,
+      11,
+      30
+    ],
+    "6.0": [
+      29,
+      26,
+      20,
+      11,
+      1,
+      25,
+      2,
+      23,
+      19,
+      14,
+      35,
+      39,
+      7,
+      8,
+      5,
+      13,
+      37,
+      32,
+      17,
+      31
+    ],
+    "6.5": [
+      34,
+      16,
+      9,
+      31,
+      3,
+      15,
+      7,
+      10,
+      4,
+      19,
+      22,
+      25,
+      21,
+      27,
+      13,
+      28,
+      33,
+      43,
+      1,
+      42
+    ],
+    "7.0": [
+      50,
+      41,
+      47,
+      55,
+      28,
+      64,
+      54,
+      56,
+      22,
+      40,
+      43,
+      24,
+      42,
+      53,
+      20,
+      58,
+      57,
+      18,
+      49,
+      26
+    ],
+    "7.5": [
+      50,
+      42,
+      48,
+      35,
+      70,
+      19,
+      29,
+      67,
+      17,
+      15,
+      23,
+      61,
+      21,
+      57,
+      46,
+      56,
+      54,
+      43,
+      13,
+      51
+    ],
+    "8.0": [
+      55,
+      39,
+      66,
+      27,
+      21,
+      69,
+      60,
+      49,
+      51,
+      31,
+      52,
+      25,
+      15,
+      58,
+      23,
+      37,
+      54,
+      33,
+      17,
+      45
+    ],
+    "8.5": [
+      31,
+      66,
+      68,
+      71,
+      67,
+      53,
+      62,
+      48,
+      60,
+      47,
+      61,
+      64,
+      58,
+      33,
+      29,
+      52,
+      59,
+      44,
+      56,
+      13
+    ],
+    "9.0": [
+      49,
+      46,
+      27,
+      19,
+      57,
+      65,
+      44,
+      63,
+      53,
+      35,
+      45,
+      70,
+      59,
+      47,
+      68,
+      50,
+      25,
+      71,
+      55,
+      69
+    ]
+  }
+}

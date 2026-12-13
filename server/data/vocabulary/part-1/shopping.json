@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "seasonal sales",
+      "meaning": "discount events at certain times of year",
+      "translation": "сезонні розпродажі",
+      "example": "I realised how little I knew about seasonal sales while looking for a winter coat."
+    },
+    {
+      "expression": "to pay more for something I expect to use for years",
+      "meaning": "to spend more on an item you expect to keep a long time",
+      "translation": "платити більше за річ, якою планую користуватися роками",
+      "example": "I'm willing to pay more for something I expect to use for years, like a decent winter coat."
+    },
+    {
+      "expression": "to hear about shopping lists",
+      "meaning": "to be told about shopping lists",
+      "translation": "почути про списки покупок",
+      "example": "I heard quite a bit about shopping lists before my weekly supermarket trip."
+    },
+    {
+      "expression": "to look for a cheaper option",
+      "meaning": "to try to find something that costs less",
+      "translation": "шукати дешевший варіант",
+      "example": "I look for a cheaper option when I'm near my spending limit."
+    },
+    {
+      "expression": "to take a closer look at return policies",
+      "meaning": "to examine return policies in more detail",
+      "translation": "уважніше розглянути правила повернення товарів",
+      "example": "I took a closer look at return policies after ordering the wrong size."
+    },
+    {
+      "expression": "to look out for discounts",
+      "meaning": "to watch for times when shops reduce their prices",
+      "translation": "стежити за розпродажами",
+      "example": "I look out for discounts on things I already need."
+    },
+    {
+      "expression": "to talk about impulse buying",
+      "meaning": "to discuss impulse buying with someone",
+      "translation": "говорити про імпульсивні покупки",
+      "example": "We ended up talking about impulse buying after checking my bank statement."
+    },
+    {
+      "expression": "to choose an independent shop for better advice",
+      "meaning": "to buy from a small retailer for the guidance it offers",
+      "translation": "обирати незалежну крамницю заради кращої поради",
+      "example": "I choose an independent shop for better advice when buying unfamiliar equipment."
+    },
+    {
+      "expression": "to change my mind about value for money",
+      "meaning": "to form a different opinion of value for money",
+      "translation": "змінити думку про співвідношення ціни та якості",
+      "example": "I changed my mind about value for money when buying a new backpack."
+    },
+    {
+      "expression": "to return a shirt that does not fit",
+      "meaning": "to give an unsuitable shirt back to the seller",
+      "translation": "повертати сорочку, яка не підійшла",
+      "example": "I return a shirt that does not fit while I still have the receipt."
+    },
+    {
+      "expression": "to weigh up whether I need something",
+      "meaning": "to decide if you have a real use for an item",
+      "translation": "зважувати, чи справді мені потрібна річ",
+      "example": "I weigh up whether I need something before adding it to my basket."
+    },
+    {
+      "expression": "to buy food once a week",
+      "meaning": "to purchase groceries on a weekly basis",
+      "translation": "купувати продукти раз на тиждень",
+      "example": "I buy food once a week on Sunday mornings."
+    },
+    {
+      "expression": "to check prices across retailers",
+      "meaning": "to look at several prices before committing to a purchase",
+      "translation": "порівнювати ціни перед покупкою",
+      "example": "I check prices across retailers before buying electronics."
+    },
+    {
+      "expression": "to use my bank card at the till",
+      "meaning": "to use a bank card to make a payment",
+      "translation": "платити карткою",
+      "example": "I use my bank card at the till so I can track my spending."
+    },
+    {
+      "expression": "to buy a gift for a friend",
+      "meaning": "to choose and buy a present for a friend",
+      "translation": "купувати подарунок другові",
+      "example": "I buy a gift for a friend by thinking about their hobbies."
+    },
+    {
+      "expression": "to write out what I need",
+      "meaning": "to note down the things you plan to buy",
+      "translation": "складати список покупок",
+      "example": "I write out what I need before going to the supermarket."
+    },
+    {
+      "expression": "to ask where an item is",
+      "meaning": "to ask someone to help locate a product",
+      "translation": "питати, де лежить потрібний товар",
+      "example": "I ask where an item is when I can't find a particular aisle."
+    },
+    {
+      "expression": "to try an item on for size",
+      "meaning": "to put on clothing briefly to see how it fits",
+      "translation": "щось приміряти",
+      "example": "I try an item on for size if the shape looks unusual."
+    },
+    {
+      "expression": "to read the returns policy",
+      "meaning": "to find out how a shop handles unwanted purchases",
+      "translation": "перевіряти правила повернення",
+      "example": "I read the returns policy when buying shoes online."
+    },
+    {
+      "expression": "to resist impulse purchases",
+      "meaning": "to resist buying things without thinking first",
+      "translation": "уникати імпульсивних покупок",
+      "example": "I resist impulse purchases by leaving items in my basket overnight."
+    },
+    {
+      "expression": "to stay within my spending limit",
+      "meaning": "to avoid spending more than you planned",
+      "translation": "дотримуватися бюджету",
+      "example": "I stay within my spending limit by taking a list."
+    },
+    {
+      "expression": "to check the price tag",
+      "meaning": "to check what an item costs",
+      "translation": "дивитися на ціну",
+      "example": "I check the price tag before taking anything to the till."
+    },
+    {
+      "expression": "to decide whether a discount is worthwhile",
+      "meaning": "to judge whether a price reduction gives genuine value",
+      "translation": "вирішувати, чи вигідна знижка",
+      "example": "I decide whether a discount is worthwhile by checking last month's price."
+    },
+    {
+      "expression": "to order things online after my shift",
+      "meaning": "to buy goods online after finishing work",
+      "translation": "купувати онлайн після роботи",
+      "example": "I order things online after my shift when the local shops are closed."
+    },
+    {
+      "expression": "to avoid buying on impulse",
+      "meaning": "to resist buying things without thinking first",
+      "translation": "уникати імпульсивних покупок",
+      "example": "I avoid buying on impulse by leaving items in my basket overnight."
+    },
+    {
+      "expression": "to check the return policy",
+      "meaning": "to find out how a shop handles unwanted purchases",
+      "translation": "перевіряти правила повернення",
+      "example": "I check the return policy when buying shoes online."
+    },
+    {
+      "expression": "to make a shopping list",
+      "meaning": "to note down the things you plan to buy",
+      "translation": "складати список покупок",
+      "example": "I make a shopping list before going to the supermarket."
+    },
+    {
+      "expression": "to stick to a budget",
+      "meaning": "to avoid spending more than you planned",
+      "translation": "дотримуватися бюджету",
+      "example": "I stick to a budget by taking a list."
+    },
+    {
+      "expression": "to shop around for something durable",
+      "meaning": "to compare sellers to find a product that will last",
+      "translation": "шукати довговічну річ у різних магазинах",
+      "example": "I shop around for something durable before replacing an appliance."
+    },
+    {
+      "expression": "to ask a shop assistant for directions",
+      "meaning": "to ask someone to help locate a product",
+      "translation": "питати, де лежить потрібний товар",
+      "example": "I ask a shop assistant for directions when I can't find a particular aisle."
+    },
+    {
+      "expression": "to pay by card",
+      "meaning": "to use a bank card to make a payment",
+      "translation": "платити карткою",
+      "example": "I pay by card so I can track my spending."
+    },
+    {
+      "expression": "to compare prices before buying",
+      "meaning": "to look at several prices before committing to a purchase",
+      "translation": "порівнювати ціни перед покупкою",
+      "example": "I compare prices before buying electronics because the same model can cost much less online."
+    },
+    {
+      "expression": "to look at the price",
+      "meaning": "to check what an item costs",
+      "translation": "дивитися на ціну",
+      "example": "I look at the price before taking anything to the till."
+    },
+    {
+      "expression": "to pick out a present for a friend",
+      "meaning": "to choose and buy a present for a friend",
+      "translation": "купувати подарунок другові",
+      "example": "I pick out a present for a friend by thinking about their hobbies."
+    },
+    {
+      "expression": "to do a weekly grocery shop",
+      "meaning": "to purchase groceries on a weekly basis",
+      "translation": "купувати продукти раз на тиждень",
+      "example": "I do a weekly grocery shop on Sunday mornings."
+    },
+    {
+      "expression": "to consider whether a purchase is necessary",
+      "meaning": "to decide if you have a real use for an item",
+      "translation": "зважувати, чи справді мені потрібна річ",
+      "example": "I consider whether a purchase is necessary before adding it to my basket."
+    },
+    {
+      "expression": "to shop online after work",
+      "meaning": "to buy goods online after finishing work",
+      "translation": "купувати онлайн після роботи",
+      "example": "I shop online after work when the local shops are closed."
+    },
+    {
+      "expression": "to take back an ill-fitting shirt",
+      "meaning": "to give an unsuitable shirt back to the seller",
+      "translation": "повертати сорочку, яка не підійшла",
+      "example": "I take back an ill-fitting shirt while I still have the receipt."
+    },
+    {
+      "expression": "to try something on",
+      "meaning": "to put on clothing briefly to see how it fits",
+      "translation": "щось приміряти",
+      "example": "I try something on if the shape looks unusual."
+    },
+    {
+      "expression": "to shop for a lower-priced alternative",
+      "meaning": "to try to find something that costs less",
+      "translation": "шукати дешевший варіант",
+      "example": "I shop for a lower-priced alternative when I'm near my spending limit."
+    },
+    {
+      "expression": "shopping lists",
+      "meaning": "notes of things you need to buy",
+      "translation": "списки покупок",
+      "example": "I started thinking about shopping lists before my weekly supermarket trip."
+    },
+    {
+      "expression": "return policies",
+      "meaning": "rules for taking purchases back",
+      "translation": "правила повернення товарів",
+      "example": "I learnt a lot about return policies after ordering the wrong size."
+    },
+    {
+      "expression": "impulse buying",
+      "meaning": "buying things without planning to",
+      "translation": "імпульсивні покупки",
+      "example": "I brought up impulse buying after checking my bank statement."
+    },
+    {
+      "expression": "value for money",
+      "meaning": "quality worth the price paid",
+      "translation": "співвідношення ціни та якості",
+      "example": "I finally gave some thought to value for money when buying a new backpack."
+    },
+    {
+      "expression": "to shop around",
+      "meaning": "to compare several sellers before buying",
+      "translation": "порівнювати пропозиції в різних магазинах",
+      "example": "I shopped around before buying my headphones and saved enough for a case."
+    },
+    {
+      "expression": "to sleep on a purchase",
+      "meaning": "to wait until the next day before deciding whether to buy something",
+      "translation": "відкладати рішення про покупку до наступного дня",
+      "example": "If a jacket is expensive, I sleep on the purchase before going back for it."
+    },
+    {
+      "expression": "to get my money's worth",
+      "meaning": "to get enough use or satisfaction to justify the price",
+      "translation": "отримати сповна за свої гроші",
+      "example": "I got my money's worth out of those boots in a single winter."
+    },
+    {
+      "expression": "an impulse buy",
+      "meaning": "something bought on a sudden urge",
+      "translation": "спонтанна покупка",
+      "example": "My bright yellow coat was an impulse buy."
+    },
+    {
+      "expression": "to go off on a tangent about return policies",
+      "meaning": "to leave the main subject and start talking about return policies",
+      "translation": "відхилитися від теми й заговорити про правила повернення товарів",
+      "example": "I went off on a tangent about return policies after ordering the wrong size."
+    },
+    {
+      "expression": "a tall order",
+      "meaning": "something that is particularly difficult to achieve",
+      "translation": "непросте завдання",
+      "example": "At first, sticking to a shopping budget seemed like a tall order."
+    },
+    {
+      "expression": "to get into a debate about seasonal sales",
+      "meaning": "to start discussing opposing views on seasonal sales",
+      "translation": "вступити в дискусію про сезонні розпродажі",
+      "example": "We got into a debate about seasonal sales while looking for a winter coat."
+    },
+    {
+      "expression": "to have mixed feelings about impulse buying",
+      "meaning": "to see both good and bad sides to impulse buying",
+      "translation": "неоднозначно сприймати імпульсивні покупки",
+      "example": "I found myself having mixed feelings about impulse buying after checking my bank statement."
+    },
+    {
+      "expression": "to be my strong suit",
+      "meaning": "to be something you do particularly well",
+      "translation": "бути моєю сильною стороною",
+      "example": "I wouldn't say sticking to a shopping budget is my strong suit."
+    },
+    {
+      "expression": "to think twice about buying clothes online",
+      "meaning": "to consider the risks before deciding to do something",
+      "translation": "добре подумати, перш ніж купувати одяг онлайн",
+      "example": "I'd think twice about buying clothes online next time."
+    },
+    {
+      "expression": "to swap stories about impulse buying",
+      "meaning": "to share personal experiences of impulse buying",
+      "translation": "обмінятися історіями про імпульсивні покупки",
+      "example": "We swapped stories about impulse buying after checking my bank statement."
+    },
+    {
+      "expression": "a rip-off",
+      "meaning": "something that costs far more than it is worth",
+      "translation": "невиправдано дорога покупка",
+      "example": "That tiny bottle of water was a rip-off."
+    },
+    {
+      "expression": "to touch on shopping lists",
+      "meaning": "to mention shopping lists briefly in conversation",
+      "translation": "побіжно згадати про списки покупок",
+      "example": "We touched on shopping lists before my weekly supermarket trip."
+    },
+    {
+      "expression": "a refund",
+      "meaning": "money returned after a purchase",
+      "translation": "повернення коштів",
+      "example": "I asked for a refund when the zip broke."
+    },
+    {
+      "expression": "to take a while to sink in",
+      "meaning": "to take time to be fully understood",
+      "translation": "потребувати часу для усвідомлення",
+      "example": "It took a while to sink in that the discount only applied to the second item."
+    },
+    {
+      "expression": "to trade views on return policies",
+      "meaning": "to exchange opinions about return policies",
+      "translation": "обмінятися думками про правила повернення товарів",
+      "example": "A friend and I traded views on return policies after ordering the wrong size."
+    },
+    {
+      "expression": "as it turned out",
+      "meaning": "used to introduce what was eventually discovered",
+      "translation": "як виявилося",
+      "example": "As it turned out, the discount only applied to the second item."
+    },
+    {
+      "expression": "to be a breeze",
+      "meaning": "to require very little effort",
+      "translation": "даватися дуже легко",
+      "example": "I thought sticking to a shopping budget would be a breeze. I was wrong."
+    },
+    {
+      "expression": "to take me aback",
+      "meaning": "to surprise me so much that I pause",
+      "translation": "приголомшити мене",
+      "example": "I was taken aback when I realised that the discount only applied to the second item."
+    },
+    {
+      "expression": "to balk at the idea of buying clothes online",
+      "meaning": "to hesitate because something seems too much to ask",
+      "translation": "опиратися самій думці про те, щоб купувати одяг онлайн",
+      "example": "I initially balked at the idea of buying clothes online."
+    },
+    {
+      "expression": "to give value for money a second thought",
+      "meaning": "to give value for money more attention than before",
+      "translation": "ще раз обдумати співвідношення ціни та якості",
+      "example": "I hardly gave value for money a second thought when buying a new backpack."
+    },
+    {
+      "expression": "to steer the conversation towards shopping lists",
+      "meaning": "to guide a discussion towards shopping lists deliberately",
+      "translation": "перевести розмову на списки покупок",
+      "example": "I steered the conversation towards shopping lists before my weekly supermarket trip."
+    },
+    {
+      "expression": "to get carried away talking about value for money",
+      "meaning": "to talk about value for money for longer than intended out of enthusiasm",
+      "translation": "надто захопитися розмовою про співвідношення ціни та якості",
+      "example": "I got carried away talking about value for money when buying a new backpack."
+    },
+    {
+      "expression": "to keep an eye out for sales",
+      "meaning": "to watch for times when shops reduce their prices",
+      "translation": "стежити за розпродажами",
+      "example": "I keep an eye out for sales on things I already need."
+    },
+    {
+      "expression": "to ask a specialist retailer for advice",
+      "meaning": "to buy from a small retailer for the guidance it offers",
+      "translation": "звертатися за порадою до спеціалізованої крамниці",
+      "example": "I ask a specialist retailer for advice when buying unfamiliar equipment."
+    },
+    {
+      "expression": "to assess whether a sale price is good value",
+      "meaning": "to judge whether a price reduction gives genuine value",
+      "translation": "вирішувати, чи вигідна знижка",
+      "example": "I assess whether a sale price is good value by checking last month's price."
+    },
+    {
+      "expression": "to compare shops for a long-lasting product",
+      "meaning": "to compare sellers to find a product that will last",
+      "translation": "шукати довговічну річ у різних магазинах",
+      "example": "I compare shops for a long-lasting product before replacing an appliance."
+    },
+    {
+      "expression": "to invest in something built to last",
+      "meaning": "to spend more on an item you expect to keep a long time",
+      "translation": "платити більше за річ, якою планую користуватися роками",
+      "example": "I invest in something built to last if I expect to use it every day."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      2,
+      10,
+      12,
+      20,
+      4,
+      26,
+      30,
+      6,
+      32,
+      18,
+      22,
+      16,
+      24,
+      8,
+      36,
+      38,
+      0,
+      28,
+      14,
+      34
+    ],
+    "5.5": [
+      11,
+      9,
+      30,
+      33,
+      5,
+      12,
+      27,
+      40,
+      6,
+      18,
+      24,
+      15,
+      29,
+      21,
+      17,
+      35,
+      23,
+      0,
+      41,
+      3
+    ],
+    "6.0": [
+      23,
+      17,
+      25,
+      19,
+      8,
+      29,
+      26,
+      7,
+      31,
+      13,
+      2,
+      32,
+      11,
+      39,
+      37,
+      14,
+      5,
+      1,
+      20,
+      35
+    ],
+    "6.5": [
+      42,
+      34,
+      13,
+      19,
+      43,
+      3,
+      9,
+      16,
+      25,
+      28,
+      33,
+      22,
+      7,
+      4,
+      1,
+      10,
+      21,
+      31,
+      15,
+      27
+    ],
+    "7.0": [
+      58,
+      28,
+      57,
+      49,
+      18,
+      53,
+      26,
+      55,
+      50,
+      43,
+      54,
+      20,
+      24,
+      22,
+      56,
+      42,
+      40,
+      47,
+      64,
+      41
+    ],
+    "7.5": [
+      51,
+      48,
+      42,
+      56,
+      46,
+      29,
+      67,
+      23,
+      61,
+      70,
+      57,
+      43,
+      13,
+      19,
+      21,
+      35,
+      17,
+      15,
+      54,
+      50
+    ],
+    "8.0": [
+      31,
+      45,
+      52,
+      55,
+      23,
+      51,
+      58,
+      27,
+      69,
+      17,
+      25,
+      39,
+      49,
+      54,
+      60,
+      37,
+      21,
+      33,
+      66,
+      15
+    ],
+    "8.5": [
+      62,
+      53,
+      48,
+      58,
+      60,
+      56,
+      29,
+      66,
+      13,
+      61,
+      59,
+      52,
+      31,
+      67,
+      44,
+      64,
+      68,
+      47,
+      33,
+      71
+    ],
+    "9.0": [
+      19,
+      49,
+      55,
+      25,
+      46,
+      50,
+      44,
+      47,
+      27,
+      68,
+      45,
+      69,
+      63,
+      70,
+      57,
+      71,
+      59,
+      35,
+      53,
+      65
+    ]
+  }
+}

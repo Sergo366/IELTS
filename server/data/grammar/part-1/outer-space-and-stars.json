@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve visited a planetarium before, but only once or twice.",
+      "translation": "Мені вже доводилося відвідувати планетарій, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to visit an observatory at night.",
+      "translation": "Нарешті мені випала нагода відвідати обсерваторію вночі."
+    },
+    {
+      "example": "I’ve always wanted to photograph the moon.",
+      "translation": "Я завжди хотів фотографувати Місяць."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually look at the night sky.",
+      "translation": "Зазвичай я дивлюся на нічне небо."
+    },
+    {
+      "example": "I often watch the stars these days.",
+      "translation": "Останнім часом я часто спостерігаю за зорями."
+    },
+    {
+      "example": "I hardly ever look at the night sky these days.",
+      "translation": "Останнім часом я майже ніколи не дивлюся на нічне небо."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to watch a space documentary, but I don’t anymore.",
+      "translation": "Раніше я мав звичку дивитися документальний фільм про космос, але тепер уже ні."
+    },
+    {
+      "example": "I used to photograph the moon quite regularly.",
+      "translation": "Раніше я мав звичку регулярно фотографувати Місяць."
+    },
+    {
+      "example": "I never used to let my eyes adjust to the dark until recently.",
+      "translation": "Ще донедавна я не мав звички давати очам звикнути до темряви."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to visit an observatory at night when I get the chance.",
+      "translation": "За першої нагоди я планую відвідати обсерваторію вночі."
+    },
+    {
+      "example": "I’m going to follow news about a mission next time.",
+      "translation": "Наступного разу я збираюся стежити за новинами про космічну місію."
+    },
+    {
+      "example": "My sister’s going to photograph the moon this summer.",
+      "translation": "Цього літа моя сестра збирається фотографувати Місяць."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I let my eyes adjust to the dark, I can see fainter stars.",
+      "translation": "Якщо я даю очам звикнути до темряви, я можу побачити тьмяніші зорі."
+    },
+    {
+      "example": "If I have a bit of free time, I usually watch the stars.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай спостерігаю за зорями."
+    },
+    {
+      "example": "If I look at the night sky too often, I get tired of it.",
+      "translation": "Якщо я надто часто дивлюся на нічне небо, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m looking at the night sky more often these days.",
+      "translation": "Останнім часом я частіше дивлюся на нічне небо."
+    },
+    {
+      "example": "I’m watching the stars less often this month.",
+      "translation": "Цього місяця я рідше спостерігаю за зорями."
+    },
+    {
+      "example": "I’m trying to photograph the moon more often this year.",
+      "translation": "Цього року я намагаюся частіше фотографувати Місяць."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind reading about space travel now and then.",
+      "translation": "Я не проти час від часу читати про космічні подорожі."
+    },
+    {
+      "example": "I don’t mind watching a space documentary as long as I’m not rushed.",
+      "translation": "Я не проти дивитися документальний фільм про космос, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind photographing the moon, but he prefers other things.",
+      "translation": "Мій брат не проти фотографувати Місяць, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to visit a planetarium, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода відвідувати планетарій, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll visit an observatory at night.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую відвідати обсерваторію вночі."
+    },
+    {
+      "example": "If you show me how to tell a star from a planet, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як відрізняти зорю від планети, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to visit an observatory at night at some point.",
+      "translation": "Колись я планую відвідати обсерваторію вночі."
+    },
+    {
+      "example": "I plan to photograph the moon again next month.",
+      "translation": "Наступного місяця я планую знову фотографувати Місяць."
+    },
+    {
+      "example": "I plan to visit a planetarium before the end of the month.",
+      "translation": "До кінця місяця я планую відвідувати планетарій."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might look for a shooting star next time.",
+      "translation": "Можливо, наступного разу я вирішу виглядати метеор."
+    },
+    {
+      "example": "I might visit an observatory at night this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі відвідати обсерваторію вночі."
+    },
+    {
+      "example": "I might try to photograph the moon again soon.",
+      "translation": "Можливо, невдовзі я знову спробую фотографувати Місяць."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been looking at the night sky a lot lately.",
+      "translation": "Останнім часом я часто дивлюся на нічне небо."
+    },
+    {
+      "example": "I’ve been watching the stars more often since last month.",
+      "translation": "З минулого місяця я частіше спостерігаю за зорями."
+    },
+    {
+      "example": "We’ve been talking about visiting an observatory at night for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб відвідати обсерваторію вночі."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to tell a star from a planet.",
+      "translation": "Я досі намагаюся зрозуміти, як відрізняти зорю від планети."
+    },
+    {
+      "example": "My friend showed me how to follow news about a mission.",
+      "translation": "Друг показав мені, як стежити за новинами про космічну місію."
+    },
+    {
+      "example": "I’ve been looking up how to recognise a constellation.",
+      "translation": "Останнім часом я шукаю інформацію про те, як впізнавати сузір’я."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d visit an observatory at night.",
+      "translation": "Якби в мене була нагода, я б спробував відвідати обсерваторію вночі."
+    },
+    {
+      "example": "If I had more free time, I’d photograph the moon more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би фотографувати Місяць."
+    },
+    {
+      "example": "I’d find it easier to tell a star from a planet if someone showed me how.",
+      "translation": "Мені було б легше відрізняти зорю від планети, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Looking at the night sky has become second nature to me.",
+      "translation": "Я вже звик дивитися на нічне небо і роблю це автоматично."
+    },
+    {
+      "example": "Watching the stars has become a habit of mine.",
+      "translation": "Я взяв за звичку спостерігати за зорями."
+    },
+    {
+      "example": "Photographing the moon is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати фотографувати Місяць."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to recognise a constellation.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся впізнавати сузір’я."
+    },
+    {
+      "example": "Whenever I watch the stars, I notice something new.",
+      "translation": "Щоразу, коли я спостерігаю за зорями, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I look at the night sky, I think of my dad.",
+      "translation": "Щоразу, коли я дивлюся на нічне небо, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Nighttime tours are usually offered at the observatory.",
+      "translation": "Нічні екскурсії зазвичай пропонують в обсерваторії."
+    },
+    {
+      "example": "Telescope images are shared online.",
+      "translation": "Знімки з телескопа публікують в інтернеті."
+    },
+    {
+      "example": "Rocket launches are generally streamed live.",
+      "translation": "Запуски ракет зазвичай транслюють наживо."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to visit an observatory at night.",
+      "translation": "До того я навіть не пробував відвідати обсерваторію вночі."
+    },
+    {
+      "example": "Before that, I’d never had a reason to follow news about a mission.",
+      "translation": "До того в мене не було причин стежити за новинами про космічну місію."
+    },
+    {
+      "example": "Before that, I’d never thought of photographing the moon.",
+      "translation": "До того мені навіть не спадало на думку фотографувати Місяць."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to watching a space documentary, so it feels quite natural.",
+      "translation": "Я звик дивитися документальний фільм про космос, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to looking at the night sky.",
+      "translation": "Я досі не звик дивитися на нічне небо."
+    },
+    {
+      "example": "My friends are used to photographing the moon, but I’m not.",
+      "translation": "Мої друзі звикли фотографувати Місяць, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I look at the night sky, which is a habit I picked up years ago.",
+      "translation": "Я дивлюся на нічне небо — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often watch the stars, which my friends find surprising.",
+      "translation": "Я часто спостерігаю за зорями, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to visit an observatory at night, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду відвідати обсерваторію вночі, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to look for a shooting star.",
+      "translation": "Іноді я просто надто втомлений, щоб виглядати метеор."
+    },
+    {
+      "example": "I was too busy to visit a planetarium last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу відвідувати планетарій."
+    },
+    {
+      "example": "My evenings are usually too short to photograph the moon as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб фотографувати Місяць так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to recognise a constellation sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би впізнавати сузір’я."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to visit an observatory at night.",
+      "translation": "Якби я мав більше часу, то зміг би відвідати обсерваторію вночі."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to tell a star from a planet.",
+      "translation": "Я б менше хвилювався, якби знав, як відрізняти зорю від планети."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could tell a star from a planet more easily.",
+      "translation": "Хотілося б, щоб мені було легше відрізняти зорю від планети."
+    },
+    {
+      "example": "I wish I could visit an observatory at night this year.",
+      "translation": "Хотілося б мати змогу відвідати обсерваторію вночі цього року."
+    },
+    {
+      "example": "Sometimes I wish I could photograph the moon as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу фотографувати Місяць так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to recognise a constellation.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся впізнавати сузір’я."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually watch the stars.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай спостерігаю за зорями."
+    },
+    {
+      "example": "I still try to let my eyes adjust to the dark even though I sometimes forget.",
+      "translation": "Я все одно намагаюся давати очам звикнути до темряви, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on visiting a planetarium.",
+      "translation": "Спочатку мені не дуже хотілося відвідувати планетарій."
+    },
+    {
+      "example": "My friends are really keen on photographing the moon.",
+      "translation": "Мої друзі дуже люблять фотографувати Місяць."
+    },
+    {
+      "example": "I’m not particularly keen on watching a space documentary anymore.",
+      "translation": "Мені вже не дуже подобається дивитися документальний фільм про космос."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I got my first telescope, I’ve been more inclined to let my eyes adjust to the dark.",
+      "translation": "Відтоді як у мене з’явився перший телескоп, я частіше намагаюся давати очам звикнути до темряви."
+    },
+    {
+      "example": "Ever since I got my first telescope, I’ve wanted to visit an observatory at night.",
+      "translation": "Відтоді як у мене з’явився перший телескоп, я хочу відвідати обсерваторію вночі."
+    },
+    {
+      "example": "I’ve found it easier to tell a star from a planet ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше відрізняти зорю від планети."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The darker the sky is, the more stars I can see.",
+      "translation": "Що темніше небо, то більше зірок я бачу."
+    },
+    {
+      "example": "The more often I watch the stars, the more constellations I recognise.",
+      "translation": "Що частіше я спостерігаю за зорями, то більше сузір’їв упізнаю."
+    },
+    {
+      "example": "The further I get from the city, the brighter the stars look.",
+      "translation": "Що далі я від міста, то яскравішими здаються зорі."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have visited a planetarium, but the idea never crossed my mind.",
+      "translation": "Я міг би відвідувати планетарій, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me tell a star from a planet.",
+      "translation": "Я міг би попросити когось допомогти мені відрізняти зорю від планети."
+    },
+    {
+      "example": "I could have chosen to photograph the moon, but I decided against it.",
+      "translation": "Я міг би фотографувати Місяць, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely look at the night sky unless I have a good reason to.",
+      "translation": "Я рідко дивлюся на нічне небо, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to visit an observatory at night unless I make time for it.",
+      "translation": "Мені не вдасться відвідати обсерваторію вночі, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually let my eyes adjust to the dark.",
+      "translation": "Якщо я не поспішаю, то зазвичай даю очам звикнути до темряви."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to visit an observatory at night rather than wait another year.",
+      "translation": "Я волів би відвідати обсерваторію вночі, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to photograph the moon rather than spend all day watching videos about it.",
+      "translation": "Я волів би фотографувати Місяць, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to tell a star from a planet rather than rely on someone else.",
+      "translation": "Я волів би навчитися відрізняти зорю від планети, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of letting my eyes adjust to the dark.",
+      "translation": "Мені знадобився час, щоб виробити звичку давати очам звикнути до темряви."
+    },
+    {
+      "example": "It took me a few tries to learn how to tell a star from a planet.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися відрізняти зорю від планети."
+    },
+    {
+      "example": "It took me a while to decide whether to photograph the moon.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто фотографувати Місяць."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to tell a star from a planet, I’d still need help with it today.",
+      "translation": "Якби я не навчився відрізняти зорю від планети, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to tell a star from a planet earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився відрізняти зорю від планети, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to photograph the moon now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб фотографувати Місяць, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having visited a planetarium more than once.",
+      "translation": "Не пригадую, щоб мені доводилося відвідувати планетарій більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to visit an observatory at night before that.",
+      "translation": "Не пригадую, щоб до того я пробував відвідати обсерваторію вночі."
+    },
+    {
+      "example": "I don’t recall having ever been asked to follow news about a mission.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили стежити за новинами про космічну місію."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, nighttime tours are supposed to be offered at the observatory.",
+      "translation": "Наскільки я знаю, за правилами нічні екскурсії пропонують в обсерваторії."
+    },
+    {
+      "example": "Telescope images are supposed to be shared online, at least in theory.",
+      "translation": "Принаймні за задумом, знімки з телескопа публікують в інтернеті."
+    },
+    {
+      "example": "I’m told rocket launches are supposed to be streamed live.",
+      "translation": "Мені кажуть, що за правилами запуски ракет транслюють наживо."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to tell a star from a planet over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало відрізняти зорю від планети."
+    },
+    {
+      "example": "What struck me was how little time it took to follow news about a mission.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб стежити за новинами про космічну місію."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to tell a star from a planet.",
+      "translation": "Мене вразило, як швидко мій друг навчився відрізняти зорю від планети."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of following news about a mission.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся стежити за новинами про космічну місію."
+    },
+    {
+      "example": "However tired I am, I still try to let my eyes adjust to the dark.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся давати очам звикнути до темряви."
+    },
+    {
+      "example": "However tempting it is to visit a planetarium, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться відвідувати планетарій, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to tell a star from a planet.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти відрізняти зорю від планети."
+    },
+    {
+      "example": "Only recently have I had the chance to visit an observatory at night.",
+      "translation": "Лише нещодавно мені випала нагода відвідати обсерваторію вночі."
+    },
+    {
+      "example": "Only recently have I got into the habit of watching the stars.",
+      "translation": "Лише нещодавно я взяв за звичку спостерігати за зорями."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to follow news about a mission.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб стежити за новинами про космічну місію."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to visit an observatory at night last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би відвідати обсерваторію вночі."
+    },
+    {
+      "example": "Had someone shown me how to tell a star from a planet, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як відрізняти зорю від планети, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest letting my eyes adjust to the dark.",
+      "translation": "Якби в мене попросили поради, я б запропонував давати очам звикнути до темряви."
+    },
+    {
+      "example": "If given the opportunity, I’d love to visit an observatory at night.",
+      "translation": "Якби випала нагода, я б залюбки спробував відвідати обсерваторію вночі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to tell a star from a planet.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися відрізняти зорю від планети."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to visit an observatory at night, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б відвідати обсерваторію вночі, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to photograph the moon more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше фотографувати Місяць, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to tell a star from a planet, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти відрізняти зорю від планети, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to let my eyes adjust to the dark when you’re in a rush.",
+      "translation": "Дивно, як легко забути давати очам звикнути до темряви, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I watch the stars these days.",
+      "translation": "Цікаво, як часто я тепер спостерігаю за зорями."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to tell a star from a planet with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше відрізняти зорю від планети, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I got my first telescope that I began to appreciate how important it is to let my eyes adjust to the dark.",
+      "translation": "Лише після того, як у мене з’явився перший телескоп, я почав розуміти, наскільки важливо давати очам звикнути до темряви."
+    },
+    {
+      "example": "It was back when I got my first telescope that I first thought about visiting an observatory at night.",
+      "translation": "Саме тоді, коли у мене з’явився перший телескоп, я вперше замислився над тим, щоб відвідати обсерваторію вночі."
+    },
+    {
+      "example": "It was only last year that I finally got to photograph the moon.",
+      "translation": "Лише торік мені нарешті випала нагода фотографувати Місяць."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "The clouds seem to have cleared just in time for the meteor shower.",
+      "translation": "Схоже, хмари розійшлися якраз перед метеорним потоком."
+    },
+    {
+      "example": "I seem to have got into the habit of watching the stars without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку спостерігати за зорями."
+    },
+    {
+      "example": "My friend appears to have found a way to tell a star from a planet without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб відрізняти зорю від планети без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was let my eyes adjust to the dark.",
+      "translation": "Зрештою мені треба було лише давати очам звикнути до темряви."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to tell a star from a planet.",
+      "translation": "Мені треба було лише попросити когось показати, як відрізняти зорю від планети."
+    },
+    {
+      "example": "All I had to do was find out whether I could photograph the moon.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я фотографувати Місяць."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to tell a star from a planet myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував відрізняти зорю від планети, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I got my first telescope did I seriously consider visiting an observatory at night.",
+      "translation": "Лише коли у мене з’явився перший телескоп, я всерйоз замислився над тим, щоб відвідати обсерваторію вночі."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I look at the night sky.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто дивлюся на нічне небо."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether nighttime tours are still offered at the observatory.",
+      "translation": "Не можу сказати напевно, чи нічні екскурсії досі пропонують в обсерваторії."
+    },
+    {
+      "example": "I can’t say whether telescope images are always shared online.",
+      "translation": "Не можу сказати, чи завжди знімки з телескопа публікують в інтернеті."
+    },
+    {
+      "example": "I can’t say for sure whether rocket launches are streamed live here as well.",
+      "translation": "Не можу сказати напевно, чи тут також запуски ракет транслюють наживо."
+    }
+  ]
+}

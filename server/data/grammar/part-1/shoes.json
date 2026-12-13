@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve ordered shoes online before, but only once or twice.",
+      "translation": "Мені вже доводилося замовляти взуття онлайн, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to get a pair of boots made to measure.",
+      "translation": "Нарешті мені випала нагода замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "I’ve always wanted to go running in lightweight trainers.",
+      "translation": "Я завжди хотів бігати в легких кросівках."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually put on my trainers.",
+      "translation": "Зазвичай я взуваю кросівки."
+    },
+    {
+      "example": "I often wear these boots these days.",
+      "translation": "Останнім часом я часто ношу ці черевики."
+    },
+    {
+      "example": "I hardly ever put on my trainers these days.",
+      "translation": "Останнім часом я майже ніколи не взуваю кросівки."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to wear sandals in summer, but I don’t anymore.",
+      "translation": "Раніше я мав звичку носити сандалі влітку, але тепер уже ні."
+    },
+    {
+      "example": "I used to go running in lightweight trainers quite regularly.",
+      "translation": "Раніше я мав звичку регулярно бігати в легких кросівках."
+    },
+    {
+      "example": "I never used to take my shoes off indoors until recently.",
+      "translation": "Ще донедавна я не мав звички знімати взуття в приміщенні."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to get a pair of boots made to measure when I get the chance.",
+      "translation": "За першої нагоди я планую замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "I’m going to check the fit before buying next time.",
+      "translation": "Наступного разу я збираюся перевіряти посадку взуття перед покупкою."
+    },
+    {
+      "example": "My sister’s going to go running in lightweight trainers this summer.",
+      "translation": "Цього літа моя сестра збирається бігати в легких кросівках."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I take my shoes off indoors, the floor stays cleaner.",
+      "translation": "Якщо я знімаю взуття в приміщенні, підлога довше залишається чистою."
+    },
+    {
+      "example": "If I have a bit of free time, I usually wear these boots.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай ношу ці черевики."
+    },
+    {
+      "example": "If I put on my trainers too often, I get tired of it.",
+      "translation": "Якщо я надто часто взуваю кросівки, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m putting on my trainers more often these days.",
+      "translation": "Останнім часом я частіше взуваю кросівки."
+    },
+    {
+      "example": "I’m wearing these boots less often this month.",
+      "translation": "Цього місяця я рідше ношу ці черевики."
+    },
+    {
+      "example": "I’m trying to go running in lightweight trainers more often this year.",
+      "translation": "Цього року я намагаюся частіше бігати в легких кросівках."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind trying on a new pair now and then.",
+      "translation": "Я не проти час від часу приміряти нову пару."
+    },
+    {
+      "example": "I don’t mind wearing sandals in summer as long as I’m not rushed.",
+      "translation": "Я не проти носити сандалі влітку, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind going running in lightweight trainers, but he prefers other things.",
+      "translation": "Мій брат не проти бігати в легких кросівках, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to order shoes online, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода замовляти взуття онлайн, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll get a pair of boots made to measure.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "If you show me how to tell whether a pair of shoes fits properly, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як визначати, чи добре сидить взуття, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to get a pair of boots made to measure at some point.",
+      "translation": "Колись я планую замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "I plan to go running in lightweight trainers again next month.",
+      "translation": "Наступного місяця я планую знову бігати в легких кросівках."
+    },
+    {
+      "example": "I plan to order shoes online before the end of the month.",
+      "translation": "До кінця місяця я планую замовляти взуття онлайн."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might replace worn-out soles next time.",
+      "translation": "Можливо, наступного разу я вирішу міняти зношені підошви."
+    },
+    {
+      "example": "I might get a pair of boots made to measure this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "I might try to go running in lightweight trainers again soon.",
+      "translation": "Можливо, невдовзі я знову спробую бігати в легких кросівках."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been putting on my trainers a lot lately.",
+      "translation": "Останнім часом я часто взуваю кросівки."
+    },
+    {
+      "example": "I’ve been wearing these boots more often since last month.",
+      "translation": "З минулого місяця я частіше ношу ці черевики."
+    },
+    {
+      "example": "We’ve been talking about getting a pair of boots made to measure for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб замовити черевики за індивідуальними мірками."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to tell whether a pair of shoes fits properly.",
+      "translation": "Я досі намагаюся зрозуміти, як визначати, чи добре сидить взуття."
+    },
+    {
+      "example": "My friend showed me how to check the fit before buying.",
+      "translation": "Друг показав мені, як перевіряти посадку взуття перед покупкою."
+    },
+    {
+      "example": "I’ve been looking up how to change into running shoes.",
+      "translation": "Останнім часом я шукаю інформацію про те, як перевзуватися в бігові кросівки."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d get a pair of boots made to measure.",
+      "translation": "Якби в мене була нагода, я б спробував замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "If I had more free time, I’d go running in lightweight trainers more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би бігати в легких кросівках."
+    },
+    {
+      "example": "I’d find it easier to tell whether a pair of shoes fits properly if someone showed me how.",
+      "translation": "Мені було б легше визначати, чи добре сидить взуття, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Putting on my trainers has become second nature to me.",
+      "translation": "Я вже звик взувати кросівки і роблю це автоматично."
+    },
+    {
+      "example": "Wearing these boots has become a habit of mine.",
+      "translation": "Я взяв за звичку носити ці черевики."
+    },
+    {
+      "example": "Going running in lightweight trainers is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати бігати в легких кросівках."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to change into running shoes.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся перевзуватися в бігові кросівки."
+    },
+    {
+      "example": "Whenever I wear these boots, I notice something new.",
+      "translation": "Щоразу, коли я ношу ці черевики, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I put on my trainers, I think of my dad.",
+      "translation": "Щоразу, коли я взуваю кросівки, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Worn soles are usually replaced at the repair shop.",
+      "translation": "Зношені підошви зазвичай замінюють у майстерні."
+    },
+    {
+      "example": "Running shoes are tested on a treadmill.",
+      "translation": "Бігові кросівки тестують на біговій доріжці."
+    },
+    {
+      "example": "Leather boots are generally polished by hand.",
+      "translation": "Шкіряні черевики зазвичай чистять вручну."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to get a pair of boots made to measure.",
+      "translation": "До того я навіть не пробував замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "Before that, I’d never had a reason to check the fit before buying.",
+      "translation": "До того в мене не було причин перевіряти посадку взуття перед покупкою."
+    },
+    {
+      "example": "Before that, I’d never thought of going running in lightweight trainers.",
+      "translation": "До того мені навіть не спадало на думку бігати в легких кросівках."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to wearing sandals in summer, so it feels quite natural.",
+      "translation": "Я звик носити сандалі влітку, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to putting on my trainers.",
+      "translation": "Я досі не звик взувати кросівки."
+    },
+    {
+      "example": "My friends are used to going running in lightweight trainers, but I’m not.",
+      "translation": "Мої друзі звикли бігати в легких кросівках, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I put on my trainers, which is a habit I picked up years ago.",
+      "translation": "Я взуваю кросівки — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often wear these boots, which my friends find surprising.",
+      "translation": "Я часто ношу ці черевики, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to get a pair of boots made to measure, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду замовити черевики за індивідуальними мірками, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to replace worn-out soles.",
+      "translation": "Іноді я просто надто втомлений, щоб міняти зношені підошви."
+    },
+    {
+      "example": "I was too busy to order shoes online last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу замовляти взуття онлайн."
+    },
+    {
+      "example": "My evenings are usually too short to go running in lightweight trainers as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб бігати в легких кросівках так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to change into running shoes sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би перевзуватися в бігові кросівки."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to get a pair of boots made to measure.",
+      "translation": "Якби я мав більше часу, то зміг би замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to tell whether a pair of shoes fits properly.",
+      "translation": "Я б менше хвилювався, якби знав, як визначати, чи добре сидить взуття."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could tell whether a pair of shoes fits properly more easily.",
+      "translation": "Хотілося б, щоб мені було легше визначати, чи добре сидить взуття."
+    },
+    {
+      "example": "I wish I could get a pair of boots made to measure this year.",
+      "translation": "Хотілося б мати змогу замовити черевики за індивідуальними мірками цього року."
+    },
+    {
+      "example": "Sometimes I wish I could go running in lightweight trainers as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу бігати в легких кросівках так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to change into running shoes.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся перевзуватися в бігові кросівки."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually wear these boots.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай ношу ці черевики."
+    },
+    {
+      "example": "I still try to take my shoes off indoors even though I sometimes forget.",
+      "translation": "Я все одно намагаюся знімати взуття в приміщенні, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on ordering shoes online.",
+      "translation": "Спочатку мені не дуже хотілося замовляти взуття онлайн."
+    },
+    {
+      "example": "My friends are really keen on going running in lightweight trainers.",
+      "translation": "Мої друзі дуже люблять бігати в легких кросівках."
+    },
+    {
+      "example": "I’m not particularly keen on wearing sandals in summer anymore.",
+      "translation": "Мені вже не дуже подобається носити сандалі влітку."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I started walking to work, I’ve been more inclined to take my shoes off indoors.",
+      "translation": "Відтоді як я почав ходити на роботу пішки, я частіше намагаюся знімати взуття в приміщенні."
+    },
+    {
+      "example": "Ever since I started walking to work, I’ve wanted to get a pair of boots made to measure.",
+      "translation": "Відтоді як я почав ходити на роботу пішки, я хочу замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "I’ve found it easier to tell whether a pair of shoes fits properly ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше визначати, чи добре сидить взуття."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The further I walk, the more I appreciate comfortable shoes.",
+      "translation": "Що далі я йду, то більше ціную зручне взуття."
+    },
+    {
+      "example": "The more often I wear these boots, the more comfortable they get.",
+      "translation": "Що частіше я ношу ці черевики, то зручнішими вони стають."
+    },
+    {
+      "example": "The higher the heels, the sooner my feet hurt.",
+      "translation": "Що вищі підбори, то швидше в мене починають боліти ноги."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have ordered shoes online, but the idea never crossed my mind.",
+      "translation": "Я міг би замовляти взуття онлайн, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me tell whether a pair of shoes fits properly.",
+      "translation": "Я міг би попросити когось допомогти мені визначати, чи добре сидить взуття."
+    },
+    {
+      "example": "I could have chosen to go running in lightweight trainers, but I decided against it.",
+      "translation": "Я міг би бігати в легких кросівках, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely put on my trainers unless I have a good reason to.",
+      "translation": "Я рідко взуваю кросівки, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to get a pair of boots made to measure unless I make time for it.",
+      "translation": "Мені не вдасться замовити черевики за індивідуальними мірками, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually take my shoes off indoors.",
+      "translation": "Якщо я не поспішаю, то зазвичай знімаю взуття в приміщенні."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to get a pair of boots made to measure rather than wait another year.",
+      "translation": "Я волів би замовити черевики за індивідуальними мірками, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to go running in lightweight trainers rather than spend all day watching videos about it.",
+      "translation": "Я волів би бігати в легких кросівках, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to tell whether a pair of shoes fits properly rather than rely on someone else.",
+      "translation": "Я волів би навчитися визначати, чи добре сидить взуття, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of taking my shoes off indoors.",
+      "translation": "Мені знадобився час, щоб виробити звичку знімати взуття в приміщенні."
+    },
+    {
+      "example": "It took me a few tries to learn how to tell whether a pair of shoes fits properly.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися визначати, чи добре сидить взуття."
+    },
+    {
+      "example": "It took me a while to decide whether to go running in lightweight trainers.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто бігати в легких кросівках."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to tell whether a pair of shoes fits properly, I’d still need help with it today.",
+      "translation": "Якби я не навчився визначати, чи добре сидить взуття, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to tell whether a pair of shoes fits properly earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився визначати, чи добре сидить взуття, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to go running in lightweight trainers now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб бігати в легких кросівках, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having ordered shoes online more than once.",
+      "translation": "Не пригадую, щоб мені доводилося замовляти взуття онлайн більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to get a pair of boots made to measure before that.",
+      "translation": "Не пригадую, щоб до того я пробував замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "I don’t recall having ever been asked to check the fit before buying.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили перевіряти посадку взуття перед покупкою."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, worn soles are supposed to be replaced at the repair shop.",
+      "translation": "Наскільки я знаю, за правилами зношені підошви замінюють у майстерні."
+    },
+    {
+      "example": "Running shoes are supposed to be tested on a treadmill, at least in theory.",
+      "translation": "Принаймні за задумом, бігові кросівки тестують на біговій доріжці."
+    },
+    {
+      "example": "I’m told leather boots are supposed to be polished by hand.",
+      "translation": "Мені кажуть, що за правилами шкіряні черевики чистять вручну."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to tell whether a pair of shoes fits properly over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало визначати, чи добре сидить взуття."
+    },
+    {
+      "example": "What struck me was how little time it took to check the fit before buying.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб перевіряти посадку взуття перед покупкою."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to tell whether a pair of shoes fits properly.",
+      "translation": "Мене вразило, як швидко мій друг навчився визначати, чи добре сидить взуття."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of checking the fit before buying.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся перевіряти посадку взуття перед покупкою."
+    },
+    {
+      "example": "However tired I am, I still try to take my shoes off indoors.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся знімати взуття в приміщенні."
+    },
+    {
+      "example": "However tempting it is to order shoes online, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться замовляти взуття онлайн, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to tell whether a pair of shoes fits properly.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти визначати, чи добре сидить взуття."
+    },
+    {
+      "example": "Only recently have I had the chance to get a pair of boots made to measure.",
+      "translation": "Лише нещодавно мені випала нагода замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "Only recently have I got into the habit of wearing these boots.",
+      "translation": "Лише нещодавно я взяв за звичку носити ці черевики."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to check the fit before buying.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб перевіряти посадку взуття перед покупкою."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to get a pair of boots made to measure last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "Had someone shown me how to tell whether a pair of shoes fits properly, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як визначати, чи добре сидить взуття, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest taking my shoes off indoors.",
+      "translation": "Якби в мене попросили поради, я б запропонував знімати взуття в приміщенні."
+    },
+    {
+      "example": "If given the opportunity, I’d love to get a pair of boots made to measure.",
+      "translation": "Якби випала нагода, я б залюбки спробував замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to tell whether a pair of shoes fits properly.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися визначати, чи добре сидить взуття."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to get a pair of boots made to measure, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б замовити черевики за індивідуальними мірками, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to go running in lightweight trainers more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше бігати в легких кросівках, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to tell whether a pair of shoes fits properly, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти визначати, чи добре сидить взуття, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to take my shoes off indoors when you’re in a rush.",
+      "translation": "Дивно, як легко забути знімати взуття в приміщенні, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I wear these boots these days.",
+      "translation": "Цікаво, як часто я тепер ношу ці черевики."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to tell whether a pair of shoes fits properly with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше визначати, чи добре сидить взуття, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I started walking to work that I began to appreciate how important it is to take my shoes off indoors.",
+      "translation": "Лише після того, як я почав ходити на роботу пішки, я почав розуміти, наскільки важливо знімати взуття в приміщенні."
+    },
+    {
+      "example": "It was back when I started walking to work that I first thought about getting a pair of boots made to measure.",
+      "translation": "Саме тоді, коли я почав ходити на роботу пішки, я вперше замислився над тим, щоб замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "It was only last year that I finally got to go running in lightweight trainers.",
+      "translation": "Лише торік мені нарешті випала нагода бігати в легких кросівках."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "These boots seem to have stretched a little since I bought them.",
+      "translation": "Здається, ці черевики трохи розтягнулися, відколи я їх купив."
+    },
+    {
+      "example": "I seem to have got into the habit of wearing these boots without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку носити ці черевики."
+    },
+    {
+      "example": "My friend appears to have found a way to tell whether a pair of shoes fits properly without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб визначати, чи добре сидить взуття без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was take my shoes off indoors.",
+      "translation": "Зрештою мені треба було лише знімати взуття в приміщенні."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to tell whether a pair of shoes fits properly.",
+      "translation": "Мені треба було лише попросити когось показати, як визначати, чи добре сидить взуття."
+    },
+    {
+      "example": "All I had to do was find out whether I could go running in lightweight trainers.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я бігати в легких кросівках."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to tell whether a pair of shoes fits properly myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував визначати, чи добре сидить взуття, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I started walking to work did I seriously consider getting a pair of boots made to measure.",
+      "translation": "Лише коли я почав ходити на роботу пішки, я всерйоз замислився над тим, щоб замовити черевики за індивідуальними мірками."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I put on my trainers.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто взуваю кросівки."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether worn soles are still replaced at the repair shop.",
+      "translation": "Не можу сказати напевно, чи зношені підошви досі замінюють у майстерні."
+    },
+    {
+      "example": "I can’t say whether running shoes are always tested on a treadmill.",
+      "translation": "Не можу сказати, чи завжди бігові кросівки тестують на біговій доріжці."
+    },
+    {
+      "example": "I can’t say for sure whether leather boots are polished by hand here as well.",
+      "translation": "Не можу сказати напевно, чи тут також шкіряні черевики чистять вручну."
+    }
+  ]
+}

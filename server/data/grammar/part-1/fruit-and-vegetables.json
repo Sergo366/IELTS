@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve made a fruit salad before, but only once or twice.",
+      "translation": "Мені вже доводилося готувати фруктовий салат, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to grow herbs on my windowsill.",
+      "translation": "Нарешті мені випала нагода вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "I’ve always wanted to make fresh juice.",
+      "translation": "Я завжди хотів готувати свіжий сік."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually buy fresh fruit.",
+      "translation": "Зазвичай я купую свіжі фрукти."
+    },
+    {
+      "example": "I often shop at the market these days.",
+      "translation": "Останнім часом я часто роблю покупки на ринку."
+    },
+    {
+      "example": "I hardly ever buy fresh fruit these days.",
+      "translation": "Останнім часом я майже ніколи не купую свіжі фрукти."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to eat an apple, but I don’t anymore.",
+      "translation": "Раніше я мав звичку їсти яблуко, але тепер уже ні."
+    },
+    {
+      "example": "I used to make fresh juice quite regularly.",
+      "translation": "Раніше я мав звичку регулярно готувати свіжий сік."
+    },
+    {
+      "example": "I never used to bring fruit to work until recently.",
+      "translation": "Ще донедавна я не мав звички брати фрукти на роботу."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to grow herbs on my windowsill when I get the chance.",
+      "translation": "За першої нагоди я планую вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "I’m going to wash the berries before eating them next time.",
+      "translation": "Наступного разу я збираюся мити ягоди перед споживанням."
+    },
+    {
+      "example": "My sister’s going to make fresh juice this summer.",
+      "translation": "Цього літа моя сестра збирається готувати свіжий сік."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I bring fruit to work, I snack on fruit instead of biscuits.",
+      "translation": "Якщо я беру фрукти на роботу, я перекушую фруктами замість печива."
+    },
+    {
+      "example": "If I have a bit of free time, I usually shop at the market.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай роблю покупки на ринку."
+    },
+    {
+      "example": "If I buy fresh fruit too often, I get tired of it.",
+      "translation": "Якщо я надто часто купую свіжі фрукти, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m buying fresh fruit more often these days.",
+      "translation": "Останнім часом я частіше купую свіжі фрукти."
+    },
+    {
+      "example": "I’m shopping at the market less often this month.",
+      "translation": "Цього місяця я рідше роблю покупки на ринку."
+    },
+    {
+      "example": "I’m trying to make fresh juice more often this year.",
+      "translation": "Цього року я намагаюся частіше готувати свіжий сік."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind trying seasonal produce now and then.",
+      "translation": "Я не проти час від часу пробувати сезонні продукти."
+    },
+    {
+      "example": "I don’t mind eating an apple as long as I’m not rushed.",
+      "translation": "Я не проти їсти яблуко, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind making fresh juice, but he prefers other things.",
+      "translation": "Мій брат не проти готувати свіжий сік, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to make a fruit salad, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода готувати фруктовий салат, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll grow herbs on my windowsill.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "If you show me how to choose ripe tomatoes, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як вибирати стиглі помідори, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to grow herbs on my windowsill at some point.",
+      "translation": "Колись я планую вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "I plan to make fresh juice again next month.",
+      "translation": "Наступного місяця я планую знову готувати свіжий сік."
+    },
+    {
+      "example": "I plan to make a fruit salad before the end of the month.",
+      "translation": "До кінця місяця я планую готувати фруктовий салат."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might stock up at the market next time.",
+      "translation": "Можливо, наступного разу я вирішу закуповувати продукти на ринку."
+    },
+    {
+      "example": "I might grow herbs on my windowsill this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "I might try to make fresh juice again soon.",
+      "translation": "Можливо, невдовзі я знову спробую готувати свіжий сік."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been buying fresh fruit a lot lately.",
+      "translation": "Останнім часом я часто купую свіжі фрукти."
+    },
+    {
+      "example": "I’ve been shopping at the market more often since last month.",
+      "translation": "З минулого місяця я частіше роблю покупки на ринку."
+    },
+    {
+      "example": "We’ve been talking about growing herbs on my windowsill for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб вирощувати зелень на підвіконні."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to choose ripe tomatoes.",
+      "translation": "Я досі намагаюся зрозуміти, як вибирати стиглі помідори."
+    },
+    {
+      "example": "My friend showed me how to wash the berries before eating them.",
+      "translation": "Друг показав мені, як мити ягоди перед споживанням."
+    },
+    {
+      "example": "I’ve been looking up how to add vegetables to a soup.",
+      "translation": "Останнім часом я шукаю інформацію про те, як додавати овочі до супу."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d grow herbs on my windowsill.",
+      "translation": "Якби в мене була нагода, я б спробував вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "If I had more free time, I’d make fresh juice more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би готувати свіжий сік."
+    },
+    {
+      "example": "I’d find it easier to choose ripe tomatoes if someone showed me how.",
+      "translation": "Мені було б легше вибирати стиглі помідори, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Buying fresh fruit has become second nature to me.",
+      "translation": "Я вже звик купувати свіжі фрукти і роблю це автоматично."
+    },
+    {
+      "example": "Shopping at the market has become a habit of mine.",
+      "translation": "Я взяв за звичку робити покупки на ринку."
+    },
+    {
+      "example": "Making fresh juice is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати готувати свіжий сік."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to add vegetables to a soup.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся додавати овочі до супу."
+    },
+    {
+      "example": "Whenever I shop at the market, I notice something new.",
+      "translation": "Щоразу, коли я роблю покупки на ринку, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I buy fresh fruit, I think of my dad.",
+      "translation": "Щоразу, коли я купую свіжі фрукти, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Fresh vegetables are usually delivered every morning.",
+      "translation": "Свіжі овочі зазвичай привозять щоранку."
+    },
+    {
+      "example": "Apples are picked by hand.",
+      "translation": "Яблука збирають вручну."
+    },
+    {
+      "example": "Berries are generally frozen straight after picking.",
+      "translation": "Ягоди зазвичай заморожують одразу після збору."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to grow herbs on my windowsill.",
+      "translation": "До того я навіть не пробував вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "Before that, I’d never had a reason to wash the berries before eating them.",
+      "translation": "До того в мене не було причин мити ягоди перед споживанням."
+    },
+    {
+      "example": "Before that, I’d never thought of making fresh juice.",
+      "translation": "До того мені навіть не спадало на думку готувати свіжий сік."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to eating an apple, so it feels quite natural.",
+      "translation": "Я звик їсти яблуко, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to buying fresh fruit.",
+      "translation": "Я досі не звик купувати свіжі фрукти."
+    },
+    {
+      "example": "My friends are used to making fresh juice, but I’m not.",
+      "translation": "Мої друзі звикли готувати свіжий сік, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I buy fresh fruit, which is a habit I picked up years ago.",
+      "translation": "Я купую свіжі фрукти — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often shop at the market, which my friends find surprising.",
+      "translation": "Я часто роблю покупки на ринку, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to grow herbs on my windowsill, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду вирощувати зелень на підвіконні, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to stock up at the market.",
+      "translation": "Іноді я просто надто втомлений, щоб закуповувати продукти на ринку."
+    },
+    {
+      "example": "I was too busy to make a fruit salad last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу готувати фруктовий салат."
+    },
+    {
+      "example": "My evenings are usually too short to make fresh juice as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб готувати свіжий сік так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to add vegetables to a soup sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би додавати овочі до супу."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to grow herbs on my windowsill.",
+      "translation": "Якби я мав більше часу, то зміг би вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to choose ripe tomatoes.",
+      "translation": "Я б менше хвилювався, якби знав, як вибирати стиглі помідори."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could choose ripe tomatoes more easily.",
+      "translation": "Хотілося б, щоб мені було легше вибирати стиглі помідори."
+    },
+    {
+      "example": "I wish I could grow herbs on my windowsill this year.",
+      "translation": "Хотілося б мати змогу вирощувати зелень на підвіконні цього року."
+    },
+    {
+      "example": "Sometimes I wish I could make fresh juice as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу готувати свіжий сік так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to add vegetables to a soup.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся додавати овочі до супу."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually shop at the market.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай роблю покупки на ринку."
+    },
+    {
+      "example": "I still try to bring fruit to work even though I sometimes forget.",
+      "translation": "Я все одно намагаюся брати фрукти на роботу, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on making a fruit salad.",
+      "translation": "Спочатку мені не дуже хотілося готувати фруктовий салат."
+    },
+    {
+      "example": "My friends are really keen on making fresh juice.",
+      "translation": "Мої друзі дуже люблять готувати свіжий сік."
+    },
+    {
+      "example": "I’m not particularly keen on eating an apple anymore.",
+      "translation": "Мені вже не дуже подобається їсти яблуко."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since a farmers’ market opened nearby, I’ve been more inclined to bring fruit to work.",
+      "translation": "Відтоді як поруч відкрився фермерський ринок, я частіше намагаюся брати фрукти на роботу."
+    },
+    {
+      "example": "Ever since a farmers’ market opened nearby, I’ve wanted to grow herbs on my windowsill.",
+      "translation": "Відтоді як поруч відкрився фермерський ринок, я хочу вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "I’ve found it easier to choose ripe tomatoes ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше вибирати стиглі помідори."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The riper the peaches are, the sweeter they taste.",
+      "translation": "Що стигліші персики, то солодші вони на смак."
+    },
+    {
+      "example": "The more often I shop at the market, the more seasonal fruit I eat.",
+      "translation": "Що частіше я роблю покупки на ринку, то більше сезонних фруктів їм."
+    },
+    {
+      "example": "The fresher the carrots, the crunchier they are.",
+      "translation": "Що свіжіша морква, то більше вона хрумтить."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have made a fruit salad, but the idea never crossed my mind.",
+      "translation": "Я міг би готувати фруктовий салат, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me choose ripe tomatoes.",
+      "translation": "Я міг би попросити когось допомогти мені вибирати стиглі помідори."
+    },
+    {
+      "example": "I could have chosen to make fresh juice, but I decided against it.",
+      "translation": "Я міг би готувати свіжий сік, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely buy fresh fruit unless I have a good reason to.",
+      "translation": "Я рідко купую свіжі фрукти, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to grow herbs on my windowsill unless I make time for it.",
+      "translation": "Мені не вдасться вирощувати зелень на підвіконні, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually bring fruit to work.",
+      "translation": "Якщо я не поспішаю, то зазвичай беру фрукти на роботу."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to grow herbs on my windowsill rather than wait another year.",
+      "translation": "Я волів би вирощувати зелень на підвіконні, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to make fresh juice rather than spend all day watching videos about it.",
+      "translation": "Я волів би готувати свіжий сік, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to choose ripe tomatoes rather than rely on someone else.",
+      "translation": "Я волів би навчитися вибирати стиглі помідори, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of bringing fruit to work.",
+      "translation": "Мені знадобився час, щоб виробити звичку брати фрукти на роботу."
+    },
+    {
+      "example": "It took me a few tries to learn how to choose ripe tomatoes.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися вибирати стиглі помідори."
+    },
+    {
+      "example": "It took me a while to decide whether to make fresh juice.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто готувати свіжий сік."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to choose ripe tomatoes, I’d still need help with it today.",
+      "translation": "Якби я не навчився вибирати стиглі помідори, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to choose ripe tomatoes earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився вибирати стиглі помідори, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to make fresh juice now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб готувати свіжий сік, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having made a fruit salad more than once.",
+      "translation": "Не пригадую, щоб мені доводилося готувати фруктовий салат більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to grow herbs on my windowsill before that.",
+      "translation": "Не пригадую, щоб до того я пробував вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "I don’t recall having ever been asked to wash the berries before eating them.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили мити ягоди перед споживанням."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, fresh vegetables are supposed to be delivered every morning.",
+      "translation": "Наскільки я знаю, за правилами свіжі овочі привозять щоранку."
+    },
+    {
+      "example": "Apples are supposed to be picked by hand, at least in theory.",
+      "translation": "Принаймні за задумом, яблука збирають вручну."
+    },
+    {
+      "example": "I’m told berries are supposed to be frozen straight after picking.",
+      "translation": "Мені кажуть, що за правилами ягоди заморожують одразу після збору."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to choose ripe tomatoes over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало вибирати стиглі помідори."
+    },
+    {
+      "example": "What struck me was how little time it took to wash the berries before eating them.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб мити ягоди перед споживанням."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to choose ripe tomatoes.",
+      "translation": "Мене вразило, як швидко мій друг навчився вибирати стиглі помідори."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of washing the berries before eating them.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся мити ягоди перед споживанням."
+    },
+    {
+      "example": "However tired I am, I still try to bring fruit to work.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся брати фрукти на роботу."
+    },
+    {
+      "example": "However tempting it is to make a fruit salad, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться готувати фруктовий салат, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to choose ripe tomatoes.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти вибирати стиглі помідори."
+    },
+    {
+      "example": "Only recently have I had the chance to grow herbs on my windowsill.",
+      "translation": "Лише нещодавно мені випала нагода вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "Only recently have I got into the habit of shopping at the market.",
+      "translation": "Лише нещодавно я взяв за звичку робити покупки на ринку."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to wash the berries before eating them.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб мити ягоди перед споживанням."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to grow herbs on my windowsill last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "Had someone shown me how to choose ripe tomatoes, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як вибирати стиглі помідори, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest bringing fruit to work.",
+      "translation": "Якби в мене попросили поради, я б запропонував брати фрукти на роботу."
+    },
+    {
+      "example": "If given the opportunity, I’d love to grow herbs on my windowsill.",
+      "translation": "Якби випала нагода, я б залюбки спробував вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to choose ripe tomatoes.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися вибирати стиглі помідори."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to grow herbs on my windowsill, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б вирощувати зелень на підвіконні, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to make fresh juice more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше готувати свіжий сік, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to choose ripe tomatoes, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти вибирати стиглі помідори, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to bring fruit to work when you’re in a rush.",
+      "translation": "Дивно, як легко забути брати фрукти на роботу, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I shop at the market these days.",
+      "translation": "Цікаво, як часто я тепер роблю покупки на ринку."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to choose ripe tomatoes with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше вибирати стиглі помідори, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after a farmers’ market opened nearby that I began to appreciate how important it is to bring fruit to work.",
+      "translation": "Лише після того, як поруч відкрився фермерський ринок, я почав розуміти, наскільки важливо брати фрукти на роботу."
+    },
+    {
+      "example": "It was back when a farmers’ market opened nearby that I first thought about growing herbs on my windowsill.",
+      "translation": "Саме тоді, коли поруч відкрився фермерський ринок, я вперше замислився над тим, щоб вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "It was only last year that I finally got to make fresh juice.",
+      "translation": "Лише торік мені нарешті випала нагода готувати свіжий сік."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "Local strawberries seem to have come into season early this year.",
+      "translation": "Схоже, цього року сезон місцевої полуниці почався рано."
+    },
+    {
+      "example": "I seem to have got into the habit of shopping at the market without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку робити покупки на ринку."
+    },
+    {
+      "example": "My friend appears to have found a way to choose ripe tomatoes without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб вибирати стиглі помідори без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was bring fruit to work.",
+      "translation": "Зрештою мені треба було лише брати фрукти на роботу."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to choose ripe tomatoes.",
+      "translation": "Мені треба було лише попросити когось показати, як вибирати стиглі помідори."
+    },
+    {
+      "example": "All I had to do was find out whether I could make fresh juice.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я готувати свіжий сік."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to choose ripe tomatoes myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував вибирати стиглі помідори, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until a farmers’ market opened nearby did I seriously consider growing herbs on my windowsill.",
+      "translation": "Лише коли поруч відкрився фермерський ринок, я всерйоз замислився над тим, щоб вирощувати зелень на підвіконні."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I buy fresh fruit.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто купую свіжі фрукти."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether fresh vegetables are still delivered every morning.",
+      "translation": "Не можу сказати напевно, чи свіжі овочі досі привозять щоранку."
+    },
+    {
+      "example": "I can’t say whether apples are always picked by hand.",
+      "translation": "Не можу сказати, чи завжди яблука збирають вручну."
+    },
+    {
+      "example": "I can’t say for sure whether berries are frozen straight after picking here as well.",
+      "translation": "Не можу сказати напевно, чи тут також ягоди заморожують одразу після збору."
+    }
+  ]
+}

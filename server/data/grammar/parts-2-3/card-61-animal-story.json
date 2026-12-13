@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to read an animal fable to a child once.",
+      "translation": "Мені якось випала нагода прочитати дитині байку про тварин."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to join a reading group.",
+      "translation": "Я часто замислювався, як це — долучитися до читацького клубу."
+    },
+    {
+      "example": "I’ve always wanted to know how to keep their attention.",
+      "translation": "Я завжди хотів знати, як утримувати увагу дітей."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "The fox shared its last apple.",
+      "translation": "Лисиця поділилася останнім яблуком."
+    },
+    {
+      "example": "My niece asked me to read it again.",
+      "translation": "Племінниця попросила мене прочитати це ще раз."
+    },
+    {
+      "example": "That day I learnt how to discuss the moral of a story.",
+      "translation": "Того дня я дізнався, як обговорити мораль історії."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think animal stories help children talk about feelings.",
+      "translation": "Я думаю, що історії про тварин допомагають дітям говорити про почуття."
+    },
+    {
+      "example": "I believe real animals need proper care.",
+      "translation": "Я вважаю, що справжнім тваринам потрібен належний догляд."
+    },
+    {
+      "example": "I think it helps to discuss the moral of a story.",
+      "translation": "Думаю, корисно обговорити мораль історії."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to keep their attention.",
+      "translation": "Трохи попрактикувавшись, можна навчитися утримувати увагу дітей."
+    },
+    {
+      "example": "You can always ask someone to help you read an animal fable to a child.",
+      "translation": "Завжди можна попросити когось допомогти прочитати дитині байку про тварин."
+    },
+    {
+      "example": "A good example can show people how to understand the characters’ motives.",
+      "translation": "Вдалий приклад може показати людям, як зрозуміти мотиви персонажів."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because the fox shared its last apple.",
+      "translation": "Я пам’ятаю той день, бо лисиця поділилася останнім яблуком."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day my niece asked me to read it again.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли племінниця попросила мене прочитати це ще раз."
+    },
+    {
+      "example": "I say that because animal stories help children talk about feelings.",
+      "translation": "Я кажу так, тому що історії про тварин допомагають дітям говорити про почуття."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time the fox shared its last apple when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як лисиця поділилася останнім яблуком, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to discuss the moral of a story.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як обговорити мораль історії."
+    },
+    {
+      "example": "I was trying to keep their attention when my friend called.",
+      "translation": "Я саме намагався утримувати увагу дітей, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to read an animal fable to a child, I’ll take it.",
+      "translation": "Якщо мені випаде нагода прочитати дитині байку про тварин, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to keep their attention, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як утримувати увагу дітей, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to discuss the ending.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо обговорити кінцівку."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind reading stories to children now and then.",
+      "translation": "Я не проти час від часу читати дітям історії."
+    },
+    {
+      "example": "I don’t mind helping a friend discuss the moral of a story.",
+      "translation": "Я не проти допомогти другові обговорити мораль історії."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to keep their attention.",
+      "translation": "Я не проти, коли мене запитують, як я навчився утримувати увагу дітей."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to keep their attention.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як утримувати увагу дітей."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to read an animal fable to a child.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби прочитати дитині байку про тварин."
+    },
+    {
+      "example": "We asked around to find out how to discuss the moral of a story.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як обговорити мораль історії."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to understand the characters’ motives first.",
+      "translation": "Думаю, початківцям слід спершу навчитися зрозуміти мотиви персонажів."
+    },
+    {
+      "example": "People should have a chance to read stories to children.",
+      "translation": "Люди повинні мати можливість читати дітям історії."
+    },
+    {
+      "example": "I think people should be encouraged to discuss the moral of a story.",
+      "translation": "Я вважаю, що варто заохочувати людей обговорити мораль історії."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about reading an animal fable to a child for a while.",
+      "translation": "Я вже певний час подумую про те, щоб прочитати дитині байку про тварин."
+    },
+    {
+      "example": "We’ve been learning how to keep their attention together.",
+      "translation": "Останнім часом ми разом учимося утримувати увагу дітей."
+    },
+    {
+      "example": "People have been asking how to discuss the moral of a story.",
+      "translation": "Останнім часом люди запитують, як обговорити мораль історії."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to keep their attention.",
+      "translation": "Вона показала мені, як утримувати увагу дітей."
+    },
+    {
+      "example": "I’m still figuring out how to understand the characters’ motives.",
+      "translation": "Я досі з’ясовую, як зрозуміти мотиви персонажів."
+    },
+    {
+      "example": "I asked a friend how to discuss the moral of a story.",
+      "translation": "Я запитав друга, як обговорити мораль історії."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d read an animal fable to a child.",
+      "translation": "Якби мені випала нагода, я б спробував прочитати дитині байку про тварин."
+    },
+    {
+      "example": "I’d find it easier to keep their attention if I had some guidance.",
+      "translation": "Мені було б легше утримувати увагу дітей, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to discuss the moral of a story.",
+      "translation": "На їхньому місці я б спробував обговорити мораль історії."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Reading stories to children takes time.",
+      "translation": "Щоб читати дітям історії, потрібен час."
+    },
+    {
+      "example": "Discussing the moral of a story is a good starting point.",
+      "translation": "Для початку добре було б обговорити мораль історії."
+    },
+    {
+      "example": "Learning to keep their attention can make a real difference.",
+      "translation": "Уміння утримувати увагу дітей може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When the fox shared its last apple, I was genuinely surprised.",
+      "translation": "Коли лисиця поділилася останнім яблуком, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when my niece asked me to read it again.",
+      "translation": "Я пам’ятаю свої відчуття, коли племінниця попросила мене прочитати це ще раз."
+    },
+    {
+      "example": "When I got the chance to read an animal fable to a child, I took it.",
+      "translation": "Коли мені випала нагода прочитати дитині байку про тварин, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Animal stories are usually read aloud in class.",
+      "translation": "Історії про тварин зазвичай читають уголос на уроці."
+    },
+    {
+      "example": "In some places, people are encouraged to discuss the moral of a story.",
+      "translation": "Подекуди людей заохочують обговорити мораль історії."
+    },
+    {
+      "example": "In our group, time is set aside to discuss the moral of a story.",
+      "translation": "У нашій групі виділяють час на те, щоб обговорити мораль історії."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to read an animal fable to a child before that day.",
+      "translation": "До того дня я ніколи не пробував прочитати дитині байку про тварин."
+    },
+    {
+      "example": "By then, we’d already decided to discuss the ending.",
+      "translation": "На той час ми вже вирішили обговорити кінцівку."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to understand the characters’ motives.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко зрозуміти мотиви персонажів."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to read an animal fable to a child.",
+      "translation": "Я знаю людину, якій вдалося прочитати дитині байку про тварин."
+    },
+    {
+      "example": "The person who taught me to keep their attention was incredibly patient.",
+      "translation": "Людина, яка навчила мене утримувати увагу дітей, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to discuss the moral of a story.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння обговорити мораль історії."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "The fox shared its last apple, which took me by surprise.",
+      "translation": "Лисиця поділилася останнім яблуком, що мене здивувало."
+    },
+    {
+      "example": "My niece asked me to read it again, which I still remember clearly.",
+      "translation": "Племінниця попросила мене прочитати це ще раз, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to join a reading group, which was new to me.",
+      "translation": "Мені випала нагода долучитися до читацького клубу, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to keep their attention.",
+      "translation": "Я надто хвилювався, щоб запитати, як утримувати увагу дітей."
+    },
+    {
+      "example": "We were lucky enough to read an animal fable to a child.",
+      "translation": "Нам пощастило прочитати дитині байку про тварин."
+    },
+    {
+      "example": "Some people are too busy to read stories to children regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно читати дітям історії."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to read an animal fable to a child.",
+      "translation": "Якби я мав більше часу, то спробував би прочитати дитині байку про тварин."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to understand the characters’ motives.",
+      "translation": "Я почувався б упевненіше, якби знав, як зрозуміти мотиви персонажів."
+    },
+    {
+      "example": "If someone had offered to show me how to discuss the moral of a story, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як обговорити мораль історії, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to keep their attention earlier.",
+      "translation": "Шкода, що я раніше не навчився утримувати увагу дітей."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to join a reading group.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою долучитися до читацького клубу."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to read stories to children.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб читати дітям історії."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment the fox shared its last apple.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли лисиця поділилася останнім яблуком."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to read an animal fable to a child.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося прочитати дитині байку про тварин."
+    },
+    {
+      "example": "Even though it takes effort to understand the characters’ motives, I think it’s worth it.",
+      "translation": "Хоча для того, щоб зрозуміти мотиви персонажів, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to discuss the ending.",
+      "translation": "Друг заохотив мене обговорити кінцівку."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to discuss the moral of a story.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися обговорити мораль історії."
+    },
+    {
+      "example": "I’d encourage others to learn how to keep their attention.",
+      "translation": "Я б заохотив інших навчитися утримувати увагу дітей."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that animal stories help children talk about feelings.",
+      "translation": "Мені здається, що історії про тварин допомагають дітям говорити про почуття."
+    },
+    {
+      "example": "From what I’ve seen, it appears that real animals need proper care.",
+      "translation": "З того, що я бачив, здається, що справжнім тваринам потрібен належний догляд."
+    },
+    {
+      "example": "It seems that more people are starting to read stories to children.",
+      "translation": "Схоже, дедалі більше людей починають читати дітям історії."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you read stories to children, the easier it gets to keep their attention.",
+      "translation": "Що частіше вдається читати дітям історії, то легше утримувати увагу дітей."
+    },
+    {
+      "example": "The more time I spend learning to understand the characters’ motives, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися зрозуміти мотиви персонажів, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to understand the characters’ motives, the more independent they become.",
+      "translation": "Що раніше люди навчаються зрозуміти мотиви персонажів, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me read an animal fable to a child.",
+      "translation": "Я міг би попросити когось допомогти мені прочитати дитині байку про тварин."
+    },
+    {
+      "example": "With more practice, I might have learnt to keep their attention sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б утримувати увагу дітей."
+    },
+    {
+      "example": "We could have given people more time to discuss the moral of a story.",
+      "translation": "Ми могли б дати людям більше часу, щоб обговорити мораль історії."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to read an animal fable to a child unless I felt ready.",
+      "translation": "Я б не пробував прочитати дитині байку про тварин, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to keep their attention unless you know the basics.",
+      "translation": "Важко утримувати увагу дітей, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to read stories to children regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно читати дітям історії."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to keep their attention, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб утримувати увагу дітей, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to read an animal fable to a child straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу прочитати дитині байку про тварин, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to understand the characters’ motives by watching, whereas others need practice.",
+      "translation": "Дехто вчиться зрозуміти мотиви персонажів зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to discuss the moral of a story, but my plans changed.",
+      "translation": "Я збирався обговорити мораль історії, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to discuss the ending, but we ran out of time.",
+      "translation": "Ми збиралися обговорити кінцівку, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to discuss the moral of a story, but someone beat me to it.",
+      "translation": "Я збирався запитати, як обговорити мораль історії, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to keep their attention, I’d still need help today.",
+      "translation": "Якби я не навчився утримувати увагу дітей, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to discuss the moral of a story.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як обговорити мораль історії."
+    },
+    {
+      "example": "If we’d spent more time learning to understand the characters’ motives, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися зрозуміти мотиви персонажів, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to read an animal fable to a child.",
+      "translation": "Пам’ятаю, що мені дали можливість прочитати дитині байку про тварин."
+    },
+    {
+      "example": "I don’t recall having been taught how to understand the characters’ motives.",
+      "translation": "Не пригадую, щоб мене вчили зрозуміти мотиви персонажів."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to discuss the ending.",
+      "translation": "Я вдячний за те, що мав можливість обговорити кінцівку."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to read an animal fable to a child.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість прочитати дитині байку про тварин."
+    },
+    {
+      "example": "People shouldn’t be expected to keep their attention without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть утримувати увагу дітей без допомоги."
+    },
+    {
+      "example": "People could be shown how to discuss the moral of a story instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як обговорити мораль історії, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that the fox shared its last apple.",
+      "translation": "Мене здивувало саме те, що лисиця поділилася останнім яблуком."
+    },
+    {
+      "example": "What I remember most clearly is that my niece asked me to read it again.",
+      "translation": "Найчіткіше я пам’ятаю те, що племінниця попросила мене прочитати це ще раз."
+    },
+    {
+      "example": "What worries me is how difficult it can be to understand the characters’ motives.",
+      "translation": "Мене турбує те, наскільки важко буває зрозуміти мотиви персонажів."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to keep their attention, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було утримувати увагу дітей, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to read stories to children.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб читати дітям історії."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to discuss the moral of a story.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб обговорити мораль історії."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to read an animal fable to a child.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість прочитати дитині байку про тварин."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to understand the characters’ motives.",
+      "translation": "Лише згодом я зрозумів, чому було так складно зрозуміти мотиви персонажів."
+    },
+    {
+      "example": "Only later did it occur to me that animal stories help children talk about feelings.",
+      "translation": "Лише згодом мені спало на думку, що історії про тварин допомагають дітям говорити про почуття."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to discuss the ending.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб обговорити кінцівку."
+    },
+    {
+      "example": "Had someone shown me how to keep their attention, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як утримувати увагу дітей, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to read an animal fable to a child, we’d have taken it.",
+      "translation": "Якби нам дали нагоду прочитати дитині байку про тварин, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say animal stories help children talk about feelings.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що історії про тварин допомагають дітям говорити про почуття."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to keep their attention at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися утримувати увагу дітей у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say real animals need proper care.",
+      "translation": "Якби довелося відповісти, я б сказав, що справжнім тваринам потрібен належний догляд."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to read an animal fable to a child, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу прочитати дитині байку про тварин, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy reading stories to children, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається читати дітям історії, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to discuss the ending, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу обговорити кінцівку, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to keep their attention.",
+      "translation": "Вражає, як швидко люди можуть навчитися утримувати увагу дітей."
+    },
+    {
+      "example": "It became clear to me that real animals need proper care.",
+      "translation": "Мені стало зрозуміло, що справжнім тваринам потрібен належний догляд."
+    },
+    {
+      "example": "It’s clear from my experience that animal stories help children talk about feelings.",
+      "translation": "З мого досвіду очевидно, що історії про тварин допомагають дітям говорити про почуття."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when the fox shared its last apple that I understood what was happening.",
+      "translation": "Лише коли лисиця поділилася останнім яблуком, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to read an animal fable to a child.",
+      "translation": "Саме того дня я вперше отримав нагоду прочитати дитині байку про тварин."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to discuss the moral of a story.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було обговорити мораль історії."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to keep their attention.",
+      "translation": "Схоже, я недооцінив, наскільки важко утримувати увагу дітей."
+    },
+    {
+      "example": "More people appear to have started reading stories to children lately.",
+      "translation": "Здається, останнім часом більше людей почали читати дітям історії."
+    },
+    {
+      "example": "We seem to have missed an opportunity to discuss the ending.",
+      "translation": "Схоже, ми пропустили нагоду обговорити кінцівку."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to understand the characters’ motives.",
+      "translation": "Мені треба було лише запитати когось, як зрозуміти мотиви персонажів."
+    },
+    {
+      "example": "All we had to do was find out whether we could read an animal fable to a child.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми прочитати дитині байку про тварин."
+    },
+    {
+      "example": "All they had to do was give us a chance to discuss the moral of a story.",
+      "translation": "Їм треба було лише дати нам можливість обговорити мораль історії."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to keep their attention myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував утримувати увагу дітей, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that my niece asked me to read it again.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що племінниця попросила мене прочитати це ще раз."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to discuss the moral of a story.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо обговорити мораль історії."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether animal stories are still read aloud in class.",
+      "translation": "Не можу сказати напевно, чи історії про тварин досі читають уголос на уроці."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to join a reading group sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати долучитися до читацького клубу."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to read stories to children regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно читати дітям історії."
+    }
+  ]
+}

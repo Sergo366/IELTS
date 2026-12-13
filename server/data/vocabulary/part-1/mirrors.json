@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "lighting",
+      "meaning": "the way a space is lit",
+      "translation": "освітлення",
+      "example": "I learnt a lot about lighting when choosing a hallway mirror."
+    },
+    {
+      "expression": "to choose a mirror for function as well as appearance",
+      "meaning": "to consider usefulness and looks when selecting a mirror",
+      "translation": "вибирати дзеркало з огляду і на вигляд, і на призначення",
+      "example": "I choose a mirror for function as well as appearance because the hallway is quite dark."
+    },
+    {
+      "expression": "to take a closer look at the placement of mirrors",
+      "meaning": "to examine the placement of mirrors in more detail",
+      "translation": "уважніше розглянути розміщення дзеркал",
+      "example": "I took a closer look at the placement of mirrors when redecorating our living room."
+    },
+    {
+      "expression": "to look in the rear-view mirror",
+      "meaning": "to use the mirror that shows traffic behind a vehicle",
+      "translation": "дивитися в дзеркало заднього виду",
+      "example": "I look in the rear-view mirror before changing lanes."
+    },
+    {
+      "expression": "to hear about bathroom mirrors",
+      "meaning": "to be told about bathroom mirrors",
+      "translation": "почути про дзеркала у ванній",
+      "example": "I heard quite a bit about bathroom mirrors after moving into a new flat."
+    },
+    {
+      "expression": "to place a mirror opposite a window",
+      "meaning": "to put a mirror where it reflects the view from a window",
+      "translation": "розміщувати дзеркало навпроти вікна",
+      "example": "I place a mirror opposite a window to reflect the trees outside."
+    },
+    {
+      "expression": "to find out more about mirror frames",
+      "meaning": "to get more information about mirror frames",
+      "translation": "дізнатися більше про дзеркальні рами",
+      "example": "I found out more about mirror frames while visiting an antiques market."
+    },
+    {
+      "expression": "to notice how changes in lighting affect a reflection",
+      "meaning": "to observe how different light changes what you see in a mirror",
+      "translation": "помічати, як освітлення впливає на відображення",
+      "example": "I notice how changes in lighting affect a reflection when trying the same outfit in different shops."
+    },
+    {
+      "expression": "to change my mind about full-length mirrors",
+      "meaning": "to form a different opinion of full-length mirrors",
+      "translation": "змінити думку про дзеркала на весь зріст",
+      "example": "I changed my mind about full-length mirrors while trying on a coat."
+    },
+    {
+      "expression": "to check my outfit before going out",
+      "meaning": "to see how your clothes look before leaving",
+      "translation": "оцінювати свій одяг перед виходом",
+      "example": "I check my outfit before going out, especially if I'm meeting a client."
+    },
+    {
+      "expression": "to choose a frame that matches the room",
+      "meaning": "to choose a surround that suits the room's design",
+      "translation": "вибирати раму, що пасує до кімнати",
+      "example": "I choose a frame that matches the room rather than buying a matching set."
+    },
+    {
+      "expression": "to look in the mirror",
+      "meaning": "to see your own image in a mirror",
+      "translation": "дивитися в дзеркало",
+      "example": "I look in the mirror before leaving home."
+    },
+    {
+      "expression": "to use a mirror to brighten a room",
+      "meaning": "to make a room look lighter by reflecting daylight",
+      "translation": "робити кімнату світлішою за допомогою дзеркала",
+      "example": "I use a mirror to brighten a room by hanging it opposite a window."
+    },
+    {
+      "expression": "to leave a mirror near the entrance",
+      "meaning": "to keep a mirror where people enter or leave",
+      "translation": "тримати дзеркало біля дверей",
+      "example": "I leave a mirror near the entrance for a quick check on the way out."
+    },
+    {
+      "expression": "to wipe a mirror after a shower",
+      "meaning": "to remove water or steam from a mirror after washing",
+      "translation": "витирати дзеркало після душу",
+      "example": "I wipe a mirror after a shower so I can shave."
+    },
+    {
+      "expression": "to see if my hair is tidy",
+      "meaning": "to see whether your hair looks tidy",
+      "translation": "перевіряти зачіску",
+      "example": "I see if my hair is tidy after taking off my hat."
+    },
+    {
+      "expression": "to get a mirror that shows my whole outfit",
+      "meaning": "to get a mirror large enough to show your whole body",
+      "translation": "купувати дзеркало на весь зріст",
+      "example": "I want to get a mirror that shows my whole outfit for the bedroom."
+    },
+    {
+      "expression": "to wipe the bathroom mirror clean",
+      "meaning": "to remove marks from a bathroom mirror",
+      "translation": "мити дзеркало у ванній",
+      "example": "I wipe the bathroom mirror clean after my shower."
+    },
+    {
+      "expression": "to see how clothes fit from different angles",
+      "meaning": "to view the fit of clothes from more than one direction",
+      "translation": "дивитися, як сидить одяг, із різних ракурсів",
+      "example": "I see how clothes fit from different angles when trying on a jacket."
+    },
+    {
+      "expression": "to avoid glare from a mirror",
+      "meaning": "to prevent reflected light from shining uncomfortably into your eyes",
+      "translation": "уникати відблисків від дзеркала",
+      "example": "I avoid glare from a mirror by angling it away from my desk."
+    },
+    {
+      "expression": "to check for smudges in daylight",
+      "meaning": "to look for small marks under natural light",
+      "translation": "перевіряти, чи є плями при денному світлі",
+      "example": "I check for smudges in daylight after cleaning a mirror."
+    },
+    {
+      "expression": "to carry a pocket mirror",
+      "meaning": "to check your reflection using a portable mirror",
+      "translation": "користуватися невеликим дзеркалом у дорозі",
+      "example": "I carry a pocket mirror when travelling."
+    },
+    {
+      "expression": "to use a reflection to make a hallway feel wider",
+      "meaning": "to use reflection to make a narrow space seem larger",
+      "translation": "візуально розширювати коридор за допомогою відображення",
+      "example": "I use a wall mirror to use a reflection to make a hallway feel wider."
+    },
+    {
+      "expression": "to mount a hallway mirror",
+      "meaning": "to attach a mirror to the wall in the entrance area",
+      "translation": "вішати дзеркало в передпокої",
+      "example": "I'd like to mount a hallway mirror beside the door."
+    },
+    {
+      "expression": "to prevent distracting reflections",
+      "meaning": "to prevent reflected light from shining uncomfortably into your eyes",
+      "translation": "уникати відблисків від дзеркала",
+      "example": "I prevent distracting reflections by moving the mirror away from my desk."
+    },
+    {
+      "expression": "to check the fit from several angles",
+      "meaning": "to view the fit of clothes from more than one direction",
+      "translation": "дивитися, як сидить одяг, із різних ракурсів",
+      "example": "I check the fit from several angles when trying on a jacket."
+    },
+    {
+      "expression": "to check my hair",
+      "meaning": "to see whether your hair looks tidy",
+      "translation": "перевіряти зачіску",
+      "example": "I check my hair after taking off my hat."
+    },
+    {
+      "expression": "to look for streaks in natural light",
+      "meaning": "to look for small marks under natural light",
+      "translation": "перевіряти, чи є плями при денному світлі",
+      "example": "I look for streaks in natural light after cleaning a mirror."
+    },
+    {
+      "expression": "to find a practical spot for a mirror",
+      "meaning": "to choose a convenient location for a mirror",
+      "translation": "знаходити зручне місце для дзеркала",
+      "example": "I find a practical spot for a mirror before drilling any holes."
+    },
+    {
+      "expression": "to buy a full-length mirror",
+      "meaning": "to get a mirror large enough to show your whole body",
+      "translation": "купувати дзеркало на весь зріст",
+      "example": "I want to buy a full-length mirror for the bedroom."
+    },
+    {
+      "expression": "to keep a mirror by the door",
+      "meaning": "to keep a mirror where people enter or leave",
+      "translation": "тримати дзеркало біля дверей",
+      "example": "I keep a mirror by the door for a quick check on the way out."
+    },
+    {
+      "expression": "to bounce light around a room",
+      "meaning": "to make a room look lighter by reflecting daylight",
+      "translation": "робити кімнату світлішою за допомогою дзеркала",
+      "example": "I use a large mirror to bounce light around a room."
+    },
+    {
+      "expression": "to use a small mirror on the go",
+      "meaning": "to check your reflection using a portable mirror",
+      "translation": "користуватися невеликим дзеркалом у дорозі",
+      "example": "I use a small mirror on the go when travelling."
+    },
+    {
+      "expression": "to clear steam off a mirror",
+      "meaning": "to remove water or steam from a mirror after washing",
+      "translation": "витирати дзеркало після душу",
+      "example": "I clear steam off a mirror so I can shave."
+    },
+    {
+      "expression": "to check my reflection",
+      "meaning": "to see your own image in a mirror",
+      "translation": "дивитися в дзеркало",
+      "example": "I check my reflection before leaving home."
+    },
+    {
+      "expression": "to pick a frame that suits the décor",
+      "meaning": "to choose a surround that suits the room's design",
+      "translation": "вибирати раму, що пасує до кімнати",
+      "example": "I pick a frame that suits the décor rather than buying a matching set."
+    },
+    {
+      "expression": "to hang a mirror in the hallway",
+      "meaning": "to attach a mirror to the wall in the entrance area",
+      "translation": "вішати дзеркало в передпокої",
+      "example": "I'd like to hang a mirror in the hallway beside the door."
+    },
+    {
+      "expression": "to check the fit in a mirror",
+      "meaning": "to look at your reflection to see how clothing sits on your body",
+      "translation": "дивитися в дзеркало, як сидить одяг",
+      "example": "I check the fit in a mirror before taking the tags off a new jacket."
+    },
+    {
+      "expression": "to clean the bathroom mirror",
+      "meaning": "to remove marks from a bathroom mirror",
+      "translation": "мити дзеркало у ванній",
+      "example": "I clean the bathroom mirror after my shower."
+    },
+    {
+      "expression": "to check what's behind me in the mirror",
+      "meaning": "to use the mirror that shows traffic behind a vehicle",
+      "translation": "дивитися в дзеркало заднього виду",
+      "example": "I check what's behind me in the mirror before changing lanes."
+    },
+    {
+      "expression": "the placement of mirrors",
+      "meaning": "where reflective surfaces are positioned",
+      "translation": "розміщення дзеркал",
+      "example": "I brought up the placement of mirrors when redecorating our living room."
+    },
+    {
+      "expression": "bathroom mirrors",
+      "meaning": "reflective surfaces above a sink or vanity",
+      "translation": "дзеркала у ванній",
+      "example": "I realised how little I knew about bathroom mirrors after moving into a new flat."
+    },
+    {
+      "expression": "mirror frames",
+      "meaning": "borders around the reflective glass",
+      "translation": "дзеркальні рами",
+      "example": "I finally gave some thought to mirror frames while visiting an antiques market."
+    },
+    {
+      "expression": "full-length mirrors",
+      "meaning": "mirrors that show your whole body",
+      "translation": "дзеркала на весь зріст",
+      "example": "I started thinking about full-length mirrors while trying on a coat."
+    },
+    {
+      "expression": "to catch my reflection",
+      "meaning": "to see my own image briefly, often by chance",
+      "translation": "побіжно побачити своє відображення",
+      "example": "I caught my reflection in the lift mirror and realised my collar was folded under."
+    },
+    {
+      "expression": "to steam up",
+      "meaning": "to become covered with tiny drops of water that obscure the reflection",
+      "translation": "запотівати",
+      "example": "Our bathroom mirror steams up whenever someone takes a hot shower."
+    },
+    {
+      "expression": "to play tricks on the eye",
+      "meaning": "to make something look different from how it really is",
+      "translation": "створювати зорову ілюзію",
+      "example": "Those angled mirrors play tricks on the eye and make the room look twice as wide."
+    },
+    {
+      "expression": "to bounce light around",
+      "meaning": "to reflect light in several directions",
+      "translation": "розсіювати відбите світло по кімнаті",
+      "example": "A large mirror helps bounce light around our narrow hallway."
+    },
+    {
+      "expression": "to steer the conversation towards the placement of mirrors",
+      "meaning": "to guide a discussion towards the placement of mirrors deliberately",
+      "translation": "перевести розмову на розміщення дзеркал",
+      "example": "I steered the conversation towards the placement of mirrors when redecorating our living room."
+    },
+    {
+      "expression": "to get the hang of getting the lighting right",
+      "meaning": "to learn how to do something through practice",
+      "translation": "навчитися правильно підібрати освітлення",
+      "example": "It took me a while to get the hang of getting the lighting right."
+    },
+    {
+      "expression": "to get a fresh perspective on full-length mirrors",
+      "meaning": "to see full-length mirrors from a different point of view",
+      "translation": "по-новому поглянути на дзеркала на весь зріст",
+      "example": "I got a fresh perspective on full-length mirrors while trying on a coat."
+    },
+    {
+      "expression": "to have mixed feelings about bathroom mirrors",
+      "meaning": "to see both good and bad sides to bathroom mirrors",
+      "translation": "неоднозначно сприймати дзеркала у ванній",
+      "example": "I found myself having mixed feelings about bathroom mirrors after moving into a new flat."
+    },
+    {
+      "expression": "to take the guesswork out of getting the lighting right",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of getting the lighting right."
+    },
+    {
+      "expression": "to give lighting a second thought",
+      "meaning": "to give lighting more attention than before",
+      "translation": "ще раз обдумати освітлення",
+      "example": "I hardly gave lighting a second thought when choosing a hallway mirror."
+    },
+    {
+      "expression": "to go off on a tangent about bathroom mirrors",
+      "meaning": "to leave the main subject and start talking about bathroom mirrors",
+      "translation": "відхилитися від теми й заговорити про дзеркала у ванній",
+      "example": "I went off on a tangent about bathroom mirrors after moving into a new flat."
+    },
+    {
+      "expression": "a quick glance",
+      "meaning": "a very brief look",
+      "translation": "швидкий погляд",
+      "example": "I take a quick glance in the mirror before I leave."
+    },
+    {
+      "expression": "a smudge",
+      "meaning": "a blurred mark left by rubbing or touching",
+      "translation": "пляма від дотику",
+      "example": "I wiped a smudge off the mirror."
+    },
+    {
+      "expression": "a distorted reflection",
+      "meaning": "an image that changes the shape of what it shows",
+      "translation": "викривлене відображення",
+      "example": "The curved glass gave me a distorted reflection."
+    },
+    {
+      "expression": "as it turned out",
+      "meaning": "used to introduce what was eventually discovered",
+      "translation": "як виявилося",
+      "example": "As it turned out, the hallway hardly got any daylight."
+    },
+    {
+      "expression": "to trade views on the placement of mirrors",
+      "meaning": "to exchange opinions about the placement of mirrors",
+      "translation": "обмінятися думками про розміщення дзеркал",
+      "example": "A friend and I traded views on the placement of mirrors when redecorating our living room."
+    },
+    {
+      "expression": "to bear in mind",
+      "meaning": "to remember a relevant detail when judging a situation",
+      "translation": "мати на увазі",
+      "example": "You have to bear in mind that the hallway hardly got any daylight."
+    },
+    {
+      "expression": "to be up for putting up a full-length mirror",
+      "meaning": "to be willing to try something",
+      "translation": "бути не проти повісити дзеркало на весь зріст",
+      "example": "I'd definitely be up for putting up a full-length mirror again."
+    },
+    {
+      "expression": "to be second nature",
+      "meaning": "to feel automatic after lots of practice",
+      "translation": "бути чимось цілком природним",
+      "example": "By now, getting the lighting right is second nature to me."
+    },
+    {
+      "expression": "to be put off by the thought of putting up a full-length mirror",
+      "meaning": "to lose interest because a prospect seems unpleasant",
+      "translation": "не хотіти навіть думати про те, щоб повісити дзеркало на весь зріст",
+      "example": "At first I was put off by the thought of putting up a full-length mirror."
+    },
+    {
+      "expression": "to question my assumptions about mirror frames",
+      "meaning": "to check whether my existing beliefs about mirror frames are sound",
+      "translation": "поставити під сумнів власні уявлення про дзеркальні рами",
+      "example": "I started to question my assumptions about mirror frames while visiting an antiques market."
+    },
+    {
+      "expression": "to put it mildly",
+      "meaning": "used when a stronger description would also be accurate",
+      "translation": "м’яко кажучи",
+      "example": "I was surprised, to put it mildly, when I found out that the hallway hardly got any daylight."
+    },
+    {
+      "expression": "to swap stories about mirror frames",
+      "meaning": "to share personal experiences of mirror frames",
+      "translation": "обмінятися історіями про дзеркальні рами",
+      "example": "We swapped stories about mirror frames while visiting an antiques market."
+    },
+    {
+      "expression": "to position a mirror facing a window",
+      "meaning": "to put a mirror where it reflects the view from a window",
+      "translation": "розміщувати дзеркало навпроти вікна",
+      "example": "I position a mirror facing a window to reflect the trees outside."
+    },
+    {
+      "expression": "to see how light alters a reflection",
+      "meaning": "to observe how different light changes what you see in a mirror",
+      "translation": "помічати, як освітлення впливає на відображення",
+      "example": "I see how light alters a reflection when trying the same outfit in different shops."
+    },
+    {
+      "expression": "to create the illusion of a wider hallway",
+      "meaning": "to use reflection to make a narrow space seem larger",
+      "translation": "візуально розширювати коридор за допомогою відображення",
+      "example": "I use a wall mirror to create the illusion of a wider hallway."
+    },
+    {
+      "expression": "to choose a useful position for a mirror",
+      "meaning": "to choose a convenient location for a mirror",
+      "translation": "знаходити зручне місце для дзеркала",
+      "example": "I choose a useful position for a mirror before drilling any holes."
+    },
+    {
+      "expression": "to weigh looks against usefulness when choosing a mirror",
+      "meaning": "to consider usefulness and looks when selecting a mirror",
+      "translation": "вибирати дзеркало з огляду і на вигляд, і на призначення",
+      "example": "I weigh looks against usefulness when choosing a mirror because the hallway is quite dark."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      8,
+      18,
+      0,
+      24,
+      10,
+      4,
+      38,
+      22,
+      30,
+      36,
+      20,
+      28,
+      16,
+      14,
+      26,
+      32,
+      6,
+      34,
+      12,
+      2
+    ],
+    "5.5": [
+      27,
+      41,
+      6,
+      17,
+      12,
+      40,
+      29,
+      5,
+      35,
+      30,
+      0,
+      3,
+      23,
+      33,
+      9,
+      24,
+      15,
+      18,
+      11,
+      21
+    ],
+    "6.0": [
+      7,
+      29,
+      11,
+      32,
+      19,
+      17,
+      35,
+      2,
+      20,
+      25,
+      8,
+      23,
+      13,
+      14,
+      37,
+      31,
+      5,
+      39,
+      1,
+      26
+    ],
+    "6.5": [
+      16,
+      15,
+      7,
+      34,
+      21,
+      43,
+      25,
+      3,
+      9,
+      19,
+      10,
+      42,
+      27,
+      1,
+      33,
+      4,
+      28,
+      22,
+      31,
+      13
+    ],
+    "7.0": [
+      24,
+      40,
+      53,
+      41,
+      49,
+      55,
+      43,
+      18,
+      42,
+      50,
+      56,
+      22,
+      64,
+      58,
+      20,
+      28,
+      57,
+      26,
+      47,
+      54
+    ],
+    "7.5": [
+      50,
+      46,
+      23,
+      67,
+      19,
+      15,
+      17,
+      54,
+      70,
+      35,
+      56,
+      43,
+      61,
+      42,
+      29,
+      48,
+      51,
+      13,
+      57,
+      21
+    ],
+    "8.0": [
+      31,
+      45,
+      37,
+      15,
+      52,
+      54,
+      66,
+      23,
+      17,
+      60,
+      39,
+      51,
+      58,
+      25,
+      33,
+      55,
+      69,
+      27,
+      49,
+      21
+    ],
+    "8.5": [
+      48,
+      60,
+      31,
+      58,
+      62,
+      56,
+      66,
+      68,
+      52,
+      67,
+      59,
+      64,
+      47,
+      61,
+      29,
+      13,
+      53,
+      44,
+      71,
+      33
+    ],
+    "9.0": [
+      44,
+      57,
+      27,
+      70,
+      53,
+      19,
+      71,
+      46,
+      65,
+      69,
+      50,
+      35,
+      47,
+      68,
+      49,
+      59,
+      63,
+      45,
+      25,
+      55
+    ]
+  }
+}

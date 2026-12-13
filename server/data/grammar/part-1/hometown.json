@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve visited my old school before, but only once or twice.",
+      "translation": "Мені вже доводилося відвідувати свою колишню школу, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to spend a whole summer back home.",
+      "translation": "Нарешті мені випала нагода провести ціле літо в рідному місті."
+    },
+    {
+      "example": "I’ve always wanted to explore my old neighbourhood.",
+      "translation": "Я завжди хотів досліджувати свій старий район."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually walk around the town centre.",
+      "translation": "Зазвичай я гуляю центром міста."
+    },
+    {
+      "example": "I often visit my hometown these days.",
+      "translation": "Останнім часом я часто відвідую рідне місто."
+    },
+    {
+      "example": "I hardly ever walk around the town centre these days.",
+      "translation": "Останнім часом я майже ніколи не гуляю центром міста."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to visit family at weekends, but I don’t anymore.",
+      "translation": "Раніше я мав звичку відвідувати родину на вихідних, але тепер уже ні."
+    },
+    {
+      "example": "I used to explore my old neighbourhood quite regularly.",
+      "translation": "Раніше я мав звичку регулярно досліджувати свій старий район."
+    },
+    {
+      "example": "I never used to stay in touch with people back home until recently.",
+      "translation": "Ще донедавна я не мав звички підтримувати зв’язок із людьми з рідного міста."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to spend a whole summer back home when I get the chance.",
+      "translation": "За першої нагоди я планую провести ціле літо в рідному місті."
+    },
+    {
+      "example": "I’m going to shop at local businesses next time.",
+      "translation": "Наступного разу я збираюся купувати в місцевих крамницях."
+    },
+    {
+      "example": "My sister’s going to explore my old neighbourhood this summer.",
+      "translation": "Цього літа моя сестра збирається досліджувати свій старий район."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I stay in touch with people back home, I feel less homesick.",
+      "translation": "Якщо я підтримую зв’язок із людьми з рідного міста, я менше сумую за домом."
+    },
+    {
+      "example": "If I have a bit of free time, I usually visit my hometown.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай відвідую рідне місто."
+    },
+    {
+      "example": "If I walk around the town centre too often, I get tired of it.",
+      "translation": "Якщо я надто часто гуляю центром міста, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m walking around the town centre more often these days.",
+      "translation": "Останнім часом я частіше гуляю центром міста."
+    },
+    {
+      "example": "I’m visiting my hometown less often this month.",
+      "translation": "Цього місяця я рідше відвідую рідне місто."
+    },
+    {
+      "example": "I’m trying to explore my old neighbourhood more often this year.",
+      "translation": "Цього року я намагаюся частіше досліджувати свій старий район."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind spending time by the river now and then.",
+      "translation": "Я не проти час від часу проводити час біля річки."
+    },
+    {
+      "example": "I don’t mind visiting family at weekends as long as I’m not rushed.",
+      "translation": "Я не проти відвідувати родину на вихідних, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind exploring my old neighbourhood, but he prefers other things.",
+      "translation": "Мій брат не проти досліджувати свій старий район, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to visit my old school, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода відвідувати свою колишню школу, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll spend a whole summer back home.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую провести ціле літо в рідному місті."
+    },
+    {
+      "example": "If you show me how to show visitors around, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як показувати гостям місто, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to spend a whole summer back home at some point.",
+      "translation": "Колись я планую провести ціле літо в рідному місті."
+    },
+    {
+      "example": "I plan to explore my old neighbourhood again next month.",
+      "translation": "Наступного місяця я планую знову досліджувати свій старий район."
+    },
+    {
+      "example": "I plan to visit my old school before the end of the month.",
+      "translation": "До кінця місяця я планую відвідувати свою колишню школу."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might meet old friends next time.",
+      "translation": "Можливо, наступного разу я вирішу зустрічатися зі старими друзями."
+    },
+    {
+      "example": "I might spend a whole summer back home this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі провести ціле літо в рідному місті."
+    },
+    {
+      "example": "I might try to explore my old neighbourhood again soon.",
+      "translation": "Можливо, невдовзі я знову спробую досліджувати свій старий район."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been walking around the town centre a lot lately.",
+      "translation": "Останнім часом я часто гуляю центром міста."
+    },
+    {
+      "example": "I’ve been visiting my hometown more often since last month.",
+      "translation": "З минулого місяця я частіше відвідую рідне місто."
+    },
+    {
+      "example": "We’ve been talking about spending a whole summer back home for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб провести ціле літо в рідному місті."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to show visitors around.",
+      "translation": "Я досі намагаюся зрозуміти, як показувати гостям місто."
+    },
+    {
+      "example": "My friend showed me how to shop at local businesses.",
+      "translation": "Друг показав мені, як купувати в місцевих крамницях."
+    },
+    {
+      "example": "I’ve been looking up how to go back for the holidays.",
+      "translation": "Останнім часом я шукаю інформацію про те, як повертатися додому на свята."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d spend a whole summer back home.",
+      "translation": "Якби в мене була нагода, я б спробував провести ціле літо в рідному місті."
+    },
+    {
+      "example": "If I had more free time, I’d explore my old neighbourhood more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би досліджувати свій старий район."
+    },
+    {
+      "example": "I’d find it easier to show visitors around if someone showed me how.",
+      "translation": "Мені було б легше показувати гостям місто, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Walking around the town centre has become second nature to me.",
+      "translation": "Я вже звик гуляти центром міста і роблю це автоматично."
+    },
+    {
+      "example": "Visiting my hometown has become a habit of mine.",
+      "translation": "Я взяв за звичку відвідувати рідне місто."
+    },
+    {
+      "example": "Exploring my old neighbourhood is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати досліджувати свій старий район."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to go back for the holidays.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся повертатися додому на свята."
+    },
+    {
+      "example": "Whenever I visit my hometown, I notice something new.",
+      "translation": "Щоразу, коли я відвідую рідне місто, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I walk around the town centre, I think of my dad.",
+      "translation": "Щоразу, коли я гуляю центром міста, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Local festivals are usually held in the main square.",
+      "translation": "Місцеві фестивалі зазвичай проводять на головній площі."
+    },
+    {
+      "example": "Old houses are protected by law.",
+      "translation": "Старі будинки охороняють законом."
+    },
+    {
+      "example": "Street fairs are generally organised by local shops.",
+      "translation": "Вуличні ярмарки зазвичай організовують місцеві магазини."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to spend a whole summer back home.",
+      "translation": "До того я навіть не пробував провести ціле літо в рідному місті."
+    },
+    {
+      "example": "Before that, I’d never had a reason to shop at local businesses.",
+      "translation": "До того в мене не було причин купувати в місцевих крамницях."
+    },
+    {
+      "example": "Before that, I’d never thought of exploring my old neighbourhood.",
+      "translation": "До того мені навіть не спадало на думку досліджувати свій старий район."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to visiting family at weekends, so it feels quite natural.",
+      "translation": "Я звик відвідувати родину на вихідних, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to walking around the town centre.",
+      "translation": "Я досі не звик гуляти центром міста."
+    },
+    {
+      "example": "My friends are used to exploring my old neighbourhood, but I’m not.",
+      "translation": "Мої друзі звикли досліджувати свій старий район, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I walk around the town centre, which is a habit I picked up years ago.",
+      "translation": "Я гуляю центром міста — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often visit my hometown, which my friends find surprising.",
+      "translation": "Я часто відвідую рідне місто, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to spend a whole summer back home, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду провести ціле літо в рідному місті, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to meet old friends.",
+      "translation": "Іноді я просто надто втомлений, щоб зустрічатися зі старими друзями."
+    },
+    {
+      "example": "I was too busy to visit my old school last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу відвідувати свою колишню школу."
+    },
+    {
+      "example": "My evenings are usually too short to explore my old neighbourhood as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб досліджувати свій старий район так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to go back for the holidays sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би повертатися додому на свята."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to spend a whole summer back home.",
+      "translation": "Якби я мав більше часу, то зміг би провести ціле літо в рідному місті."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to show visitors around.",
+      "translation": "Я б менше хвилювався, якби знав, як показувати гостям місто."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could show visitors around more easily.",
+      "translation": "Хотілося б, щоб мені було легше показувати гостям місто."
+    },
+    {
+      "example": "I wish I could spend a whole summer back home this year.",
+      "translation": "Хотілося б мати змогу провести ціле літо в рідному місті цього року."
+    },
+    {
+      "example": "Sometimes I wish I could explore my old neighbourhood as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу досліджувати свій старий район так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to go back for the holidays.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся повертатися додому на свята."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually visit my hometown.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай відвідую рідне місто."
+    },
+    {
+      "example": "I still try to stay in touch with people back home even though I sometimes forget.",
+      "translation": "Я все одно намагаюся підтримувати зв’язок із людьми з рідного міста, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on visiting my old school.",
+      "translation": "Спочатку мені не дуже хотілося відвідувати свою колишню школу."
+    },
+    {
+      "example": "My friends are really keen on exploring my old neighbourhood.",
+      "translation": "Мої друзі дуже люблять досліджувати свій старий район."
+    },
+    {
+      "example": "I’m not particularly keen on visiting family at weekends anymore.",
+      "translation": "Мені вже не дуже подобається відвідувати родину на вихідних."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I moved away for university, I’ve been more inclined to stay in touch with people back home.",
+      "translation": "Відтоді як я поїхав навчатися в університеті, я частіше намагаюся підтримувати зв’язок із людьми з рідного міста."
+    },
+    {
+      "example": "Ever since I moved away for university, I’ve wanted to spend a whole summer back home.",
+      "translation": "Відтоді як я поїхав навчатися в університеті, я хочу провести ціле літо в рідному місті."
+    },
+    {
+      "example": "I’ve found it easier to show visitors around ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше показувати гостям місто."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The longer I stay away, the more I miss my hometown.",
+      "translation": "Що довше мене немає вдома, то більше я сумую за рідним містом."
+    },
+    {
+      "example": "The more often I visit my hometown, the more changes I notice.",
+      "translation": "Що частіше я відвідую рідне місто, то більше змін помічаю."
+    },
+    {
+      "example": "The bigger the town gets, the quieter my old street seems.",
+      "translation": "Що більшим стає місто, то тихішою здається моя стара вулиця."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have visited my old school, but the idea never crossed my mind.",
+      "translation": "Я міг би відвідувати свою колишню школу, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me show visitors around.",
+      "translation": "Я міг би попросити когось допомогти мені показувати гостям місто."
+    },
+    {
+      "example": "I could have chosen to explore my old neighbourhood, but I decided against it.",
+      "translation": "Я міг би досліджувати свій старий район, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely walk around the town centre unless I have a good reason to.",
+      "translation": "Я рідко гуляю центром міста, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to spend a whole summer back home unless I make time for it.",
+      "translation": "Мені не вдасться провести ціле літо в рідному місті, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually stay in touch with people back home.",
+      "translation": "Якщо я не поспішаю, то зазвичай підтримую зв’язок із людьми з рідного міста."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to spend a whole summer back home rather than wait another year.",
+      "translation": "Я волів би провести ціле літо в рідному місті, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to explore my old neighbourhood rather than spend all day watching videos about it.",
+      "translation": "Я волів би досліджувати свій старий район, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to show visitors around rather than rely on someone else.",
+      "translation": "Я волів би навчитися показувати гостям місто, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of staying in touch with people back home.",
+      "translation": "Мені знадобився час, щоб виробити звичку підтримувати зв’язок із людьми з рідного міста."
+    },
+    {
+      "example": "It took me a few tries to learn how to show visitors around.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися показувати гостям місто."
+    },
+    {
+      "example": "It took me a while to decide whether to explore my old neighbourhood.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто досліджувати свій старий район."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to show visitors around, I’d still need help with it today.",
+      "translation": "Якби я не навчився показувати гостям місто, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to show visitors around earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився показувати гостям місто, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to explore my old neighbourhood now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб досліджувати свій старий район, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having visited my old school more than once.",
+      "translation": "Не пригадую, щоб мені доводилося відвідувати свою колишню школу більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to spend a whole summer back home before that.",
+      "translation": "Не пригадую, щоб до того я пробував провести ціле літо в рідному місті."
+    },
+    {
+      "example": "I don’t recall having ever been asked to shop at local businesses.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили купувати в місцевих крамницях."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, local festivals are supposed to be held in the main square.",
+      "translation": "Наскільки я знаю, за правилами місцеві фестивалі проводять на головній площі."
+    },
+    {
+      "example": "Old houses are supposed to be protected by law, at least in theory.",
+      "translation": "Принаймні за задумом, старі будинки охороняють законом."
+    },
+    {
+      "example": "I’m told street fairs are supposed to be organised by local shops.",
+      "translation": "Мені кажуть, що за правилами вуличні ярмарки організовують місцеві магазини."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to show visitors around over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало показувати гостям місто."
+    },
+    {
+      "example": "What struck me was how little time it took to shop at local businesses.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб купувати в місцевих крамницях."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to show visitors around.",
+      "translation": "Мене вразило, як швидко мій друг навчився показувати гостям місто."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of shopping at local businesses.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся купувати в місцевих крамницях."
+    },
+    {
+      "example": "However tired I am, I still try to stay in touch with people back home.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся підтримувати зв’язок із людьми з рідного міста."
+    },
+    {
+      "example": "However tempting it is to visit my old school, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться відвідувати свою колишню школу, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to show visitors around.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти показувати гостям місто."
+    },
+    {
+      "example": "Only recently have I had the chance to spend a whole summer back home.",
+      "translation": "Лише нещодавно мені випала нагода провести ціле літо в рідному місті."
+    },
+    {
+      "example": "Only recently have I got into the habit of visiting my hometown.",
+      "translation": "Лише нещодавно я взяв за звичку відвідувати рідне місто."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to shop at local businesses.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб купувати в місцевих крамницях."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to spend a whole summer back home last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би провести ціле літо в рідному місті."
+    },
+    {
+      "example": "Had someone shown me how to show visitors around, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як показувати гостям місто, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest staying in touch with people back home.",
+      "translation": "Якби в мене попросили поради, я б запропонував підтримувати зв’язок із людьми з рідного міста."
+    },
+    {
+      "example": "If given the opportunity, I’d love to spend a whole summer back home.",
+      "translation": "Якби випала нагода, я б залюбки спробував провести ціле літо в рідному місті."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to show visitors around.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися показувати гостям місто."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to spend a whole summer back home, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б провести ціле літо в рідному місті, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to explore my old neighbourhood more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше досліджувати свій старий район, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to show visitors around, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти показувати гостям місто, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to stay in touch with people back home when you’re in a rush.",
+      "translation": "Дивно, як легко забути підтримувати зв’язок із людьми з рідного міста, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I visit my hometown these days.",
+      "translation": "Цікаво, як часто я тепер відвідую рідне місто."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to show visitors around with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше показувати гостям місто, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I moved away for university that I began to appreciate how important it is to stay in touch with people back home.",
+      "translation": "Лише після того, як я поїхав навчатися в університеті, я почав розуміти, наскільки важливо підтримувати зв’язок із людьми з рідного міста."
+    },
+    {
+      "example": "It was back when I moved away for university that I first thought about spending a whole summer back home.",
+      "translation": "Саме тоді, коли я поїхав навчатися в університеті, я вперше замислився над тим, щоб провести ціле літо в рідному місті."
+    },
+    {
+      "example": "It was only last year that I finally got to explore my old neighbourhood.",
+      "translation": "Лише торік мені нарешті випала нагода досліджувати свій старий район."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "My hometown seems to have doubled in size since I left.",
+      "translation": "Здається, відколи я поїхав, моє рідне місто збільшилося вдвічі."
+    },
+    {
+      "example": "I seem to have got into the habit of visiting my hometown without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку відвідувати рідне місто."
+    },
+    {
+      "example": "My friend appears to have found a way to show visitors around without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб показувати гостям місто без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was stay in touch with people back home.",
+      "translation": "Зрештою мені треба було лише підтримувати зв’язок із людьми з рідного міста."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to show visitors around.",
+      "translation": "Мені треба було лише попросити когось показати, як показувати гостям місто."
+    },
+    {
+      "example": "All I had to do was find out whether I could explore my old neighbourhood.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я досліджувати свій старий район."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to show visitors around myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував показувати гостям місто, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I moved away for university did I seriously consider spending a whole summer back home.",
+      "translation": "Лише коли я поїхав навчатися в університеті, я всерйоз замислився над тим, щоб провести ціле літо в рідному місті."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I walk around the town centre.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто гуляю центром міста."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether local festivals are still held in the main square.",
+      "translation": "Не можу сказати напевно, чи місцеві фестивалі досі проводять на головній площі."
+    },
+    {
+      "example": "I can’t say whether old houses are always protected by law.",
+      "translation": "Не можу сказати, чи завжди старі будинки охороняють законом."
+    },
+    {
+      "example": "I can’t say for sure whether street fairs are organised by local shops here as well.",
+      "translation": "Не можу сказати напевно, чи тут також вуличні ярмарки організовують місцеві магазини."
+    }
+  ]
+}

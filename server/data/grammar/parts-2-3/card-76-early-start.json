@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to catch the first train of the day once.",
+      "translation": "Мені якось випала нагода встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to plan the week ahead.",
+      "translation": "Я часто замислювався, як це — планувати тиждень наперед."
+    },
+    {
+      "example": "I’ve always wanted to know how to get ready without rushing.",
+      "translation": "Я завжди хотів знати, як збиратися без поспіху."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "My alarm went off at four.",
+      "translation": "Будильник задзвонив о четвертій."
+    },
+    {
+      "example": "I reached the station before sunrise.",
+      "translation": "Я дістався вокзалу до світанку."
+    },
+    {
+      "example": "That day I learnt how to prepare breakfast in advance.",
+      "translation": "Того дня я дізнався, як приготувати сніданок заздалегідь."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think early starts suit some people better than others.",
+      "translation": "Я думаю, що ранні підйоми підходять не всім однаково."
+    },
+    {
+      "example": "I believe not everyone works well in the morning.",
+      "translation": "Я вважаю, що не всі добре працюють уранці."
+    },
+    {
+      "example": "I think it helps to prepare breakfast in advance.",
+      "translation": "Думаю, корисно приготувати сніданок заздалегідь."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to get ready without rushing.",
+      "translation": "Трохи попрактикувавшись, можна навчитися збиратися без поспіху."
+    },
+    {
+      "example": "You can always ask someone to help you catch the first train of the day.",
+      "translation": "Завжди можна попросити когось допомогти встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "A good example can show people how to set clear priorities.",
+      "translation": "Вдалий приклад може показати людям, як визначати чіткі пріоритети."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because my alarm went off at four.",
+      "translation": "Я пам’ятаю той день, бо будильник задзвонив о четвертій."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day I reached the station before sunrise.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли я дістався вокзалу до світанку."
+    },
+    {
+      "example": "I say that because early starts suit some people better than others.",
+      "translation": "Я кажу так, тому що ранні підйоми підходять не всім однаково."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time my alarm went off at four when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як будильник задзвонив о четвертій, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to prepare breakfast in advance.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як приготувати сніданок заздалегідь."
+    },
+    {
+      "example": "I was trying to get ready without rushing when my friend called.",
+      "translation": "Я саме намагався збиратися без поспіху, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to catch the first train of the day, I’ll take it.",
+      "translation": "Якщо мені випаде нагода встигнути на перший ранковий потяг, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to get ready without rushing, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як збиратися без поспіху, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to leave time for unexpected delays.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо залишати час на непередбачені затримки."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind waking up early now and then.",
+      "translation": "Я не проти час від часу рано прокидатися."
+    },
+    {
+      "example": "I don’t mind helping a friend prepare breakfast in advance.",
+      "translation": "Я не проти допомогти другові приготувати сніданок заздалегідь."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to get ready without rushing.",
+      "translation": "Я не проти, коли мене запитують, як я навчився збиратися без поспіху."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to get ready without rushing.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як збиратися без поспіху."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to catch the first train of the day.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "We asked around to find out how to prepare breakfast in advance.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як приготувати сніданок заздалегідь."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to set clear priorities first.",
+      "translation": "Думаю, початківцям слід спершу навчитися визначати чіткі пріоритети."
+    },
+    {
+      "example": "People should have a chance to wake up early.",
+      "translation": "Люди повинні мати можливість рано прокидатися."
+    },
+    {
+      "example": "I think people should be encouraged to prepare breakfast in advance.",
+      "translation": "Я вважаю, що варто заохочувати людей приготувати сніданок заздалегідь."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about catching the first train of the day for a while.",
+      "translation": "Я вже певний час подумую про те, щоб встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "We’ve been learning how to get ready without rushing together.",
+      "translation": "Останнім часом ми разом учимося збиратися без поспіху."
+    },
+    {
+      "example": "People have been asking how to prepare breakfast in advance.",
+      "translation": "Останнім часом люди запитують, як приготувати сніданок заздалегідь."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to get ready without rushing.",
+      "translation": "Вона показала мені, як збиратися без поспіху."
+    },
+    {
+      "example": "I’m still figuring out how to set clear priorities.",
+      "translation": "Я досі з’ясовую, як визначати чіткі пріоритети."
+    },
+    {
+      "example": "I asked a friend how to prepare breakfast in advance.",
+      "translation": "Я запитав друга, як приготувати сніданок заздалегідь."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d catch the first train of the day.",
+      "translation": "Якби мені випала нагода, я б спробував встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "I’d find it easier to get ready without rushing if I had some guidance.",
+      "translation": "Мені було б легше збиратися без поспіху, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to prepare breakfast in advance.",
+      "translation": "На їхньому місці я б спробував приготувати сніданок заздалегідь."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Waking up early takes time.",
+      "translation": "Щоб рано прокидатися, потрібен час."
+    },
+    {
+      "example": "Preparing breakfast in advance is a good starting point.",
+      "translation": "Для початку добре було б приготувати сніданок заздалегідь."
+    },
+    {
+      "example": "Learning to get ready without rushing can make a real difference.",
+      "translation": "Уміння збиратися без поспіху може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When my alarm went off at four, I was genuinely surprised.",
+      "translation": "Коли будильник задзвонив о четвертій, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when I reached the station before sunrise.",
+      "translation": "Я пам’ятаю свої відчуття, коли я дістався вокзалу до світанку."
+    },
+    {
+      "example": "When I got the chance to catch the first train of the day, I took it.",
+      "translation": "Коли мені випала нагода встигнути на перший ранковий потяг, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Early trains are usually used by commuters.",
+      "translation": "Ранковими потягами зазвичай користуються ті, хто їздить на роботу."
+    },
+    {
+      "example": "In some places, people are encouraged to prepare breakfast in advance.",
+      "translation": "Подекуди людей заохочують приготувати сніданок заздалегідь."
+    },
+    {
+      "example": "In our group, time is set aside to prepare breakfast in advance.",
+      "translation": "У нашій групі виділяють час на те, щоб приготувати сніданок заздалегідь."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to catch the first train of the day before that day.",
+      "translation": "До того дня я ніколи не пробував встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "By then, we’d already decided to leave time for unexpected delays.",
+      "translation": "На той час ми вже вирішили залишати час на непередбачені затримки."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to set clear priorities.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко визначати чіткі пріоритети."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to catch the first train of the day.",
+      "translation": "Я знаю людину, якій вдалося встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "The person who taught me to get ready without rushing was incredibly patient.",
+      "translation": "Людина, яка навчила мене збиратися без поспіху, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to prepare breakfast in advance.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння приготувати сніданок заздалегідь."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "My alarm went off at four, which took me by surprise.",
+      "translation": "Будильник задзвонив о четвертій, що мене здивувало."
+    },
+    {
+      "example": "I reached the station before sunrise, which I still remember clearly.",
+      "translation": "Я дістався вокзалу до світанку, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to plan the week ahead, which was new to me.",
+      "translation": "Мені випала нагода планувати тиждень наперед, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to get ready without rushing.",
+      "translation": "Я надто хвилювався, щоб запитати, як збиратися без поспіху."
+    },
+    {
+      "example": "We were lucky enough to catch the first train of the day.",
+      "translation": "Нам пощастило встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "Some people are too busy to wake up early regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно рано прокидатися."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to catch the first train of the day.",
+      "translation": "Якби я мав більше часу, то спробував би встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to set clear priorities.",
+      "translation": "Я почувався б упевненіше, якби знав, як визначати чіткі пріоритети."
+    },
+    {
+      "example": "If someone had offered to show me how to prepare breakfast in advance, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як приготувати сніданок заздалегідь, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to get ready without rushing earlier.",
+      "translation": "Шкода, що я раніше не навчився збиратися без поспіху."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to plan the week ahead.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою планувати тиждень наперед."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to wake up early.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб рано прокидатися."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment my alarm went off at four.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли будильник задзвонив о четвертій."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to catch the first train of the day.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "Even though it takes effort to set clear priorities, I think it’s worth it.",
+      "translation": "Хоча для того, щоб визначати чіткі пріоритети, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to leave time for unexpected delays.",
+      "translation": "Друг заохотив мене залишати час на непередбачені затримки."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to prepare breakfast in advance.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися приготувати сніданок заздалегідь."
+    },
+    {
+      "example": "I’d encourage others to learn how to get ready without rushing.",
+      "translation": "Я б заохотив інших навчитися збиратися без поспіху."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that early starts suit some people better than others.",
+      "translation": "Мені здається, що ранні підйоми підходять не всім однаково."
+    },
+    {
+      "example": "From what I’ve seen, it appears that not everyone works well in the morning.",
+      "translation": "З того, що я бачив, здається, що не всі добре працюють уранці."
+    },
+    {
+      "example": "It seems that more people are starting to wake up early.",
+      "translation": "Схоже, дедалі більше людей починають рано прокидатися."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you wake up early, the easier it gets to get ready without rushing.",
+      "translation": "Що частіше вдається рано прокидатися, то легше збиратися без поспіху."
+    },
+    {
+      "example": "The more time I spend learning to set clear priorities, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися визначати чіткі пріоритети, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to set clear priorities, the more independent they become.",
+      "translation": "Що раніше люди навчаються визначати чіткі пріоритети, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me catch the first train of the day.",
+      "translation": "Я міг би попросити когось допомогти мені встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "With more practice, I might have learnt to get ready without rushing sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б збиратися без поспіху."
+    },
+    {
+      "example": "We could have given people more time to prepare breakfast in advance.",
+      "translation": "Ми могли б дати людям більше часу, щоб приготувати сніданок заздалегідь."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to catch the first train of the day unless I felt ready.",
+      "translation": "Я б не пробував встигнути на перший ранковий потяг, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to get ready without rushing unless you know the basics.",
+      "translation": "Важко збиратися без поспіху, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to wake up early regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно рано прокидатися."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to get ready without rushing, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб збиратися без поспіху, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to catch the first train of the day straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу встигнути на перший ранковий потяг, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to set clear priorities by watching, whereas others need practice.",
+      "translation": "Дехто вчиться визначати чіткі пріоритети зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to prepare breakfast in advance, but my plans changed.",
+      "translation": "Я збирався приготувати сніданок заздалегідь, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to leave time for unexpected delays, but we ran out of time.",
+      "translation": "Ми збиралися залишати час на непередбачені затримки, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to prepare breakfast in advance, but someone beat me to it.",
+      "translation": "Я збирався запитати, як приготувати сніданок заздалегідь, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to get ready without rushing, I’d still need help today.",
+      "translation": "Якби я не навчився збиратися без поспіху, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to prepare breakfast in advance.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як приготувати сніданок заздалегідь."
+    },
+    {
+      "example": "If we’d spent more time learning to set clear priorities, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися визначати чіткі пріоритети, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to catch the first train of the day.",
+      "translation": "Пам’ятаю, що мені дали можливість встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "I don’t recall having been taught how to set clear priorities.",
+      "translation": "Не пригадую, щоб мене вчили визначати чіткі пріоритети."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to leave time for unexpected delays.",
+      "translation": "Я вдячний за те, що мав можливість залишати час на непередбачені затримки."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to catch the first train of the day.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "People shouldn’t be expected to get ready without rushing without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть збиратися без поспіху без допомоги."
+    },
+    {
+      "example": "People could be shown how to prepare breakfast in advance instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як приготувати сніданок заздалегідь, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that my alarm went off at four.",
+      "translation": "Мене здивувало саме те, що будильник задзвонив о четвертій."
+    },
+    {
+      "example": "What I remember most clearly is that I reached the station before sunrise.",
+      "translation": "Найчіткіше я пам’ятаю те, що я дістався вокзалу до світанку."
+    },
+    {
+      "example": "What worries me is how difficult it can be to set clear priorities.",
+      "translation": "Мене турбує те, наскільки важко буває визначати чіткі пріоритети."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to get ready without rushing, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було збиратися без поспіху, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to wake up early.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб рано прокидатися."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to prepare breakfast in advance.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб приготувати сніданок заздалегідь."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to catch the first train of the day.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to set clear priorities.",
+      "translation": "Лише згодом я зрозумів, чому було так складно визначати чіткі пріоритети."
+    },
+    {
+      "example": "Only later did it occur to me that early starts suit some people better than others.",
+      "translation": "Лише згодом мені спало на думку, що ранні підйоми підходять не всім однаково."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to leave time for unexpected delays.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб залишати час на непередбачені затримки."
+    },
+    {
+      "example": "Had someone shown me how to get ready without rushing, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як збиратися без поспіху, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to catch the first train of the day, we’d have taken it.",
+      "translation": "Якби нам дали нагоду встигнути на перший ранковий потяг, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say early starts suit some people better than others.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що ранні підйоми підходять не всім однаково."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to get ready without rushing at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися збиратися без поспіху у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say not everyone works well in the morning.",
+      "translation": "Якби довелося відповісти, я б сказав, що не всі добре працюють уранці."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to catch the first train of the day, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу встигнути на перший ранковий потяг, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy waking up early, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається рано прокидатися, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to leave time for unexpected delays, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу залишати час на непередбачені затримки, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to get ready without rushing.",
+      "translation": "Вражає, як швидко люди можуть навчитися збиратися без поспіху."
+    },
+    {
+      "example": "It became clear to me that not everyone works well in the morning.",
+      "translation": "Мені стало зрозуміло, що не всі добре працюють уранці."
+    },
+    {
+      "example": "It’s clear from my experience that early starts suit some people better than others.",
+      "translation": "З мого досвіду очевидно, що ранні підйоми підходять не всім однаково."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when my alarm went off at four that I understood what was happening.",
+      "translation": "Лише коли будильник задзвонив о четвертій, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to catch the first train of the day.",
+      "translation": "Саме того дня я вперше отримав нагоду встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to prepare breakfast in advance.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було приготувати сніданок заздалегідь."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to get ready without rushing.",
+      "translation": "Схоже, я недооцінив, наскільки важко збиратися без поспіху."
+    },
+    {
+      "example": "More people appear to have started waking up early lately.",
+      "translation": "Здається, останнім часом більше людей почали рано прокидатися."
+    },
+    {
+      "example": "We seem to have missed an opportunity to leave time for unexpected delays.",
+      "translation": "Схоже, ми пропустили нагоду залишати час на непередбачені затримки."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to set clear priorities.",
+      "translation": "Мені треба було лише запитати когось, як визначати чіткі пріоритети."
+    },
+    {
+      "example": "All we had to do was find out whether we could catch the first train of the day.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми встигнути на перший ранковий потяг."
+    },
+    {
+      "example": "All they had to do was give us a chance to prepare breakfast in advance.",
+      "translation": "Їм треба було лише дати нам можливість приготувати сніданок заздалегідь."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to get ready without rushing myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував збиратися без поспіху, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that I reached the station before sunrise.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що я дістався вокзалу до світанку."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to prepare breakfast in advance.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо приготувати сніданок заздалегідь."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether early trains are still used by commuters.",
+      "translation": "Не можу сказати напевно, чи ранковими потягами досі користуються ті, хто їздить на роботу."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to plan the week ahead sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати планувати тиждень наперед."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to wake up early regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно рано прокидатися."
+    }
+  ]
+}

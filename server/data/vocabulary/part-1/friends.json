@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "keeping in touch",
+      "meaning": "making regular contact",
+      "translation": "підтримання зв’язку",
+      "example": "I realised how little I knew about keeping in touch after a friend went abroad."
+    },
+    {
+      "expression": "to check in when a friend has gone quiet",
+      "meaning": "to contact a friend who has stopped getting in touch",
+      "translation": "поцікавитися справами друга, який перестав виходити на зв’язок",
+      "example": "I check in when a friend has gone quiet rather than assuming they're busy."
+    },
+    {
+      "expression": "to take a closer look at honest advice",
+      "meaning": "to examine honest advice in more detail",
+      "translation": "уважніше розглянути чесну пораду",
+      "example": "I took a closer look at honest advice after a difficult decision."
+    },
+    {
+      "expression": "to make a new friend",
+      "meaning": "to form a new friendship",
+      "translation": "знаходити нового друга",
+      "example": "It's easier to make a new friend through a shared hobby."
+    },
+    {
+      "expression": "to talk about shared interests",
+      "meaning": "to discuss shared interests with someone",
+      "translation": "говорити про спільні інтереси",
+      "example": "We ended up talking about shared interests at a local running club."
+    },
+    {
+      "expression": "to reconnect after time apart",
+      "meaning": "to exchange news after a long time without contact",
+      "translation": "обмінюватися новинами після довгої перерви",
+      "example": "We reconnect after time apart when I'm back in town."
+    },
+    {
+      "expression": "to find out more about close friendships",
+      "meaning": "to get more information about close friendships",
+      "translation": "дізнатися більше про близьку дружбу",
+      "example": "I found out more about close friendships when I moved away."
+    },
+    {
+      "expression": "to give an honest opinion kindly",
+      "meaning": "to tell the truth in a considerate way",
+      "translation": "тактовно висловлювати чесну думку",
+      "example": "I try to give an honest opinion kindly when a friend wants advice."
+    },
+    {
+      "expression": "to hear about support from friends",
+      "meaning": "to be told about support from friends",
+      "translation": "почути про підтримку друзів",
+      "example": "I heard quite a bit about support from friends when I changed jobs."
+    },
+    {
+      "expression": "to help a friend move",
+      "meaning": "to assist a friend who is changing homes",
+      "translation": "допомагати другові з переїздом",
+      "example": "I'll help a friend move in exchange for pizza and a lift home."
+    },
+    {
+      "expression": "to talk through a falling-out",
+      "meaning": "to resolve a disagreement through discussion",
+      "translation": "розв’язувати суперечку",
+      "example": "I prefer to talk through a falling-out in person."
+    },
+    {
+      "expression": "to meet up after work",
+      "meaning": "to get together when the working day ends",
+      "translation": "зустрічатися після роботи",
+      "example": "We meet up after work on Friday evenings."
+    },
+    {
+      "expression": "to keep a long-distance friendship going",
+      "meaning": "to maintain a friendship while living far apart",
+      "translation": "підтримувати зв’язок на відстані",
+      "example": "Weekly calls help me keep a long-distance friendship going."
+    },
+    {
+      "expression": "to turn to a friend for guidance",
+      "meaning": "to ask a friend what they think you should do",
+      "translation": "просити друга про пораду",
+      "example": "I turn to a friend for guidance when a decision feels difficult."
+    },
+    {
+      "expression": "to share a joke",
+      "meaning": "to tell someone something funny",
+      "translation": "ділитися жартом",
+      "example": "We share a joke whenever things get too serious."
+    },
+    {
+      "expression": "to drop a friend a line",
+      "meaning": "to contact a friend in writing",
+      "translation": "писати другові повідомлення",
+      "example": "I drop a friend a line when I haven't heard from them for a while."
+    },
+    {
+      "expression": "to keep a promise",
+      "meaning": "to do something you said you would do",
+      "translation": "дотримуватися обіцянки",
+      "example": "I try to keep a promise even about small things."
+    },
+    {
+      "expression": "to share the day's news",
+      "meaning": "to tell someone what happened during your day",
+      "translation": "розповідати про свій день",
+      "example": "We share the day’s news on our walk home."
+    },
+    {
+      "expression": "to resume a friendship naturally",
+      "meaning": "to continue a friendship easily after a long gap",
+      "translation": "продовжувати з того місця, де зупинилися",
+      "example": "We resume a friendship naturally even after months apart."
+    },
+    {
+      "expression": "to feel free to be myself",
+      "meaning": "to feel able to act naturally around someone",
+      "translation": "комфортно почуватися собою",
+      "example": "I feel free to be myself around my oldest friends."
+    },
+    {
+      "expression": "to make time for close friends",
+      "meaning": "to ensure you give time to important friendships",
+      "translation": "знаходити час для близьких друзів",
+      "example": "I make time for close friends even during exam week."
+    },
+    {
+      "expression": "to spend a night out together",
+      "meaning": "to go somewhere socially with another person",
+      "translation": "ходити кудись разом",
+      "example": "We spend a night out together once a month."
+    },
+    {
+      "expression": "to discover a shared interest",
+      "meaning": "to find something you have in common with a new person",
+      "translation": "знаходити спільну мову з новою людиною",
+      "example": "I often discover a shared interest by asking how someone spends their weekends."
+    },
+    {
+      "expression": "to play together for fun",
+      "meaning": "to take part in games with your friends",
+      "translation": "грати з друзями",
+      "example": "We play together for fun when everyone is free."
+    },
+    {
+      "expression": "to feel comfortable being myself",
+      "meaning": "to feel able to act naturally around someone",
+      "translation": "комфортно почуватися собою",
+      "example": "I feel comfortable being myself around my oldest friends."
+    },
+    {
+      "expression": "to pick up where we left off",
+      "meaning": "to continue a friendship easily after a long gap",
+      "translation": "продовжувати з того місця, де зупинилися",
+      "example": "We pick up where we left off even after months apart."
+    },
+    {
+      "expression": "to send a friend a message",
+      "meaning": "to contact a friend in writing",
+      "translation": "писати другові повідомлення",
+      "example": "I send a friend a message when I haven't heard from them for a while."
+    },
+    {
+      "expression": "to prioritise close friendships",
+      "meaning": "to ensure you give time to important friendships",
+      "translation": "знаходити час для близьких друзів",
+      "example": "I prioritise close friendships even during exam week."
+    },
+    {
+      "expression": "to turn to a trusted friend",
+      "meaning": "to rely on someone you believe will support you",
+      "translation": "покладатися на людину, якій довіряю",
+      "example": "I turn to a trusted friend when I need a second opinion."
+    },
+    {
+      "expression": "to keep my word",
+      "meaning": "to do something you said you would do",
+      "translation": "дотримуватися обіцянки",
+      "example": "I try to keep my word even about small things."
+    },
+    {
+      "expression": "to ask a friend for advice",
+      "meaning": "to ask a friend what they think you should do",
+      "translation": "просити друга про пораду",
+      "example": "I ask a friend for advice when a decision feels difficult."
+    },
+    {
+      "expression": "to keep in touch over distance",
+      "meaning": "to maintain a friendship while living far apart",
+      "translation": "підтримувати зв’язок на відстані",
+      "example": "Weekly calls help me keep in touch over distance."
+    },
+    {
+      "expression": "to go out together",
+      "meaning": "to go somewhere socially with another person",
+      "translation": "ходити кудись разом",
+      "example": "We go out together once a month."
+    },
+    {
+      "expression": "to exchange a joke",
+      "meaning": "to tell someone something funny",
+      "translation": "ділитися жартом",
+      "example": "We exchange a joke whenever things get too serious."
+    },
+    {
+      "expression": "to get together after a shift",
+      "meaning": "to get together when the working day ends",
+      "translation": "зустрічатися після роботи",
+      "example": "We get together after a shift on Friday evenings."
+    },
+    {
+      "expression": "to work through a disagreement",
+      "meaning": "to resolve a disagreement through discussion",
+      "translation": "розв’язувати суперечку",
+      "example": "I prefer to work through a disagreement in person."
+    },
+    {
+      "expression": "to play games with friends",
+      "meaning": "to take part in games with your friends",
+      "translation": "грати з друзями",
+      "example": "We play games with friends when everyone is free."
+    },
+    {
+      "expression": "to lend a hand on moving day",
+      "meaning": "to assist a friend who is changing homes",
+      "translation": "допомагати другові з переїздом",
+      "example": "I usually lend a hand on moving day if a friend changes flats."
+    },
+    {
+      "expression": "to talk through my day",
+      "meaning": "to tell a friend about what happened during the day",
+      "translation": "обговорювати з другом події свого дня",
+      "example": "I talk through my day with a friend on the walk home."
+    },
+    {
+      "expression": "to strike up a friendship",
+      "meaning": "to form a new friendship",
+      "translation": "знаходити нового друга",
+      "example": "It's easier to strike up a friendship through a shared hobby."
+    },
+    {
+      "expression": "honest advice",
+      "meaning": "a frank suggestion about what to do",
+      "translation": "чесна порада",
+      "example": "I finally gave some thought to honest advice after a difficult decision."
+    },
+    {
+      "expression": "shared interests",
+      "meaning": "things people enjoy in common",
+      "translation": "спільні інтереси",
+      "example": "I learnt a lot about shared interests at a local running club."
+    },
+    {
+      "expression": "close friendships",
+      "meaning": "strong bonds between friends",
+      "translation": "близька дружба",
+      "example": "I started thinking about close friendships when I moved away."
+    },
+    {
+      "expression": "support from friends",
+      "meaning": "help provided by people close to you",
+      "translation": "підтримка друзів",
+      "example": "I brought up support from friends when I changed jobs."
+    },
+    {
+      "expression": "to drift apart",
+      "meaning": "to become less close over time",
+      "translation": "поступово віддалятися одне від одного",
+      "example": "We drifted apart after university, though we still message each other on birthdays."
+    },
+    {
+      "expression": "to confide in a friend",
+      "meaning": "to trust a friend with private thoughts or worries",
+      "translation": "довіряти другові особисті переживання",
+      "example": "I confide in one close friend whenever I have a decision that keeps me awake."
+    },
+    {
+      "expression": "to hit it off",
+      "meaning": "to like each other immediately",
+      "translation": "одразу знайти спільну мову",
+      "example": "We hit it off on the first day of college."
+    },
+    {
+      "expression": "a mutual friend",
+      "meaning": "someone both people know as a friend",
+      "translation": "спільний друг",
+      "example": "We met through a mutual friend."
+    },
+    {
+      "expression": "to steer the conversation towards honest advice",
+      "meaning": "to guide a discussion towards honest advice deliberately",
+      "translation": "перевести розмову на чесну пораду",
+      "example": "I steered the conversation towards honest advice after a difficult decision."
+    },
+    {
+      "expression": "a tall order",
+      "meaning": "something that is particularly difficult to achieve",
+      "translation": "непросте завдання",
+      "example": "At first, staying close across time zones seemed like a tall order."
+    },
+    {
+      "expression": "to strike up a conversation about support from friends",
+      "meaning": "to start talking to someone about support from friends",
+      "translation": "завести розмову про підтримку друзів",
+      "example": "I struck up a conversation about support from friends when I changed jobs."
+    },
+    {
+      "expression": "to look into shared interests",
+      "meaning": "to investigate shared interests more closely",
+      "translation": "дослідити спільні інтереси",
+      "example": "I decided to look into shared interests at a local running club."
+    },
+    {
+      "expression": "easier said than done",
+      "meaning": "more difficult in practice than it sounds",
+      "translation": "легше сказати, ніж зробити",
+      "example": "It turns out that staying close across time zones is easier said than done."
+    },
+    {
+      "expression": "to get a fresh perspective on keeping in touch",
+      "meaning": "to see keeping in touch from a different point of view",
+      "translation": "по-новому поглянути на підтримання зв’язку",
+      "example": "I got a fresh perspective on keeping in touch after a friend went abroad."
+    },
+    {
+      "expression": "to go off on a tangent about shared interests",
+      "meaning": "to leave the main subject and start talking about shared interests",
+      "translation": "відхилитися від теми й заговорити про спільні інтереси",
+      "example": "I went off on a tangent about shared interests at a local running club."
+    },
+    {
+      "expression": "to click instantly",
+      "meaning": "to feel an immediate connection",
+      "translation": "одразу знайти спільну мову",
+      "example": "We clicked instantly over our taste in music."
+    },
+    {
+      "expression": "to touch on honest advice",
+      "meaning": "to mention honest advice briefly in conversation",
+      "translation": "побіжно згадати про чесну пораду",
+      "example": "We touched on honest advice after a difficult decision."
+    },
+    {
+      "expression": "a confidant",
+      "meaning": "someone you trust with private matters",
+      "translation": "довірена особа",
+      "example": "My closest friend has been my confidant for years."
+    },
+    {
+      "expression": "to take a while to sink in",
+      "meaning": "to take time to be fully understood",
+      "translation": "потребувати часу для усвідомлення",
+      "example": "It took a while to sink in that my best friend had moved overseas."
+    },
+    {
+      "expression": "to trade views on honest advice",
+      "meaning": "to exchange opinions about honest advice",
+      "translation": "обмінятися думками про чесну пораду",
+      "example": "A friend and I traded views on honest advice after a difficult decision."
+    },
+    {
+      "expression": "to dawn on me",
+      "meaning": "to become clear to me gradually",
+      "translation": "поступово дійти до мене",
+      "example": "It slowly dawned on me that my best friend had moved overseas."
+    },
+    {
+      "expression": "to think twice about making friends in a new city",
+      "meaning": "to consider the risks before deciding to do something",
+      "translation": "добре подумати, перш ніж знайти друзів у новому місті",
+      "example": "I'd think twice about making friends in a new city next time."
+    },
+    {
+      "expression": "to be a breeze",
+      "meaning": "to require very little effort",
+      "translation": "даватися дуже легко",
+      "example": "I thought staying close across time zones would be a breeze. I was wrong."
+    },
+    {
+      "expression": "to go off the idea of making friends in a new city",
+      "meaning": "to lose interest in a plan",
+      "translation": "передумати й відмовитися від ідеї знайти друзів у новому місті",
+      "example": "I've gone off the idea of making friends in a new city for now."
+    },
+    {
+      "expression": "to give close friendships a second thought",
+      "meaning": "to give close friendships more attention than before",
+      "translation": "ще раз обдумати близьку дружбу",
+      "example": "I hardly gave close friendships a second thought when I moved away."
+    },
+    {
+      "expression": "to put it mildly",
+      "meaning": "used when a stronger description would also be accurate",
+      "translation": "м’яко кажучи",
+      "example": "I was surprised, to put it mildly, when I found out that my best friend had moved overseas."
+    },
+    {
+      "expression": "to swap stories about close friendships",
+      "meaning": "to share personal experiences of close friendships",
+      "translation": "обмінятися історіями про близьку дружбу",
+      "example": "We swapped stories about close friendships when I moved away."
+    },
+    {
+      "expression": "to catch up after a long gap",
+      "meaning": "to exchange news after a long time without contact",
+      "translation": "обмінюватися новинами після довгої перерви",
+      "example": "We catch up after a long gap when I'm back in town."
+    },
+    {
+      "expression": "to speak honestly without being harsh",
+      "meaning": "to tell the truth in a considerate way",
+      "translation": "тактовно висловлювати чесну думку",
+      "example": "I try to speak honestly without being harsh when a friend wants advice."
+    },
+    {
+      "expression": "to find common ground with someone new",
+      "meaning": "to find something you have in common with a new person",
+      "translation": "знаходити спільну мову з новою людиною",
+      "example": "I often find common ground with someone new by asking about their weekends."
+    },
+    {
+      "expression": "to lean on someone I trust",
+      "meaning": "to rely on someone you believe will support you",
+      "translation": "покладатися на людину, якій довіряю",
+      "example": "I lean on someone I trust when I need a second opinion."
+    },
+    {
+      "expression": "to reach out when a friend goes quiet",
+      "meaning": "to contact a friend who has stopped getting in touch",
+      "translation": "поцікавитися справами друга, який перестав виходити на зв’язок",
+      "example": "I reach out when a friend goes quiet rather than assuming they're busy."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      4,
+      36,
+      10,
+      0,
+      26,
+      12,
+      38,
+      28,
+      2,
+      18,
+      20,
+      8,
+      16,
+      6,
+      14,
+      22,
+      24,
+      32,
+      34,
+      30
+    ],
+    "5.5": [
+      33,
+      17,
+      15,
+      21,
+      12,
+      23,
+      6,
+      9,
+      40,
+      41,
+      27,
+      24,
+      30,
+      5,
+      35,
+      0,
+      18,
+      29,
+      11,
+      3
+    ],
+    "6.0": [
+      17,
+      5,
+      7,
+      19,
+      25,
+      37,
+      29,
+      39,
+      13,
+      35,
+      11,
+      2,
+      26,
+      32,
+      14,
+      31,
+      23,
+      8,
+      20,
+      1
+    ],
+    "6.5": [
+      9,
+      25,
+      27,
+      43,
+      33,
+      16,
+      42,
+      22,
+      10,
+      4,
+      21,
+      3,
+      34,
+      28,
+      15,
+      1,
+      13,
+      7,
+      19,
+      31
+    ],
+    "7.0": [
+      57,
+      26,
+      50,
+      53,
+      64,
+      54,
+      49,
+      18,
+      56,
+      24,
+      22,
+      28,
+      41,
+      55,
+      20,
+      40,
+      58,
+      43,
+      42,
+      47
+    ],
+    "7.5": [
+      57,
+      35,
+      23,
+      56,
+      21,
+      19,
+      42,
+      15,
+      17,
+      46,
+      61,
+      43,
+      51,
+      29,
+      50,
+      48,
+      54,
+      70,
+      67,
+      13
+    ],
+    "8.0": [
+      15,
+      51,
+      52,
+      69,
+      17,
+      25,
+      49,
+      27,
+      39,
+      54,
+      45,
+      66,
+      60,
+      33,
+      58,
+      55,
+      21,
+      31,
+      23,
+      37
+    ],
+    "8.5": [
+      62,
+      60,
+      61,
+      31,
+      44,
+      47,
+      58,
+      53,
+      68,
+      52,
+      59,
+      29,
+      71,
+      66,
+      13,
+      33,
+      48,
+      67,
+      56,
+      64
+    ],
+    "9.0": [
+      55,
+      69,
+      50,
+      45,
+      46,
+      57,
+      27,
+      59,
+      35,
+      44,
+      71,
+      19,
+      68,
+      25,
+      65,
+      63,
+      70,
+      49,
+      53,
+      47
+    ]
+  }
+}

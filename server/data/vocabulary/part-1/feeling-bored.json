@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "idle time",
+      "meaning": "time with nothing to do",
+      "translation": "час без занять",
+      "example": "I realised how little I knew about idle time while waiting for a delayed train."
+    },
+    {
+      "expression": "to use boredom as a reason to try things",
+      "meaning": "to respond to boredom by exploring a new activity",
+      "translation": "використовувати нудьгу як привід спробувати щось нове",
+      "example": "I try to use boredom as a reason to try things rather than reaching for my phone."
+    },
+    {
+      "expression": "to change my mind about repetitive tasks",
+      "meaning": "to form a different opinion of repetitive tasks",
+      "translation": "змінити думку про монотонні завдання",
+      "example": "I changed my mind about repetitive tasks at my first office job."
+    },
+    {
+      "expression": "to go out for a walk",
+      "meaning": "to leave the house for a walk",
+      "translation": "виходити на прогулянку",
+      "example": "I go out for a walk when I get restless."
+    },
+    {
+      "expression": "to take a closer look at endless scrolling",
+      "meaning": "to examine endless scrolling in more detail",
+      "translation": "уважніше розглянути нескінченне гортання стрічки",
+      "example": "I took a closer look at endless scrolling after checking my phone usage."
+    },
+    {
+      "expression": "to tune out during monotonous work",
+      "meaning": "to stop paying attention during repetitive work",
+      "translation": "відключатися від монотонних завдань",
+      "example": "I tune out during monotonous work unless I take regular breaks."
+    },
+    {
+      "expression": "to hear about a change of scene",
+      "meaning": "to be told about a change of scene",
+      "translation": "почути про зміну обстановки",
+      "example": "I heard quite a bit about a change of scene during the summer break."
+    },
+    {
+      "expression": "to break up a dull afternoon",
+      "meaning": "to make a dull afternoon more interesting",
+      "translation": "урізноманітнювати нудний день",
+      "example": "I break up a dull afternoon by inviting a friend over."
+    },
+    {
+      "expression": "to talk about dull routines",
+      "meaning": "to discuss dull routines with someone",
+      "translation": "говорити про одноманітні звички",
+      "example": "We ended up talking about dull routines during a long placement."
+    },
+    {
+      "expression": "to sit through a long lesson",
+      "meaning": "to stay until a lengthy lesson ends",
+      "translation": "висиджувати довге заняття",
+      "example": "I find it difficult to sit through a long lesson without taking notes."
+    },
+    {
+      "expression": "to get restless when I have to wait",
+      "meaning": "to become impatient or unable to sit still while waiting",
+      "translation": "не знаходити собі місця в очікуванні",
+      "example": "I get restless when I have to wait in a queue with nothing to read."
+    },
+    {
+      "expression": "to have nothing to do",
+      "meaning": "to have time to spare without anything planned",
+      "translation": "не мати чим зайнятися",
+      "example": "I sometimes have nothing to do when plans are cancelled."
+    },
+    {
+      "expression": "to find ways to pass the time",
+      "meaning": "to find something to do while waiting",
+      "translation": "знаходити, як згаяти час",
+      "example": "I bring a book to find ways to pass the time on long journeys."
+    },
+    {
+      "expression": "to get bored easily",
+      "meaning": "to stop finding something interesting soon after starting",
+      "translation": "швидко втрачати інтерес",
+      "example": "I get bored easily when a task never changes."
+    },
+    {
+      "expression": "to try a new activity",
+      "meaning": "to do something you have not tried before",
+      "translation": "пробувати нове заняття",
+      "example": "I try a new activity if my weekends start feeling repetitive."
+    },
+    {
+      "expression": "to browse for a programme",
+      "meaning": "to search for a programme or film to watch",
+      "translation": "шукати, що подивитися",
+      "example": "I browse for a programme when I've finished my chores."
+    },
+    {
+      "expression": "to send a message to a friend",
+      "meaning": "to send a written message to a friend",
+      "translation": "писати повідомлення другові",
+      "example": "I send a message to a friend to see if they are free."
+    },
+    {
+      "expression": "to flick through my feed",
+      "meaning": "to move through content on a phone screen",
+      "translation": "гортати стрічку на телефоні",
+      "example": "I flick through my feed while waiting for the bus."
+    },
+    {
+      "expression": "to fall into the same routine",
+      "meaning": "to start repeating an uninteresting pattern of activities",
+      "translation": "застрягати в одноманітній рутині",
+      "example": "I fall into the same routine if I spend every evening online."
+    },
+    {
+      "expression": "to invent a game",
+      "meaning": "to invent a game to play",
+      "translation": "вигадувати гру",
+      "example": "I invent a game with my little brother when it rains."
+    },
+    {
+      "expression": "to seek a change of scenery",
+      "meaning": "to look for somewhere different to spend time",
+      "translation": "змінювати обстановку",
+      "example": "I seek a change of scenery after several days working indoors."
+    },
+    {
+      "expression": "to put on a podcast",
+      "meaning": "to listen to a recorded audio programme",
+      "translation": "слухати подкаст",
+      "example": "I put on a podcast to make the journey less dull."
+    },
+    {
+      "expression": "to struggle to stay interested",
+      "meaning": "to find it hard to keep paying attention",
+      "translation": "насилу зберігати зацікавленість",
+      "example": "I struggle to stay interested when the instructions repeat what I already know."
+    },
+    {
+      "expression": "to fill a few minutes with a game",
+      "meaning": "to spend a short time playing a game",
+      "translation": "зіграти в коротку гру",
+      "example": "I fill a few minutes with a game while my coffee cools."
+    },
+    {
+      "expression": "to make up a game",
+      "meaning": "to invent a game to play",
+      "translation": "вигадувати гру",
+      "example": "I make up a game with my little brother when it rains."
+    },
+    {
+      "expression": "to slip into a rut",
+      "meaning": "to start repeating an uninteresting pattern of activities",
+      "translation": "застрягати в одноманітній рутині",
+      "example": "I slip into a rut if I spend every evening online."
+    },
+    {
+      "expression": "to look for something to watch",
+      "meaning": "to search for a programme or film to watch",
+      "translation": "шукати, що подивитися",
+      "example": "I look for something to watch when I've finished my chores."
+    },
+    {
+      "expression": "to look for a change of scene",
+      "meaning": "to look for somewhere different to spend time",
+      "translation": "змінювати обстановку",
+      "example": "I look for a change of scene after several days working indoors."
+    },
+    {
+      "expression": "to turn spare time into something useful",
+      "meaning": "to do something worthwhile with free time",
+      "translation": "проводити вільний час із користю",
+      "example": "I turn spare time into something useful by practising a little Spanish."
+    },
+    {
+      "expression": "to text a friend",
+      "meaning": "to send a written message to a friend",
+      "translation": "писати повідомлення другові",
+      "example": "I text a friend to see if they are free."
+    },
+    {
+      "expression": "to lose interest quickly",
+      "meaning": "to stop finding something interesting soon after starting",
+      "translation": "швидко втрачати інтерес",
+      "example": "I lose interest quickly when a task never changes."
+    },
+    {
+      "expression": "to keep myself occupied",
+      "meaning": "to find something to do while waiting",
+      "translation": "знаходити, як згаяти час",
+      "example": "I bring a book to keep myself occupied on long journeys."
+    },
+    {
+      "expression": "to listen to a podcast",
+      "meaning": "to listen to a recorded audio programme",
+      "translation": "слухати подкаст",
+      "example": "I listen to a podcast to make the journey less dull."
+    },
+    {
+      "expression": "to give an unfamiliar activity a go",
+      "meaning": "to do something you have not tried before",
+      "translation": "пробувати нове заняття",
+      "example": "I give an unfamiliar activity a go if my weekends start feeling repetitive."
+    },
+    {
+      "expression": "to find myself at a loose end",
+      "meaning": "to have time to spare without anything planned",
+      "translation": "не мати чим зайнятися",
+      "example": "I sometimes find myself at a loose end when plans are cancelled."
+    },
+    {
+      "expression": "to get fidgety while waiting",
+      "meaning": "to become impatient or unable to sit still while waiting",
+      "translation": "не знаходити собі місця в очікуванні",
+      "example": "I get fidgety while waiting if I have nothing to read."
+    },
+    {
+      "expression": "to play a quick game",
+      "meaning": "to spend a short time playing a game",
+      "translation": "зіграти в коротку гру",
+      "example": "I play a quick game while my coffee cools."
+    },
+    {
+      "expression": "to sit through a drawn-out class",
+      "meaning": "to stay until a lengthy lesson ends",
+      "translation": "висиджувати довге заняття",
+      "example": "I find it difficult to sit through a drawn-out class without taking notes."
+    },
+    {
+      "expression": "to scroll through my phone",
+      "meaning": "to move through content on a phone screen",
+      "translation": "гортати стрічку на телефоні",
+      "example": "I scroll through my phone while waiting for the bus."
+    },
+    {
+      "expression": "to head outside for a stroll",
+      "meaning": "to leave the house for a walk",
+      "translation": "виходити на прогулянку",
+      "example": "I head outside for a stroll when I get restless."
+    },
+    {
+      "expression": "repetitive tasks",
+      "meaning": "jobs that involve the same actions over and over",
+      "translation": "монотонні завдання",
+      "example": "I finally gave some thought to repetitive tasks at my first office job."
+    },
+    {
+      "expression": "endless scrolling",
+      "meaning": "moving through online content without stopping",
+      "translation": "нескінченне гортання стрічки",
+      "example": "I learnt a lot about endless scrolling after checking my phone usage."
+    },
+    {
+      "expression": "a change of scene",
+      "meaning": "a break from familiar surroundings",
+      "translation": "зміна обстановки",
+      "example": "I brought up a change of scene during the summer break."
+    },
+    {
+      "expression": "dull routines",
+      "meaning": "uninteresting patterns of activity",
+      "translation": "одноманітні звички",
+      "example": "I started thinking about dull routines during a long placement."
+    },
+    {
+      "expression": "to lose track of time",
+      "meaning": "to become so absorbed that you forget to check the time",
+      "translation": "втрачати відчуття часу",
+      "example": "When I'm drawing, I lose track of time and never really get bored."
+    },
+    {
+      "expression": "to watch the clock",
+      "meaning": "to keep checking the time because you want an activity to end",
+      "translation": "раз у раз поглядати на годинник в очікуванні кінця",
+      "example": "I caught myself watching the clock during a talk that covered nothing new."
+    },
+    {
+      "expression": "to be bored stiff",
+      "meaning": "to feel extremely bored",
+      "translation": "страшенно нудьгувати",
+      "example": "I was bored stiff by the third hour of the journey."
+    },
+    {
+      "expression": "to kill time",
+      "meaning": "to occupy yourself while waiting",
+      "translation": "згаяти час",
+      "example": "I do puzzles to kill time at airports."
+    },
+    {
+      "expression": "to steer the conversation towards repetitive tasks",
+      "meaning": "to guide a discussion towards repetitive tasks deliberately",
+      "translation": "перевести розмову на монотонні завдання",
+      "example": "I steered the conversation towards repetitive tasks at my first office job."
+    },
+    {
+      "expression": "a tall order",
+      "meaning": "something that is particularly difficult to achieve",
+      "translation": "непросте завдання",
+      "example": "At first, keeping myself entertained seemed like a tall order."
+    },
+    {
+      "expression": "to have mixed feelings about dull routines",
+      "meaning": "to see both good and bad sides to dull routines",
+      "translation": "неоднозначно сприймати одноманітні звички",
+      "example": "I found myself having mixed feelings about dull routines during a long placement."
+    },
+    {
+      "expression": "to question my assumptions about endless scrolling",
+      "meaning": "to check whether my existing beliefs about endless scrolling are sound",
+      "translation": "поставити під сумнів власні уявлення про нескінченне гортання стрічки",
+      "example": "I started to question my assumptions about endless scrolling after checking my phone usage."
+    },
+    {
+      "expression": "to take the guesswork out of keeping myself entertained",
+      "meaning": "to make a task easier by removing uncertainty",
+      "translation": "позбавити потреби діяти навмання",
+      "example": "A few tips from a friend took the guesswork out of keeping myself entertained."
+    },
+    {
+      "expression": "to see eye to eye on idle time",
+      "meaning": "to agree with someone about idle time",
+      "translation": "мати однакові погляди на час без занять",
+      "example": "We discovered we didn't quite see eye to eye on idle time while waiting for a delayed train."
+    },
+    {
+      "expression": "to go off on a tangent about endless scrolling",
+      "meaning": "to leave the main subject and start talking about endless scrolling",
+      "translation": "відхилитися від теми й заговорити про нескінченне гортання стрічки",
+      "example": "I went off on a tangent about endless scrolling after checking my phone usage."
+    },
+    {
+      "expression": "restless",
+      "meaning": "unable to relax or sit still",
+      "translation": "непосидючий",
+      "example": "I get restless on long train journeys."
+    },
+    {
+      "expression": "to touch on repetitive tasks",
+      "meaning": "to mention repetitive tasks briefly in conversation",
+      "translation": "побіжно згадати про монотонні завдання",
+      "example": "We touched on repetitive tasks at my first office job."
+    },
+    {
+      "expression": "tedious",
+      "meaning": "boring because something takes too long",
+      "translation": "нудний і виснажливий",
+      "example": "I find filing receipts incredibly tedious."
+    },
+    {
+      "expression": "to bear in mind",
+      "meaning": "to remember a relevant detail when judging a situation",
+      "translation": "мати на увазі",
+      "example": "You have to bear in mind that my phone had run out of battery."
+    },
+    {
+      "expression": "to look into repetitive tasks",
+      "meaning": "to investigate repetitive tasks more closely",
+      "translation": "дослідити монотонні завдання",
+      "example": "I decided to look into repetitive tasks at my first office job."
+    },
+    {
+      "expression": "to tell the whole story",
+      "meaning": "to give a complete account of a situation",
+      "translation": "розкрити всю суть справи",
+      "example": "That doesn't tell the whole story, though. What mattered was that my phone had run out of battery."
+    },
+    {
+      "expression": "to be dead set on waiting around at the airport",
+      "meaning": "to be completely determined to do something",
+      "translation": "твердо вирішити чекати в аеропорту",
+      "example": "I was dead set on waiting around at the airport, whatever my friends thought."
+    },
+    {
+      "expression": "to be a breeze",
+      "meaning": "to require very little effort",
+      "translation": "даватися дуже легко",
+      "example": "I thought keeping myself entertained would be a breeze. I was wrong."
+    },
+    {
+      "expression": "to be on the fence about waiting around at the airport",
+      "meaning": "to have no firm opinion either way",
+      "translation": "ще не вирішити, чи варто чекати в аеропорту",
+      "example": "I'm still on the fence about waiting around at the airport."
+    },
+    {
+      "expression": "to give a change of scene a second thought",
+      "meaning": "to give a change of scene more attention than before",
+      "translation": "ще раз обдумати зміну обстановки",
+      "example": "I hardly gave a change of scene a second thought during the summer break."
+    },
+    {
+      "expression": "to hit home",
+      "meaning": "to finally be fully understood on a personal level",
+      "translation": "дійти до свідомості",
+      "example": "That was when it really hit home that my phone had run out of battery."
+    },
+    {
+      "expression": "to swap stories about a change of scene",
+      "meaning": "to share personal experiences of a change of scene",
+      "translation": "обмінятися історіями про зміну обстановки",
+      "example": "We swapped stories about a change of scene during the summer break."
+    },
+    {
+      "expression": "to switch off during repetitive tasks",
+      "meaning": "to stop paying attention during repetitive work",
+      "translation": "відключатися від монотонних завдань",
+      "example": "I switch off during repetitive tasks unless I take regular breaks."
+    },
+    {
+      "expression": "to liven up a slow afternoon",
+      "meaning": "to make a dull afternoon more interesting",
+      "translation": "урізноманітнювати нудний день",
+      "example": "I liven up a slow afternoon by inviting a friend over."
+    },
+    {
+      "expression": "to find it hard to stay engaged",
+      "meaning": "to find it hard to keep paying attention",
+      "translation": "насилу зберігати зацікавленість",
+      "example": "I find it hard to stay engaged when the instructions repeat what I already know."
+    },
+    {
+      "expression": "to make productive use of downtime",
+      "meaning": "to do something worthwhile with free time",
+      "translation": "проводити вільний час із користю",
+      "example": "I make productive use of downtime by practising a little Spanish."
+    },
+    {
+      "expression": "to let boredom spark a new interest",
+      "meaning": "to respond to boredom by exploring a new activity",
+      "translation": "використовувати нудьгу як привід спробувати щось нове",
+      "example": "I try to let boredom spark a new interest rather than reaching for my phone."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      0,
+      32,
+      4,
+      18,
+      26,
+      24,
+      34,
+      8,
+      2,
+      12,
+      10,
+      22,
+      36,
+      38,
+      16,
+      6,
+      14,
+      28,
+      20,
+      30
+    ],
+    "5.5": [
+      29,
+      40,
+      30,
+      0,
+      33,
+      15,
+      3,
+      5,
+      11,
+      17,
+      6,
+      12,
+      21,
+      24,
+      41,
+      23,
+      35,
+      9,
+      18,
+      27
+    ],
+    "6.0": [
+      13,
+      19,
+      20,
+      31,
+      39,
+      26,
+      25,
+      35,
+      37,
+      2,
+      14,
+      17,
+      23,
+      1,
+      11,
+      7,
+      29,
+      32,
+      8,
+      5
+    ],
+    "6.5": [
+      19,
+      28,
+      15,
+      27,
+      43,
+      4,
+      1,
+      42,
+      34,
+      31,
+      3,
+      25,
+      9,
+      10,
+      13,
+      22,
+      16,
+      21,
+      7,
+      33
+    ],
+    "7.0": [
+      26,
+      58,
+      20,
+      49,
+      47,
+      18,
+      56,
+      64,
+      43,
+      53,
+      50,
+      41,
+      24,
+      55,
+      22,
+      42,
+      40,
+      54,
+      28,
+      57
+    ],
+    "7.5": [
+      61,
+      13,
+      51,
+      70,
+      35,
+      19,
+      15,
+      43,
+      17,
+      57,
+      56,
+      54,
+      50,
+      21,
+      42,
+      48,
+      46,
+      23,
+      67,
+      29
+    ],
+    "8.0": [
+      51,
+      66,
+      58,
+      27,
+      31,
+      54,
+      55,
+      45,
+      49,
+      39,
+      17,
+      21,
+      52,
+      37,
+      23,
+      60,
+      15,
+      25,
+      69,
+      33
+    ],
+    "8.5": [
+      31,
+      67,
+      53,
+      60,
+      64,
+      61,
+      62,
+      66,
+      58,
+      33,
+      48,
+      13,
+      52,
+      71,
+      29,
+      59,
+      56,
+      68,
+      47,
+      44
+    ],
+    "9.0": [
+      49,
+      59,
+      55,
+      50,
+      53,
+      57,
+      35,
+      63,
+      19,
+      68,
+      45,
+      70,
+      47,
+      71,
+      27,
+      44,
+      46,
+      69,
+      65,
+      25
+    ]
+  }
+}

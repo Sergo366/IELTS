@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "being on time",
+      "meaning": "arriving at the agreed time",
+      "translation": "пунктуальність",
+      "example": "I started thinking about being on time when I started working shifts."
+    },
+    {
+      "expression": "to make a habit of arriving a few minutes early",
+      "meaning": "to routinely aim to arrive a little before the agreed time",
+      "translation": "привчити себе приходити на кілька хвилин раніше",
+      "example": "I make a habit of arriving a few minutes early so a red light doesn't make me late."
+    },
+    {
+      "expression": "to hear about travel time",
+      "meaning": "to be told about travel time",
+      "translation": "почути про час у дорозі",
+      "example": "I heard quite a bit about travel time when I moved further out."
+    },
+    {
+      "expression": "to wait for a friend",
+      "meaning": "to remain somewhere until a friend arrives",
+      "translation": "чекати на друга",
+      "example": "I often wait for a friend outside the station."
+    },
+    {
+      "expression": "to talk about unexpected delays",
+      "meaning": "to discuss unexpected delays with someone",
+      "translation": "говорити про несподівані затримки",
+      "example": "We ended up talking about unexpected delays when the trains were cancelled."
+    },
+    {
+      "expression": "to leave myself some leeway",
+      "meaning": "to leave spare minutes between planned activities",
+      "translation": "закладати резерв часу",
+      "example": "I leave myself some leeway between classes and appointments."
+    },
+    {
+      "expression": "to take a closer look at a tight schedule",
+      "meaning": "to examine a tight schedule in more detail",
+      "translation": "уважніше розглянути напружений графік",
+      "example": "I took a closer look at a tight schedule during exam week."
+    },
+    {
+      "expression": "to avoid keeping people waiting",
+      "meaning": "to prevent others from losing time waiting for you",
+      "translation": "не змушувати людей чекати",
+      "example": "I avoid keeping people waiting by messaging them before I leave."
+    },
+    {
+      "expression": "to change my mind about unreliable transport",
+      "meaning": "to form a different opinion of unreliable transport",
+      "translation": "змінити думку про ненадійний транспорт",
+      "example": "I changed my mind about unreliable transport after missing the last bus."
+    },
+    {
+      "expression": "to leave before rush hour",
+      "meaning": "to set off before the roads become crowded",
+      "translation": "виїжджати до години пік",
+      "example": "I leave before rush hour if I have an early flight."
+    },
+    {
+      "expression": "to respect other people's time",
+      "meaning": "to show that you value the time of others",
+      "translation": "поважати чужий час",
+      "example": "I respect other people's time by turning up promptly."
+    },
+    {
+      "expression": "to arrive early",
+      "meaning": "to reach a place before the expected time",
+      "translation": "приходити завчасно",
+      "example": "I arrive early for important appointments."
+    },
+    {
+      "expression": "to allow extra time for delays",
+      "meaning": "to plan for extra time in case of delays",
+      "translation": "залишати запас часу на затримки",
+      "example": "I allow extra time for delays whenever I travel across town."
+    },
+    {
+      "expression": "to set an earlier alarm",
+      "meaning": "to arrange for your alarm to ring sooner",
+      "translation": "ставити будильник на раніший час",
+      "example": "I set an earlier alarm on days when I cycle to work."
+    },
+    {
+      "expression": "to get there before a meeting starts",
+      "meaning": "to get to a meeting before its starting time",
+      "translation": "приходити до початку зустрічі",
+      "example": "I like to get there before a meeting starts so I can get settled."
+    },
+    {
+      "expression": "to arrive late for a lesson",
+      "meaning": "to arrive after a lesson has started",
+      "translation": "запізнюватися на заняття",
+      "example": "I try never to arrive late for a lesson."
+    },
+    {
+      "expression": "to tell someone I am running late",
+      "meaning": "to inform someone that you will arrive behind schedule",
+      "translation": "попереджати, що запізнююся",
+      "example": "I tell someone I am running late if my train stops unexpectedly."
+    },
+    {
+      "expression": "to set up an alert",
+      "meaning": "to arrange an alert so you remember something",
+      "translation": "ставити нагадування",
+      "example": "I set up an alert half an hour before a meeting."
+    },
+    {
+      "expression": "to plan around unreliable transport",
+      "meaning": "to make travel plans that allow for transport problems",
+      "translation": "планувати з урахуванням ненадійного транспорту",
+      "example": "I plan around unreliable transport by checking two possible bus routes."
+    },
+    {
+      "expression": "to warn someone about a delay",
+      "meaning": "to tell someone that something has slowed you down",
+      "translation": "повідомляти про затримку",
+      "example": "I warn someone about a delay rather than leaving them guessing."
+    },
+    {
+      "expression": "to stick to an agreed time",
+      "meaning": "to do something at the time you promised",
+      "translation": "дотримуватися домовленого часу",
+      "example": "I stick to an agreed time even if it's only a casual coffee."
+    },
+    {
+      "expression": "to fail to catch my bus",
+      "meaning": "to fail to get on a bus before it leaves",
+      "translation": "не встигати на автобус",
+      "example": "I sometimes fail to catch my bus if I leave after eight."
+    },
+    {
+      "expression": "to be ready at short notice",
+      "meaning": "to be prepared to go with very little warning",
+      "translation": "бути готовим без довгого попередження",
+      "example": "I keep my bag packed so I can be ready at short notice."
+    },
+    {
+      "expression": "to glance at the clock",
+      "meaning": "to look at a clock to learn the time",
+      "translation": "перевіряти час",
+      "example": "I glance at the clock before leaving the office."
+    },
+    {
+      "expression": "to let someone know about a hold-up",
+      "meaning": "to tell someone that something has slowed you down",
+      "translation": "повідомляти про затримку",
+      "example": "I let someone know about a hold-up rather than leaving them guessing."
+    },
+    {
+      "expression": "to plan for an unpredictable journey",
+      "meaning": "to make travel plans that allow for transport problems",
+      "translation": "планувати з урахуванням ненадійного транспорту",
+      "example": "I plan for an unpredictable journey by checking two possible bus routes."
+    },
+    {
+      "expression": "to be late for class",
+      "meaning": "to arrive after a lesson has started",
+      "translation": "запізнюватися на заняття",
+      "example": "I try never to be late for class."
+    },
+    {
+      "expression": "to keep to the time we agreed",
+      "meaning": "to do something at the time you promised",
+      "translation": "дотримуватися домовленого часу",
+      "example": "I keep to the time we agreed because my tutor has another student straight after me."
+    },
+    {
+      "expression": "to estimate the journey time",
+      "meaning": "to work out the likely duration of a journey",
+      "translation": "оцінювати тривалість поїздки",
+      "example": "I estimate the journey time before saying when I can meet."
+    },
+    {
+      "expression": "to give notice that I'm running behind",
+      "meaning": "to inform someone that you will arrive behind schedule",
+      "translation": "попереджати, що запізнююся",
+      "example": "I give notice that I'm running behind if my train stops unexpectedly."
+    },
+    {
+      "expression": "to set my alarm earlier",
+      "meaning": "to arrange for your alarm to ring sooner",
+      "translation": "ставити будильник на раніший час",
+      "example": "I set my alarm earlier on days when I cycle to work."
+    },
+    {
+      "expression": "to factor in possible delays",
+      "meaning": "to plan for extra time in case of delays",
+      "translation": "залишати запас часу на затримки",
+      "example": "I factor in possible delays whenever I travel across town."
+    },
+    {
+      "expression": "to miss the bus",
+      "meaning": "to fail to get on a bus before it leaves",
+      "translation": "не встигати на автобус",
+      "example": "I sometimes miss the bus if I leave after eight."
+    },
+    {
+      "expression": "to arrive before the meeting gets under way",
+      "meaning": "to get to a meeting before its starting time",
+      "translation": "приходити до початку зустрічі",
+      "example": "I like to arrive before the meeting gets under way so I can get settled."
+    },
+    {
+      "expression": "to get there ahead of time",
+      "meaning": "to reach a place before the expected time",
+      "translation": "приходити завчасно",
+      "example": "I get there ahead of time for important appointments."
+    },
+    {
+      "expression": "to show consideration for other people's schedules",
+      "meaning": "to show that you value the time of others",
+      "translation": "поважати чужий час",
+      "example": "I show consideration for other people's schedules by turning up promptly."
+    },
+    {
+      "expression": "to check how much time I have left",
+      "meaning": "to look at a clock to learn the time",
+      "translation": "перевіряти, скільки часу в мене залишилося",
+      "example": "I check how much time I have left before leaving the office."
+    },
+    {
+      "expression": "to set off before peak traffic",
+      "meaning": "to set off before the roads become crowded",
+      "translation": "виїжджати до години пік",
+      "example": "I set off before peak traffic if I have an early flight."
+    },
+    {
+      "expression": "to set a reminder",
+      "meaning": "to arrange an alert so you remember something",
+      "translation": "ставити нагадування",
+      "example": "I set a reminder half an hour before a meeting."
+    },
+    {
+      "expression": "to wait for a friend to arrive",
+      "meaning": "to remain somewhere until a friend arrives",
+      "translation": "чекати на друга",
+      "example": "I often wait for a friend to arrive outside the station."
+    },
+    {
+      "expression": "travel time",
+      "meaning": "how long a journey takes",
+      "translation": "час у дорозі",
+      "example": "I learnt a lot about travel time when I moved further out."
+    },
+    {
+      "expression": "unexpected delays",
+      "meaning": "things that make you late without warning",
+      "translation": "несподівані затримки",
+      "example": "I realised how little I knew about unexpected delays when the trains were cancelled."
+    },
+    {
+      "expression": "a tight schedule",
+      "meaning": "a timetable with little room for delays",
+      "translation": "напружений графік",
+      "example": "I brought up a tight schedule during exam week."
+    },
+    {
+      "expression": "unreliable transport",
+      "meaning": "services you cannot count on to run on time",
+      "translation": "ненадійний транспорт",
+      "example": "I finally gave some thought to unreliable transport after missing the last bus."
+    },
+    {
+      "expression": "to cut it fine",
+      "meaning": "to leave barely enough time to arrive or finish on time",
+      "translation": "залишати собі обмаль часу",
+      "example": "I caught the train with seconds to spare. I really cut it fine."
+    },
+    {
+      "expression": "to leave it to the last minute",
+      "meaning": "to wait until very little time remains before doing something",
+      "translation": "відкладати до останньої хвилини",
+      "example": "I used to leave it to the last minute and then sprint for the bus."
+    },
+    {
+      "expression": "in the nick of time",
+      "meaning": "just before it would have been too late",
+      "translation": "в останню мить",
+      "example": "We reached the gate in the nick of time."
+    },
+    {
+      "expression": "a buffer",
+      "meaning": "extra time allowed for delays",
+      "translation": "запас часу",
+      "example": "I leave a ten-minute buffer between appointments."
+    },
+    {
+      "expression": "to steer the conversation towards travel time",
+      "meaning": "to guide a discussion towards travel time deliberately",
+      "translation": "перевести розмову на час у дорозі",
+      "example": "I steered the conversation towards travel time when I moved further out."
+    },
+    {
+      "expression": "to be a sticking point",
+      "meaning": "to be the difficulty that prevents progress",
+      "translation": "бути каменем спотикання",
+      "example": "For me, sticking to a tight schedule was always the sticking point."
+    },
+    {
+      "expression": "to have mixed feelings about unreliable transport",
+      "meaning": "to see both good and bad sides to unreliable transport",
+      "translation": "неоднозначно сприймати ненадійний транспорт",
+      "example": "I found myself having mixed feelings about unreliable transport after missing the last bus."
+    },
+    {
+      "expression": "to get into a debate about unexpected delays",
+      "meaning": "to start discussing opposing views on unexpected delays",
+      "translation": "вступити в дискусію про несподівані затримки",
+      "example": "We got into a debate about unexpected delays when the trains were cancelled."
+    },
+    {
+      "expression": "to be half the battle",
+      "meaning": "to be a major step towards solving a problem",
+      "translation": "бути половиною справи",
+      "example": "For me, sticking to a tight schedule is half the battle."
+    },
+    {
+      "expression": "to trade views on being on time",
+      "meaning": "to exchange opinions about being on time",
+      "translation": "обмінятися думками про пунктуальність",
+      "example": "A friend and I traded views on being on time when I started working shifts."
+    },
+    {
+      "expression": "to go off on a tangent about unexpected delays",
+      "meaning": "to leave the main subject and start talking about unexpected delays",
+      "translation": "відхилитися від теми й заговорити про несподівані затримки",
+      "example": "I went off on a tangent about unexpected delays when the trains were cancelled."
+    },
+    {
+      "expression": "on the dot",
+      "meaning": "at exactly the agreed time",
+      "translation": "рівно в зазначений час",
+      "example": "My teacher starts at nine on the dot."
+    },
+    {
+      "expression": "to touch on travel time",
+      "meaning": "to mention travel time briefly in conversation",
+      "translation": "побіжно згадати про час у дорозі",
+      "example": "We touched on travel time when I moved further out."
+    },
+    {
+      "expression": "to run behind",
+      "meaning": "to be later than planned",
+      "translation": "відставати від графіка",
+      "example": "I text my friends if I'm running behind."
+    },
+    {
+      "expression": "to bear in mind",
+      "meaning": "to remember a relevant detail when judging a situation",
+      "translation": "мати на увазі",
+      "example": "You have to bear in mind that the bus was already ten minutes late."
+    },
+    {
+      "expression": "to strike up a conversation about travel time",
+      "meaning": "to start talking to someone about travel time",
+      "translation": "завести розмову про час у дорозі",
+      "example": "I struck up a conversation about travel time when I moved further out."
+    },
+    {
+      "expression": "to give someone the full picture",
+      "meaning": "to explain all the relevant circumstances",
+      "translation": "дати комусь повне уявлення про ситуацію",
+      "example": "To give you the full picture, the bus was already ten minutes late."
+    },
+    {
+      "expression": "to be up for leaving the house on time",
+      "meaning": "to be willing to try something",
+      "translation": "бути не проти вчасно вийти з дому",
+      "example": "I'd definitely be up for leaving the house on time again."
+    },
+    {
+      "expression": "to be a breeze",
+      "meaning": "to require very little effort",
+      "translation": "даватися дуже легко",
+      "example": "I thought sticking to a tight schedule would be a breeze. I was wrong."
+    },
+    {
+      "expression": "to see the appeal of leaving the house on time",
+      "meaning": "to understand why others find something attractive",
+      "translation": "розуміти, чим приваблює ідея вчасно вийти з дому",
+      "example": "I can see the appeal of leaving the house on time, even if it's not for me."
+    },
+    {
+      "expression": "to question my assumptions about a tight schedule",
+      "meaning": "to check whether my existing beliefs about a tight schedule are sound",
+      "translation": "поставити під сумнів власні уявлення про напружений графік",
+      "example": "I started to question my assumptions about a tight schedule during exam week."
+    },
+    {
+      "expression": "in a nutshell",
+      "meaning": "in a short summary",
+      "translation": "у двох словах",
+      "example": "In a nutshell, the bus was already ten minutes late."
+    },
+    {
+      "expression": "to swap stories about a tight schedule",
+      "meaning": "to share personal experiences of a tight schedule",
+      "translation": "обмінятися історіями про напружений графік",
+      "example": "We swapped stories about a tight schedule during exam week."
+    },
+    {
+      "expression": "to build in a time buffer",
+      "meaning": "to leave spare minutes between planned activities",
+      "translation": "закладати резерв часу",
+      "example": "I build in a time buffer between classes and appointments."
+    },
+    {
+      "expression": "to spare people an unnecessary wait",
+      "meaning": "to prevent others from losing time waiting for you",
+      "translation": "не змушувати людей чекати",
+      "example": "I spare people an unnecessary wait by messaging them before I leave."
+    },
+    {
+      "expression": "to be ready at a moment's notice",
+      "meaning": "to be prepared to go with very little warning",
+      "translation": "бути готовим без довгого попередження",
+      "example": "I keep my bag packed so I can be ready at a moment's notice."
+    },
+    {
+      "expression": "to judge how long a journey will take",
+      "meaning": "to work out the likely duration of a journey",
+      "translation": "оцінювати тривалість поїздки",
+      "example": "I judge how long a journey will take before saying when I can meet."
+    },
+    {
+      "expression": "to build a few minutes' grace into my routine",
+      "meaning": "to routinely aim to arrive a little before the agreed time",
+      "translation": "привчити себе приходити на кілька хвилин раніше",
+      "example": "I build a few minutes' grace into my routine so a red light doesn't make me late."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      18,
+      20,
+      32,
+      28,
+      38,
+      14,
+      6,
+      22,
+      16,
+      12,
+      8,
+      4,
+      36,
+      10,
+      34,
+      30,
+      24,
+      2,
+      26,
+      0
+    ],
+    "5.5": [
+      27,
+      35,
+      30,
+      9,
+      40,
+      41,
+      12,
+      11,
+      24,
+      0,
+      3,
+      6,
+      29,
+      23,
+      33,
+      15,
+      5,
+      17,
+      18,
+      21
+    ],
+    "6.0": [
+      8,
+      17,
+      32,
+      39,
+      1,
+      29,
+      13,
+      37,
+      2,
+      11,
+      26,
+      31,
+      20,
+      25,
+      7,
+      35,
+      5,
+      23,
+      19,
+      14
+    ],
+    "6.5": [
+      33,
+      9,
+      1,
+      3,
+      25,
+      15,
+      13,
+      7,
+      16,
+      34,
+      28,
+      4,
+      19,
+      21,
+      10,
+      43,
+      27,
+      22,
+      42,
+      31
+    ],
+    "7.0": [
+      28,
+      20,
+      26,
+      49,
+      58,
+      42,
+      50,
+      43,
+      18,
+      56,
+      40,
+      22,
+      57,
+      24,
+      55,
+      41,
+      53,
+      64,
+      54,
+      47
+    ],
+    "7.5": [
+      13,
+      57,
+      61,
+      35,
+      51,
+      29,
+      67,
+      19,
+      48,
+      43,
+      56,
+      46,
+      23,
+      50,
+      15,
+      42,
+      17,
+      54,
+      70,
+      21
+    ],
+    "8.0": [
+      31,
+      60,
+      66,
+      58,
+      55,
+      39,
+      45,
+      37,
+      69,
+      21,
+      27,
+      49,
+      17,
+      52,
+      54,
+      15,
+      23,
+      51,
+      33,
+      25
+    ],
+    "8.5": [
+      60,
+      68,
+      48,
+      31,
+      44,
+      58,
+      64,
+      56,
+      13,
+      29,
+      59,
+      53,
+      47,
+      62,
+      67,
+      33,
+      52,
+      61,
+      71,
+      66
+    ],
+    "9.0": [
+      71,
+      69,
+      46,
+      19,
+      59,
+      55,
+      57,
+      25,
+      44,
+      63,
+      27,
+      70,
+      47,
+      65,
+      49,
+      35,
+      68,
+      45,
+      53,
+      50
+    ]
+  }
+}

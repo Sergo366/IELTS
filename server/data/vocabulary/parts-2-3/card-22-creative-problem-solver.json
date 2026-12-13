@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a clear reason",
+      "translation": "чітка причина",
+      "meaning": "an explanation that is easy to understand",
+      "example": "She gave me a clear reason for changing her mind."
+    },
+    {
+      "expression": "to keep trying",
+      "translation": "продовжувати спроби",
+      "meaning": "to make further attempts despite difficulties",
+      "example": "My parents encouraged me to keep trying."
+    },
+    {
+      "expression": "a practice session",
+      "translation": "практичне заняття",
+      "meaning": "time spent training a skill",
+      "example": "We have a practice session every Tuesday."
+    },
+    {
+      "expression": "a good listener",
+      "translation": "уважний слухач",
+      "meaning": "someone who gives others their full attention",
+      "example": "She's a good listener even when she's tired."
+    },
+    {
+      "expression": "a simple solution",
+      "translation": "просте рішення",
+      "meaning": "an easy way to resolve a problem",
+      "example": "She found a simple solution within minutes."
+    },
+    {
+      "expression": "a clear aim",
+      "translation": "чітка мета",
+      "meaning": "a specific result you hope to achieve",
+      "example": "I started the year with a clear aim."
+    },
+    {
+      "expression": "a warm smile",
+      "translation": "привітна усмішка",
+      "meaning": "a friendly expression that puts others at ease",
+      "example": "He greeted me with a warm smile."
+    },
+    {
+      "expression": "the main benefit",
+      "translation": "головна перевага",
+      "meaning": "the most important advantage",
+      "example": "For me, the main benefit was having more free time."
+    },
+    {
+      "expression": "to learn by doing",
+      "translation": "навчатися на практиці",
+      "meaning": "to gain skills through direct experience",
+      "example": "I prefer to learn by doing rather than watching."
+    },
+    {
+      "expression": "a new approach",
+      "translation": "новий підхід",
+      "meaning": "a different method of handling something",
+      "example": "Our team tried a new approach after lunch."
+    },
+    {
+      "expression": "to measure something carefully",
+      "meaning": "to determine a quantity with care",
+      "translation": "ретельно вимірювати щось",
+      "example": "I measure something carefully before recording the result."
+    },
+    {
+      "expression": "to stay calm",
+      "translation": "зберігати спокій",
+      "meaning": "to avoid becoming upset under pressure",
+      "example": "She manages to stay calm when everyone else panics."
+    },
+    {
+      "expression": "to watch a science programme",
+      "meaning": "to watch a broadcast about science",
+      "translation": "дивитися наукову передачу",
+      "example": "I watch a science programme when an episode covers the oceans."
+    },
+    {
+      "expression": "to copy a technique",
+      "translation": "повторити прийом",
+      "meaning": "to imitate a way of doing something",
+      "example": "It's easier to copy a technique when someone shows you slowly."
+    },
+    {
+      "expression": "a possible drawback",
+      "translation": "можливий недолік",
+      "meaning": "something that could make an option less attractive",
+      "example": "Cost is a possible drawback for students."
+    },
+    {
+      "expression": "to work towards a goal",
+      "translation": "працювати над досягненням мети",
+      "meaning": "to take steps towards a desired result",
+      "example": "It helps to work towards a goal with a friend."
+    },
+    {
+      "expression": "to look through a microscope",
+      "meaning": "to use a microscope to see details too small for the eye",
+      "translation": "дивитися в мікроскоп",
+      "example": "I look through a microscope in biology class."
+    },
+    {
+      "expression": "to apply what I learn",
+      "meaning": "to use knowledge in a real situation",
+      "translation": "застосовувати вивчене",
+      "example": "Lab sessions let me apply what I learn."
+    },
+    {
+      "expression": "to notice when a headline overstates the results",
+      "meaning": "to notice a headline making a stronger claim than the evidence supports",
+      "translation": "помічати, коли заголовок перебільшує результати",
+      "example": "I notice when a headline overstates the results by comparing it with the original findings."
+    },
+    {
+      "expression": "to test an idea",
+      "translation": "перевірити ідею",
+      "meaning": "to find out whether a suggestion works",
+      "example": "I built a small model to test an idea."
+    },
+    {
+      "expression": "to finish an assignment",
+      "meaning": "to complete a task set by a teacher",
+      "translation": "завершувати завдання",
+      "example": "I usually finish an assignment before starting the next one."
+    },
+    {
+      "expression": "to ask how something works",
+      "meaning": "to ask for an explanation of how something functions",
+      "translation": "питати, як щось працює",
+      "example": "I ask how something works when a demonstration surprises me."
+    },
+    {
+      "expression": "to relate a scientific idea to daily life",
+      "meaning": "to connect a scientific explanation to ordinary experience",
+      "translation": "пов’язувати наукову ідею з повсякденням",
+      "example": "I relate a scientific idea to daily life when cooking or growing plants."
+    },
+    {
+      "expression": "at my own pace",
+      "translation": "у власному темпі",
+      "meaning": "as fast or slowly as suits me",
+      "example": "Recorded lessons let me work at my own pace."
+    },
+    {
+      "expression": "to face a setback",
+      "translation": "зіткнутися з невдачею",
+      "meaning": "to experience something that delays progress",
+      "example": "Nobody expects to face a setback so early."
+    },
+    {
+      "expression": "to compare what I expected with what happened",
+      "meaning": "to check how closely the outcome matches your prediction",
+      "translation": "зіставляти очікування з отриманим результатом",
+      "example": "I compare what I expected with what happened at the end of an experiment."
+    },
+    {
+      "expression": "a personal preference",
+      "translation": "особисте вподобання",
+      "meaning": "a choice based on individual taste",
+      "example": "For me it's a personal preference rather than a rule."
+    },
+    {
+      "expression": "good company",
+      "translation": "приємний співрозмовник",
+      "meaning": "someone enjoyable to spend time with",
+      "example": "He's good company on long journeys."
+    },
+    {
+      "expression": "to appreciate how measuring more carefully can change the conclusion",
+      "meaning": "to recognise that more precise measurements can alter what you conclude",
+      "translation": "розуміти, як точніші вимірювання можуть змінити висновок",
+      "example": "I appreciate how measuring more carefully can change the conclusion when two readings are very close together."
+    },
+    {
+      "expression": "to get through my to-do list",
+      "meaning": "to finish the tasks you have listed",
+      "translation": "виконувати справи зі списку",
+      "example": "I get through my to-do list before I open my inbox."
+    },
+    {
+      "expression": "to stick with it",
+      "translation": "не кидати розпочате",
+      "meaning": "to continue despite difficulty",
+      "example": "The first month was hard but I decided to stick with it."
+    },
+    {
+      "expression": "a convincing argument",
+      "translation": "переконливий аргумент",
+      "meaning": "a reason strong enough to change a view",
+      "example": "My friend made a convincing argument for waiting."
+    },
+    {
+      "expression": "to spot a pattern",
+      "translation": "помітити закономірність",
+      "meaning": "to notice how events or details repeat",
+      "example": "Looking at the dates helped me to spot a pattern."
+    },
+    {
+      "expression": "to make steady progress",
+      "translation": "стабільно просуватися",
+      "meaning": "to improve gradually and consistently",
+      "example": "Short lessons helped me to make steady progress."
+    },
+    {
+      "expression": "a practical demonstration",
+      "translation": "показ на практиці",
+      "meaning": "an example performed in front of learners",
+      "example": "We started with a practical demonstration before trying it ourselves."
+    },
+    {
+      "expression": "down-to-earth",
+      "translation": "простий у спілкуванні",
+      "meaning": "practical and unpretentious",
+      "example": "Despite her success she's remarkably down-to-earth."
+    },
+    {
+      "expression": "to pay off",
+      "translation": "дати результат",
+      "meaning": "to lead to a worthwhile result",
+      "example": "All that practice began to pay off in spring."
+    },
+    {
+      "expression": "to observe a practical demonstration",
+      "meaning": "to see someone show how a scientific process works",
+      "translation": "дивитися просту демонстрацію",
+      "example": "I observe a practical demonstration before attempting the experiment myself."
+    },
+    {
+      "expression": "to look at both sides",
+      "translation": "розглянути обидві сторони",
+      "meaning": "to consider opposing views",
+      "example": "I tried to look at both sides before answering."
+    },
+    {
+      "expression": "considerate",
+      "translation": "уважний до інших",
+      "meaning": "careful about other people's needs",
+      "example": "He's considerate enough to ask before giving advice."
+    },
+    {
+      "expression": "to test an idea against the evidence",
+      "meaning": "to use observations or data to examine an idea",
+      "translation": "перевіряти ідею на відповідність наявним даним",
+      "example": "I test an idea against the evidence before accepting an explanation."
+    },
+    {
+      "expression": "to think on my feet",
+      "translation": "швидко знаходити рішення",
+      "meaning": "to respond quickly without preparation",
+      "example": "The unexpected question forced me to think on my feet."
+    },
+    {
+      "expression": "to build on the basics",
+      "translation": "спиратися на базові знання",
+      "meaning": "to develop skills using what you already know",
+      "example": "You need to build on the basics before trying advanced techniques."
+    },
+    {
+      "expression": "to bring out the best in people",
+      "translation": "допомагати людям розкритися",
+      "meaning": "to help others show their strongest qualities",
+      "example": "She seems to bring out the best in people without even trying."
+    },
+    {
+      "expression": "to keep an open mind",
+      "translation": "залишатися відкритим до інших думок",
+      "meaning": "to consider new ideas without prejudice",
+      "example": "I try to keep an open mind when someone disagrees."
+    },
+    {
+      "expression": "a sense of achievement",
+      "translation": "відчуття досягнення",
+      "meaning": "satisfaction after completing something difficult",
+      "example": "Finishing gave me a sense of achievement."
+    },
+    {
+      "expression": "a practical alternative",
+      "translation": "практична альтернатива",
+      "meaning": "another option that works in real life",
+      "example": "My colleague suggested a practical alternative."
+    },
+    {
+      "expression": "to break it down",
+      "translation": "розкласти це на частини",
+      "meaning": "to divide a difficult task into simpler steps",
+      "example": "My tutor knew how to break it down for beginners."
+    },
+    {
+      "expression": "quiet confidence",
+      "translation": "спокійна впевненість",
+      "meaning": "self-belief without showing off",
+      "example": "I admire his quiet confidence in unfamiliar situations."
+    },
+    {
+      "expression": "lateral thinking",
+      "translation": "нестандартне мислення",
+      "meaning": "finding answers by looking at a problem differently",
+      "example": "Her lateral thinking saved us hours of work."
+    },
+    {
+      "expression": "to jump to conclusions",
+      "translation": "робити поспішні висновки",
+      "meaning": "to form a judgement without enough evidence",
+      "example": "It's tempting to jump to conclusions after one bad experience."
+    },
+    {
+      "expression": "to learn from scratch",
+      "translation": "навчитися з нуля",
+      "meaning": "to begin with no previous knowledge",
+      "example": "I had to learn from scratch because nobody at home could teach me."
+    },
+    {
+      "expression": "to bounce back",
+      "translation": "оговтатися після невдачі",
+      "meaning": "to recover after a disappointment",
+      "example": "It took him weeks to bounce back after the rejection."
+    },
+    {
+      "expression": "to get to the root of a problem",
+      "translation": "дістатися суті проблеми",
+      "meaning": "to identify the underlying cause of a difficulty",
+      "example": "It takes patience to get to the root of a problem."
+    },
+    {
+      "expression": "to hold up under scrutiny",
+      "meaning": "to remain convincing when examined closely",
+      "translation": "витримувати ретельну перевірку",
+      "example": "I enjoy finding out whether a surprising claim holds up under scrutiny."
+    },
+    {
+      "expression": "to persevere",
+      "translation": "наполегливо продовжувати",
+      "meaning": "to keep working despite repeated obstacles",
+      "example": "She chose to persevere even when progress seemed slow."
+    },
+    {
+      "expression": "a gap in my knowledge",
+      "translation": "прогалина в моїх знаннях",
+      "meaning": "something relevant I have yet to learn",
+      "example": "The first exercise revealed a gap in my knowledge."
+    },
+    {
+      "expression": "to cram",
+      "meaning": "to study a lot just before a test",
+      "translation": "зубрити перед іспитом",
+      "example": "I used to cram the night before every exam."
+    },
+    {
+      "expression": "to get the hang of making sense of the results",
+      "meaning": "to learn how to do something through practice",
+      "translation": "навчитися розібратися в результатах",
+      "example": "It took me a while to get the hang of making sense of the results."
+    },
+    {
+      "expression": "a deciding factor",
+      "translation": "вирішальний чинник",
+      "meaning": "something that determines the final choice",
+      "example": "The distance was a deciding factor for us."
+    },
+    {
+      "expression": "to put people at ease",
+      "translation": "допомагати людям почуватися невимушено",
+      "meaning": "to help others relax",
+      "example": "He uses gentle humour to put people at ease."
+    },
+    {
+      "expression": "unassuming",
+      "translation": "скромний",
+      "meaning": "not drawing attention to your achievements",
+      "example": "She's so unassuming that few people know what she's achieved."
+    },
+    {
+      "expression": "to be within reach",
+      "translation": "бути досяжним",
+      "meaning": "to be close enough to achieve",
+      "example": "My goal finally seemed to be within reach."
+    },
+    {
+      "expression": "to test a hypothesis",
+      "meaning": "to check whether evidence supports a proposed explanation",
+      "translation": "перевіряти гіпотезу",
+      "example": "At school we tested a hypothesis about sunlight by growing seedlings on two different windowsills."
+    },
+    {
+      "expression": "a stroke of genius",
+      "translation": "блискуча ідея",
+      "meaning": "a remarkably clever idea",
+      "example": "Using the empty classroom was a stroke of genius."
+    },
+    {
+      "expression": "to sink in",
+      "translation": "вкластися в голові",
+      "meaning": "to become fully understood",
+      "example": "I needed a day for the lesson to sink in."
+    },
+    {
+      "expression": "to outweigh the risks",
+      "translation": "переважати ризики",
+      "meaning": "to matter more than possible harm",
+      "example": "The benefits seemed to outweigh the risks."
+    },
+    {
+      "expression": "to go the distance",
+      "translation": "витримати до кінця",
+      "meaning": "to keep going until a demanding task is finished",
+      "example": "It takes discipline to go the distance on a long project."
+    },
+    {
+      "expression": "to have a way with people",
+      "translation": "уміти знаходити підхід до людей",
+      "meaning": "to connect with others naturally",
+      "example": "He seems to have a way with people even in awkward situations."
+    },
+    {
+      "expression": "to unlearn a habit",
+      "translation": "позбутися засвоєної звички",
+      "meaning": "to stop doing something previously learnt",
+      "example": "It's hard to unlearn a habit you've had for years."
+    },
+    {
+      "expression": "to put things in perspective",
+      "translation": "подивитися на ситуацію в ширшому контексті",
+      "meaning": "to judge importance by considering the wider situation",
+      "example": "A conversation with my sister helped me to put things in perspective."
+    },
+    {
+      "expression": "to challenge assumptions",
+      "translation": "ставити під сумнів припущення",
+      "meaning": "to question beliefs people take for granted",
+      "example": "Students should be encouraged to challenge assumptions."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      9,
+      18,
+      12,
+      4,
+      5,
+      2,
+      1,
+      22,
+      19,
+      14,
+      3,
+      16,
+      7,
+      13,
+      11,
+      6,
+      21,
+      8,
+      0,
+      17
+    ],
+    "5.5": [
+      3,
+      16,
+      2,
+      33,
+      25,
+      39,
+      17,
+      4,
+      23,
+      32,
+      38,
+      10,
+      31,
+      30,
+      29,
+      20,
+      26,
+      15,
+      5,
+      28
+    ],
+    "6.0": [
+      23,
+      29,
+      15,
+      18,
+      43,
+      27,
+      31,
+      19,
+      6,
+      7,
+      40,
+      9,
+      24,
+      34,
+      41,
+      42,
+      8,
+      28,
+      30,
+      35
+    ],
+    "6.5": [
+      33,
+      14,
+      22,
+      21,
+      20,
+      13,
+      24,
+      37,
+      27,
+      38,
+      36,
+      39,
+      41,
+      26,
+      12,
+      42,
+      32,
+      40,
+      11,
+      43
+    ],
+    "7.0": [
+      49,
+      18,
+      25,
+      23,
+      27,
+      17,
+      48,
+      21,
+      22,
+      26,
+      19,
+      16,
+      45,
+      47,
+      50,
+      55,
+      44,
+      53,
+      52,
+      54
+    ],
+    "7.5": [
+      49,
+      46,
+      58,
+      40,
+      59,
+      29,
+      57,
+      51,
+      36,
+      32,
+      48,
+      45,
+      30,
+      33,
+      37,
+      56,
+      31,
+      44,
+      28,
+      41
+    ],
+    "8.0": [
+      43,
+      38,
+      35,
+      28,
+      50,
+      44,
+      63,
+      60,
+      64,
+      32,
+      61,
+      33,
+      52,
+      42,
+      34,
+      53,
+      29,
+      46,
+      39,
+      62
+    ],
+    "8.5": [
+      55,
+      30,
+      43,
+      60,
+      69,
+      47,
+      66,
+      51,
+      68,
+      41,
+      31,
+      42,
+      45,
+      38,
+      54,
+      50,
+      65,
+      67,
+      39,
+      40
+    ],
+    "9.0": [
+      49,
+      67,
+      71,
+      55,
+      59,
+      53,
+      69,
+      58,
+      61,
+      57,
+      52,
+      64,
+      48,
+      68,
+      54,
+      56,
+      62,
+      70,
+      66,
+      63
+    ]
+  }
+}

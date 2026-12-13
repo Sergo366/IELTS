@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve returned an online order before, but only once or twice.",
+      "translation": "Мені вже доводилося повертати онлайн-замовлення, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to try a clothes swap.",
+      "translation": "Нарешті мені випала нагода спробувати обмінятися одягом."
+    },
+    {
+      "example": "I’ve always wanted to order groceries online.",
+      "translation": "Я завжди хотів замовляти продукти онлайн."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually shop online after work.",
+      "translation": "Зазвичай я роблю покупки онлайн після роботи."
+    },
+    {
+      "example": "I often compare prices these days.",
+      "translation": "Останнім часом я часто порівнюю ціни."
+    },
+    {
+      "example": "I hardly ever shop online after work these days.",
+      "translation": "Останнім часом я майже ніколи не роблю покупки онлайн після роботи."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to buy food once a week, but I don’t anymore.",
+      "translation": "Раніше я мав звичку купувати продукти раз на тиждень, але тепер уже ні."
+    },
+    {
+      "example": "I used to order groceries online quite regularly.",
+      "translation": "Раніше я мав звичку регулярно замовляти продукти онлайн."
+    },
+    {
+      "example": "I never used to check the return policy until recently.",
+      "translation": "Ще донедавна я не мав звички перевіряти правила повернення."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to try a clothes swap when I get the chance.",
+      "translation": "За першої нагоди я планую спробувати обмінятися одягом."
+    },
+    {
+      "example": "I’m going to compare prices before buying next time.",
+      "translation": "Наступного разу я збираюся порівнювати ціни перед покупкою."
+    },
+    {
+      "example": "My sister’s going to order groceries online this summer.",
+      "translation": "Цього літа моя сестра збирається замовляти продукти онлайн."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I check the return policy, I avoid nasty surprises.",
+      "translation": "Якщо я перевіряю правила повернення, я уникаю неприємних сюрпризів."
+    },
+    {
+      "example": "If I have a bit of free time, I usually compare prices.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай порівнюю ціни."
+    },
+    {
+      "example": "If I shop online after work too often, I get tired of it.",
+      "translation": "Якщо я надто часто роблю покупки онлайн після роботи, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m shopping online after work more often these days.",
+      "translation": "Останнім часом я частіше роблю покупки онлайн після роботи."
+    },
+    {
+      "example": "I’m comparing prices less often this month.",
+      "translation": "Цього місяця я рідше порівнюю ціни."
+    },
+    {
+      "example": "I’m trying to order groceries online more often this year.",
+      "translation": "Цього року я намагаюся частіше замовляти продукти онлайн."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind making a shopping list now and then.",
+      "translation": "Я не проти час від часу складати список покупок."
+    },
+    {
+      "example": "I don’t mind buying food once a week as long as I’m not rushed.",
+      "translation": "Я не проти купувати продукти раз на тиждень, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind ordering groceries online, but he prefers other things.",
+      "translation": "Мій брат не проти замовляти продукти онлайн, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to return an online order, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода повертати онлайн-замовлення, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll try a clothes swap.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую спробувати обмінятися одягом."
+    },
+    {
+      "example": "If you show me how to stick to a budget, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як дотримуватися бюджету, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to try a clothes swap at some point.",
+      "translation": "Колись я планую спробувати обмінятися одягом."
+    },
+    {
+      "example": "I plan to order groceries online again next month.",
+      "translation": "Наступного місяця я планую знову замовляти продукти онлайн."
+    },
+    {
+      "example": "I plan to return an online order before the end of the month.",
+      "translation": "До кінця місяця я планую повертати онлайн-замовлення."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might pay by card next time.",
+      "translation": "Можливо, наступного разу я вирішу платити карткою."
+    },
+    {
+      "example": "I might try a clothes swap this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі спробувати обмінятися одягом."
+    },
+    {
+      "example": "I might try to order groceries online again soon.",
+      "translation": "Можливо, невдовзі я знову спробую замовляти продукти онлайн."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been shopping online after work a lot lately.",
+      "translation": "Останнім часом я часто роблю покупки онлайн після роботи."
+    },
+    {
+      "example": "I’ve been comparing prices more often since last month.",
+      "translation": "З минулого місяця я частіше порівнюю ціни."
+    },
+    {
+      "example": "We’ve been talking about trying a clothes swap for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб спробувати обмінятися одягом."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to stick to a budget.",
+      "translation": "Я досі намагаюся зрозуміти, як дотримуватися бюджету."
+    },
+    {
+      "example": "My friend showed me how to compare prices before buying.",
+      "translation": "Друг показав мені, як порівнювати ціни перед покупкою."
+    },
+    {
+      "example": "I’ve been looking up how to look for a cheaper option.",
+      "translation": "Останнім часом я шукаю інформацію про те, як шукати дешевший варіант."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d try a clothes swap.",
+      "translation": "Якби в мене була нагода, я б спробував спробувати обмінятися одягом."
+    },
+    {
+      "example": "If I had more free time, I’d order groceries online more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би замовляти продукти онлайн."
+    },
+    {
+      "example": "I’d find it easier to stick to a budget if someone showed me how.",
+      "translation": "Мені було б легше дотримуватися бюджету, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Shopping online after work has become second nature to me.",
+      "translation": "Я вже звик купувати онлайн після роботи і роблю це автоматично."
+    },
+    {
+      "example": "Comparing prices has become a habit of mine.",
+      "translation": "Я взяв за звичку порівнювати ціни."
+    },
+    {
+      "example": "Ordering groceries online is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати замовляти продукти онлайн."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to look for a cheaper option.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся шукати дешевший варіант."
+    },
+    {
+      "example": "Whenever I compare prices, I notice something new.",
+      "translation": "Щоразу, коли я порівнюю ціни, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I shop online after work, I think of my dad.",
+      "translation": "Щоразу, коли я роблю покупки онлайн після роботи, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Online orders are usually delivered to my door.",
+      "translation": "Онлайн-замовлення зазвичай доставляють мені додому."
+    },
+    {
+      "example": "Refunds are processed within a week.",
+      "translation": "Повернення коштів оформлюють протягом тижня."
+    },
+    {
+      "example": "Discounts are generally applied at checkout.",
+      "translation": "Знижки зазвичай застосовують під час оплати."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to try a clothes swap.",
+      "translation": "До того я навіть не пробував спробувати обмінятися одягом."
+    },
+    {
+      "example": "Before that, I’d never had a reason to compare prices before buying.",
+      "translation": "До того в мене не було причин порівнювати ціни перед покупкою."
+    },
+    {
+      "example": "Before that, I’d never thought of ordering groceries online.",
+      "translation": "До того мені навіть не спадало на думку замовляти продукти онлайн."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to buying food once a week, so it feels quite natural.",
+      "translation": "Я звик купувати продукти раз на тиждень, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to shopping online after work.",
+      "translation": "Я досі не звик купувати онлайн після роботи."
+    },
+    {
+      "example": "My friends are used to ordering groceries online, but I’m not.",
+      "translation": "Мої друзі звикли замовляти продукти онлайн, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I shop online after work, which is a habit I picked up years ago.",
+      "translation": "Я роблю покупки онлайн після роботи — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often compare prices, which my friends find surprising.",
+      "translation": "Я часто порівнюю ціни, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to try a clothes swap, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду спробувати обмінятися одягом, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to pay by card.",
+      "translation": "Іноді я просто надто втомлений, щоб платити карткою."
+    },
+    {
+      "example": "I was too busy to return an online order last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу повертати онлайн-замовлення."
+    },
+    {
+      "example": "My evenings are usually too short to order groceries online as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб замовляти продукти онлайн так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to look for a cheaper option sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би шукати дешевший варіант."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to try a clothes swap.",
+      "translation": "Якби я мав більше часу, то зміг би спробувати обмінятися одягом."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to stick to a budget.",
+      "translation": "Я б менше хвилювався, якби знав, як дотримуватися бюджету."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could stick to a budget more easily.",
+      "translation": "Хотілося б, щоб мені було легше дотримуватися бюджету."
+    },
+    {
+      "example": "I wish I could try a clothes swap this year.",
+      "translation": "Хотілося б мати змогу спробувати обмінятися одягом цього року."
+    },
+    {
+      "example": "Sometimes I wish I could order groceries online as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу замовляти продукти онлайн так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to look for a cheaper option.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся шукати дешевший варіант."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually compare prices.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай порівнюю ціни."
+    },
+    {
+      "example": "I still try to check the return policy even though I sometimes forget.",
+      "translation": "Я все одно намагаюся перевіряти правила повернення, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on returning an online order.",
+      "translation": "Спочатку мені не дуже хотілося повертати онлайн-замовлення."
+    },
+    {
+      "example": "My friends are really keen on ordering groceries online.",
+      "translation": "Мої друзі дуже люблять замовляти продукти онлайн."
+    },
+    {
+      "example": "I’m not particularly keen on buying food once a week anymore.",
+      "translation": "Мені вже не дуже подобається купувати продукти раз на тиждень."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I started tracking my spending, I’ve been more inclined to check the return policy.",
+      "translation": "Відтоді як я почав відстежувати свої витрати, я частіше намагаюся перевіряти правила повернення."
+    },
+    {
+      "example": "Ever since I started tracking my spending, I’ve wanted to try a clothes swap.",
+      "translation": "Відтоді як я почав відстежувати свої витрати, я хочу спробувати обмінятися одягом."
+    },
+    {
+      "example": "I’ve found it easier to stick to a budget ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше дотримуватися бюджету."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The bigger the discount, the more tempted I am to buy.",
+      "translation": "Що більша знижка, то сильніша спокуса щось купити."
+    },
+    {
+      "example": "The more often I compare prices, the more money I save.",
+      "translation": "Що частіше я порівнюю ціни, то більше грошей заощаджую."
+    },
+    {
+      "example": "The more choices I have, the longer I take to decide.",
+      "translation": "Що більше в мене варіантів, то довше я вибираю."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have returned an online order, but the idea never crossed my mind.",
+      "translation": "Я міг би повертати онлайн-замовлення, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me stick to a budget.",
+      "translation": "Я міг би попросити когось допомогти мені дотримуватися бюджету."
+    },
+    {
+      "example": "I could have chosen to order groceries online, but I decided against it.",
+      "translation": "Я міг би замовляти продукти онлайн, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely shop online after work unless I have a good reason to.",
+      "translation": "Я рідко роблю покупки онлайн після роботи, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to try a clothes swap unless I make time for it.",
+      "translation": "Мені не вдасться спробувати обмінятися одягом, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually check the return policy.",
+      "translation": "Якщо я не поспішаю, то зазвичай перевіряю правила повернення."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to try a clothes swap rather than wait another year.",
+      "translation": "Я волів би спробувати обмінятися одягом, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to order groceries online rather than spend all day watching videos about it.",
+      "translation": "Я волів би замовляти продукти онлайн, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to stick to a budget rather than rely on someone else.",
+      "translation": "Я волів би навчитися дотримуватися бюджету, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of checking the return policy.",
+      "translation": "Мені знадобився час, щоб виробити звичку перевіряти правила повернення."
+    },
+    {
+      "example": "It took me a few tries to learn how to stick to a budget.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися дотримуватися бюджету."
+    },
+    {
+      "example": "It took me a while to decide whether to order groceries online.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто замовляти продукти онлайн."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to stick to a budget, I’d still need help with it today.",
+      "translation": "Якби я не навчився дотримуватися бюджету, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to stick to a budget earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився дотримуватися бюджету, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to order groceries online now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб замовляти продукти онлайн, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having returned an online order more than once.",
+      "translation": "Не пригадую, щоб мені доводилося повертати онлайн-замовлення більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to try a clothes swap before that.",
+      "translation": "Не пригадую, щоб до того я пробував спробувати обмінятися одягом."
+    },
+    {
+      "example": "I don’t recall having ever been asked to compare prices before buying.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили порівнювати ціни перед покупкою."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, online orders are supposed to be delivered to my door.",
+      "translation": "Наскільки я знаю, за правилами онлайн-замовлення доставляють мені додому."
+    },
+    {
+      "example": "Refunds are supposed to be processed within a week, at least in theory.",
+      "translation": "Принаймні за задумом, повернення коштів оформлюють протягом тижня."
+    },
+    {
+      "example": "I’m told discounts are supposed to be applied at checkout.",
+      "translation": "Мені кажуть, що за правилами знижки застосовують під час оплати."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to stick to a budget over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало дотримуватися бюджету."
+    },
+    {
+      "example": "What struck me was how little time it took to compare prices before buying.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб порівнювати ціни перед покупкою."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to stick to a budget.",
+      "translation": "Мене вразило, як швидко мій друг навчився дотримуватися бюджету."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of comparing prices before buying.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся порівнювати ціни перед покупкою."
+    },
+    {
+      "example": "However tired I am, I still try to check the return policy.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся перевіряти правила повернення."
+    },
+    {
+      "example": "However tempting it is to return an online order, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться повертати онлайн-замовлення, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to stick to a budget.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти дотримуватися бюджету."
+    },
+    {
+      "example": "Only recently have I had the chance to try a clothes swap.",
+      "translation": "Лише нещодавно мені випала нагода спробувати обмінятися одягом."
+    },
+    {
+      "example": "Only recently have I got into the habit of comparing prices.",
+      "translation": "Лише нещодавно я взяв за звичку порівнювати ціни."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to compare prices before buying.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб порівнювати ціни перед покупкою."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to try a clothes swap last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би спробувати обмінятися одягом."
+    },
+    {
+      "example": "Had someone shown me how to stick to a budget, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як дотримуватися бюджету, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest checking the return policy.",
+      "translation": "Якби в мене попросили поради, я б запропонував перевіряти правила повернення."
+    },
+    {
+      "example": "If given the opportunity, I’d love to try a clothes swap.",
+      "translation": "Якби випала нагода, я б залюбки спробував спробувати обмінятися одягом."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to stick to a budget.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися дотримуватися бюджету."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to try a clothes swap, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б спробувати обмінятися одягом, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to order groceries online more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше замовляти продукти онлайн, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to stick to a budget, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти дотримуватися бюджету, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to check the return policy when you’re in a rush.",
+      "translation": "Дивно, як легко забути перевіряти правила повернення, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I compare prices these days.",
+      "translation": "Цікаво, як часто я тепер порівнюю ціни."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to stick to a budget with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше дотримуватися бюджету, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I started tracking my spending that I began to appreciate how important it is to check the return policy.",
+      "translation": "Лише після того, як я почав відстежувати свої витрати, я почав розуміти, наскільки важливо перевіряти правила повернення."
+    },
+    {
+      "example": "It was back when I started tracking my spending that I first thought about trying a clothes swap.",
+      "translation": "Саме тоді, коли я почав відстежувати свої витрати, я вперше замислився над тим, щоб спробувати обмінятися одягом."
+    },
+    {
+      "example": "It was only last year that I finally got to order groceries online.",
+      "translation": "Лише торік мені нарешті випала нагода замовляти продукти онлайн."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "The shop seems to have quietly increased its delivery charges.",
+      "translation": "Схоже, магазин непомітно підняв плату за доставку."
+    },
+    {
+      "example": "I seem to have got into the habit of comparing prices without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку порівнювати ціни."
+    },
+    {
+      "example": "My friend appears to have found a way to stick to a budget without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб дотримуватися бюджету без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was check the return policy.",
+      "translation": "Зрештою мені треба було лише перевіряти правила повернення."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to stick to a budget.",
+      "translation": "Мені треба було лише попросити когось показати, як дотримуватися бюджету."
+    },
+    {
+      "example": "All I had to do was find out whether I could order groceries online.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я замовляти продукти онлайн."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to stick to a budget myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував дотримуватися бюджету, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I started tracking my spending did I seriously consider trying a clothes swap.",
+      "translation": "Лише коли я почав відстежувати свої витрати, я всерйоз замислився над тим, щоб спробувати обмінятися одягом."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I shop online after work.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто роблю покупки онлайн після роботи."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether online orders are still delivered to my door.",
+      "translation": "Не можу сказати напевно, чи онлайн-замовлення досі доставляють мені додому."
+    },
+    {
+      "example": "I can’t say whether refunds are always processed within a week.",
+      "translation": "Не можу сказати, чи завжди повернення коштів оформлюють протягом тижня."
+    },
+    {
+      "example": "I can’t say for sure whether discounts are applied at checkout here as well.",
+      "translation": "Не можу сказати напевно, чи тут також знижки застосовують під час оплати."
+    }
+  ]
+}

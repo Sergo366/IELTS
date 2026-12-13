@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to try remote work for a month once.",
+      "translation": "Мені якось випала нагода спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to ask for a second opinion.",
+      "translation": "Я часто замислювався, як це — поцікавитися іншою думкою."
+    },
+    {
+      "example": "I’ve always wanted to know how to question old assumptions.",
+      "translation": "Я завжди хотів знати, як переглядати давні припущення."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "I tried working from home for a month.",
+      "translation": "Я спробував місяць попрацювати вдома."
+    },
+    {
+      "example": "I missed the informal chats at work.",
+      "translation": "Мені бракувало неформальних розмов на роботі."
+    },
+    {
+      "example": "That day I learnt how to consider another viewpoint.",
+      "translation": "Того дня я дізнався, як розглянути іншу точку зору."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think personal experience can challenge old beliefs.",
+      "translation": "Я думаю, що особистий досвід може змінити давні переконання."
+    },
+    {
+      "example": "I believe parents influence children’s views.",
+      "translation": "Я вважаю, що батьки впливають на погляди дітей."
+    },
+    {
+      "example": "I think it helps to consider another viewpoint.",
+      "translation": "Думаю, корисно розглянути іншу точку зору."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to question old assumptions.",
+      "translation": "Трохи попрактикувавшись, можна навчитися переглядати давні припущення."
+    },
+    {
+      "example": "You can always ask someone to help you try remote work for a month.",
+      "translation": "Завжди можна попросити когось допомогти спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "A good example can show people how to weigh up the alternatives.",
+      "translation": "Вдалий приклад може показати людям, як зважити альтернативи."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because I tried working from home for a month.",
+      "translation": "Я пам’ятаю той день, бо я спробував місяць попрацювати вдома."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day I missed the informal chats at work.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли мені бракувало неформальних розмов на роботі."
+    },
+    {
+      "example": "I say that because personal experience can challenge old beliefs.",
+      "translation": "Я кажу так, тому що особистий досвід може змінити давні переконання."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time I tried working from home for a month when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як я спробував місяць попрацювати вдома, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to consider another viewpoint.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як розглянути іншу точку зору."
+    },
+    {
+      "example": "I was trying to question old assumptions when my friend called.",
+      "translation": "Я саме намагався переглядати давні припущення, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to try remote work for a month, I’ll take it.",
+      "translation": "Якщо мені випаде нагода спробувати місяць попрацювати дистанційно, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to question old assumptions, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як переглядати давні припущення, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to make an informed decision.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо ухвалити обґрунтоване рішення."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind listening to people who disagree now and then.",
+      "translation": "Я не проти час від часу слухати людей з іншою думкою."
+    },
+    {
+      "example": "I don’t mind helping a friend consider another viewpoint.",
+      "translation": "Я не проти допомогти другові розглянути іншу точку зору."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to question old assumptions.",
+      "translation": "Я не проти, коли мене запитують, як я навчився переглядати давні припущення."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to question old assumptions.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як переглядати давні припущення."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to try remote work for a month.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "We asked around to find out how to consider another viewpoint.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як розглянути іншу точку зору."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to weigh up the alternatives first.",
+      "translation": "Думаю, початківцям слід спершу навчитися зважити альтернативи."
+    },
+    {
+      "example": "People should have a chance to listen to people who disagree.",
+      "translation": "Люди повинні мати можливість слухати людей з іншою думкою."
+    },
+    {
+      "example": "I think people should be encouraged to consider another viewpoint.",
+      "translation": "Я вважаю, що варто заохочувати людей розглянути іншу точку зору."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about trying remote work for a month for a while.",
+      "translation": "Я вже певний час подумую про те, щоб спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "We’ve been learning how to question old assumptions together.",
+      "translation": "Останнім часом ми разом учимося переглядати давні припущення."
+    },
+    {
+      "example": "People have been asking how to consider another viewpoint.",
+      "translation": "Останнім часом люди запитують, як розглянути іншу точку зору."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to question old assumptions.",
+      "translation": "Вона показала мені, як переглядати давні припущення."
+    },
+    {
+      "example": "I’m still figuring out how to weigh up the alternatives.",
+      "translation": "Я досі з’ясовую, як зважити альтернативи."
+    },
+    {
+      "example": "I asked a friend how to consider another viewpoint.",
+      "translation": "Я запитав друга, як розглянути іншу точку зору."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d try remote work for a month.",
+      "translation": "Якби мені випала нагода, я б спробував спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "I’d find it easier to question old assumptions if I had some guidance.",
+      "translation": "Мені було б легше переглядати давні припущення, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to consider another viewpoint.",
+      "translation": "На їхньому місці я б спробував розглянути іншу точку зору."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Listening to people who disagree takes time.",
+      "translation": "Щоб слухати людей з іншою думкою, потрібен час."
+    },
+    {
+      "example": "Considering another viewpoint is a good starting point.",
+      "translation": "Для початку добре було б розглянути іншу точку зору."
+    },
+    {
+      "example": "Learning to question old assumptions can make a real difference.",
+      "translation": "Уміння переглядати давні припущення може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When I tried working from home for a month, I was genuinely surprised.",
+      "translation": "Коли я спробував місяць попрацювати вдома, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when I missed the informal chats at work.",
+      "translation": "Я пам’ятаю свої відчуття, коли мені бракувало неформальних розмов на роботі."
+    },
+    {
+      "example": "When I got the chance to try remote work for a month, I took it.",
+      "translation": "Коли мені випала нагода спробувати місяць попрацювати дистанційно, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Different views are usually discussed openly.",
+      "translation": "Різні погляди зазвичай обговорюють відкрито."
+    },
+    {
+      "example": "In some places, people are encouraged to consider another viewpoint.",
+      "translation": "Подекуди людей заохочують розглянути іншу точку зору."
+    },
+    {
+      "example": "In our group, time is set aside to consider another viewpoint.",
+      "translation": "У нашій групі виділяють час на те, щоб розглянути іншу точку зору."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to try remote work for a month before that day.",
+      "translation": "До того дня я ніколи не пробував спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "By then, we’d already decided to make an informed decision.",
+      "translation": "На той час ми вже вирішили ухвалити обґрунтоване рішення."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to weigh up the alternatives.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко зважити альтернативи."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to try remote work for a month.",
+      "translation": "Я знаю людину, якій вдалося спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "The person who taught me to question old assumptions was incredibly patient.",
+      "translation": "Людина, яка навчила мене переглядати давні припущення, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to consider another viewpoint.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння розглянути іншу точку зору."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "I tried working from home for a month, which took me by surprise.",
+      "translation": "Я спробував місяць попрацювати вдома, що мене здивувало."
+    },
+    {
+      "example": "I missed the informal chats at work, which I still remember clearly.",
+      "translation": "Мені бракувало неформальних розмов на роботі, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to ask for a second opinion, which was new to me.",
+      "translation": "Мені випала нагода поцікавитися іншою думкою, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to question old assumptions.",
+      "translation": "Я надто хвилювався, щоб запитати, як переглядати давні припущення."
+    },
+    {
+      "example": "We were lucky enough to try remote work for a month.",
+      "translation": "Нам пощастило спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "Some people are too busy to listen to people who disagree regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно слухати людей з іншою думкою."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to try remote work for a month.",
+      "translation": "Якби я мав більше часу, то спробував би спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to weigh up the alternatives.",
+      "translation": "Я почувався б упевненіше, якби знав, як зважити альтернативи."
+    },
+    {
+      "example": "If someone had offered to show me how to consider another viewpoint, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як розглянути іншу точку зору, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to question old assumptions earlier.",
+      "translation": "Шкода, що я раніше не навчився переглядати давні припущення."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to ask for a second opinion.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою поцікавитися іншою думкою."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to listen to people who disagree.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб слухати людей з іншою думкою."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment I tried working from home for a month.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли я спробував місяць попрацювати вдома."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to try remote work for a month.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "Even though it takes effort to weigh up the alternatives, I think it’s worth it.",
+      "translation": "Хоча для того, щоб зважити альтернативи, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to make an informed decision.",
+      "translation": "Друг заохотив мене ухвалити обґрунтоване рішення."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to consider another viewpoint.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися розглянути іншу точку зору."
+    },
+    {
+      "example": "I’d encourage others to learn how to question old assumptions.",
+      "translation": "Я б заохотив інших навчитися переглядати давні припущення."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that personal experience can challenge old beliefs.",
+      "translation": "Мені здається, що особистий досвід може змінити давні переконання."
+    },
+    {
+      "example": "From what I’ve seen, it appears that parents influence children’s views.",
+      "translation": "З того, що я бачив, здається, що батьки впливають на погляди дітей."
+    },
+    {
+      "example": "It seems that more people are starting to listen to people who disagree.",
+      "translation": "Схоже, дедалі більше людей починають слухати людей з іншою думкою."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you listen to people who disagree, the easier it gets to question old assumptions.",
+      "translation": "Що частіше вдається слухати людей з іншою думкою, то легше переглядати давні припущення."
+    },
+    {
+      "example": "The more time I spend learning to weigh up the alternatives, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися зважити альтернативи, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to weigh up the alternatives, the more independent they become.",
+      "translation": "Що раніше люди навчаються зважити альтернативи, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me try remote work for a month.",
+      "translation": "Я міг би попросити когось допомогти мені спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "With more practice, I might have learnt to question old assumptions sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б переглядати давні припущення."
+    },
+    {
+      "example": "We could have given people more time to consider another viewpoint.",
+      "translation": "Ми могли б дати людям більше часу, щоб розглянути іншу точку зору."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to try remote work for a month unless I felt ready.",
+      "translation": "Я б не пробував спробувати місяць попрацювати дистанційно, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to question old assumptions unless you know the basics.",
+      "translation": "Важко переглядати давні припущення, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to listen to people who disagree regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно слухати людей з іншою думкою."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to question old assumptions, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб переглядати давні припущення, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to try remote work for a month straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу спробувати місяць попрацювати дистанційно, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to weigh up the alternatives by watching, whereas others need practice.",
+      "translation": "Дехто вчиться зважити альтернативи зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to consider another viewpoint, but my plans changed.",
+      "translation": "Я збирався розглянути іншу точку зору, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to make an informed decision, but we ran out of time.",
+      "translation": "Ми збиралися ухвалити обґрунтоване рішення, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to consider another viewpoint, but someone beat me to it.",
+      "translation": "Я збирався запитати, як розглянути іншу точку зору, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to question old assumptions, I’d still need help today.",
+      "translation": "Якби я не навчився переглядати давні припущення, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to consider another viewpoint.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як розглянути іншу точку зору."
+    },
+    {
+      "example": "If we’d spent more time learning to weigh up the alternatives, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися зважити альтернативи, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to try remote work for a month.",
+      "translation": "Пам’ятаю, що мені дали можливість спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "I don’t recall having been taught how to weigh up the alternatives.",
+      "translation": "Не пригадую, щоб мене вчили зважити альтернативи."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to make an informed decision.",
+      "translation": "Я вдячний за те, що мав можливість ухвалити обґрунтоване рішення."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to try remote work for a month.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "People shouldn’t be expected to question old assumptions without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть переглядати давні припущення без допомоги."
+    },
+    {
+      "example": "People could be shown how to consider another viewpoint instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як розглянути іншу точку зору, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that I tried working from home for a month.",
+      "translation": "Мене здивувало саме те, що я спробував місяць попрацювати вдома."
+    },
+    {
+      "example": "What I remember most clearly is that I missed the informal chats at work.",
+      "translation": "Найчіткіше я пам’ятаю те, що мені бракувало неформальних розмов на роботі."
+    },
+    {
+      "example": "What worries me is how difficult it can be to weigh up the alternatives.",
+      "translation": "Мене турбує те, наскільки важко буває зважити альтернативи."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to question old assumptions, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було переглядати давні припущення, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to listen to people who disagree.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб слухати людей з іншою думкою."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to consider another viewpoint.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб розглянути іншу точку зору."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to try remote work for a month.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to weigh up the alternatives.",
+      "translation": "Лише згодом я зрозумів, чому було так складно зважити альтернативи."
+    },
+    {
+      "example": "Only later did it occur to me that personal experience can challenge old beliefs.",
+      "translation": "Лише згодом мені спало на думку, що особистий досвід може змінити давні переконання."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to make an informed decision.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб ухвалити обґрунтоване рішення."
+    },
+    {
+      "example": "Had someone shown me how to question old assumptions, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як переглядати давні припущення, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to try remote work for a month, we’d have taken it.",
+      "translation": "Якби нам дали нагоду спробувати місяць попрацювати дистанційно, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say personal experience can challenge old beliefs.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що особистий досвід може змінити давні переконання."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to question old assumptions at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися переглядати давні припущення у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say parents influence children’s views.",
+      "translation": "Якби довелося відповісти, я б сказав, що батьки впливають на погляди дітей."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to try remote work for a month, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу спробувати місяць попрацювати дистанційно, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy listening to people who disagree, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається слухати людей з іншою думкою, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to make an informed decision, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу ухвалити обґрунтоване рішення, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to question old assumptions.",
+      "translation": "Вражає, як швидко люди можуть навчитися переглядати давні припущення."
+    },
+    {
+      "example": "It became clear to me that parents influence children’s views.",
+      "translation": "Мені стало зрозуміло, що батьки впливають на погляди дітей."
+    },
+    {
+      "example": "It’s clear from my experience that personal experience can challenge old beliefs.",
+      "translation": "З мого досвіду очевидно, що особистий досвід може змінити давні переконання."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when I tried working from home for a month that I understood what was happening.",
+      "translation": "Лише коли я спробував місяць попрацювати вдома, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to try remote work for a month.",
+      "translation": "Саме того дня я вперше отримав нагоду спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to consider another viewpoint.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було розглянути іншу точку зору."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to question old assumptions.",
+      "translation": "Схоже, я недооцінив, наскільки важко переглядати давні припущення."
+    },
+    {
+      "example": "More people appear to have started listening to people who disagree lately.",
+      "translation": "Здається, останнім часом більше людей почали слухати людей з іншою думкою."
+    },
+    {
+      "example": "We seem to have missed an opportunity to make an informed decision.",
+      "translation": "Схоже, ми пропустили нагоду ухвалити обґрунтоване рішення."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to weigh up the alternatives.",
+      "translation": "Мені треба було лише запитати когось, як зважити альтернативи."
+    },
+    {
+      "example": "All we had to do was find out whether we could try remote work for a month.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми спробувати місяць попрацювати дистанційно."
+    },
+    {
+      "example": "All they had to do was give us a chance to consider another viewpoint.",
+      "translation": "Їм треба було лише дати нам можливість розглянути іншу точку зору."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to question old assumptions myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував переглядати давні припущення, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that I missed the informal chats at work.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що мені бракувало неформальних розмов на роботі."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to consider another viewpoint.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо розглянути іншу точку зору."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether different views are still discussed openly.",
+      "translation": "Не можу сказати напевно, чи різні погляди досі обговорюють відкрито."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to ask for a second opinion sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати поцікавитися іншою думкою."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to listen to people who disagree regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно слухати людей з іншою думкою."
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to recover a lost wallet once.",
+      "translation": "Мені якось випала нагода повернути загублений гаманець."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to use a tracking tag.",
+      "translation": "Я часто замислювався, як це — скористатися міткою для пошуку речей."
+    },
+    {
+      "example": "I’ve always wanted to know how to notice when something is missing.",
+      "translation": "Я завжди хотів знати, як помітити зникнення речі."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "I noticed my wallet was missing.",
+      "translation": "Я помітив, що гаманця немає."
+    },
+    {
+      "example": "A passenger handed it to the driver.",
+      "translation": "Пасажир передав його водієві."
+    },
+    {
+      "example": "That day I learnt how to report a missing item.",
+      "translation": "Того дня я дізнався, як повідомити про загублену річ."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think honest strangers can make a huge difference.",
+      "translation": "Я думаю, що чесні незнайомці можуть дуже допомогти."
+    },
+    {
+      "example": "I believe losing personal items can be stressful.",
+      "translation": "Я вважаю, що втрата особистих речей може викликати стрес."
+    },
+    {
+      "example": "I think it helps to report a missing item.",
+      "translation": "Думаю, корисно повідомити про загублену річ."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to notice when something is missing.",
+      "translation": "Трохи попрактикувавшись, можна навчитися помітити зникнення речі."
+    },
+    {
+      "example": "You can always ask someone to help you recover a lost wallet.",
+      "translation": "Завжди можна попросити когось допомогти повернути загублений гаманець."
+    },
+    {
+      "example": "A good example can show people how to keep valuables safe.",
+      "translation": "Вдалий приклад може показати людям, як берегти цінні речі."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because I noticed my wallet was missing.",
+      "translation": "Я пам’ятаю той день, бо я помітив, що гаманця немає."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day a passenger handed it to the driver.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли пасажир передав його водієві."
+    },
+    {
+      "example": "I say that because honest strangers can make a huge difference.",
+      "translation": "Я кажу так, тому що чесні незнайомці можуть дуже допомогти."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time I noticed my wallet was missing when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як я помітив, що гаманця немає, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to report a missing item.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як повідомити про загублену річ."
+    },
+    {
+      "example": "I was trying to notice when something is missing when my friend called.",
+      "translation": "Я саме намагався помітити зникнення речі, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to recover a lost wallet, I’ll take it.",
+      "translation": "Якщо мені випаде нагода повернути загублений гаманець, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to notice when something is missing, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як помітити зникнення речі, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to replace a lost item.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо замінити загублену річ."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind checking personal belongings now and then.",
+      "translation": "Я не проти час від часу перевіряти особисті речі."
+    },
+    {
+      "example": "I don’t mind helping a friend report a missing item.",
+      "translation": "Я не проти допомогти другові повідомити про загублену річ."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to notice when something is missing.",
+      "translation": "Я не проти, коли мене запитують, як я навчився помітити зникнення речі."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to notice when something is missing.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як помітити зникнення речі."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to recover a lost wallet.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби повернути загублений гаманець."
+    },
+    {
+      "example": "We asked around to find out how to report a missing item.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як повідомити про загублену річ."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to keep valuables safe first.",
+      "translation": "Думаю, початківцям слід спершу навчитися берегти цінні речі."
+    },
+    {
+      "example": "People should have a chance to check personal belongings.",
+      "translation": "Люди повинні мати можливість перевіряти особисті речі."
+    },
+    {
+      "example": "I think people should be encouraged to report a missing item.",
+      "translation": "Я вважаю, що варто заохочувати людей повідомити про загублену річ."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about recovering a lost wallet for a while.",
+      "translation": "Я вже певний час подумую про те, щоб повернути загублений гаманець."
+    },
+    {
+      "example": "We’ve been learning how to notice when something is missing together.",
+      "translation": "Останнім часом ми разом учимося помітити зникнення речі."
+    },
+    {
+      "example": "People have been asking how to report a missing item.",
+      "translation": "Останнім часом люди запитують, як повідомити про загублену річ."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to notice when something is missing.",
+      "translation": "Вона показала мені, як помітити зникнення речі."
+    },
+    {
+      "example": "I’m still figuring out how to keep valuables safe.",
+      "translation": "Я досі з’ясовую, як берегти цінні речі."
+    },
+    {
+      "example": "I asked a friend how to report a missing item.",
+      "translation": "Я запитав друга, як повідомити про загублену річ."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d recover a lost wallet.",
+      "translation": "Якби мені випала нагода, я б спробував повернути загублений гаманець."
+    },
+    {
+      "example": "I’d find it easier to notice when something is missing if I had some guidance.",
+      "translation": "Мені було б легше помітити зникнення речі, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to report a missing item.",
+      "translation": "На їхньому місці я б спробував повідомити про загублену річ."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Checking personal belongings takes time.",
+      "translation": "Щоб перевіряти особисті речі, потрібен час."
+    },
+    {
+      "example": "Reporting a missing item is a good starting point.",
+      "translation": "Для початку добре було б повідомити про загублену річ."
+    },
+    {
+      "example": "Learning to notice when something is missing can make a real difference.",
+      "translation": "Уміння помітити зникнення речі може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When I noticed my wallet was missing, I was genuinely surprised.",
+      "translation": "Коли я помітив, що гаманця немає, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when a passenger handed it to the driver.",
+      "translation": "Я пам’ятаю свої відчуття, коли пасажир передав його водієві."
+    },
+    {
+      "example": "When I got the chance to recover a lost wallet, I took it.",
+      "translation": "Коли мені випала нагода повернути загублений гаманець, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Lost wallets are usually handed in at reception.",
+      "translation": "Загублені гаманці зазвичай здають на рецепції."
+    },
+    {
+      "example": "In some places, people are encouraged to report a missing item.",
+      "translation": "Подекуди людей заохочують повідомити про загублену річ."
+    },
+    {
+      "example": "In our group, time is set aside to report a missing item.",
+      "translation": "У нашій групі виділяють час на те, щоб повідомити про загублену річ."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to recover a lost wallet before that day.",
+      "translation": "До того дня я ніколи не пробував повернути загублений гаманець."
+    },
+    {
+      "example": "By then, we’d already decided to replace a lost item.",
+      "translation": "На той час ми вже вирішили замінити загублену річ."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to keep valuables safe.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко берегти цінні речі."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to recover a lost wallet.",
+      "translation": "Я знаю людину, якій вдалося повернути загублений гаманець."
+    },
+    {
+      "example": "The person who taught me to notice when something is missing was incredibly patient.",
+      "translation": "Людина, яка навчила мене помітити зникнення речі, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to report a missing item.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння повідомити про загублену річ."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "I noticed my wallet was missing, which took me by surprise.",
+      "translation": "Я помітив, що гаманця немає, що мене здивувало."
+    },
+    {
+      "example": "A passenger handed it to the driver, which I still remember clearly.",
+      "translation": "Пасажир передав його водієві, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to use a tracking tag, which was new to me.",
+      "translation": "Мені випала нагода скористатися міткою для пошуку речей, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to notice when something is missing.",
+      "translation": "Я надто хвилювався, щоб запитати, як помітити зникнення речі."
+    },
+    {
+      "example": "We were lucky enough to recover a lost wallet.",
+      "translation": "Нам пощастило повернути загублений гаманець."
+    },
+    {
+      "example": "Some people are too busy to check personal belongings regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно перевіряти особисті речі."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to recover a lost wallet.",
+      "translation": "Якби я мав більше часу, то спробував би повернути загублений гаманець."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to keep valuables safe.",
+      "translation": "Я почувався б упевненіше, якби знав, як берегти цінні речі."
+    },
+    {
+      "example": "If someone had offered to show me how to report a missing item, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як повідомити про загублену річ, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to notice when something is missing earlier.",
+      "translation": "Шкода, що я раніше не навчився помітити зникнення речі."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to use a tracking tag.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою скористатися міткою для пошуку речей."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to check personal belongings.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб перевіряти особисті речі."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment I noticed my wallet was missing.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли я помітив, що гаманця немає."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to recover a lost wallet.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося повернути загублений гаманець."
+    },
+    {
+      "example": "Even though it takes effort to keep valuables safe, I think it’s worth it.",
+      "translation": "Хоча для того, щоб берегти цінні речі, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to replace a lost item.",
+      "translation": "Друг заохотив мене замінити загублену річ."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to report a missing item.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися повідомити про загублену річ."
+    },
+    {
+      "example": "I’d encourage others to learn how to notice when something is missing.",
+      "translation": "Я б заохотив інших навчитися помітити зникнення речі."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that honest strangers can make a huge difference.",
+      "translation": "Мені здається, що чесні незнайомці можуть дуже допомогти."
+    },
+    {
+      "example": "From what I’ve seen, it appears that losing personal items can be stressful.",
+      "translation": "З того, що я бачив, здається, що втрата особистих речей може викликати стрес."
+    },
+    {
+      "example": "It seems that more people are starting to check personal belongings.",
+      "translation": "Схоже, дедалі більше людей починають перевіряти особисті речі."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you check personal belongings, the easier it gets to notice when something is missing.",
+      "translation": "Що частіше вдається перевіряти особисті речі, то легше помітити зникнення речі."
+    },
+    {
+      "example": "The more time I spend learning to keep valuables safe, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися берегти цінні речі, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to keep valuables safe, the more independent they become.",
+      "translation": "Що раніше люди навчаються берегти цінні речі, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me recover a lost wallet.",
+      "translation": "Я міг би попросити когось допомогти мені повернути загублений гаманець."
+    },
+    {
+      "example": "With more practice, I might have learnt to notice when something is missing sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б помітити зникнення речі."
+    },
+    {
+      "example": "We could have given people more time to report a missing item.",
+      "translation": "Ми могли б дати людям більше часу, щоб повідомити про загублену річ."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to recover a lost wallet unless I felt ready.",
+      "translation": "Я б не пробував повернути загублений гаманець, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to notice when something is missing unless you know the basics.",
+      "translation": "Важко помітити зникнення речі, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to check personal belongings regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно перевіряти особисті речі."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to notice when something is missing, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб помітити зникнення речі, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to recover a lost wallet straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу повернути загублений гаманець, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to keep valuables safe by watching, whereas others need practice.",
+      "translation": "Дехто вчиться берегти цінні речі зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to report a missing item, but my plans changed.",
+      "translation": "Я збирався повідомити про загублену річ, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to replace a lost item, but we ran out of time.",
+      "translation": "Ми збиралися замінити загублену річ, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to report a missing item, but someone beat me to it.",
+      "translation": "Я збирався запитати, як повідомити про загублену річ, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to notice when something is missing, I’d still need help today.",
+      "translation": "Якби я не навчився помітити зникнення речі, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to report a missing item.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як повідомити про загублену річ."
+    },
+    {
+      "example": "If we’d spent more time learning to keep valuables safe, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися берегти цінні речі, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to recover a lost wallet.",
+      "translation": "Пам’ятаю, що мені дали можливість повернути загублений гаманець."
+    },
+    {
+      "example": "I don’t recall having been taught how to keep valuables safe.",
+      "translation": "Не пригадую, щоб мене вчили берегти цінні речі."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to replace a lost item.",
+      "translation": "Я вдячний за те, що мав можливість замінити загублену річ."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to recover a lost wallet.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість повернути загублений гаманець."
+    },
+    {
+      "example": "People shouldn’t be expected to notice when something is missing without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть помітити зникнення речі без допомоги."
+    },
+    {
+      "example": "People could be shown how to report a missing item instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як повідомити про загублену річ, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that I noticed my wallet was missing.",
+      "translation": "Мене здивувало саме те, що я помітив, що гаманця немає."
+    },
+    {
+      "example": "What I remember most clearly is that a passenger handed it to the driver.",
+      "translation": "Найчіткіше я пам’ятаю те, що пасажир передав його водієві."
+    },
+    {
+      "example": "What worries me is how difficult it can be to keep valuables safe.",
+      "translation": "Мене турбує те, наскільки важко буває берегти цінні речі."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to notice when something is missing, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було помітити зникнення речі, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to check personal belongings.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб перевіряти особисті речі."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to report a missing item.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб повідомити про загублену річ."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to recover a lost wallet.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість повернути загублений гаманець."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to keep valuables safe.",
+      "translation": "Лише згодом я зрозумів, чому було так складно берегти цінні речі."
+    },
+    {
+      "example": "Only later did it occur to me that honest strangers can make a huge difference.",
+      "translation": "Лише згодом мені спало на думку, що чесні незнайомці можуть дуже допомогти."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to replace a lost item.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб замінити загублену річ."
+    },
+    {
+      "example": "Had someone shown me how to notice when something is missing, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як помітити зникнення речі, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to recover a lost wallet, we’d have taken it.",
+      "translation": "Якби нам дали нагоду повернути загублений гаманець, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say honest strangers can make a huge difference.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що чесні незнайомці можуть дуже допомогти."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to notice when something is missing at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися помітити зникнення речі у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say losing personal items can be stressful.",
+      "translation": "Якби довелося відповісти, я б сказав, що втрата особистих речей може викликати стрес."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to recover a lost wallet, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу повернути загублений гаманець, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy checking personal belongings, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається перевіряти особисті речі, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to replace a lost item, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу замінити загублену річ, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to notice when something is missing.",
+      "translation": "Вражає, як швидко люди можуть навчитися помітити зникнення речі."
+    },
+    {
+      "example": "It became clear to me that losing personal items can be stressful.",
+      "translation": "Мені стало зрозуміло, що втрата особистих речей може викликати стрес."
+    },
+    {
+      "example": "It’s clear from my experience that honest strangers can make a huge difference.",
+      "translation": "З мого досвіду очевидно, що чесні незнайомці можуть дуже допомогти."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when I noticed my wallet was missing that I understood what was happening.",
+      "translation": "Лише коли я помітив, що гаманця немає, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to recover a lost wallet.",
+      "translation": "Саме того дня я вперше отримав нагоду повернути загублений гаманець."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to report a missing item.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було повідомити про загублену річ."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to notice when something is missing.",
+      "translation": "Схоже, я недооцінив, наскільки важко помітити зникнення речі."
+    },
+    {
+      "example": "More people appear to have started checking personal belongings lately.",
+      "translation": "Здається, останнім часом більше людей почали перевіряти особисті речі."
+    },
+    {
+      "example": "We seem to have missed an opportunity to replace a lost item.",
+      "translation": "Схоже, ми пропустили нагоду замінити загублену річ."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to keep valuables safe.",
+      "translation": "Мені треба було лише запитати когось, як берегти цінні речі."
+    },
+    {
+      "example": "All we had to do was find out whether we could recover a lost wallet.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми повернути загублений гаманець."
+    },
+    {
+      "example": "All they had to do was give us a chance to report a missing item.",
+      "translation": "Їм треба було лише дати нам можливість повідомити про загублену річ."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to notice when something is missing myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував помітити зникнення речі, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that a passenger handed it to the driver.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що пасажир передав його водієві."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to report a missing item.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо повідомити про загублену річ."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether lost wallets are still handed in at reception.",
+      "translation": "Не можу сказати напевно, чи загублені гаманці досі здають на рецепції."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to use a tracking tag sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати скористатися міткою для пошуку речей."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to check personal belongings regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно перевіряти особисті речі."
+    }
+  ]
+}

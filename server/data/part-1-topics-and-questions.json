@@ -1,0 +1,866 @@
+[
+  {
+    "id": "work-or-studies",
+    "title": "Work or studies",
+    "page": 6,
+    "part1": [
+      "What subject/subjects are you studying?",
+      "Do you like your subject?",
+      "What do you enjoy most about your job?",
+      "Do you prefer to study in the morning or in the afternoon?",
+      "Is there anything you don’t enjoy about your job?",
+      "What work do you do?",
+      "Would you like to do a different job in the future? What job would you like to do?",
+      "Why did you choose to do that type of work/job?"
+    ],
+    "vocabularyKey": "part-1/work-or-studies"
+  },
+  {
+    "id": "home-and-accommodation",
+    "title": "Home and accommodation",
+    "page": 6,
+    "part1": [
+      "Do you live in a house or a flat?",
+      "How long have you lived there?",
+      "Who do you live with?",
+      "Which is your favorite room?",
+      "What room does your family spend most of the time in?",
+      "Can you describe it?",
+      "Do you plan to live there for a long time?",
+      "If you could improve one thing in your home, what would it be?"
+    ],
+    "vocabularyKey": "part-1/home-and-accommodation"
+  },
+  {
+    "id": "hometown",
+    "title": "Hometown",
+    "page": 6,
+    "part1": [
+      "What do you like about your hometown?",
+      "Where is your hometown?",
+      "How long have you been living there?",
+      "Is there anything you dislike about it?",
+      "Do you like living there?",
+      "Is that a big city or a small place?",
+      "Is it a good place for young people?",
+      "Do you think you will continue living there for a long time?"
+    ],
+    "vocabularyKey": "part-1/hometown"
+  },
+  {
+    "id": "the-area-you-live-in",
+    "title": "The area you live in",
+    "page": 6,
+    "part1": [
+      "How long have you been living in this place?",
+      "Do you like the area that you live in?",
+      "What do you like about the place you’re living in now?",
+      "Do you know any famous people in your area?",
+      "Is there anything you would like to change about this place?",
+      "Where do you like to go in that area?",
+      "Is the area where you live now busy or quiet?",
+      "Have you lived in this area for a long time?"
+    ],
+    "vocabularyKey": "part-1/the-area-you-live-in"
+  },
+  {
+    "id": "morning-time",
+    "title": "Morning time",
+    "page": 7,
+    "part1": [
+      "Do you usually get up early in the morning?",
+      "What do you like to do after you get up in the morning?",
+      "What is your morning routine?",
+      "When you were a child, did you often have to get up early in the morning?",
+      "Is breakfast important?",
+      "Have you ever had to wake up very early in the morning?",
+      "What do you usually do in the morning?",
+      "What is your daily study or work routine?"
+    ],
+    "vocabularyKey": "part-1/morning-time"
+  },
+  {
+    "id": "tidiness",
+    "title": "Tidiness",
+    "page": 7,
+    "part1": [
+      "Are you a tidy person?",
+      "Did you have to keep your room tidy when you were a child?",
+      "Do you try to keep your workspace tidy when you’re working or studying?",
+      "How do you feel if other people are not tidy?",
+      "Do you think it’s possible for someone to be too tidy?",
+      "Do you like to keep things tidy?",
+      "How do you keep things tidy?",
+      "Do you think that it is necessary to be tidy?"
+    ],
+    "vocabularyKey": "part-1/tidiness"
+  },
+  {
+    "id": "tiredness",
+    "title": "Tiredness",
+    "page": 7,
+    "part1": [
+      "When do you feel tired?",
+      "Do you often feel tired?",
+      "Have you ever gone out with friends even when you were feeling tired?",
+      "Do you think you get enough rest?",
+      "What kinds of things make you feel tired?",
+      "How do you keep yourself awake when you’re feeling very tired?",
+      "Do you think people feel less tired as they get older?",
+      "How does tiredness affect your work or studies?"
+    ],
+    "vocabularyKey": "part-1/tiredness"
+  },
+  {
+    "id": "evening-time",
+    "title": "Evening time",
+    "page": 7,
+    "part1": [
+      "What do you hate doing in the evening?",
+      "Do you like the morning or evening?",
+      "What do you usually do in the evening?",
+      "What did you do in the evening when you were little? Why?",
+      "Are there any differences between what you do in the evening now and what you did in the past?",
+      "Do you spend your evenings doing the same things on both weekends and weekdays? Why?"
+    ],
+    "vocabularyKey": "part-1/evening-time"
+  },
+  {
+    "id": "feeling-bored",
+    "title": "Feeling bored",
+    "page": 8,
+    "part1": [
+      "When would you feel bored?",
+      "Do you often feel bored?",
+      "Do you think childhood is boring or adulthood is boring?",
+      "Did you ever find school boring when you were a child?",
+      "What sort of things do you find most boring now?",
+      "What do you do to stop yourself feeling bored?",
+      "How did you deal with boredom as a child?",
+      "Is it ever good to feel bored?"
+    ],
+    "vocabularyKey": "part-1/feeling-bored"
+  },
+  {
+    "id": "opportunities",
+    "title": "Opportunities",
+    "page": 8,
+    "part1": [
+      "Did you get many opportunities to try new activities when you were younger?",
+      "How do you feel when you get the opportunity to try new food?",
+      "Should people try as many different things as they can?",
+      "Would you always take an opportunity to try a new job?",
+      "Do you like taking on new opportunities?",
+      "Is it important to you to look for new opportunities in life?",
+      "Do you often get new opportunities?",
+      "Is it important to seize opportunities when they come?"
+    ],
+    "vocabularyKey": "part-1/opportunities"
+  },
+  {
+    "id": "fruit-and-vegetables",
+    "title": "Fruit and vegetables",
+    "page": 8,
+    "part1": [
+      "When you were a child, were there any fruits or vegetables that you didn’t like?",
+      "How often do you eat fruit and vegetables?",
+      "Where do you think is a good place to buy fruit and vegetables?",
+      "Where do you usually buy fruit and vegetables?",
+      "Do many people in your country grow their own fruit and vegetables?",
+      "Do people in your country like planting vegetables?",
+      "What kind of fruits and vegetables do you dislike?",
+      "Do you like eating vegetables?"
+    ],
+    "vocabularyKey": "part-1/fruit-and-vegetables"
+  },
+  {
+    "id": "dreams-and-ambitions",
+    "title": "Dreams and ambitions",
+    "page": 8,
+    "part1": [
+      "Do you think you are an ambitious person?",
+      "What was your childhood dream?",
+      "Are you the kind of person who sticks to dreams?",
+      "What is your dream job?",
+      "What was your dream job when you were young?",
+      "Have you changed your mind about your dream job?"
+    ],
+    "vocabularyKey": "part-1/dreams-and-ambitions"
+  },
+  {
+    "id": "punctuality",
+    "title": "Punctuality",
+    "page": 9,
+    "part1": [
+      "Are you a punctual person?",
+      "Do you think it is important to be on time?",
+      "How do you feel when others are late?",
+      "How do you remind yourself to be on time?",
+      "Why are some people consistently late?"
+    ],
+    "vocabularyKey": "part-1/punctuality"
+  },
+  {
+    "id": "days-off",
+    "title": "Days off",
+    "page": 9,
+    "part1": [
+      "What do you usually do on your days off?",
+      "Do you prefer spending a day off alone or with friends?",
+      "When did you last have a day off?",
+      "What would you like to do if you had a whole day free?"
+    ],
+    "vocabularyKey": "part-1/days-off"
+  },
+  {
+    "id": "dreams",
+    "title": "Dreams",
+    "page": 9,
+    "part1": [
+      "Can you remember the dreams you had while sleeping?",
+      "Do you share your dreams with others?",
+      "Do you think dreams have special meanings?",
+      "Have you ever had the same dream more than once?"
+    ],
+    "vocabularyKey": "part-1/dreams"
+  },
+  {
+    "id": "food",
+    "title": "Food",
+    "page": 9,
+    "part1": [
+      "What is your favourite food?",
+      "What kind of food did you like when you were young?",
+      "Do you eat different foods at different times of the year?",
+      "Has your favourite food changed since you were a child?"
+    ],
+    "vocabularyKey": "part-1/food"
+  },
+  {
+    "id": "politeness",
+    "title": "Politeness",
+    "page": 9,
+    "part1": [
+      "When you were a child, how did you learn to be polite?",
+      "Do you think being polite is very important?",
+      "Are you a polite person?",
+      "Have you met someone recently who was very polite?",
+      "Do you think people should be polite?",
+      "When do you think it’s most important to be polite?",
+      "What did you do to show your politeness as a child?",
+      "Who taught you to be polite?"
+    ],
+    "vocabularyKey": "part-1/politeness"
+  },
+  {
+    "id": "remembering-names",
+    "title": "Remembering names",
+    "page": 10,
+    "part1": [
+      "How do you feel when people forget your name?",
+      "Do you find it easy to remember people’s names?",
+      "Do you often forget people’s names?",
+      "Is there anything you do to help you remember a person’s name?",
+      "How do you remember people’s names?",
+      "Have you ever felt bad because you couldn’t remember a person’s name?"
+    ],
+    "vocabularyKey": "part-1/remembering-names"
+  },
+  {
+    "id": "teachers",
+    "title": "Teachers",
+    "page": 10,
+    "part1": [
+      "Do you have a favorite teacher?",
+      "Do you want to be a teacher in the future?",
+      "Do you have a teacher from your past that you still remember?",
+      "Do you remember your primary school teachers?",
+      "Who did/do you like more, your teachers from primary/elementary school or your teachers from secondary/high school?",
+      "Are you still in touch with your primary school teachers?",
+      "What kind of teacher do you prefer?",
+      "Are you still in contact with any of your teachers?"
+    ],
+    "vocabularyKey": "part-1/teachers"
+  },
+  {
+    "id": "friends",
+    "title": "Friends",
+    "page": 10,
+    "part1": [
+      "Do you prefer to spend time with one friend or with a group of friends?",
+      "Would you invite friends to your home?",
+      "Is there a difference between where you meet friends now and where you used to meet them in the past?",
+      "Why are some places suitable for meeting while others are not?",
+      "Do you have a friend you have known for a long time?",
+      "What do you usually do with your friends?",
+      "How important are friends to you?",
+      "Do you often go out with your friends?"
+    ],
+    "vocabularyKey": "part-1/friends"
+  },
+  {
+    "id": "talking-to-older-people",
+    "title": "Talking to older people",
+    "page": 10,
+    "part1": [
+      "Do you often talk to older people?",
+      "Who do you usually talk to among older people?",
+      "What do you usually talk about with older people?"
+    ],
+    "vocabularyKey": "part-1/talking-to-older-people"
+  },
+  {
+    "id": "relatives",
+    "title": "Relatives",
+    "page": 11,
+    "part1": [
+      "How often do you visit your relatives?",
+      "What do you usually do during your visit?",
+      "When did you last visit them?",
+      "What do people usually do when visiting relatives?",
+      "Do you enjoy spending time with your relatives?",
+      "Do you prefer visiting your relatives or your friends?"
+    ],
+    "vocabularyKey": "part-1/relatives"
+  },
+  {
+    "id": "secondary-school",
+    "title": "Secondary school",
+    "page": 11,
+    "part1": [
+      "Were there any subjects that you didn’t like studying at secondary/high school?",
+      "How much do you remember about your first day at secondary/high school?",
+      "What was your favourite subject at secondary school?",
+      "What did you enjoy most about secondary/high school?",
+      "Is there anything you miss about your secondary school?",
+      "Would you recommend your secondary/high school to other people?",
+      "What was your secondary school like?",
+      "How did you usually spend your breaks at school?"
+    ],
+    "vocabularyKey": "part-1/secondary-school"
+  },
+  {
+    "id": "advertisements",
+    "title": "Advertisements",
+    "page": 11,
+    "part1": [
+      "Have you ever bought something because of its advertisements?",
+      "Is there an advertisement that made an impression on you when you were a child?",
+      "What kinds of advertisements do you watch?",
+      "Are there many advertisements between TV programmes in your country?",
+      "Do you often see advertisements when you are on your phone or computer?",
+      "Where can you see advertisements?",
+      "Do you have a favourite advertisement on TV or the internet?",
+      "What kind of advertising do you like?"
+    ],
+    "vocabularyKey": "part-1/advertisements"
+  },
+  {
+    "id": "headphones",
+    "title": "Headphones",
+    "page": 11,
+    "part1": [
+      "In what situation would you never wear headphones?",
+      "How often do you wear headphones to listen to something?",
+      "Do you find headphones comfortable to wear?",
+      "How popular is it to wear headphones in your country?",
+      "Do you use headphones?",
+      "What type of headphones do you use?",
+      "When would you use headphones?",
+      "Do you think headphones are useful?"
+    ],
+    "vocabularyKey": "part-1/headphones"
+  },
+  {
+    "id": "watches",
+    "title": "Watches",
+    "page": 12,
+    "part1": [
+      "Do you wear a watch?",
+      "Have you ever gotten a watch as a gift?",
+      "Why do some people wear expensive watches?",
+      "Do you think a watch is essential? Why?",
+      "Do you notice the type of watch that other people are wearing?",
+      "Would you spend a lot of money on a watch?",
+      "What kind of watches do you like?",
+      "When did you get your first watch?"
+    ],
+    "vocabularyKey": "part-1/watches"
+  },
+  {
+    "id": "paper",
+    "title": "Paper",
+    "page": 12,
+    "part1": [
+      "Do you ever take some paper and a pen with you when you go out?",
+      "Do you often use paper in your daily life?",
+      "When you were a child, did you like making things out of paper?",
+      "Have you made any crafts with paper?",
+      "Have you ever written a letter on paper?",
+      "Do most people recycle paper where you live?",
+      "Do you usually keep important documents on paper or on a computer?",
+      "Have you ever sent or received a paper letter?"
+    ],
+    "vocabularyKey": "part-1/paper"
+  },
+  {
+    "id": "collecting-things",
+    "title": "Collecting things",
+    "page": 12,
+    "part1": [
+      "Do you collect things?",
+      "Would you keep old things for a long time? Why?",
+      "Are there any things you have kept from your childhood?",
+      "Where do you usually keep things you need?",
+      "Have you ever kept something from your childhood?",
+      "What kinds of things do people around you like to collect?"
+    ],
+    "vocabularyKey": "part-1/collecting-things"
+  },
+  {
+    "id": "computers-and-tablets",
+    "title": "Computers and tablets",
+    "page": 12,
+    "part1": [
+      "Would you like to use a computer or tablet?",
+      "In what conditions would you use a computer or tablet?",
+      "When was the first time you used a computer or tablet?",
+      "What would your life be like without computers or tablets?"
+    ],
+    "vocabularyKey": "part-1/computers-and-tablets"
+  },
+  {
+    "id": "lost-and-found",
+    "title": "Lost and found",
+    "page": 12,
+    "part1": [
+      "What will you do if you find something lost by others?",
+      "Do you report to the police when finding something lost by others? Why?",
+      "Have you ever lost things?",
+      "Will you post on social media if you lose your item?",
+      "Have you ever lost your keys?"
+    ],
+    "vocabularyKey": "part-1/lost-and-found"
+  },
+  {
+    "id": "clothing",
+    "title": "Clothing",
+    "page": 13,
+    "part1": [
+      "What kinds of clothes do you usually like to wear?",
+      "Do you wear different clothes at/on the weekend than on weekdays?",
+      "Do you prefer to wear comfortable and casual clothes or smart clothes?",
+      "Are there any colours you don’t like to wear?",
+      "Do you like wearing T-shirts?",
+      "Would you ever buy clothes just because of the brand name?",
+      "Do you spend a lot of time choosing clothes?",
+      "What colour clothes do you like?"
+    ],
+    "vocabularyKey": "part-1/clothing"
+  },
+  {
+    "id": "shoes",
+    "title": "Shoes",
+    "page": 13,
+    "part1": [
+      "Do you prefer to wear fashionable shoes or comfortable shoes?",
+      "Do you like buying shoes? How often?",
+      "Do you often wear trainers, sneakers or runners when you’re not doing exercise?",
+      "Have you ever bought shoes online?",
+      "Would you ever spend a lot of money on shoes?",
+      "How much money do you usually spend on shoes?",
+      "What is your favourite type of shoes?",
+      "What kind of shoes do you wear most often?"
+    ],
+    "vocabularyKey": "part-1/shoes"
+  },
+  {
+    "id": "social-media",
+    "title": "Social media",
+    "page": 13,
+    "part1": [
+      "When did you start using social media?",
+      "Has anyone ever recommended a social media app or website to you?",
+      "Have you ever posted anything on social media?",
+      "Is there anything you really don’t like about social media?",
+      "Do you think you spend too much time on social media?",
+      "In the future, do you think you will spend more or less time on social media?",
+      "Do your friends use social media?",
+      "What do people often do on social media?"
+    ],
+    "vocabularyKey": "part-1/social-media"
+  },
+  {
+    "id": "websites",
+    "title": "Websites",
+    "page": 13,
+    "part1": [
+      "Do you prefer to get information from a website or from a book?",
+      "Would you like to have your own website?",
+      "What kinds of websites do you often visit?",
+      "Is there a website that you use a lot in your free time?",
+      "What is your favourite website?",
+      "How have websites helped you in your work or studies?",
+      "Are there any changes to the websites you often visit?",
+      "What kinds of websites are popular in your country?"
+    ],
+    "vocabularyKey": "part-1/websites"
+  },
+  {
+    "id": "emails",
+    "title": "Emails",
+    "page": 14,
+    "part1": [
+      "Do you often send emails?",
+      "Do you think sending emails will be more or less popular in the future?",
+      "Did you receive any handwritten letters when you were a child?",
+      "Which do you prefer, writing a letter or sending a message?"
+    ],
+    "vocabularyKey": "part-1/emails"
+  },
+  {
+    "id": "mirrors",
+    "title": "Mirrors",
+    "page": 14,
+    "part1": [
+      "Do you like looking at yourself in the mirrors? How often?",
+      "Have you ever bought mirrors?",
+      "Do you usually take a mirror with you?",
+      "Would you use mirrors to decorate your room?",
+      "How often do you look in the mirror each day?",
+      "Do you like having lots of mirrors at home?",
+      "Why do some shops and restaurants have so many mirrors?",
+      "How did you feel about looking in the mirror as a teenager?"
+    ],
+    "vocabularyKey": "part-1/mirrors"
+  },
+  {
+    "id": "typing",
+    "title": "Typing",
+    "page": 14,
+    "part1": [
+      "Do you prefer typing or handwriting?",
+      "Do you type on a desktop or laptop keyboard every day?",
+      "When did you learn how to type on a keyboard?",
+      "How do you improve your typing?"
+    ],
+    "vocabularyKey": "part-1/typing"
+  },
+  {
+    "id": "singing",
+    "title": "Singing",
+    "page": 14,
+    "part1": [
+      "Did you do a lot of singing when you were a child?",
+      "Do you ever sing while you’re doing other things, for example driving in a car?",
+      "Do you enjoy listening to other people singing?",
+      "Do you like singing? Why?",
+      "Would you like to have singing lessons/classes?",
+      "Have you ever learnt how to sing?",
+      "Who do you want to sing for?",
+      "Do you think singing can bring happiness to people?"
+    ],
+    "vocabularyKey": "part-1/singing"
+  },
+  {
+    "id": "films-and-cinemas",
+    "title": "Films and cinemas",
+    "page": 14,
+    "part1": [
+      "How often do you watch films?",
+      "Do you prefer to watch films at home or in the cinema?",
+      "What films do you like?",
+      "Did you often watch films when you were a child?",
+      "Did you ever go to the cinema alone as a child?",
+      "Do you often go to the cinema with your friends?",
+      "Do you think going to the cinema is a good way to spend time with friends?"
+    ],
+    "vocabularyKey": "part-1/films-and-cinemas"
+  },
+  {
+    "id": "jokes-and-comedy",
+    "title": "Jokes and comedy",
+    "page": 15,
+    "part1": [
+      "Are you good at telling jokes?",
+      "How popular are comedy programs/shows in your country?",
+      "Do your friends like to tell jokes?",
+      "Do you like it when friends tell you jokes?",
+      "Do you like to watch comedies?",
+      "Would you ever go to see a live comedy show?",
+      "Have you ever watched a live show?",
+      "What kind of comedy do you enjoy?"
+    ],
+    "vocabularyKey": "part-1/jokes-and-comedy"
+  },
+  {
+    "id": "music",
+    "title": "Music",
+    "page": 15,
+    "part1": [
+      "Do you prefer sad or happy music?",
+      "Did you enjoy listening to music when you were a child?",
+      "Does happy music make you feel more excited?",
+      "Where do you hear music in your daily life?",
+      "Have you taken any music classes?",
+      "Do you sometimes dislike music that you hear?",
+      "Do you listen to music while doing other things?",
+      "Do you think music can change the way people feel?"
+    ],
+    "vocabularyKey": "part-1/music"
+  },
+  {
+    "id": "reading",
+    "title": "Reading",
+    "page": 15,
+    "part1": [
+      "Do you like reading?",
+      "Do you prefer to read on paper or on a screen?",
+      "When do you need to read carefully, and when not?",
+      "Do you prefer scanning or detailed reading?"
+    ],
+    "vocabularyKey": "part-1/reading"
+  },
+  {
+    "id": "shopping",
+    "title": "Shopping",
+    "page": 15,
+    "part1": [
+      "Do you prefer shopping online, or going to a shop/store?",
+      "How often do you go shopping?",
+      "Have you ever returned something you bought, that you weren’t happy with?",
+      "Do you like to compare the prices in different shops/stores?",
+      "Do you like shopping?",
+      "Is it difficult for you to make choices when you shop?",
+      "Do you think expensive products are always better than cheaper ones?",
+      "What was the last thing you bought?"
+    ],
+    "vocabularyKey": "part-1/shopping"
+  },
+  {
+    "id": "street-markets",
+    "title": "Street markets",
+    "page": 15,
+    "part1": [
+      "What do people usually buy on the street market?",
+      "Are there many street markets in your country?",
+      "Do you prefer to go shopping in the shopping mall or on the street market?",
+      "When was the last time you went to a street market?",
+      "Do you often go to street markets?",
+      "What’s the difference between street markets and supermarkets?"
+    ],
+    "vocabularyKey": "part-1/street-markets"
+  },
+  {
+    "id": "travelling",
+    "title": "Travelling",
+    "page": 16,
+    "part1": [
+      "Do you prefer to sit by the window when travelling?",
+      "Did you have a long journey with your family as a child?",
+      "What do you usually do during a long journey?",
+      "Do you prefer travelling alone or with other people?",
+      "What is the longest journey you have ever taken?",
+      "How often do you travel?",
+      "Who do you usually travel with?",
+      "What kind of places do you like to visit?"
+    ],
+    "vocabularyKey": "part-1/travelling"
+  },
+  {
+    "id": "art",
+    "title": "Art",
+    "page": 16,
+    "part1": [
+      "Do you like art?",
+      "Do you like visiting art galleries?",
+      "Do you like modern art or traditional art?",
+      "Do you want to be an artist?",
+      "Do you like drawing?",
+      "What are the differences between old and modern art?"
+    ],
+    "vocabularyKey": "part-1/art"
+  },
+  {
+    "id": "hobbies",
+    "title": "Hobbies",
+    "page": 16,
+    "part1": [
+      "Do you have any hobbies?",
+      "Did you have any hobbies when you were a child?",
+      "Do you have a hobby that you’ve had since childhood?",
+      "Do you have the same hobbies as your family members?"
+    ],
+    "vocabularyKey": "part-1/hobbies"
+  },
+  {
+    "id": "sports-programmes",
+    "title": "Sports programmes",
+    "page": 16,
+    "part1": [
+      "Do you like watching sports programs on TV?",
+      "Do you like to watch live sports games?",
+      "Who do you like to watch sports games with?",
+      "What kinds of games do you expect to watch in the future?",
+      "Do you prefer to watch sports games alone or with a group of friends?",
+      "Have you ever watched a sports game in a stadium?"
+    ],
+    "vocabularyKey": "part-1/sports-programmes"
+  },
+  {
+    "id": "team-sports",
+    "title": "Team sports",
+    "page": 16,
+    "part1": [
+      "Have you ever been part of a sports team?",
+      "Are team sports popular in your culture?",
+      "Do you like watching team games? Why?",
+      "What are the differences between team sports and individual sports?"
+    ],
+    "vocabularyKey": "part-1/team-sports"
+  },
+  {
+    "id": "cars",
+    "title": "Cars",
+    "page": 17,
+    "part1": [
+      "Do you prefer to drive a car, or to be a passenger?",
+      "Would you like to own a really expensive car in the future?",
+      "Did you enjoy traveling by car when you were a kid?",
+      "Do you own a car?",
+      "When you were a child, did you go on any long car journeys?",
+      "What types of cars do you like?",
+      "How often do you use the car?",
+      "Do you think there are too many cars in the area where you live?"
+    ],
+    "vocabularyKey": "part-1/cars"
+  },
+  {
+    "id": "old-buildings",
+    "title": "Old buildings",
+    "page": 17,
+    "part1": [
+      "Have you ever seen old buildings in the city?",
+      "Do you think we should preserve old buildings in cities?",
+      "Do you prefer living in an old building or a modern house?",
+      "Are there any old buildings you want to see in the future? Why?"
+    ],
+    "vocabularyKey": "part-1/old-buildings"
+  },
+  {
+    "id": "the-city-you-live-in",
+    "title": "The city you live in",
+    "page": 17,
+    "part1": [
+      "What city do you live in?",
+      "Do you like this city? Why?",
+      "How long have you lived in this city?",
+      "Are there big changes in this city?",
+      "Is this city your permanent residence?",
+      "Are there people of different ages living in this city?",
+      "Are the people friendly in the city?",
+      "Is the city friendly to children and old people?"
+    ],
+    "vocabularyKey": "part-1/the-city-you-live-in"
+  },
+  {
+    "id": "outer-space-and-stars",
+    "title": "Outer space and stars",
+    "page": 17,
+    "part1": [
+      "Did/Do you learn about space and the stars at school?",
+      "Would you ever think about having a holiday/vacation in space in the future?",
+      "Do you enjoy watching films/movies that are about people travelling in space?",
+      "Do you like science fiction movies? Why?",
+      "Are you interested in learning about travelling in space?",
+      "Do you want to know more about outer space?",
+      "Do you like looking at the stars?",
+      "How often can you see stars where you live?"
+    ],
+    "vocabularyKey": "part-1/outer-space-and-stars"
+  },
+  {
+    "id": "public-gardens-and-parks",
+    "title": "Public gardens and parks",
+    "page": 18,
+    "part1": [
+      "Was there a park or garden you liked to play in when you were a child?",
+      "Do you enjoy visiting parks and gardens now?",
+      "Would you like to have more parks and gardens in your area?",
+      "Is there a famous park or garden you would like to visit in the future?",
+      "Would you prefer to play in a personal garden or public garden?",
+      "How are the parks today different from those you visited as a kid?",
+      "What do you like to do when visiting a park?",
+      "Would you like to play in a public garden or park?"
+    ],
+    "vocabularyKey": "part-1/public-gardens-and-parks"
+  },
+  {
+    "id": "rubbish-and-recycling",
+    "title": "Rubbish and recycling",
+    "page": 18,
+    "part1": [
+      "Did you recycle when you were a kid?",
+      "Do you usually recycle your rubbish or trash?",
+      "Is waste sorting common in your country?",
+      "Are rubbish or trash collection services good where you live now?",
+      "How do you recycle things like paper and plastic?",
+      "How do you feel when you see rubbish or trash lying in the street?",
+      "What do you do when you see rubbish on the street?",
+      "Would you ever pick up rubbish or trash in a beautiful place?"
+    ],
+    "vocabularyKey": "part-1/rubbish-and-recycling"
+  },
+  {
+    "id": "science",
+    "title": "Science",
+    "page": 18,
+    "part1": [
+      "Do you ever watch TV programs/shows about science?",
+      "Do you like science?",
+      "Did/Do you learn a lot about science at school?",
+      "When did you start to learn about science?",
+      "Are you usually interested in new scientific developments?",
+      "Which science subject is interesting to you?",
+      "Do you think you could enjoy working as a scientist?",
+      "What kinds of interesting things have you done with science?"
+    ],
+    "vocabularyKey": "part-1/science"
+  },
+  {
+    "id": "flowers-and-plants",
+    "title": "Flowers and plants",
+    "page": 18,
+    "part1": [
+      "Do you keep any plants at home?",
+      "Did you learn how to grow plants when you were a child?",
+      "Have you ever given someone flowers?",
+      "Would you like to have a garden in the future?"
+    ],
+    "vocabularyKey": "part-1/flowers-and-plants"
+  },
+  {
+    "id": "growing-vegetables-and-fruit",
+    "title": "Growing vegetables and fruit",
+    "page": 19,
+    "part1": [
+      "Are you interested in growing vegetables and fruits?",
+      "Is growing vegetables popular in your country?",
+      "Do you think it is easy to grow vegetables?",
+      "Should schools teach students how to grow vegetables?"
+    ],
+    "vocabularyKey": "part-1/growing-vegetables-and-fruit"
+  },
+  {
+    "id": "history",
+    "title": "History",
+    "page": 19,
+    "part1": [
+      "Did you like history when you were young?",
+      "When was the last time you read about history?",
+      "Do you like history?",
+      "Have you ever been to historical museums?"
+    ],
+    "vocabularyKey": "part-1/history"
+  }
+]

@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve taken a picnic before, but only once or twice.",
+      "translation": "Мені вже доводилося влаштовувати пікнік, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to volunteer in the community garden.",
+      "translation": "Нарешті мені випала нагода попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "I’ve always wanted to go birdwatching.",
+      "translation": "Я завжди хотів спостерігати за птахами."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually go for a walk in the park.",
+      "translation": "Зазвичай я гуляю в парку."
+    },
+    {
+      "example": "I often visit the park these days.",
+      "translation": "Останнім часом я часто відвідую парк."
+    },
+    {
+      "example": "I hardly ever go for a walk in the park these days.",
+      "translation": "Останнім часом я майже ніколи не гуляю в парку."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to play outside with friends, but I don’t anymore.",
+      "translation": "Раніше я мав звичку гратися надворі з друзями, але тепер уже ні."
+    },
+    {
+      "example": "I used to go birdwatching quite regularly.",
+      "translation": "Раніше я мав звичку регулярно спостерігати за птахами."
+    },
+    {
+      "example": "I never used to take a book to the park until recently.",
+      "translation": "Ще донедавна я не мав звички брати книжку до парку."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to volunteer in the community garden when I get the chance.",
+      "translation": "За першої нагоди я планую попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "I’m going to use a park to break up a busy day next time.",
+      "translation": "Наступного разу я збираюся відпочивати в парку посеред напруженого дня."
+    },
+    {
+      "example": "My sister’s going to go birdwatching this summer.",
+      "translation": "Цього літа моя сестра збирається спостерігати за птахами."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I take a book to the park, I usually stay longer.",
+      "translation": "Якщо я беру книжку до парку, я зазвичай залишаюся довше."
+    },
+    {
+      "example": "If I have a bit of free time, I usually visit the park.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай відвідую парк."
+    },
+    {
+      "example": "If I go for a walk in the park too often, I get tired of it.",
+      "translation": "Якщо я надто часто гуляю в парку, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m going for a walk in the park more often these days.",
+      "translation": "Останнім часом я частіше гуляю в парку."
+    },
+    {
+      "example": "I’m visiting the park less often this month.",
+      "translation": "Цього місяця я рідше відвідую парк."
+    },
+    {
+      "example": "I’m trying to go birdwatching more often this year.",
+      "translation": "Цього року я намагаюся частіше спостерігати за птахами."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind walking the dog now and then.",
+      "translation": "Я не проти час від часу вигулювати собаку."
+    },
+    {
+      "example": "I don’t mind playing outside with friends as long as I’m not rushed.",
+      "translation": "Я не проти гратися надворі з друзями, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind going birdwatching, but he prefers other things.",
+      "translation": "Мій брат не проти спостерігати за птахами, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to take a picnic, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода влаштовувати пікнік, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll volunteer in the community garden.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "If you show me how to find a spot away from the crowds, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як знаходити місце подалі від натовпу, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to volunteer in the community garden at some point.",
+      "translation": "Колись я планую попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "I plan to go birdwatching again next month.",
+      "translation": "Наступного місяця я планую знову спостерігати за птахами."
+    },
+    {
+      "example": "I plan to take a picnic before the end of the month.",
+      "translation": "До кінця місяця я планую влаштовувати пікнік."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might go for a longer walk next time.",
+      "translation": "Можливо, наступного разу я вирішу піти на довшу прогулянку."
+    },
+    {
+      "example": "I might volunteer in the community garden this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "I might try to go birdwatching again soon.",
+      "translation": "Можливо, невдовзі я знову спробую спостерігати за птахами."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been going for a walk in the park a lot lately.",
+      "translation": "Останнім часом я часто гуляю в парку."
+    },
+    {
+      "example": "I’ve been visiting the park more often since last month.",
+      "translation": "З минулого місяця я частіше відвідую парк."
+    },
+    {
+      "example": "We’ve been talking about volunteering in the community garden for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб попрацювати волонтером у громадському саду."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to find a spot away from the crowds.",
+      "translation": "Я досі намагаюся зрозуміти, як знаходити місце подалі від натовпу."
+    },
+    {
+      "example": "My friend showed me how to use a park to break up a busy day.",
+      "translation": "Друг показав мені, як відпочивати в парку посеред напруженого дня."
+    },
+    {
+      "example": "I’ve been looking up how to avoid crowded paths at peak times.",
+      "translation": "Останнім часом я шукаю інформацію про те, як уникати переповнених доріжок у години пік."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d volunteer in the community garden.",
+      "translation": "Якби в мене була нагода, я б спробував попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "If I had more free time, I’d go birdwatching more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би спостерігати за птахами."
+    },
+    {
+      "example": "I’d find it easier to find a spot away from the crowds if someone showed me how.",
+      "translation": "Мені було б легше знаходити місце подалі від натовпу, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Going for a walk in the park has become second nature to me.",
+      "translation": "Я вже звик гуляти в парку і роблю це автоматично."
+    },
+    {
+      "example": "Visiting the park has become a habit of mine.",
+      "translation": "Я взяв за звичку відвідувати парк."
+    },
+    {
+      "example": "Going birdwatching is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати спостерігати за птахами."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to avoid crowded paths at peak times.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся уникати переповнених доріжок у години пік."
+    },
+    {
+      "example": "Whenever I visit the park, I notice something new.",
+      "translation": "Щоразу, коли я відвідую парк, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I go for a walk in the park, I think of my dad.",
+      "translation": "Щоразу, коли я гуляю в парку, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Park gates are usually locked at sunset.",
+      "translation": "Ворота парку зазвичай зачиняють на заході сонця."
+    },
+    {
+      "example": "Lawns are mown every week.",
+      "translation": "Газони косять щотижня."
+    },
+    {
+      "example": "Benches are generally placed in the shade.",
+      "translation": "Лавки зазвичай ставлять у затінку."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to volunteer in the community garden.",
+      "translation": "До того я навіть не пробував попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "Before that, I’d never had a reason to use a park to break up a busy day.",
+      "translation": "До того в мене не було причин відпочивати в парку посеред напруженого дня."
+    },
+    {
+      "example": "Before that, I’d never thought of going birdwatching.",
+      "translation": "До того мені навіть не спадало на думку спостерігати за птахами."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to playing outside with friends, so it feels quite natural.",
+      "translation": "Я звик гратися надворі з друзями, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to going for a walk in the park.",
+      "translation": "Я досі не звик гуляти в парку."
+    },
+    {
+      "example": "My friends are used to going birdwatching, but I’m not.",
+      "translation": "Мої друзі звикли спостерігати за птахами, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I go for a walk in the park, which is a habit I picked up years ago.",
+      "translation": "Я гуляю в парку — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often visit the park, which my friends find surprising.",
+      "translation": "Я часто відвідую парк, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to volunteer in the community garden, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду попрацювати волонтером у громадському саду, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to go for a longer walk.",
+      "translation": "Іноді я просто надто втомлений, щоб піти на довшу прогулянку."
+    },
+    {
+      "example": "I was too busy to take a picnic last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу влаштовувати пікнік."
+    },
+    {
+      "example": "My evenings are usually too short to go birdwatching as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб спостерігати за птахами так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to avoid crowded paths at peak times sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би уникати переповнених доріжок у години пік."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to volunteer in the community garden.",
+      "translation": "Якби я мав більше часу, то зміг би попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to find a spot away from the crowds.",
+      "translation": "Я б менше хвилювався, якби знав, як знаходити місце подалі від натовпу."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could find a spot away from the crowds more easily.",
+      "translation": "Хотілося б, щоб мені було легше знаходити місце подалі від натовпу."
+    },
+    {
+      "example": "I wish I could volunteer in the community garden this year.",
+      "translation": "Хотілося б мати змогу попрацювати волонтером у громадському саду цього року."
+    },
+    {
+      "example": "Sometimes I wish I could go birdwatching as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу спостерігати за птахами так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to avoid crowded paths at peak times.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся уникати переповнених доріжок у години пік."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually visit the park.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай відвідую парк."
+    },
+    {
+      "example": "I still try to take a book to the park even though I sometimes forget.",
+      "translation": "Я все одно намагаюся брати книжку до парку, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on taking a picnic.",
+      "translation": "Спочатку мені не дуже хотілося влаштовувати пікнік."
+    },
+    {
+      "example": "My friends are really keen on going birdwatching.",
+      "translation": "Мої друзі дуже люблять спостерігати за птахами."
+    },
+    {
+      "example": "I’m not particularly keen on playing outside with friends anymore.",
+      "translation": "Мені вже не дуже подобається гратися надворі з друзями."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since the park reopened, I’ve been more inclined to take a book to the park.",
+      "translation": "Відтоді як парк знову відкрили, я частіше намагаюся брати книжку до парку."
+    },
+    {
+      "example": "Ever since the park reopened, I’ve wanted to volunteer in the community garden.",
+      "translation": "Відтоді як парк знову відкрили, я хочу попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "I’ve found it easier to find a spot away from the crowds ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше знаходити місце подалі від натовпу."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The warmer it gets, the busier the park becomes.",
+      "translation": "Що тепліше стає, то людніше в парку."
+    },
+    {
+      "example": "The more often I visit the park, the more familiar faces I see.",
+      "translation": "Що частіше я відвідую парк, то більше знайомих облич бачу."
+    },
+    {
+      "example": "The more shade there is, the longer I stay.",
+      "translation": "Що більше затінку, то довше я залишаюся."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have taken a picnic, but the idea never crossed my mind.",
+      "translation": "Я міг би влаштовувати пікнік, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me find a spot away from the crowds.",
+      "translation": "Я міг би попросити когось допомогти мені знаходити місце подалі від натовпу."
+    },
+    {
+      "example": "I could have chosen to go birdwatching, but I decided against it.",
+      "translation": "Я міг би спостерігати за птахами, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely go for a walk in the park unless I have a good reason to.",
+      "translation": "Я рідко гуляю в парку, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to volunteer in the community garden unless I make time for it.",
+      "translation": "Мені не вдасться попрацювати волонтером у громадському саду, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually take a book to the park.",
+      "translation": "Якщо я не поспішаю, то зазвичай беру книжку до парку."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to volunteer in the community garden rather than wait another year.",
+      "translation": "Я волів би попрацювати волонтером у громадському саду, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to go birdwatching rather than spend all day watching videos about it.",
+      "translation": "Я волів би спостерігати за птахами, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to find a spot away from the crowds rather than rely on someone else.",
+      "translation": "Я волів би навчитися знаходити місце подалі від натовпу, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of taking a book to the park.",
+      "translation": "Мені знадобився час, щоб виробити звичку брати книжку до парку."
+    },
+    {
+      "example": "It took me a few tries to learn how to find a spot away from the crowds.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися знаходити місце подалі від натовпу."
+    },
+    {
+      "example": "It took me a while to decide whether to go birdwatching.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто спостерігати за птахами."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to find a spot away from the crowds, I’d still need help with it today.",
+      "translation": "Якби я не навчився знаходити місце подалі від натовпу, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to find a spot away from the crowds earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився знаходити місце подалі від натовпу, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to go birdwatching now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб спостерігати за птахами, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having taken a picnic more than once.",
+      "translation": "Не пригадую, щоб мені доводилося влаштовувати пікнік більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to volunteer in the community garden before that.",
+      "translation": "Не пригадую, щоб до того я пробував попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "I don’t recall having ever been asked to use a park to break up a busy day.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили відпочивати в парку посеред напруженого дня."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, park gates are supposed to be locked at sunset.",
+      "translation": "Наскільки я знаю, за правилами ворота парку зачиняють на заході сонця."
+    },
+    {
+      "example": "Lawns are supposed to be mown every week, at least in theory.",
+      "translation": "Принаймні за задумом, газони косять щотижня."
+    },
+    {
+      "example": "I’m told benches are supposed to be placed in the shade.",
+      "translation": "Мені кажуть, що за правилами лавки ставлять у затінку."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to find a spot away from the crowds over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало знаходити місце подалі від натовпу."
+    },
+    {
+      "example": "What struck me was how little time it took to use a park to break up a busy day.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб відпочивати в парку посеред напруженого дня."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to find a spot away from the crowds.",
+      "translation": "Мене вразило, як швидко мій друг навчився знаходити місце подалі від натовпу."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of using a park to break up a busy day.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся відпочивати в парку посеред напруженого дня."
+    },
+    {
+      "example": "However tired I am, I still try to take a book to the park.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся брати книжку до парку."
+    },
+    {
+      "example": "However tempting it is to take a picnic, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться влаштовувати пікнік, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to find a spot away from the crowds.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти знаходити місце подалі від натовпу."
+    },
+    {
+      "example": "Only recently have I had the chance to volunteer in the community garden.",
+      "translation": "Лише нещодавно мені випала нагода попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "Only recently have I got into the habit of visiting the park.",
+      "translation": "Лише нещодавно я взяв за звичку відвідувати парк."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to use a park to break up a busy day.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб відпочивати в парку посеред напруженого дня."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to volunteer in the community garden last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "Had someone shown me how to find a spot away from the crowds, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як знаходити місце подалі від натовпу, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest taking a book to the park.",
+      "translation": "Якби в мене попросили поради, я б запропонував брати книжку до парку."
+    },
+    {
+      "example": "If given the opportunity, I’d love to volunteer in the community garden.",
+      "translation": "Якби випала нагода, я б залюбки спробував попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to find a spot away from the crowds.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися знаходити місце подалі від натовпу."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to volunteer in the community garden, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б попрацювати волонтером у громадському саду, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to go birdwatching more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше спостерігати за птахами, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to find a spot away from the crowds, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти знаходити місце подалі від натовпу, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to take a book to the park when you’re in a rush.",
+      "translation": "Дивно, як легко забути брати книжку до парку, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I visit the park these days.",
+      "translation": "Цікаво, як часто я тепер відвідую парк."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to find a spot away from the crowds with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше знаходити місце подалі від натовпу, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after the park reopened that I began to appreciate how important it is to take a book to the park.",
+      "translation": "Лише після того, як парк знову відкрили, я почав розуміти, наскільки важливо брати книжку до парку."
+    },
+    {
+      "example": "It was back when the park reopened that I first thought about volunteering in the community garden.",
+      "translation": "Саме тоді, коли парк знову відкрили, я вперше замислився над тим, щоб попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "It was only last year that I finally got to go birdwatching.",
+      "translation": "Лише торік мені нарешті випала нагода спостерігати за птахами."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "The new playground seems to have brought families back to the park.",
+      "translation": "Схоже, завдяки новому майданчику родини повернулися до парку."
+    },
+    {
+      "example": "I seem to have got into the habit of visiting the park without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку відвідувати парк."
+    },
+    {
+      "example": "My friend appears to have found a way to find a spot away from the crowds without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб знаходити місце подалі від натовпу без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was take a book to the park.",
+      "translation": "Зрештою мені треба було лише брати книжку до парку."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to find a spot away from the crowds.",
+      "translation": "Мені треба було лише попросити когось показати, як знаходити місце подалі від натовпу."
+    },
+    {
+      "example": "All I had to do was find out whether I could go birdwatching.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я спостерігати за птахами."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to find a spot away from the crowds myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував знаходити місце подалі від натовпу, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until the park reopened did I seriously consider volunteering in the community garden.",
+      "translation": "Лише коли парк знову відкрили, я всерйоз замислився над тим, щоб попрацювати волонтером у громадському саду."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I go for a walk in the park.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто гуляю в парку."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether park gates are still locked at sunset.",
+      "translation": "Не можу сказати напевно, чи ворота парку досі зачиняють на заході сонця."
+    },
+    {
+      "example": "I can’t say whether lawns are always mown every week.",
+      "translation": "Не можу сказати, чи завжди газони косять щотижня."
+    },
+    {
+      "example": "I can’t say for sure whether benches are placed in the shade here as well.",
+      "translation": "Не можу сказати напевно, чи тут також лавки ставлять у затінку."
+    }
+  ]
+}

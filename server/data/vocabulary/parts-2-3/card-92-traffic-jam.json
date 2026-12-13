@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a bus fare",
+      "translation": "вартість проїзду автобусом",
+      "meaning": "the cost of a bus ride",
+      "example": "A single coffee costs more than a bus fare here."
+    },
+    {
+      "expression": "a busy street",
+      "translation": "жвава вулиця",
+      "meaning": "a road with plenty of activity",
+      "example": "Our hotel faced a busy street."
+    },
+    {
+      "expression": "a long wait",
+      "translation": "довге очікування",
+      "meaning": "a considerable delay before something happens",
+      "example": "We had a long wait outside the office."
+    },
+    {
+      "expression": "a bus lane",
+      "translation": "смуга для автобусів",
+      "meaning": "a road lane mainly reserved for buses",
+      "example": "We need a bus lane on the main road."
+    },
+    {
+      "expression": "fuel costs",
+      "meaning": "money spent on petrol or diesel",
+      "translation": "витрати на пальне",
+      "example": "I started thinking about fuel costs when I started commuting."
+    },
+    {
+      "expression": "to get there before a meeting starts",
+      "meaning": "to get to a meeting before its starting time",
+      "translation": "приходити до початку зустрічі",
+      "example": "I like to get there before a meeting starts so I can get settled."
+    },
+    {
+      "expression": "to find somewhere legal to park",
+      "meaning": "to find a space where parking is allowed",
+      "translation": "знаходити місце, де дозволено паркуватися",
+      "example": "I find somewhere legal to park before collecting my friend."
+    },
+    {
+      "expression": "to check the tyre pressure",
+      "meaning": "to check the amount of air in the tyres",
+      "translation": "перевіряти тиск у шинах",
+      "example": "I check the tyre pressure before motorway journeys."
+    },
+    {
+      "expression": "to take the car for a service",
+      "meaning": "to take a vehicle for regular checks and maintenance",
+      "translation": "відвозити машину на техобслуговування",
+      "example": "I take the car for a service before driving across the country."
+    },
+    {
+      "expression": "a delayed reply",
+      "translation": "запізніла відповідь",
+      "meaning": "an answer that arrives later than expected",
+      "example": "I apologised for a delayed reply."
+    },
+    {
+      "expression": "a rush-hour journey",
+      "translation": "поїздка в годину пік",
+      "meaning": "travel during the busiest time of day",
+      "example": "I try to avoid a rush-hour journey across town."
+    },
+    {
+      "expression": "a busy junction",
+      "translation": "жваве перехрестя",
+      "meaning": "a point where roads meet and traffic is heavy",
+      "example": "We got stuck at a busy junction."
+    },
+    {
+      "expression": "to allow for parking when planning a trip",
+      "meaning": "to allow for the time or expense of finding a parking space",
+      "translation": "враховувати паркування у своїх планах",
+      "example": "I allow for parking when planning a trip if I need to arrive by a set time."
+    },
+    {
+      "expression": "the city centre",
+      "translation": "центр міста",
+      "meaning": "the main central area of a city",
+      "example": "I usually walk around the city centre."
+    },
+    {
+      "expression": "to take extra care on wet roads",
+      "meaning": "to adjust your driving to wet conditions",
+      "translation": "обережніше водити в дощ",
+      "example": "I take extra care on wet roads because stopping takes longer."
+    },
+    {
+      "expression": "to drive to work",
+      "meaning": "to travel to your job by car",
+      "translation": "їздити на роботу автомобілем",
+      "example": "I drive to work when the early bus isn't running."
+    },
+    {
+      "expression": "a road closure",
+      "translation": "перекриття дороги",
+      "meaning": "a temporary ban on using a road",
+      "example": "We were delayed by a road closure."
+    },
+    {
+      "expression": "to compare fuel use on short and long journeys",
+      "meaning": "to look at how fuel use differs between types of journey",
+      "translation": "порівнювати витрати пального в коротких і довгих поїздках",
+      "example": "I compare fuel use on short and long journeys using the dashboard display."
+    },
+    {
+      "expression": "to share a ride",
+      "meaning": "to travel in the same car as another person",
+      "translation": "їхати разом з іншими",
+      "example": "I share a ride with two colleagues on early shifts."
+    },
+    {
+      "expression": "to plan around unreliable transport",
+      "meaning": "to make travel plans that allow for transport problems",
+      "translation": "планувати з урахуванням ненадійного транспорту",
+      "example": "I plan around unreliable transport by checking two possible bus routes."
+    },
+    {
+      "expression": "a bypass",
+      "translation": "об’їзна дорога",
+      "meaning": "a road carrying traffic around a town",
+      "example": "They're building a bypass outside the city."
+    },
+    {
+      "expression": "a residential area",
+      "translation": "житловий район",
+      "meaning": "a district mainly made up of homes",
+      "example": "We stayed in a residential area near the station."
+    },
+    {
+      "expression": "to keep running costs down",
+      "meaning": "to reduce the continuing expenses of using a vehicle",
+      "translation": "зменшувати витрати на експлуатацію",
+      "example": "I keep running costs down by combining short journeys."
+    },
+    {
+      "expression": "to make a habit of arriving a few minutes early",
+      "meaning": "to routinely aim to arrive a little before the agreed time",
+      "translation": "привчити себе приходити на кілька хвилин раніше",
+      "example": "I make a habit of arriving a few minutes early so a red light doesn't make me late."
+    },
+    {
+      "expression": "to count the days",
+      "translation": "лічити дні",
+      "meaning": "to look forward to something eagerly",
+      "example": "I started to count the days until the announcement."
+    },
+    {
+      "expression": "traffic jams",
+      "meaning": "long lines of slow or stationary vehicles",
+      "translation": "затор на дорозі",
+      "example": "I realised how little I knew about traffic jams after a long motorway delay."
+    },
+    {
+      "expression": "to weigh the convenience against the cost",
+      "meaning": "to compare convenience with what it costs",
+      "translation": "зважувати зручність і вартість",
+      "example": "I weigh the convenience against the cost before driving into the centre."
+    },
+    {
+      "expression": "to choose a car that fits the way I travel",
+      "meaning": "to select a car that suits your usual travel needs",
+      "translation": "вибирати машину під свої типові поїздки",
+      "example": "I'd choose a car that fits the way I travel rather than buy the largest one I can afford."
+    },
+    {
+      "expression": "to judge a car by reliability as well as comfort",
+      "meaning": "to evaluate a car's reliability as well as how comfortable it is",
+      "translation": "оцінювати автомобіль за надійністю та комфортом",
+      "example": "I judge a car by reliability as well as comfort before looking at extras."
+    },
+    {
+      "expression": "travel time",
+      "meaning": "how long a journey takes",
+      "translation": "час у дорозі",
+      "example": "I learnt a lot about travel time when I moved further out."
+    },
+    {
+      "expression": "to pass the time",
+      "translation": "згаяти час",
+      "meaning": "to occupy yourself during a wait",
+      "example": "I read a magazine to pass the time."
+    },
+    {
+      "expression": "car maintenance",
+      "meaning": "routine work that keeps a vehicle running",
+      "translation": "обслуговування автомобіля",
+      "example": "I finally gave some thought to car maintenance after an unexpected repair bill."
+    },
+    {
+      "expression": "to leave the car at home when public transport is quicker",
+      "meaning": "to use public transport when it will get you there sooner",
+      "translation": "залишати машину вдома, коли громадський транспорт швидший",
+      "example": "I leave the car at home when public transport is quicker during the rush hour."
+    },
+    {
+      "expression": "to avoid keeping people waiting",
+      "meaning": "to prevent others from losing time waiting for you",
+      "translation": "не змушувати людей чекати",
+      "example": "I avoid keeping people waiting by messaging them before I leave."
+    },
+    {
+      "expression": "a daily commute",
+      "translation": "щоденна дорога на роботу",
+      "meaning": "a regular journey between home and work",
+      "example": "I have a daily commute of forty minutes."
+    },
+    {
+      "expression": "a traffic light",
+      "translation": "світлофор",
+      "meaning": "a signal that tells drivers when to stop or go",
+      "example": "We spent ages waiting at a traffic light."
+    },
+    {
+      "expression": "to have a lesson with a driving instructor",
+      "meaning": "to receive instruction from someone teaching you to drive",
+      "translation": "брати урок водіння",
+      "example": "I have a lesson with a driving instructor on quiet streets first."
+    },
+    {
+      "expression": "a shopping district",
+      "translation": "торговий квартал",
+      "meaning": "an area with many shops",
+      "example": "The old port is now a shopping district."
+    },
+    {
+      "expression": "to refuel the car",
+      "meaning": "to put fuel into a vehicle",
+      "translation": "заправляти бак",
+      "example": "I refuel the car before a long trip."
+    },
+    {
+      "expression": "electric cars",
+      "meaning": "cars powered by batteries",
+      "translation": "електромобілі",
+      "example": "I learnt a lot about electric cars when my neighbour bought one."
+    },
+    {
+      "expression": "to get impatient",
+      "translation": "втрачати терпіння",
+      "meaning": "to become annoyed about a delay",
+      "example": "I started to get impatient after an hour."
+    },
+    {
+      "expression": "a cycle lane",
+      "translation": "велосмуга",
+      "meaning": "a section of road reserved for bikes",
+      "example": "They added a cycle lane beside the pavement."
+    },
+    {
+      "expression": "to carpool",
+      "meaning": "to travel in the same car as another person",
+      "translation": "їздити разом з іншими в одному автомобілі",
+      "example": "I carpool with two colleagues on early shifts."
+    },
+    {
+      "expression": "road safety",
+      "meaning": "measures to prevent accidents in traffic",
+      "translation": "безпека на дорогах",
+      "example": "I brought up road safety during a driving lesson."
+    },
+    {
+      "expression": "to buckle up",
+      "meaning": "to fasten the safety belt before travelling",
+      "translation": "пристібатися ременем безпеки",
+      "example": "I buckle up before starting the engine."
+    },
+    {
+      "expression": "a bottleneck",
+      "translation": "вузьке місце",
+      "meaning": "a point where traffic slows down",
+      "example": "The bridge creates a bottleneck every morning."
+    },
+    {
+      "expression": "to leave the car and take the bus",
+      "meaning": "to use the bus instead of a car",
+      "translation": "замість машини їхати автобусом",
+      "example": "I leave the car and take the bus when parking is expensive."
+    },
+    {
+      "expression": "roadworks",
+      "translation": "дорожні роботи",
+      "meaning": "construction or repairs on a road",
+      "example": "Temporary roadworks caused the delay."
+    },
+    {
+      "expression": "to adjust to driving beyond the city",
+      "meaning": "to notice differences between urban and non-urban driving",
+      "translation": "помічати, як змінюється водіння за межами міста",
+      "example": "I adjust to driving beyond the city by watching for changes in the speed limit."
+    },
+    {
+      "expression": "a tailback",
+      "translation": "довга черга машин",
+      "meaning": "a line of vehicles held up by traffic",
+      "example": "There was a tailback stretching for miles."
+    },
+    {
+      "expression": "to keep checking my phone",
+      "translation": "постійно перевіряти телефон",
+      "meaning": "to look repeatedly for news or messages",
+      "example": "I tried not to keep checking my phone during dinner."
+    },
+    {
+      "expression": "a reliable service",
+      "translation": "надійне транспортне сполучення",
+      "meaning": "transport that runs as expected",
+      "example": "People need a reliable service before they'll leave cars at home."
+    },
+    {
+      "expression": "densely populated",
+      "translation": "густонаселений",
+      "meaning": "having many residents in a small area",
+      "example": "The centre is densely populated."
+    },
+    {
+      "expression": "fuel-efficient",
+      "meaning": "using relatively little fuel for the distance travelled",
+      "translation": "економний щодо витрат пального",
+      "example": "I want a fuel-efficient car for my commute."
+    },
+    {
+      "expression": "a tight squeeze",
+      "meaning": "a situation where something barely fits",
+      "translation": "дуже мало місця",
+      "example": "Getting three adults in the back is a tight squeeze."
+    },
+    {
+      "expression": "a tense silence",
+      "translation": "напружена тиша",
+      "meaning": "quiet caused by nervous anticipation",
+      "example": "There was a tense silence before they read the results."
+    },
+    {
+      "expression": "a diversion",
+      "translation": "об’їзд",
+      "meaning": "a different route around a road closure",
+      "example": "We followed a diversion through the suburbs."
+    },
+    {
+      "expression": "bumper-to-bumper traffic",
+      "translation": "щільний потік машин",
+      "meaning": "traffic with almost no space between vehicles",
+      "example": "We were stuck in bumper-to-bumper traffic for two hours."
+    },
+    {
+      "expression": "to grind to a standstill",
+      "translation": "повністю зупинитися",
+      "meaning": "to gradually stop moving",
+      "example": "Traffic began to grind to a standstill near the junction."
+    },
+    {
+      "expression": "urban sprawl",
+      "translation": "розростання міста",
+      "meaning": "the spread of a city into surrounding land",
+      "example": "I noticed urban sprawl beyond the ring road."
+    },
+    {
+      "expression": "to guzzle fuel",
+      "meaning": "to use an unusually large amount of petrol or diesel",
+      "translation": "споживати дуже багато пального",
+      "example": "Our old car guzzled fuel in stop-start traffic."
+    },
+    {
+      "expression": "a blind spot",
+      "meaning": "an area a driver cannot see in the mirrors",
+      "translation": "сліпа зона",
+      "example": "I always check my blind spot before changing lanes."
+    },
+    {
+      "expression": "a park-and-ride service",
+      "translation": "система паркування з пересадкою на громадський транспорт",
+      "meaning": "transport from a car park outside town into the centre",
+      "example": "I'd use a park-and-ride service if we had one."
+    },
+    {
+      "expression": "to ease congestion",
+      "translation": "зменшити затори",
+      "meaning": "to reduce overcrowding on roads",
+      "example": "The council added trams to ease congestion."
+    },
+    {
+      "expression": "to cut across town",
+      "translation": "перетнути місто коротшим шляхом",
+      "meaning": "to take a direct route through town",
+      "example": "I use side streets to cut across town."
+    },
+    {
+      "expression": "to have a knack for parking in a tight space",
+      "meaning": "to be naturally good at a particular task",
+      "translation": "мати хист до того, щоб припаркуватися на тісному місці",
+      "example": "My sister has a real knack for parking in a tight space."
+    },
+    {
+      "expression": "to be worth the wait",
+      "translation": "бути вартим очікування",
+      "meaning": "to be good enough to justify waiting",
+      "example": "The news turned out to be worth the wait."
+    },
+    {
+      "expression": "to give someone a lift",
+      "meaning": "to take someone somewhere in your vehicle",
+      "translation": "підвезти когось",
+      "example": "My neighbour gives me a lift when our shifts start at the same time."
+    },
+    {
+      "expression": "a pedestrian-friendly layout",
+      "translation": "зручне для пішоходів планування",
+      "meaning": "a design that makes walking safe and convenient",
+      "example": "The old centre has a pedestrian-friendly layout."
+    },
+    {
+      "expression": "to stagger working hours",
+      "translation": "змістити час початку роботи для різних груп",
+      "meaning": "to arrange different start times for different workers",
+      "example": "Employers could agree to stagger working hours to reduce traffic."
+    },
+    {
+      "expression": "to hang in the balance",
+      "translation": "залишатися невизначеним",
+      "meaning": "to depend on an uncertain outcome",
+      "example": "Our plans seemed to hang in the balance until the email arrived."
+    },
+    {
+      "expression": "a knock-on effect",
+      "translation": "ланцюгова реакція",
+      "meaning": "an indirect consequence of an earlier event",
+      "example": "One delayed train had a knock-on effect on several connections."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      6,
+      17,
+      14,
+      21,
+      12,
+      19,
+      2,
+      9,
+      5,
+      7,
+      18,
+      13,
+      1,
+      4,
+      11,
+      0,
+      3,
+      8,
+      22,
+      16
+    ],
+    "5.5": [
+      10,
+      32,
+      15,
+      3,
+      28,
+      17,
+      25,
+      31,
+      38,
+      26,
+      33,
+      39,
+      16,
+      30,
+      2,
+      20,
+      4,
+      23,
+      5,
+      29
+    ],
+    "6.0": [
+      7,
+      42,
+      35,
+      24,
+      23,
+      29,
+      8,
+      30,
+      28,
+      9,
+      40,
+      27,
+      41,
+      15,
+      31,
+      18,
+      6,
+      34,
+      43,
+      19
+    ],
+    "6.5": [
+      43,
+      27,
+      32,
+      39,
+      36,
+      41,
+      13,
+      12,
+      26,
+      42,
+      22,
+      33,
+      37,
+      14,
+      24,
+      21,
+      40,
+      20,
+      11,
+      38
+    ],
+    "7.0": [
+      26,
+      19,
+      55,
+      17,
+      48,
+      22,
+      52,
+      16,
+      27,
+      23,
+      50,
+      53,
+      45,
+      18,
+      44,
+      25,
+      21,
+      54,
+      49,
+      47
+    ],
+    "7.5": [
+      57,
+      41,
+      29,
+      48,
+      33,
+      31,
+      45,
+      58,
+      49,
+      51,
+      30,
+      59,
+      32,
+      28,
+      40,
+      44,
+      46,
+      36,
+      37,
+      56
+    ],
+    "8.0": [
+      44,
+      53,
+      64,
+      33,
+      50,
+      52,
+      29,
+      42,
+      60,
+      32,
+      61,
+      62,
+      28,
+      63,
+      35,
+      34,
+      46,
+      43,
+      39,
+      38
+    ],
+    "8.5": [
+      60,
+      30,
+      31,
+      69,
+      40,
+      47,
+      68,
+      38,
+      66,
+      54,
+      39,
+      45,
+      55,
+      43,
+      65,
+      41,
+      51,
+      50,
+      67,
+      42
+    ],
+    "9.0": [
+      57,
+      71,
+      54,
+      49,
+      58,
+      55,
+      59,
+      67,
+      69,
+      63,
+      66,
+      48,
+      68,
+      56,
+      61,
+      52,
+      64,
+      53,
+      70,
+      62
+    ]
+  }
+}

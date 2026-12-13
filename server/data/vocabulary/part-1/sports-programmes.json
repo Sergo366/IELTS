@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "sports commentary",
+      "meaning": "spoken descriptions of the action",
+      "translation": "спортивний коментар",
+      "example": "I learnt a lot about sports commentary while watching a sport I barely knew."
+    },
+    {
+      "expression": "to compare how different broadcasts cover the same event",
+      "meaning": "to look at differences between broadcasters' coverage of one event",
+      "translation": "порівнювати, як різні трансляції висвітлюють ту саму подію",
+      "example": "I compare how different broadcasts cover the same event when a decision is controversial."
+    },
+    {
+      "expression": "to find out more about replays",
+      "meaning": "to get more information about replays",
+      "translation": "дізнатися більше про повтори",
+      "example": "I found out more about replays during a disputed goal."
+    },
+    {
+      "expression": "to watch a game with friends",
+      "meaning": "to watch sport together with friends",
+      "translation": "дивитися гру з друзями",
+      "example": "I watch a game with friends when our teams play each other."
+    },
+    {
+      "expression": "to hear about live sports coverage",
+      "meaning": "to be told about live sports coverage",
+      "translation": "почути про прямі спортивні трансляції",
+      "example": "I heard quite a bit about live sports coverage during a cup final."
+    },
+    {
+      "expression": "to listen to expert match analysis",
+      "meaning": "to listen to a specialist explain the game",
+      "translation": "слухати аналіз гри від експерта",
+      "example": "I listen to expert match analysis to understand a coach's decision."
+    },
+    {
+      "expression": "to talk about match highlights",
+      "meaning": "to discuss match highlights with someone",
+      "translation": "говорити про найкращі моменти матчу",
+      "example": "We ended up talking about match highlights after missing a match."
+    },
+    {
+      "expression": "to appreciate commentary that explains a decision clearly",
+      "meaning": "to value commentators who explain what happened and why",
+      "translation": "цінувати коментар, який чітко пояснює рішення",
+      "example": "I appreciate commentary that explains a decision clearly most when a rule is disputed."
+    },
+    {
+      "expression": "to take a closer look at pre-match analysis",
+      "meaning": "to examine pre-match analysis in more detail",
+      "translation": "уважніше розглянути передматчевий аналіз",
+      "example": "I took a closer look at pre-match analysis while waiting for kick-off."
+    },
+    {
+      "expression": "to listen to the commentary",
+      "meaning": "to listen to a spoken account of the action",
+      "translation": "слухати коментар",
+      "example": "I listen to the commentary when the rules are unfamiliar."
+    },
+    {
+      "expression": "to steer clear of the result until the replay",
+      "meaning": "to avoid learning the result before seeing the delayed broadcast",
+      "translation": "уникати спойлерів до перегляду запису",
+      "example": "I steer clear of the result until the replay by silencing match alerts."
+    },
+    {
+      "expression": "to watch a match on TV",
+      "meaning": "to watch a sports match on television",
+      "translation": "дивитися матч по телевізору",
+      "example": "I watch a match on TV when my team plays away."
+    },
+    {
+      "expression": "to get up to date with the scores",
+      "meaning": "to find out the results you missed",
+      "translation": "переглядати останні результати",
+      "example": "I get up to date with the scores on the bus home."
+    },
+    {
+      "expression": "to check the kick-off time",
+      "meaning": "to check the time at which play will begin",
+      "translation": "дізнаватися час початку матчу",
+      "example": "I check the kick-off time before inviting anyone over."
+    },
+    {
+      "expression": "to follow a tournament",
+      "meaning": "to keep track of a competition with several matches",
+      "translation": "стежити за турніром",
+      "example": "I follow a tournament throughout the summer."
+    },
+    {
+      "expression": "to keep up with my team's results",
+      "meaning": "to keep informed about the team you support",
+      "translation": "стежити за своєю командою",
+      "example": "I keep up with my team's results even when I miss the broadcast."
+    },
+    {
+      "expression": "to see a replay of a goal",
+      "meaning": "to watch an important scoring moment again",
+      "translation": "дивитися повтор гола",
+      "example": "I see a replay of a goal to see who provided the pass."
+    },
+    {
+      "expression": "to look up the result",
+      "meaning": "to look up the result once the game has finished",
+      "translation": "дізнаватися остаточний рахунок",
+      "example": "I look up the result as soon as my shift ends."
+    },
+    {
+      "expression": "to pick up on details from the commentary",
+      "meaning": "to learn details by listening to the commentator",
+      "translation": "вловлювати деталі з коментарів",
+      "example": "I pick up on details from the commentary when two runners take different lines."
+    },
+    {
+      "expression": "to spot a tactical adjustment",
+      "meaning": "to notice when a team changes its approach to the game",
+      "translation": "помічати зміни в тактиці команди",
+      "example": "I sometimes spot a tactical adjustment when a team changes formation."
+    },
+    {
+      "expression": "to tune in for the pre-match coverage",
+      "meaning": "to watch the coverage leading up to the start of a match",
+      "translation": "дивитися передматчеву програму",
+      "example": "I tune in for the pre-match coverage when the line-up is uncertain."
+    },
+    {
+      "expression": "to catch the post-match highlights",
+      "meaning": "to watch the important parts of a game after work",
+      "translation": "дивитися найкращі моменти після роботи",
+      "example": "I catch the post-match highlights instead of watching a recording of the whole game."
+    },
+    {
+      "expression": "to prefer highlights when I am short on time",
+      "meaning": "to choose a brief summary when you cannot watch the whole event",
+      "translation": "віддавати перевагу огляду, коли бракує часу",
+      "example": "I prefer highlights when I am short on time, especially during the week."
+    },
+    {
+      "expression": "to see a race as it happens",
+      "meaning": "to see a race broadcast while it is taking place",
+      "translation": "дивитися перегони наживо",
+      "example": "I see a race as it happens because the finish is more exciting live."
+    },
+    {
+      "expression": "to notice changes in a team's tactics",
+      "meaning": "to notice when a team changes its approach to the game",
+      "translation": "помічати зміни в тактиці команди",
+      "example": "I notice changes in a team's tactics more easily from the wide camera angle."
+    },
+    {
+      "expression": "to learn from a commentator's observations",
+      "meaning": "to learn details by listening to the commentator",
+      "translation": "вловлювати деталі з коментарів",
+      "example": "I learn from a commentator's observations when two runners take different lines."
+    },
+    {
+      "expression": "to follow my team",
+      "meaning": "to keep informed about the team you support",
+      "translation": "стежити за своєю командою",
+      "example": "I follow my team even when I miss the broadcast."
+    },
+    {
+      "expression": "to watch the build-up before kick-off",
+      "meaning": "to watch the coverage leading up to the start of a match",
+      "translation": "дивитися передматчеву програму",
+      "example": "I watch the build-up before kick-off when the line-up is uncertain."
+    },
+    {
+      "expression": "to get drawn in by a close finish",
+      "meaning": "to become excited by a contest with a very close result",
+      "translation": "захоплюватися напруженою кінцівкою",
+      "example": "I get drawn in by a close finish even if I don't support either team."
+    },
+    {
+      "expression": "to watch a goal in slow motion",
+      "meaning": "to watch an important scoring moment again",
+      "translation": "дивитися повтор гола",
+      "example": "I watch a goal in slow motion to see who provided the pass."
+    },
+    {
+      "expression": "to find out when a match starts",
+      "meaning": "to check the time at which play will begin",
+      "translation": "дізнаватися час початку матчу",
+      "example": "I find out when a match starts before inviting anyone over."
+    },
+    {
+      "expression": "to catch up on results",
+      "meaning": "to find out the results you missed",
+      "translation": "переглядати останні результати",
+      "example": "I catch up on results on the bus home."
+    },
+    {
+      "expression": "to see highlights after work",
+      "meaning": "to watch the important parts of a game after work",
+      "translation": "дивитися найкращі моменти після роботи",
+      "example": "I see highlights after work instead of watching a recording of the whole game."
+    },
+    {
+      "expression": "to keep track of a championship",
+      "meaning": "to keep track of a competition with several matches",
+      "translation": "стежити за турніром",
+      "example": "I keep track of a championship throughout the summer."
+    },
+    {
+      "expression": "to follow a televised match",
+      "meaning": "to watch a sports match on television",
+      "translation": "дивитися матч по телевізору",
+      "example": "I follow a televised match when my team plays away."
+    },
+    {
+      "expression": "to avoid spoilers until I watch the replay",
+      "meaning": "to avoid learning the result before seeing the delayed broadcast",
+      "translation": "уникати спойлерів до перегляду запису",
+      "example": "I avoid spoilers until I watch the replay by silencing match alerts."
+    },
+    {
+      "expression": "to watch a race live",
+      "meaning": "to see a race broadcast while it is taking place",
+      "translation": "дивитися перегони наживо",
+      "example": "I watch a race live because I enjoy the suspense of a close finish."
+    },
+    {
+      "expression": "to tune in to the commentators",
+      "meaning": "to listen to a spoken account of the action",
+      "translation": "слухати коментар",
+      "example": "I tune in to the commentators when the rules are unfamiliar."
+    },
+    {
+      "expression": "to check the final score",
+      "meaning": "to look up the result once the game has finished",
+      "translation": "дізнаватися остаточний рахунок",
+      "example": "I check the final score as soon as my shift ends."
+    },
+    {
+      "expression": "to follow a game with friends",
+      "meaning": "to watch sport together with friends",
+      "translation": "дивитися гру з друзями",
+      "example": "I follow a game with friends when our teams play each other."
+    },
+    {
+      "expression": "replays",
+      "meaning": "recorded moments shown again",
+      "translation": "повтори",
+      "example": "I brought up replays during a disputed goal."
+    },
+    {
+      "expression": "live sports coverage",
+      "meaning": "broadcasts of games as they happen",
+      "translation": "прямі спортивні трансляції",
+      "example": "I started thinking about live sports coverage during a cup final."
+    },
+    {
+      "expression": "match highlights",
+      "meaning": "the most exciting moments of a game",
+      "translation": "найкращі моменти матчу",
+      "example": "I realised how little I knew about match highlights after missing a match."
+    },
+    {
+      "expression": "pre-match analysis",
+      "meaning": "discussion of tactics before a game",
+      "translation": "передматчевий аналіз",
+      "example": "I finally gave some thought to pre-match analysis while waiting for kick-off."
+    },
+    {
+      "expression": "to catch the highlights",
+      "meaning": "to watch the most important moments of an event",
+      "translation": "переглянути найцікавіші моменти",
+      "example": "When a match finishes late, I catch the highlights over breakfast."
+    },
+    {
+      "expression": "to talk viewers through a replay",
+      "meaning": "to explain what happened while a recorded part of a match is shown again",
+      "translation": "пояснювати глядачам ігровий момент під час повтору",
+      "example": "The commentator talked us through the replay, which helped me understand the offside decision."
+    },
+    {
+      "expression": "a nail-biter",
+      "meaning": "a contest that keeps you anxious about the result until the end",
+      "translation": "напружений матч із невідомим до кінця результатом",
+      "example": "The final was a nail-biter right down to the last penalty."
+    },
+    {
+      "expression": "to be glued to the screen",
+      "meaning": "to watch with complete attention",
+      "translation": "не відриватися від екрана",
+      "example": "We were glued to the screen throughout the penalty shootout."
+    },
+    {
+      "expression": "to steer the conversation towards replays",
+      "meaning": "to guide a discussion towards replays deliberately",
+      "translation": "перевести розмову на повтори",
+      "example": "I steered the conversation towards replays during a disputed goal."
+    },
+    {
+      "expression": "to be a sticking point",
+      "meaning": "to be the difficulty that prevents progress",
+      "translation": "бути каменем спотикання",
+      "example": "For me, avoiding spoilers was always the sticking point."
+    },
+    {
+      "expression": "to trade views on pre-match analysis",
+      "meaning": "to exchange opinions about pre-match analysis",
+      "translation": "обмінятися думками про передматчевий аналіз",
+      "example": "A friend and I traded views on pre-match analysis while waiting for kick-off."
+    },
+    {
+      "expression": "to question my assumptions about live sports coverage",
+      "meaning": "to check whether my existing beliefs about live sports coverage are sound",
+      "translation": "поставити під сумнів власні уявлення про прямі спортивні трансляції",
+      "example": "I started to question my assumptions about live sports coverage during a cup final."
+    },
+    {
+      "expression": "a tall order",
+      "meaning": "something that is particularly difficult to achieve",
+      "translation": "непросте завдання",
+      "example": "At first, avoiding spoilers seemed like a tall order."
+    },
+    {
+      "expression": "to strike up a conversation about sports commentary",
+      "meaning": "to start talking to someone about sports commentary",
+      "translation": "завести розмову про спортивний коментар",
+      "example": "I struck up a conversation about sports commentary while watching a sport I barely knew."
+    },
+    {
+      "expression": "to go off on a tangent about live sports coverage",
+      "meaning": "to leave the main subject and start talking about live sports coverage",
+      "translation": "відхилитися від теми й заговорити про прямі спортивні трансляції",
+      "example": "I went off on a tangent about live sports coverage during a cup final."
+    },
+    {
+      "expression": "edge-of-your-seat excitement",
+      "meaning": "the thrill of watching an uncertain outcome",
+      "translation": "захопливе напруження",
+      "example": "I watch cup finals for the edge-of-your-seat excitement."
+    },
+    {
+      "expression": "a pundit",
+      "meaning": "someone who analyses sport for an audience",
+      "translation": "спортивний експерт",
+      "example": "My favourite pundit explains tactics in plain English."
+    },
+    {
+      "expression": "a slow-motion replay",
+      "meaning": "a recording shown at reduced speed",
+      "translation": "уповільнений повтор",
+      "example": "The slow-motion replay showed how close the finish was."
+    },
+    {
+      "expression": "to give someone the full picture",
+      "meaning": "to explain all the relevant circumstances",
+      "translation": "дати комусь повне уявлення про ситуацію",
+      "example": "To give you the full picture, my friends kept texting me the score."
+    },
+    {
+      "expression": "to get a fresh perspective on replays",
+      "meaning": "to see replays from a different point of view",
+      "translation": "по-новому поглянути на повтори",
+      "example": "I got a fresh perspective on replays during a disputed goal."
+    },
+    {
+      "expression": "to bear in mind",
+      "meaning": "to remember a relevant detail when judging a situation",
+      "translation": "мати на увазі",
+      "example": "You have to bear in mind that my friends kept texting me the score."
+    },
+    {
+      "expression": "to have second thoughts about watching a match on delay",
+      "meaning": "to become unsure about a decision",
+      "translation": "почати сумніватися, чи варто дивитися матч у записі",
+      "example": "I'm having second thoughts about watching a match on delay now."
+    },
+    {
+      "expression": "to be a breeze",
+      "meaning": "to require very little effort",
+      "translation": "даватися дуже легко",
+      "example": "I thought avoiding spoilers would be a breeze. I was wrong."
+    },
+    {
+      "expression": "to see the appeal of watching a match on delay",
+      "meaning": "to understand why others find something attractive",
+      "translation": "розуміти, чим приваблює ідея дивитися матч у записі",
+      "example": "I can see the appeal of watching a match on delay, even if it's not for me."
+    },
+    {
+      "expression": "to read up on match highlights",
+      "meaning": "to learn about match highlights by doing some reading",
+      "translation": "почитати про найкращі моменти матчу",
+      "example": "I decided to read up on match highlights after missing a match."
+    },
+    {
+      "expression": "to come as a bit of a shock",
+      "meaning": "to be unexpectedly upsetting",
+      "translation": "стати неприємною несподіванкою",
+      "example": "It came as a bit of a shock to find out that my friends kept texting me the score."
+    },
+    {
+      "expression": "to swap stories about match highlights",
+      "meaning": "to share personal experiences of match highlights",
+      "translation": "обмінятися історіями про найкращі моменти матчу",
+      "example": "We swapped stories about match highlights after missing a match."
+    },
+    {
+      "expression": "to hear a pundit analyse the game",
+      "meaning": "to listen to a specialist explain the game",
+      "translation": "слухати аналіз гри від експерта",
+      "example": "I hear a pundit analyse the game to understand a coach's decision."
+    },
+    {
+      "expression": "to value commentary that makes decisions clear",
+      "meaning": "to value commentators who explain what happened and why",
+      "translation": "цінувати коментар, який чітко пояснює рішення",
+      "example": "I value commentary that makes decisions clear most when a rule is disputed."
+    },
+    {
+      "expression": "to choose a short recap when time is limited",
+      "meaning": "to choose a brief summary when you cannot watch the whole event",
+      "translation": "віддавати перевагу огляду, коли бракує часу",
+      "example": "I choose a short recap when time is limited on work nights."
+    },
+    {
+      "expression": "to get caught up in a tight finish",
+      "meaning": "to become excited by a contest with a very close result",
+      "translation": "захоплюватися напруженою кінцівкою",
+      "example": "I get caught up in a tight finish even if I don't support either team."
+    },
+    {
+      "expression": "to compare broadcasters' takes on the same match",
+      "meaning": "to look at differences between broadcasters' coverage of one event",
+      "translation": "порівнювати, як різні трансляції висвітлюють ту саму подію",
+      "example": "I compare broadcasters' takes on the same match when a decision is controversial."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      38,
+      0,
+      30,
+      4,
+      24,
+      10,
+      14,
+      18,
+      16,
+      22,
+      6,
+      36,
+      20,
+      26,
+      34,
+      8,
+      2,
+      32,
+      28,
+      12
+    ],
+    "5.5": [
+      21,
+      29,
+      5,
+      35,
+      27,
+      12,
+      0,
+      11,
+      23,
+      40,
+      33,
+      41,
+      9,
+      24,
+      30,
+      6,
+      3,
+      15,
+      18,
+      17
+    ],
+    "6.0": [
+      32,
+      35,
+      37,
+      31,
+      2,
+      20,
+      25,
+      11,
+      29,
+      39,
+      23,
+      14,
+      17,
+      19,
+      8,
+      13,
+      26,
+      5,
+      7,
+      1
+    ],
+    "6.5": [
+      33,
+      21,
+      42,
+      9,
+      1,
+      43,
+      22,
+      25,
+      4,
+      16,
+      7,
+      34,
+      27,
+      31,
+      13,
+      3,
+      28,
+      15,
+      10,
+      19
+    ],
+    "7.0": [
+      55,
+      64,
+      50,
+      56,
+      24,
+      18,
+      49,
+      53,
+      43,
+      20,
+      57,
+      22,
+      40,
+      42,
+      41,
+      26,
+      28,
+      54,
+      47,
+      58
+    ],
+    "7.5": [
+      54,
+      21,
+      50,
+      23,
+      56,
+      48,
+      67,
+      43,
+      42,
+      29,
+      13,
+      17,
+      57,
+      35,
+      51,
+      46,
+      61,
+      70,
+      19,
+      15
+    ],
+    "8.0": [
+      45,
+      31,
+      15,
+      25,
+      17,
+      27,
+      54,
+      23,
+      37,
+      49,
+      51,
+      39,
+      69,
+      21,
+      66,
+      55,
+      33,
+      60,
+      52,
+      58
+    ],
+    "8.5": [
+      58,
+      68,
+      33,
+      61,
+      47,
+      64,
+      13,
+      52,
+      62,
+      71,
+      59,
+      67,
+      31,
+      60,
+      56,
+      48,
+      44,
+      29,
+      53,
+      66
+    ],
+    "9.0": [
+      45,
+      57,
+      25,
+      55,
+      63,
+      35,
+      59,
+      27,
+      49,
+      44,
+      71,
+      50,
+      65,
+      69,
+      68,
+      46,
+      70,
+      53,
+      19,
+      47
+    ]
+  }
+}

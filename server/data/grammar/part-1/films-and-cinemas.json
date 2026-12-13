@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve gone to the cinema before, but only once or twice.",
+      "translation": "Мені вже доводилося ходити в кіно, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to go to an outdoor screening.",
+      "translation": "Нарешті мені випала нагода піти на кінопоказ просто неба."
+    },
+    {
+      "example": "I’ve always wanted to go to a midnight screening.",
+      "translation": "Я завжди хотів ходити на опівнічні сеанси."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually watch a film at home.",
+      "translation": "Зазвичай я дивлюся фільм удома."
+    },
+    {
+      "example": "I often watch films in English these days.",
+      "translation": "Останнім часом я часто дивлюся фільми англійською."
+    },
+    {
+      "example": "I hardly ever watch a film at home these days.",
+      "translation": "Останнім часом я майже ніколи не дивлюся фільм удома."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to watch a trailer, but I don’t anymore.",
+      "translation": "Раніше я мав звичку дивитися трейлер, але тепер уже ні."
+    },
+    {
+      "example": "I used to go to a midnight screening quite regularly.",
+      "translation": "Раніше я мав звичку регулярно ходити на опівнічні сеанси."
+    },
+    {
+      "example": "I never used to read a film review until recently.",
+      "translation": "Ще донедавна я не мав звички читати рецензію на фільм."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to go to an outdoor screening when I get the chance.",
+      "translation": "За першої нагоди я планую піти на кінопоказ просто неба."
+    },
+    {
+      "example": "I’m going to buy a ticket in advance next time.",
+      "translation": "Наступного разу я збираюся купувати квиток заздалегідь."
+    },
+    {
+      "example": "My sister’s going to go to a midnight screening this summer.",
+      "translation": "Цього літа моя сестра збирається ходити на опівнічні сеанси."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I read a film review, I know what to expect.",
+      "translation": "Якщо я читаю рецензію на фільм, я знаю, чого очікувати."
+    },
+    {
+      "example": "If I have a bit of free time, I usually watch films in English.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай дивлюся фільми англійською."
+    },
+    {
+      "example": "If I watch a film at home too often, I get tired of it.",
+      "translation": "Якщо я надто часто дивлюся фільм удома, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m watching a film at home more often these days.",
+      "translation": "Останнім часом я частіше дивлюся фільм удома."
+    },
+    {
+      "example": "I’m watching films in English less often this month.",
+      "translation": "Цього місяця я рідше дивлюся фільми англійською."
+    },
+    {
+      "example": "I’m trying to go to a midnight screening more often this year.",
+      "translation": "Цього року я намагаюся частіше ходити на опівнічні сеанси."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind seeing a film with friends now and then.",
+      "translation": "Я не проти час від часу дивитися фільм із друзями."
+    },
+    {
+      "example": "I don’t mind watching a trailer as long as I’m not rushed.",
+      "translation": "Я не проти дивитися трейлер, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind going to a midnight screening, but he prefers other things.",
+      "translation": "Мій брат не проти ходити на опівнічні сеанси, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to go to the cinema, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода ходити в кіно, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll go to an outdoor screening.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую піти на кінопоказ просто неба."
+    },
+    {
+      "example": "If you show me how to follow the story, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як стежити за сюжетом, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to go to an outdoor screening at some point.",
+      "translation": "Колись я планую піти на кінопоказ просто неба."
+    },
+    {
+      "example": "I plan to go to a midnight screening again next month.",
+      "translation": "Наступного місяця я планую знову ходити на опівнічні сеанси."
+    },
+    {
+      "example": "I plan to go to the cinema before the end of the month.",
+      "translation": "До кінця місяця я планую ходити в кіно."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might get popcorn before the film next time.",
+      "translation": "Можливо, наступного разу я вирішу брати попкорн перед сеансом."
+    },
+    {
+      "example": "I might go to an outdoor screening this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі піти на кінопоказ просто неба."
+    },
+    {
+      "example": "I might try to go to a midnight screening again soon.",
+      "translation": "Можливо, невдовзі я знову спробую ходити на опівнічні сеанси."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been watching a film at home a lot lately.",
+      "translation": "Останнім часом я часто дивлюся фільм удома."
+    },
+    {
+      "example": "I’ve been watching films in English more often since last month.",
+      "translation": "З минулого місяця я частіше дивлюся фільми англійською."
+    },
+    {
+      "example": "We’ve been talking about going to an outdoor screening for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб піти на кінопоказ просто неба."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to follow the story.",
+      "translation": "Я досі намагаюся зрозуміти, як стежити за сюжетом."
+    },
+    {
+      "example": "My friend showed me how to buy a ticket in advance.",
+      "translation": "Друг показав мені, як купувати квиток заздалегідь."
+    },
+    {
+      "example": "I’ve been looking up how to watch a film without seeing the trailer.",
+      "translation": "Останнім часом я шукаю інформацію про те, як дивитися фільм без попереднього перегляду трейлера."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d go to an outdoor screening.",
+      "translation": "Якби в мене була нагода, я б спробував піти на кінопоказ просто неба."
+    },
+    {
+      "example": "If I had more free time, I’d go to a midnight screening more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би ходити на опівнічні сеанси."
+    },
+    {
+      "example": "I’d find it easier to follow the story if someone showed me how.",
+      "translation": "Мені було б легше стежити за сюжетом, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Watching a film at home has become second nature to me.",
+      "translation": "Я вже звик дивитися фільм удома і роблю це автоматично."
+    },
+    {
+      "example": "Watching films in English has become a habit of mine.",
+      "translation": "Я взяв за звичку дивитися фільми англійською."
+    },
+    {
+      "example": "Going to a midnight screening is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати ходити на опівнічні сеанси."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to watch a film without seeing the trailer.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся дивитися фільм без попереднього перегляду трейлера."
+    },
+    {
+      "example": "Whenever I watch films in English, I notice something new.",
+      "translation": "Щоразу, коли я дивлюся фільми англійською, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I watch a film at home, I think of my dad.",
+      "translation": "Щоразу, коли я дивлюся фільм удома, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Cinema tickets are usually booked online.",
+      "translation": "Квитки в кіно зазвичай бронюють онлайн."
+    },
+    {
+      "example": "Foreign films are shown with subtitles.",
+      "translation": "Іноземні фільми показують із субтитрами."
+    },
+    {
+      "example": "Seats are generally allocated in advance.",
+      "translation": "Місця зазвичай розподіляють заздалегідь."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to go to an outdoor screening.",
+      "translation": "До того я навіть не пробував піти на кінопоказ просто неба."
+    },
+    {
+      "example": "Before that, I’d never had a reason to buy a ticket in advance.",
+      "translation": "До того в мене не було причин купувати квиток заздалегідь."
+    },
+    {
+      "example": "Before that, I’d never thought of going to a midnight screening.",
+      "translation": "До того мені навіть не спадало на думку ходити на опівнічні сеанси."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to watching a trailer, so it feels quite natural.",
+      "translation": "Я звик дивитися трейлер, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to watching a film at home.",
+      "translation": "Я досі не звик дивитися фільм удома."
+    },
+    {
+      "example": "My friends are used to going to a midnight screening, but I’m not.",
+      "translation": "Мої друзі звикли ходити на опівнічні сеанси, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I watch a film at home, which is a habit I picked up years ago.",
+      "translation": "Я дивлюся фільм удома — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often watch films in English, which my friends find surprising.",
+      "translation": "Я часто дивлюся фільми англійською, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to go to an outdoor screening, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду піти на кінопоказ просто неба, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to get popcorn before the film.",
+      "translation": "Іноді я просто надто втомлений, щоб брати попкорн перед сеансом."
+    },
+    {
+      "example": "I was too busy to go to the cinema last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу ходити в кіно."
+    },
+    {
+      "example": "My evenings are usually too short to go to a midnight screening as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб ходити на опівнічні сеанси так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to watch a film without seeing the trailer sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би дивитися фільм без попереднього перегляду трейлера."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to go to an outdoor screening.",
+      "translation": "Якби я мав більше часу, то зміг би піти на кінопоказ просто неба."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to follow the story.",
+      "translation": "Я б менше хвилювався, якби знав, як стежити за сюжетом."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could follow the story more easily.",
+      "translation": "Хотілося б, щоб мені було легше стежити за сюжетом."
+    },
+    {
+      "example": "I wish I could go to an outdoor screening this year.",
+      "translation": "Хотілося б мати змогу піти на кінопоказ просто неба цього року."
+    },
+    {
+      "example": "Sometimes I wish I could go to a midnight screening as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу ходити на опівнічні сеанси так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to watch a film without seeing the trailer.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся дивитися фільм без попереднього перегляду трейлера."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually watch films in English.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай дивлюся фільми англійською."
+    },
+    {
+      "example": "I still try to read a film review even though I sometimes forget.",
+      "translation": "Я все одно намагаюся читати рецензію на фільм, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on going to the cinema.",
+      "translation": "Спочатку мені не дуже хотілося ходити в кіно."
+    },
+    {
+      "example": "My friends are really keen on going to a midnight screening.",
+      "translation": "Мої друзі дуже люблять ходити на опівнічні сеанси."
+    },
+    {
+      "example": "I’m not particularly keen on watching a trailer anymore.",
+      "translation": "Мені вже не дуже подобається дивитися трейлер."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since a cinema opened nearby, I’ve been more inclined to read a film review.",
+      "translation": "Відтоді як поруч відкрився кінотеатр, я частіше намагаюся читати рецензію на фільм."
+    },
+    {
+      "example": "Ever since a cinema opened nearby, I’ve wanted to go to an outdoor screening.",
+      "translation": "Відтоді як поруч відкрився кінотеатр, я хочу піти на кінопоказ просто неба."
+    },
+    {
+      "example": "I’ve found it easier to follow the story ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше стежити за сюжетом."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The less I know about a film, the more I enjoy it.",
+      "translation": "Що менше я знаю про фільм, то більше задоволення від нього отримую."
+    },
+    {
+      "example": "The more often I watch films in English, the less I rely on subtitles.",
+      "translation": "Що частіше я дивлюся фільми англійською, то менше покладаюся на субтитри."
+    },
+    {
+      "example": "The closer I sit to the screen, the more my neck hurts.",
+      "translation": "Що ближче я сиджу до екрана, то сильніше болить шия."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have gone to the cinema, but the idea never crossed my mind.",
+      "translation": "Я міг би ходити в кіно, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me follow the story.",
+      "translation": "Я міг би попросити когось допомогти мені стежити за сюжетом."
+    },
+    {
+      "example": "I could have chosen to go to a midnight screening, but I decided against it.",
+      "translation": "Я міг би ходити на опівнічні сеанси, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely watch a film at home unless I have a good reason to.",
+      "translation": "Я рідко дивлюся фільм удома, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to go to an outdoor screening unless I make time for it.",
+      "translation": "Мені не вдасться піти на кінопоказ просто неба, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually read a film review.",
+      "translation": "Якщо я не поспішаю, то зазвичай читаю рецензію на фільм."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to go to an outdoor screening rather than wait another year.",
+      "translation": "Я волів би піти на кінопоказ просто неба, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to go to a midnight screening rather than spend all day watching videos about it.",
+      "translation": "Я волів би ходити на опівнічні сеанси, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to follow the story rather than rely on someone else.",
+      "translation": "Я волів би навчитися стежити за сюжетом, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of reading a film review.",
+      "translation": "Мені знадобився час, щоб виробити звичку читати рецензію на фільм."
+    },
+    {
+      "example": "It took me a few tries to learn how to follow the story.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися стежити за сюжетом."
+    },
+    {
+      "example": "It took me a while to decide whether to go to a midnight screening.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто ходити на опівнічні сеанси."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to follow the story, I’d still need help with it today.",
+      "translation": "Якби я не навчився стежити за сюжетом, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to follow the story earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився стежити за сюжетом, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to go to a midnight screening now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб ходити на опівнічні сеанси, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having gone to the cinema more than once.",
+      "translation": "Не пригадую, щоб мені доводилося ходити в кіно більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to go to an outdoor screening before that.",
+      "translation": "Не пригадую, щоб до того я пробував піти на кінопоказ просто неба."
+    },
+    {
+      "example": "I don’t recall having ever been asked to buy a ticket in advance.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили купувати квиток заздалегідь."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, cinema tickets are supposed to be booked online.",
+      "translation": "Наскільки я знаю, за правилами квитки в кіно бронюють онлайн."
+    },
+    {
+      "example": "Foreign films are supposed to be shown with subtitles, at least in theory.",
+      "translation": "Принаймні за задумом, іноземні фільми показують із субтитрами."
+    },
+    {
+      "example": "I’m told seats are supposed to be allocated in advance.",
+      "translation": "Мені кажуть, що за правилами місця розподіляють заздалегідь."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to follow the story over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало стежити за сюжетом."
+    },
+    {
+      "example": "What struck me was how little time it took to buy a ticket in advance.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб купувати квиток заздалегідь."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to follow the story.",
+      "translation": "Мене вразило, як швидко мій друг навчився стежити за сюжетом."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of buying a ticket in advance.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся купувати квиток заздалегідь."
+    },
+    {
+      "example": "However tired I am, I still try to read a film review.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся читати рецензію на фільм."
+    },
+    {
+      "example": "However tempting it is to go to the cinema, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться ходити в кіно, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to follow the story.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти стежити за сюжетом."
+    },
+    {
+      "example": "Only recently have I had the chance to go to an outdoor screening.",
+      "translation": "Лише нещодавно мені випала нагода піти на кінопоказ просто неба."
+    },
+    {
+      "example": "Only recently have I got into the habit of watching films in English.",
+      "translation": "Лише нещодавно я взяв за звичку дивитися фільми англійською."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to buy a ticket in advance.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб купувати квиток заздалегідь."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to go to an outdoor screening last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би піти на кінопоказ просто неба."
+    },
+    {
+      "example": "Had someone shown me how to follow the story, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як стежити за сюжетом, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest reading a film review.",
+      "translation": "Якби в мене попросили поради, я б запропонував читати рецензію на фільм."
+    },
+    {
+      "example": "If given the opportunity, I’d love to go to an outdoor screening.",
+      "translation": "Якби випала нагода, я б залюбки спробував піти на кінопоказ просто неба."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to follow the story.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися стежити за сюжетом."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to go to an outdoor screening, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б піти на кінопоказ просто неба, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to go to a midnight screening more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше ходити на опівнічні сеанси, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to follow the story, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти стежити за сюжетом, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to read a film review when you’re in a rush.",
+      "translation": "Дивно, як легко забути читати рецензію на фільм, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I watch films in English these days.",
+      "translation": "Цікаво, як часто я тепер дивлюся фільми англійською."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to follow the story with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше стежити за сюжетом, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after a cinema opened nearby that I began to appreciate how important it is to read a film review.",
+      "translation": "Лише після того, як поруч відкрився кінотеатр, я почав розуміти, наскільки важливо читати рецензію на фільм."
+    },
+    {
+      "example": "It was back when a cinema opened nearby that I first thought about going to an outdoor screening.",
+      "translation": "Саме тоді, коли поруч відкрився кінотеатр, я вперше замислився над тим, щоб піти на кінопоказ просто неба."
+    },
+    {
+      "example": "It was only last year that I finally got to go to a midnight screening.",
+      "translation": "Лише торік мені нарешті випала нагода ходити на опівнічні сеанси."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "Our local cinema appears to have stopped showing late films.",
+      "translation": "Схоже, у нашому кінотеатрі скасували пізні сеанси."
+    },
+    {
+      "example": "I seem to have got into the habit of watching films in English without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку дивитися фільми англійською."
+    },
+    {
+      "example": "My friend appears to have found a way to follow the story without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб стежити за сюжетом без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was read a film review.",
+      "translation": "Зрештою мені треба було лише читати рецензію на фільм."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to follow the story.",
+      "translation": "Мені треба було лише попросити когось показати, як стежити за сюжетом."
+    },
+    {
+      "example": "All I had to do was find out whether I could go to a midnight screening.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я ходити на опівнічні сеанси."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to follow the story myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував стежити за сюжетом, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until a cinema opened nearby did I seriously consider going to an outdoor screening.",
+      "translation": "Лише коли поруч відкрився кінотеатр, я всерйоз замислився над тим, щоб піти на кінопоказ просто неба."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I watch a film at home.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто дивлюся фільм удома."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether cinema tickets are still booked online.",
+      "translation": "Не можу сказати напевно, чи квитки в кіно досі бронюють онлайн."
+    },
+    {
+      "example": "I can’t say whether foreign films are always shown with subtitles.",
+      "translation": "Не можу сказати, чи завжди іноземні фільми показують із субтитрами."
+    },
+    {
+      "example": "I can’t say for sure whether seats are allocated in advance here as well.",
+      "translation": "Не можу сказати напевно, чи тут також місця розподіляють заздалегідь."
+    }
+  ]
+}

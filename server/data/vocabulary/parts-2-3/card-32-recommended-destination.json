@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a small amount",
+      "translation": "невелика сума",
+      "meaning": "a little money",
+      "example": "I put aside a small amount each week."
+    },
+    {
+      "expression": "a checklist",
+      "translation": "контрольний список",
+      "meaning": "a list used to make sure nothing is forgotten",
+      "example": "I keep a checklist on my phone."
+    },
+    {
+      "expression": "to take a train abroad",
+      "meaning": "to use a train to travel in or to another country",
+      "translation": "їхати потягом за кордон",
+      "example": "I hope to take a train abroad next summer."
+    },
+    {
+      "expression": "a return ticket",
+      "translation": "квиток туди й назад",
+      "meaning": "a ticket covering both directions",
+      "example": "I bought a return ticket at the station."
+    },
+    {
+      "expression": "a package holiday",
+      "translation": "пакетний тур",
+      "meaning": "a trip sold with travel and accommodation together",
+      "example": "We booked a package holiday to Spain."
+    },
+    {
+      "expression": "a travel companion",
+      "translation": "супутник у подорожі",
+      "meaning": "someone travelling with you",
+      "example": "My sister is great as a travel companion."
+    },
+    {
+      "expression": "to stay in for a movie",
+      "meaning": "to spend time watching a film in your home",
+      "translation": "залишатися вдома, щоб подивитися фільм",
+      "example": "We stay in for a movie after a long week."
+    },
+    {
+      "expression": "a reminder",
+      "translation": "нагадування",
+      "meaning": "a note or alert to help you remember",
+      "example": "I set a reminder for the booking."
+    },
+    {
+      "expression": "a travel budget",
+      "translation": "бюджет подорожі",
+      "meaning": "money set aside for a trip",
+      "example": "I worked out a travel budget before booking."
+    },
+    {
+      "expression": "to compare prices",
+      "translation": "порівнювати ціни",
+      "meaning": "to check which option costs less",
+      "example": "I use my phone to compare prices."
+    },
+    {
+      "expression": "a monthly budget",
+      "translation": "місячний бюджет",
+      "meaning": "a spending plan for one month",
+      "example": "I stick to a monthly budget for clothes."
+    },
+    {
+      "expression": "to go somewhere outside peak season",
+      "meaning": "to travel outside the busiest holiday period",
+      "translation": "їздити кудись поза високим сезоном",
+      "example": "I go somewhere outside peak season for lower prices and quieter streets."
+    },
+    {
+      "expression": "to make time for family",
+      "meaning": "to ensure you have time to spend with family",
+      "translation": "знаходити час для родини",
+      "example": "I make time for family on Sundays."
+    },
+    {
+      "expression": "to pack a small bag",
+      "meaning": "to prepare a small amount of luggage",
+      "translation": "пакувати невелику сумку",
+      "example": "I pack a small bag for a weekend away."
+    },
+    {
+      "expression": "to get on top of household jobs",
+      "meaning": "to finish household jobs you have fallen behind on",
+      "translation": "надолужувати домашні справи",
+      "example": "I get on top of household jobs before the new week begins."
+    },
+    {
+      "expression": "to take photos on a trip",
+      "meaning": "to make photographs while travelling",
+      "translation": "фотографувати під час поїздки",
+      "example": "I take photos on a trip so I can remember small details."
+    },
+    {
+      "expression": "a seaside resort",
+      "translation": "морський курорт",
+      "meaning": "a coastal town that attracts holidaymakers",
+      "example": "We stayed at a seaside resort in June."
+    },
+    {
+      "expression": "to work out a rough itinerary",
+      "meaning": "to make a general plan of the places you will visit",
+      "translation": "складати приблизний маршрут",
+      "example": "I work out a rough itinerary without planning every hour."
+    },
+    {
+      "expression": "to keep my itinerary flexible",
+      "meaning": "to allow time for places you discover on the way",
+      "translation": "залишати час на незаплановані зупинки",
+      "example": "I keep my itinerary flexible in case somebody recommends a stop."
+    },
+    {
+      "expression": "to try local food",
+      "meaning": "to taste dishes associated with the place you are visiting",
+      "translation": "куштувати місцеву їжу",
+      "example": "I try local food on my first evening in a new place."
+    },
+    {
+      "expression": "to save up",
+      "translation": "накопичувати гроші",
+      "meaning": "to gradually collect money for something",
+      "example": "It took months to save up for a bicycle."
+    },
+    {
+      "expression": "a time slot",
+      "translation": "проміжок часу",
+      "meaning": "a period reserved for a particular activity",
+      "example": "We found a time slot that suited everyone."
+    },
+    {
+      "expression": "time outdoors",
+      "meaning": "hours spent outside",
+      "translation": "час надворі",
+      "example": "I brought up time outdoors after spending all week indoors."
+    },
+    {
+      "expression": "to book ahead",
+      "translation": "бронювати заздалегідь",
+      "meaning": "to reserve something before arriving",
+      "example": "It's cheaper to book ahead in summer."
+    },
+    {
+      "expression": "to go for a bike ride",
+      "meaning": "to ride a bicycle for pleasure",
+      "translation": "кататися на велосипеді",
+      "example": "I go for a bike ride along the canal when it's dry."
+    },
+    {
+      "expression": "to plan ahead",
+      "translation": "планувати заздалегідь",
+      "meaning": "to arrange things before they are needed",
+      "example": "I prefer to plan ahead for busy weeks."
+    },
+    {
+      "expression": "to enjoy my own company for a day",
+      "meaning": "to enjoy spending a day on your own",
+      "translation": "радіти дню, присвяченому собі",
+      "example": "I enjoy my own company for a day after a very social week."
+    },
+    {
+      "expression": "to spend enough time somewhere to get a feel for it",
+      "meaning": "to stay long enough to understand a place's atmosphere",
+      "translation": "проводити в місці достатньо часу, щоб його відчути",
+      "example": "I try to spend enough time somewhere to get a feel for it, even on a short trip."
+    },
+    {
+      "expression": "the low season",
+      "meaning": "the less busy time of year for tourism",
+      "translation": "низький сезон",
+      "example": "I finally gave some thought to the low season when comparing accommodation prices."
+    },
+    {
+      "expression": "peak season",
+      "translation": "високий сезон",
+      "meaning": "the busiest time for visitors",
+      "example": "Prices double during peak season."
+    },
+    {
+      "expression": "to notice how places feel different away from the centre",
+      "meaning": "to notice how places outside the central area differ",
+      "translation": "помічати, як відрізняються місця поза центром",
+      "example": "I notice how places feel different away from the centre to see how residents spend their day."
+    },
+    {
+      "expression": "a guided tour",
+      "translation": "екскурсія з гідом",
+      "meaning": "a visit led by someone who explains the sights",
+      "example": "We joined a guided tour of the old port."
+    },
+    {
+      "expression": "to run a few shopping errands",
+      "meaning": "to go to shops to buy things you need",
+      "translation": "ходити за покупками",
+      "example": "I run a few shopping errands before meeting a friend."
+    },
+    {
+      "expression": "within my budget",
+      "translation": "у межах мого бюджету",
+      "meaning": "affordable with the money available",
+      "example": "The smaller model was within my budget."
+    },
+    {
+      "expression": "a flexible itinerary",
+      "translation": "гнучкий план подорожі",
+      "meaning": "a travel plan that can be adjusted",
+      "example": "I'd recommend a flexible itinerary for families."
+    },
+    {
+      "expression": "to set priorities",
+      "translation": "визначати пріоритети",
+      "meaning": "to decide which tasks matter most",
+      "example": "I learnt to set priorities when my workload increased."
+    },
+    {
+      "expression": "to travel overseas by rail",
+      "meaning": "to use a train to travel in or to another country",
+      "translation": "їхати за кордон потягом",
+      "example": "I hope to travel overseas by rail next summer."
+    },
+    {
+      "expression": "to keep the day completely free",
+      "meaning": "to leave your schedule entirely open",
+      "translation": "взагалі нічого не планувати",
+      "example": "I sometimes keep the day completely free just to see how I feel."
+    },
+    {
+      "expression": "a stopover",
+      "translation": "зупинка в дорозі",
+      "meaning": "a short stay on a longer journey",
+      "example": "We had a stopover in a small seaside town."
+    },
+    {
+      "expression": "to have a film night at home",
+      "meaning": "to spend time watching a film in your home",
+      "translation": "дивитися фільм удома",
+      "example": "We have a film night at home after a long week."
+    },
+    {
+      "expression": "to carry a map",
+      "meaning": "to bring a map for navigation",
+      "translation": "брати карту",
+      "example": "I carry a map when the mobile signal is unreliable."
+    },
+    {
+      "expression": "local food",
+      "meaning": "dishes typical of an area",
+      "translation": "місцева їжа",
+      "example": "I realised how little I knew about local food on my first evening abroad."
+    },
+    {
+      "expression": "an unexpected expense",
+      "translation": "непередбачена витрата",
+      "meaning": "a cost you had not planned for",
+      "example": "A broken laptop was an unexpected expense."
+    },
+    {
+      "expression": "public transport abroad",
+      "meaning": "buses and trains used in another country",
+      "translation": "громадський транспорт за кордоном",
+      "example": "I learnt a lot about public transport abroad when planning a budget trip."
+    },
+    {
+      "expression": "to rearrange an appointment",
+      "translation": "перенести зустріч",
+      "meaning": "to move a meeting to a different time",
+      "example": "I had to rearrange an appointment because of a delay."
+    },
+    {
+      "expression": "a direct flight",
+      "translation": "прямий рейс",
+      "meaning": "a flight without a change of aircraft",
+      "example": "We managed to find a direct flight."
+    },
+    {
+      "expression": "to leave work emails until tomorrow",
+      "meaning": "to let work messages wait until you are on duty",
+      "translation": "не відповідати на робочі повідомлення",
+      "example": "I leave work emails until tomorrow when I'm off duty."
+    },
+    {
+      "expression": "a round trip",
+      "translation": "подорож туди й назад",
+      "meaning": "a journey to a place and back",
+      "example": "It's a round trip of about sixty kilometres."
+    },
+    {
+      "expression": "to get off the main tourist route",
+      "meaning": "to visit places away from the busiest tourist routes",
+      "translation": "сходити з основних туристичних маршрутів",
+      "example": "I get off the main tourist route when time allows."
+    },
+    {
+      "expression": "to cut back on spending",
+      "translation": "скоротити витрати",
+      "meaning": "to spend less than before",
+      "example": "I started cooking at home to cut back on spending."
+    },
+    {
+      "expression": "a layover",
+      "meaning": "a wait between two stages of a journey",
+      "translation": "перерва між рейсами",
+      "example": "We had a six-hour layover in Rome."
+    },
+    {
+      "expression": "to allow for delays",
+      "translation": "передбачити можливі затримки",
+      "meaning": "to include extra time in case of problems",
+      "example": "I leave early to allow for delays."
+    },
+    {
+      "expression": "to recharge",
+      "meaning": "to rest until your energy returns",
+      "translation": "відновити сили",
+      "example": "An afternoon alone helps me recharge."
+    },
+    {
+      "expression": "to make ends meet",
+      "translation": "зводити кінці з кінцями",
+      "meaning": "to cover basic living costs",
+      "example": "Some students work weekends to make ends meet."
+    },
+    {
+      "expression": "its unspoilt coastline",
+      "translation": "його незаймане узбережжя",
+      "meaning": "a stretch of coast largely unchanged by development",
+      "example": "I'd recommend the island for its unspoilt coastline."
+    },
+    {
+      "expression": "to travel light",
+      "translation": "подорожувати без зайвих речей",
+      "meaning": "to take very little luggage",
+      "example": "I prefer to travel light on trains."
+    },
+    {
+      "expression": "to get my bearings",
+      "meaning": "to work out where I am in unfamiliar surroundings",
+      "translation": "зорієнтуватися на місцевості",
+      "example": "I use the river to get my bearings."
+    },
+    {
+      "expression": "to put money aside",
+      "translation": "відкладати гроші",
+      "meaning": "to reserve money for later",
+      "example": "I try to put money aside as soon as I get paid."
+    },
+    {
+      "expression": "off-season travel",
+      "translation": "подорожі поза сезоном",
+      "meaning": "visiting when fewer tourists are around",
+      "example": "I prefer off-season travel because hotels are cheaper."
+    },
+    {
+      "expression": "a tall order",
+      "meaning": "something that is particularly difficult to achieve",
+      "translation": "непросте завдання",
+      "example": "At first, finding my way around a new city seemed like a tall order."
+    },
+    {
+      "expression": "to double-check the details",
+      "translation": "повторно перевірити деталі",
+      "meaning": "to verify important information a second time",
+      "example": "I called the venue to double-check the details."
+    },
+    {
+      "expression": "to venture further afield",
+      "translation": "вирушити далі від звичних місць",
+      "meaning": "to explore somewhere more distant",
+      "example": "Next time I'd like to venture further afield."
+    },
+    {
+      "expression": "to take a detour",
+      "meaning": "to leave the direct route to visit somewhere or avoid a problem",
+      "translation": "зробити гак",
+      "example": "We took a detour to see a village on the coast."
+    },
+    {
+      "expression": "to travel on a shoestring",
+      "meaning": "to travel with very little money",
+      "translation": "подорожувати з мінімальним бюджетом",
+      "example": "As students we travelled on a shoestring and stayed in hostels."
+    },
+    {
+      "expression": "worth every penny",
+      "translation": "вартий кожної витраченої копійки",
+      "meaning": "fully deserving the money spent",
+      "example": "The course was expensive but worth every penny."
+    },
+    {
+      "expression": "a scheduling conflict",
+      "translation": "збіг у розкладі",
+      "meaning": "two commitments happening at the same time",
+      "example": "I missed the meeting because of a scheduling conflict."
+    },
+    {
+      "expression": "to beat the crowds",
+      "translation": "випередити натовп",
+      "meaning": "to arrive before a place gets busy",
+      "example": "We set off at dawn to beat the crowds."
+    },
+    {
+      "expression": "to catch a connecting train",
+      "meaning": "to get the next train needed to continue a journey",
+      "translation": "встигати на потяг для пересадки",
+      "example": "I left extra time in Lyon so I could catch my connecting train without rushing."
+    },
+    {
+      "expression": "a shoestring budget",
+      "translation": "дуже скромний бюджет",
+      "meaning": "very little money available to spend",
+      "example": "We planned the outing on a shoestring budget."
+    },
+    {
+      "expression": "a tourist trap",
+      "translation": "пастка для туристів",
+      "meaning": "an overpriced place designed to attract visitors",
+      "example": "The café looked like a tourist trap so we kept walking."
+    },
+    {
+      "expression": "a contingency plan",
+      "translation": "план дій на випадок непередбачених обставин",
+      "meaning": "a course of action prepared for possible problems",
+      "example": "We had a contingency plan in case the venue closed."
+    },
+    {
+      "expression": "a well-earned break",
+      "translation": "заслужений відпочинок",
+      "meaning": "rest after a period of hard work",
+      "example": "The holiday was a well-earned break after our exams."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      8,
+      14,
+      9,
+      22,
+      4,
+      5,
+      17,
+      7,
+      6,
+      3,
+      11,
+      16,
+      1,
+      2,
+      13,
+      19,
+      18,
+      21,
+      0,
+      12
+    ],
+    "5.5": [
+      25,
+      30,
+      26,
+      29,
+      3,
+      33,
+      38,
+      32,
+      10,
+      20,
+      17,
+      15,
+      2,
+      5,
+      31,
+      28,
+      4,
+      23,
+      39,
+      16
+    ],
+    "6.0": [
+      30,
+      24,
+      18,
+      28,
+      19,
+      27,
+      7,
+      8,
+      23,
+      43,
+      9,
+      41,
+      31,
+      42,
+      35,
+      15,
+      34,
+      29,
+      40,
+      6
+    ],
+    "6.5": [
+      37,
+      36,
+      38,
+      32,
+      12,
+      41,
+      14,
+      40,
+      42,
+      33,
+      21,
+      24,
+      26,
+      22,
+      39,
+      20,
+      27,
+      13,
+      11,
+      43
+    ],
+    "7.0": [
+      54,
+      53,
+      18,
+      48,
+      52,
+      25,
+      17,
+      49,
+      55,
+      21,
+      26,
+      50,
+      27,
+      22,
+      44,
+      16,
+      19,
+      23,
+      47,
+      45
+    ],
+    "7.5": [
+      37,
+      32,
+      48,
+      49,
+      57,
+      44,
+      56,
+      30,
+      58,
+      36,
+      33,
+      59,
+      41,
+      40,
+      51,
+      29,
+      45,
+      46,
+      31,
+      28
+    ],
+    "8.0": [
+      44,
+      46,
+      52,
+      28,
+      33,
+      29,
+      61,
+      60,
+      43,
+      32,
+      53,
+      50,
+      42,
+      39,
+      38,
+      34,
+      63,
+      64,
+      62,
+      35
+    ],
+    "8.5": [
+      54,
+      55,
+      67,
+      65,
+      47,
+      30,
+      51,
+      68,
+      60,
+      31,
+      42,
+      69,
+      38,
+      43,
+      41,
+      40,
+      66,
+      39,
+      50,
+      45
+    ],
+    "9.0": [
+      54,
+      68,
+      49,
+      62,
+      58,
+      52,
+      67,
+      71,
+      61,
+      48,
+      64,
+      55,
+      70,
+      63,
+      57,
+      59,
+      56,
+      69,
+      53,
+      66
+    ]
+  }
+}

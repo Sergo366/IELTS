@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to practise with a native speaker once.",
+      "translation": "Мені якось випала нагода практикуватися з носієм мови."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to speak without translating.",
+      "translation": "Я часто замислювався, як це — говорити без перекладу."
+    },
+    {
+      "example": "I’ve always wanted to know how to follow a conversation.",
+      "translation": "Я завжди хотів знати, як стежити за розмовою."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "She switched to Italian halfway through lunch.",
+      "translation": "За обідом вона перейшла на італійську."
+    },
+    {
+      "example": "She translated the menu for us.",
+      "translation": "Вона переклала нам меню."
+    },
+    {
+      "example": "That day I learnt how to learn words in context.",
+      "translation": "Того дня я дізнався, як вчити слова в контексті."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think regular practice matters more than a perfect accent.",
+      "translation": "Я думаю, що регулярна практика важливіша за ідеальну вимову."
+    },
+    {
+      "example": "I believe adults can learn languages too.",
+      "translation": "Я вважаю, що дорослі теж можуть вивчати мови."
+    },
+    {
+      "example": "I think it helps to learn words in context.",
+      "translation": "Думаю, корисно вчити слова в контексті."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to follow a conversation.",
+      "translation": "Трохи попрактикувавшись, можна навчитися стежити за розмовою."
+    },
+    {
+      "example": "You can always ask someone to help you practise with a native speaker.",
+      "translation": "Завжди можна попросити когось допомогти практикуватися з носієм мови."
+    },
+    {
+      "example": "A good example can show people how to follow a podcast in English.",
+      "translation": "Вдалий приклад може показати людям, як розуміти подкаст англійською."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because she switched to Italian halfway through lunch.",
+      "translation": "Я пам’ятаю той день, бо за обідом вона перейшла на італійську."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day she translated the menu for us.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли вона переклала нам меню."
+    },
+    {
+      "example": "I say that because regular practice matters more than a perfect accent.",
+      "translation": "Я кажу так, тому що регулярна практика важливіша за ідеальну вимову."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time she switched to Italian halfway through lunch when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як за обідом вона перейшла на італійську, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to learn words in context.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як вчити слова в контексті."
+    },
+    {
+      "example": "I was trying to follow a conversation when my friend called.",
+      "translation": "Я саме намагався стежити за розмовою, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to practise with a native speaker, I’ll take it.",
+      "translation": "Якщо мені випаде нагода практикуватися з носієм мови, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to follow a conversation, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як стежити за розмовою, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to practise with a friend.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо практикуватися з другом."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind listening to different accents now and then.",
+      "translation": "Я не проти час від часу слухати різні акценти."
+    },
+    {
+      "example": "I don’t mind helping a friend learn words in context.",
+      "translation": "Я не проти допомогти другові вчити слова в контексті."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to follow a conversation.",
+      "translation": "Я не проти, коли мене запитують, як я навчився стежити за розмовою."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to follow a conversation.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як стежити за розмовою."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to practise with a native speaker.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби практикуватися з носієм мови."
+    },
+    {
+      "example": "We asked around to find out how to learn words in context.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як вчити слова в контексті."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to follow a podcast in English first.",
+      "translation": "Думаю, початківцям слід спершу навчитися розуміти подкаст англійською."
+    },
+    {
+      "example": "People should have a chance to listen to different accents.",
+      "translation": "Люди повинні мати можливість слухати різні акценти."
+    },
+    {
+      "example": "I think people should be encouraged to learn words in context.",
+      "translation": "Я вважаю, що варто заохочувати людей вчити слова в контексті."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about practising with a native speaker for a while.",
+      "translation": "Я вже певний час подумую про те, щоб практикуватися з носієм мови."
+    },
+    {
+      "example": "We’ve been learning how to follow a conversation together.",
+      "translation": "Останнім часом ми разом учимося стежити за розмовою."
+    },
+    {
+      "example": "People have been asking how to learn words in context.",
+      "translation": "Останнім часом люди запитують, як вчити слова в контексті."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to follow a conversation.",
+      "translation": "Вона показала мені, як стежити за розмовою."
+    },
+    {
+      "example": "I’m still figuring out how to follow a podcast in English.",
+      "translation": "Я досі з’ясовую, як розуміти подкаст англійською."
+    },
+    {
+      "example": "I asked a friend how to learn words in context.",
+      "translation": "Я запитав друга, як вчити слова в контексті."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d practise with a native speaker.",
+      "translation": "Якби мені випала нагода, я б спробував практикуватися з носієм мови."
+    },
+    {
+      "example": "I’d find it easier to follow a conversation if I had some guidance.",
+      "translation": "Мені було б легше стежити за розмовою, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to learn words in context.",
+      "translation": "На їхньому місці я б спробував вчити слова в контексті."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Listening to different accents takes time.",
+      "translation": "Щоб слухати різні акценти, потрібен час."
+    },
+    {
+      "example": "Learning words in context is a good starting point.",
+      "translation": "Для початку добре було б вчити слова в контексті."
+    },
+    {
+      "example": "Learning to follow a conversation can make a real difference.",
+      "translation": "Уміння стежити за розмовою може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When she switched to Italian halfway through lunch, I was genuinely surprised.",
+      "translation": "Коли за обідом вона перейшла на італійську, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when she translated the menu for us.",
+      "translation": "Я пам’ятаю свої відчуття, коли вона переклала нам меню."
+    },
+    {
+      "example": "When I got the chance to practise with a native speaker, I took it.",
+      "translation": "Коли мені випала нагода практикуватися з носієм мови, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "New words are usually learnt in context.",
+      "translation": "Нові слова зазвичай вивчають у контексті."
+    },
+    {
+      "example": "In some places, people are encouraged to learn words in context.",
+      "translation": "Подекуди людей заохочують вчити слова в контексті."
+    },
+    {
+      "example": "In our group, time is set aside to learn words in context.",
+      "translation": "У нашій групі виділяють час на те, щоб вчити слова в контексті."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to practise with a native speaker before that day.",
+      "translation": "До того дня я ніколи не пробував практикуватися з носієм мови."
+    },
+    {
+      "example": "By then, we’d already decided to practise with a friend.",
+      "translation": "На той час ми вже вирішили практикуватися з другом."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to follow a podcast in English.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко розуміти подкаст англійською."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to practise with a native speaker.",
+      "translation": "Я знаю людину, якій вдалося практикуватися з носієм мови."
+    },
+    {
+      "example": "The person who taught me to follow a conversation was incredibly patient.",
+      "translation": "Людина, яка навчила мене стежити за розмовою, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to learn words in context.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння вчити слова в контексті."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "She switched to Italian halfway through lunch, which took me by surprise.",
+      "translation": "За обідом вона перейшла на італійську, що мене здивувало."
+    },
+    {
+      "example": "She translated the menu for us, which I still remember clearly.",
+      "translation": "Вона переклала нам меню, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to speak without translating, which was new to me.",
+      "translation": "Мені випала нагода говорити без перекладу, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to follow a conversation.",
+      "translation": "Я надто хвилювався, щоб запитати, як стежити за розмовою."
+    },
+    {
+      "example": "We were lucky enough to practise with a native speaker.",
+      "translation": "Нам пощастило практикуватися з носієм мови."
+    },
+    {
+      "example": "Some people are too busy to listen to different accents regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно слухати різні акценти."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to practise with a native speaker.",
+      "translation": "Якби я мав більше часу, то спробував би практикуватися з носієм мови."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to follow a podcast in English.",
+      "translation": "Я почувався б упевненіше, якби знав, як розуміти подкаст англійською."
+    },
+    {
+      "example": "If someone had offered to show me how to learn words in context, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як вчити слова в контексті, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to follow a conversation earlier.",
+      "translation": "Шкода, що я раніше не навчився стежити за розмовою."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to speak without translating.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою говорити без перекладу."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to listen to different accents.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб слухати різні акценти."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment she switched to Italian halfway through lunch.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли за обідом вона перейшла на італійську."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to practise with a native speaker.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося практикуватися з носієм мови."
+    },
+    {
+      "example": "Even though it takes effort to follow a podcast in English, I think it’s worth it.",
+      "translation": "Хоча для того, щоб розуміти подкаст англійською, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to practise with a friend.",
+      "translation": "Друг заохотив мене практикуватися з другом."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to learn words in context.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися вчити слова в контексті."
+    },
+    {
+      "example": "I’d encourage others to learn how to follow a conversation.",
+      "translation": "Я б заохотив інших навчитися стежити за розмовою."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that regular practice matters more than a perfect accent.",
+      "translation": "Мені здається, що регулярна практика важливіша за ідеальну вимову."
+    },
+    {
+      "example": "From what I’ve seen, it appears that adults can learn languages too.",
+      "translation": "З того, що я бачив, здається, що дорослі теж можуть вивчати мови."
+    },
+    {
+      "example": "It seems that more people are starting to listen to different accents.",
+      "translation": "Схоже, дедалі більше людей починають слухати різні акценти."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you listen to different accents, the easier it gets to follow a conversation.",
+      "translation": "Що частіше вдається слухати різні акценти, то легше стежити за розмовою."
+    },
+    {
+      "example": "The more time I spend learning to follow a podcast in English, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися розуміти подкаст англійською, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to follow a podcast in English, the more independent they become.",
+      "translation": "Що раніше люди навчаються розуміти подкаст англійською, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me practise with a native speaker.",
+      "translation": "Я міг би попросити когось допомогти мені практикуватися з носієм мови."
+    },
+    {
+      "example": "With more practice, I might have learnt to follow a conversation sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б стежити за розмовою."
+    },
+    {
+      "example": "We could have given people more time to learn words in context.",
+      "translation": "Ми могли б дати людям більше часу, щоб вчити слова в контексті."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to practise with a native speaker unless I felt ready.",
+      "translation": "Я б не пробував практикуватися з носієм мови, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to follow a conversation unless you know the basics.",
+      "translation": "Важко стежити за розмовою, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to listen to different accents regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно слухати різні акценти."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to follow a conversation, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб стежити за розмовою, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to practise with a native speaker straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу практикуватися з носієм мови, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to follow a podcast in English by watching, whereas others need practice.",
+      "translation": "Дехто вчиться розуміти подкаст англійською зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to learn words in context, but my plans changed.",
+      "translation": "Я збирався вчити слова в контексті, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to practise with a friend, but we ran out of time.",
+      "translation": "Ми збиралися практикуватися з другом, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to learn words in context, but someone beat me to it.",
+      "translation": "Я збирався запитати, як вчити слова в контексті, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to follow a conversation, I’d still need help today.",
+      "translation": "Якби я не навчився стежити за розмовою, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to learn words in context.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як вчити слова в контексті."
+    },
+    {
+      "example": "If we’d spent more time learning to follow a podcast in English, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися розуміти подкаст англійською, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to practise with a native speaker.",
+      "translation": "Пам’ятаю, що мені дали можливість практикуватися з носієм мови."
+    },
+    {
+      "example": "I don’t recall having been taught how to follow a podcast in English.",
+      "translation": "Не пригадую, щоб мене вчили розуміти подкаст англійською."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to practise with a friend.",
+      "translation": "Я вдячний за те, що мав можливість практикуватися з другом."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to practise with a native speaker.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість практикуватися з носієм мови."
+    },
+    {
+      "example": "People shouldn’t be expected to follow a conversation without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть стежити за розмовою без допомоги."
+    },
+    {
+      "example": "People could be shown how to learn words in context instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як вчити слова в контексті, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that she switched to Italian halfway through lunch.",
+      "translation": "Мене здивувало саме те, що за обідом вона перейшла на італійську."
+    },
+    {
+      "example": "What I remember most clearly is that she translated the menu for us.",
+      "translation": "Найчіткіше я пам’ятаю те, що вона переклала нам меню."
+    },
+    {
+      "example": "What worries me is how difficult it can be to follow a podcast in English.",
+      "translation": "Мене турбує те, наскільки важко буває розуміти подкаст англійською."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to follow a conversation, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було стежити за розмовою, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to listen to different accents.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб слухати різні акценти."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to learn words in context.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб вчити слова в контексті."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to practise with a native speaker.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість практикуватися з носієм мови."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to follow a podcast in English.",
+      "translation": "Лише згодом я зрозумів, чому було так складно розуміти подкаст англійською."
+    },
+    {
+      "example": "Only later did it occur to me that regular practice matters more than a perfect accent.",
+      "translation": "Лише згодом мені спало на думку, що регулярна практика важливіша за ідеальну вимову."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to practise with a friend.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб практикуватися з другом."
+    },
+    {
+      "example": "Had someone shown me how to follow a conversation, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як стежити за розмовою, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to practise with a native speaker, we’d have taken it.",
+      "translation": "Якби нам дали нагоду практикуватися з носієм мови, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say regular practice matters more than a perfect accent.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що регулярна практика важливіша за ідеальну вимову."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to follow a conversation at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися стежити за розмовою у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say adults can learn languages too.",
+      "translation": "Якби довелося відповісти, я б сказав, що дорослі теж можуть вивчати мови."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to practise with a native speaker, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу практикуватися з носієм мови, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy listening to different accents, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається слухати різні акценти, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to practise with a friend, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу практикуватися з другом, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to follow a conversation.",
+      "translation": "Вражає, як швидко люди можуть навчитися стежити за розмовою."
+    },
+    {
+      "example": "It became clear to me that adults can learn languages too.",
+      "translation": "Мені стало зрозуміло, що дорослі теж можуть вивчати мови."
+    },
+    {
+      "example": "It’s clear from my experience that regular practice matters more than a perfect accent.",
+      "translation": "З мого досвіду очевидно, що регулярна практика важливіша за ідеальну вимову."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when she switched to Italian halfway through lunch that I understood what was happening.",
+      "translation": "Лише коли за обідом вона перейшла на італійську, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to practise with a native speaker.",
+      "translation": "Саме того дня я вперше отримав нагоду практикуватися з носієм мови."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to learn words in context.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було вчити слова в контексті."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to follow a conversation.",
+      "translation": "Схоже, я недооцінив, наскільки важко стежити за розмовою."
+    },
+    {
+      "example": "More people appear to have started listening to different accents lately.",
+      "translation": "Здається, останнім часом більше людей почали слухати різні акценти."
+    },
+    {
+      "example": "We seem to have missed an opportunity to practise with a friend.",
+      "translation": "Схоже, ми пропустили нагоду практикуватися з другом."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to follow a podcast in English.",
+      "translation": "Мені треба було лише запитати когось, як розуміти подкаст англійською."
+    },
+    {
+      "example": "All we had to do was find out whether we could practise with a native speaker.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми практикуватися з носієм мови."
+    },
+    {
+      "example": "All they had to do was give us a chance to learn words in context.",
+      "translation": "Їм треба було лише дати нам можливість вчити слова в контексті."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to follow a conversation myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував стежити за розмовою, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that she translated the menu for us.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що вона переклала нам меню."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to learn words in context.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо вчити слова в контексті."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether new words are still learnt in context.",
+      "translation": "Не можу сказати напевно, чи нові слова досі вивчають у контексті."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to speak without translating sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати говорити без перекладу."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to listen to different accents regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно слухати різні акценти."
+    }
+  ]
+}

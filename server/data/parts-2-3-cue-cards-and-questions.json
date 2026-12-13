@@ -1,0 +1,1843 @@
+[
+  {
+    "id": "card-01",
+    "page": 21,
+    "title": "Describe a person who is good at learning and speaking new languages",
+    "prompts": [
+      "How you got to know him/her",
+      "How he/she learns a new language",
+      "What languages he/she can speak",
+      "And explain how you feel about him/her"
+    ],
+    "part3": [
+      "Are there many people who can speak foreign languages in your country?",
+      "Does speaking other languages help at work?",
+      "Do people learn any languages other than English?",
+      "Why is it easier for children to learn new things than for adults?",
+      "How do people learn new things?",
+      "What is the most important thing for learning a language well?"
+    ],
+    "vocabularyKey": "parts-2-3/card-01-language-learner"
+  },
+  {
+    "id": "card-02",
+    "page": 21,
+    "title": "Describe a person who is good at making things by hand",
+    "prompts": [
+      "Who this person is",
+      "What he/she makes",
+      "What materials or technologies he/she uses",
+      "And why you think this person is good at making things by hand"
+    ],
+    "part3": [
+      "Do children enjoy doing arts and crafts?",
+      "Is creativity an innate trait, or can it be cultivated over time?",
+      "Should all children take art classes?",
+      "What impact does artistic and cultural development have on society?"
+    ],
+    "vocabularyKey": "parts-2-3/card-02-handmade-crafts"
+  },
+  {
+    "id": "card-03",
+    "page": 22,
+    "title": "Describe a person you know who has chosen a career in the medical field (e.g., a doctor or a nurse)",
+    "prompts": [
+      "Who he/she is",
+      "What he/she does",
+      "Why he/she chose this career",
+      "Explain how you feel about him/her"
+    ],
+    "part3": [
+      "Do you think doctors and nurses are very important?",
+      "Who plays a more important role, doctors or nurses?",
+      "Do you think that doctors and nurses are not paid enough?",
+      "Do you think it is necessary to learn first aid skills?"
+    ],
+    "vocabularyKey": "parts-2-3/card-03-medical-career"
+  },
+  {
+    "id": "card-04",
+    "page": 22,
+    "title": "Describe a happy person you know",
+    "prompts": [
+      "Who this person is",
+      "What traits or qualities this person has",
+      "Why you think this person is so happy",
+      "And explain how you feel about this person"
+    ],
+    "part3": [
+      "Do you talk about this person often?",
+      "What do you think makes a person truly happy in life?",
+      "Do you think money is necessary for happiness?",
+      "Is happiness more important than career success?",
+      "How can a person’s mood affect the people around them?"
+    ],
+    "vocabularyKey": "parts-2-3/card-04-happy-person"
+  },
+  {
+    "id": "card-05",
+    "page": 22,
+    "title": "Describe a person who learns history and loves history",
+    "prompts": [
+      "Who this person is",
+      "How he/she learns history",
+      "Why he/she loves history",
+      "And explain how you feel about him/her"
+    ],
+    "part3": [
+      "Should children start learning history from a young age?",
+      "At what age should children start learning history?",
+      "Who can teach children about history before they go to school?",
+      "Do you think it is important to learn how people lived in the past?",
+      "Should people learn ancient history before learning modern history?"
+    ],
+    "vocabularyKey": "parts-2-3/card-05-history-enthusiast"
+  },
+  {
+    "id": "card-06",
+    "page": 23,
+    "title": "Describe a person who loves to grow plants (e.g. vegetables, flowers) at home or in the garden",
+    "prompts": [
+      "Who this person is",
+      "What plants he/she grows",
+      "And explain why he/she loves growing plants"
+    ],
+    "part3": [
+      "What are the advantages of growing vegetables or flowers at home?",
+      "Do many people grow vegetables or flowers at home in your country?",
+      "Is it easy to grow plants at home?",
+      "Why do some people like to grow plants?",
+      "Why do some people prefer to grow their own fruits and vegetables instead of buying them from the market?",
+      "Do you think students should learn to grow plants?"
+    ],
+    "vocabularyKey": "parts-2-3/card-06-home-gardener"
+  },
+  {
+    "id": "card-07",
+    "page": 23,
+    "title": "Describe a person you know who really likes taking photos",
+    "prompts": [
+      "Who he or she is",
+      "When and where does he or she take photos",
+      "Why you think he or she likes taking photos",
+      "And explain how you feel about him or her"
+    ],
+    "part3": [
+      "What kinds of photos do people usually enjoy taking?",
+      "Do you think it is acceptable to take photos anywhere?",
+      "Some people don’t mind including strangers in their photos. What’s your view on this?",
+      "Why do some people enjoy taking photos while others rarely do?",
+      "Why do so many people choose to share their photos on social media?"
+    ],
+    "vocabularyKey": "parts-2-3/card-07-photography-enthusiast"
+  },
+  {
+    "id": "card-08",
+    "page": 24,
+    "title": "Describe a friend from your childhood",
+    "prompts": [
+      "Who he/she is",
+      "Where and how you met each other",
+      "What you often did together",
+      "And explain what made you like him/her"
+    ],
+    "part3": [
+      "Do you still keep in touch with your friends from childhood? Why or why not?",
+      "How important is childhood friendship to children?",
+      "What do you think of communicating via social media?",
+      "Do you think online communication through social media will replace face-to-face communication?",
+      "What’s the difference between having younger friends and older friends?",
+      "Has technology changed people’s friendships? How?"
+    ],
+    "vocabularyKey": "parts-2-3/card-08-childhood-friend"
+  },
+  {
+    "id": "card-09",
+    "page": 24,
+    "title": "Describe a person who taught you a new skill",
+    "prompts": [
+      "Who this person was",
+      "What the skill was",
+      "How you learned it",
+      "And explain how you felt about this person"
+    ],
+    "part3": [
+      "Why should children learn new skills?",
+      "Where can children learn new skills?",
+      "How can parents and teachers teach children new skills?",
+      "How do adults learn a new skill?",
+      "What are the differences between learning from a teacher and learning by oneself?",
+      "Why is self-discipline important when learning a new skill?"
+    ],
+    "vocabularyKey": "parts-2-3/card-09-skill-mentor"
+  },
+  {
+    "id": "card-10",
+    "page": 25,
+    "title": "Describe a person you know who did something difficult and was successful",
+    "prompts": [
+      "Who this person is",
+      "What difficult thing this person did",
+      "Why this person was successful",
+      "And explain how you feel about this person"
+    ],
+    "part3": [
+      "Is it difficult to do business today?",
+      "How can companies help protect the environment?",
+      "Does money equal success?",
+      "In which sectors are companies more likely to succeed in your country?",
+      "Is it easy to start up a company?",
+      "Other than making money, what is more important for a company?"
+    ],
+    "vocabularyKey": "parts-2-3/card-10-difficult-achievement"
+  },
+  {
+    "id": "card-11",
+    "page": 25,
+    "title": "Describe a person you know who has a successful business",
+    "prompts": [
+      "Who this person is",
+      "How you got to know him/her",
+      "Why and how he/she started the business",
+      "What business he/she does",
+      "And explain why you think the business is successful"
+    ],
+    "part3": [
+      "Why do some people start their own business?",
+      "Should governments provide financial support to start-ups?",
+      "Do most people prefer shopping at big stores or small stores?",
+      "What makes a business successful?",
+      "What makes a business fail?",
+      "Is it easy to set up a new business in your country?"
+    ],
+    "vocabularyKey": "parts-2-3/card-11-successful-business-owner"
+  },
+  {
+    "id": "card-12",
+    "page": 26,
+    "title": "Describe a person you only met once recently and want to know more about",
+    "prompts": [
+      "Who this person is",
+      "When you met him or her",
+      "Why you want to know more about him or her",
+      "And explain how you feel about him or her"
+    ],
+    "part3": [
+      "What can we do to leave a good impression on people we meet for the first time?",
+      "What should we not talk about when meeting someone for the first time?",
+      "How do people make friends in your country?",
+      "On what occasions do people like to make friends?",
+      "Is it important to have the same hobbies and interests when making friends?",
+      "What qualities make true friends?"
+    ],
+    "vocabularyKey": "parts-2-3/card-12-recent-acquaintance"
+  },
+  {
+    "id": "card-13",
+    "page": 26,
+    "title": "Describe a popular person",
+    "prompts": [
+      "Who this person is",
+      "What kind of person he or she is",
+      "When you see him/her normally",
+      "And explain why you think this person is popular"
+    ],
+    "part3": [
+      "Why do people want to be popular?",
+      "Is it easier to become popular nowadays?",
+      "What are the qualities of being a good teacher?",
+      "Do you think good teachers are always popular among students?",
+      "Is it important for a teacher to be popular?",
+      "Why are some students popular in school?"
+    ],
+    "vocabularyKey": "parts-2-3/card-13-popular-person"
+  },
+  {
+    "id": "card-14",
+    "page": 27,
+    "title": "Describe someone older than you whom you admire",
+    "prompts": [
+      "who this person is",
+      "what he or she does",
+      "what he or she is like",
+      "and explain why you admire this person so much"
+    ],
+    "part3": [
+      "What can young people learn from older generations?",
+      "What can older people learn from younger people?",
+      "Do you think there is a big generation gap between young and older adults nowadays?",
+      "What role do older adults play in a traditional family?",
+      "How has the status or role of older adults changed compared to the past?"
+    ],
+    "vocabularyKey": "parts-2-3/card-14-admired-older-person"
+  },
+  {
+    "id": "card-15",
+    "page": 27,
+    "title": "Describe a person who works in a successful company",
+    "prompts": [
+      "who he or she is",
+      "what he or she does in the company",
+      "what business the company does",
+      "and explain why you think it is a successful company"
+    ],
+    "part3": [
+      "Do you think governments should provide financial support to companies?",
+      "Do you think companies should donate money to help society?",
+      "Do you think customer satisfaction is important for a company?",
+      "Why do people want to work for successful companies?"
+    ],
+    "vocabularyKey": "parts-2-3/card-15-successful-company-employee"
+  },
+  {
+    "id": "card-16",
+    "page": 28,
+    "title": "Describe a person you know who has healthy habits and a regular daily routine",
+    "prompts": [
+      "who this person is and how you know them",
+      "what healthy habits and routines they have",
+      "how long they have maintained these habits",
+      "And explain how this person’s lifestyle has influenced you or others"
+    ],
+    "part3": [
+      "Do you think people in your country generally have healthy lifestyles?",
+      "What are the most important healthy habits for young people to develop?",
+      "What can people do to become fitter and healthier?",
+      "Do you think young people now are fitter and healthier than young people in the past?",
+      "Why do people often find it hard to improve their health and fitness?"
+    ],
+    "vocabularyKey": "parts-2-3/card-16-healthy-routine"
+  },
+  {
+    "id": "card-17",
+    "page": 28,
+    "title": "Describe a person you know who is very organized",
+    "prompts": [
+      "Who this person is",
+      "What this person usually does to stay organized",
+      "In what situations you have noticed this quality",
+      "And explain why you think being organized is important to him/her"
+    ],
+    "part3": [
+      "Why is it important for people to be organized?",
+      "Do you think children should learn to be organized from a young age?",
+      "Are organized people more likely to be successful at work or in their studies?",
+      "What can people do to become more organized?",
+      "Should parents teach their children to be organized?",
+      "Do you think it is important for managers to be well organized?"
+    ],
+    "vocabularyKey": "parts-2-3/card-17-organised-person"
+  },
+  {
+    "id": "card-18",
+    "page": 29,
+    "title": "Describe a famous person in your local area",
+    "prompts": [
+      "Who this person is",
+      "What he/she has done",
+      "Why he/she is popular",
+      "And explain how you feel about this person"
+    ],
+    "part3": [
+      "Is it always good to be a popular student at school?",
+      "Why are some students popular?",
+      "Why do people want to be popular?",
+      "Is it easier to become popular nowadays?",
+      "What are the qualities of being a good teacher?",
+      "Do you think good teachers are always popular among students?"
+    ],
+    "vocabularyKey": "parts-2-3/card-18-local-celebrity"
+  },
+  {
+    "id": "card-19",
+    "page": 29,
+    "title": "Describe a person you know who did something to improve his or her health and fitness",
+    "prompts": [
+      "How you know this person",
+      "What this person did to improve his/her health and fitness",
+      "Why this person did this",
+      "And explain how successful this person was in improving his/her health and fitness"
+    ],
+    "part3": [
+      "What can people do to become fitter and healthier?",
+      "Do you think young people now are fitter and healthier than young people in the past?",
+      "Why do people often find it hard to improve their health and fitness?",
+      "How can stress affect physical and mental health?",
+      "Why is it important to stay physically and mentally active throughout life?",
+      "Do you think having social connections contributes to a person’s physical and mental wellbeing?"
+    ],
+    "vocabularyKey": "parts-2-3/card-19-improved-fitness"
+  },
+  {
+    "id": "card-20",
+    "page": 30,
+    "title": "Describe a successful sportsperson you admire",
+    "prompts": [
+      "Who he/she is",
+      "What you know about him/her",
+      "What he/she is like in real life",
+      "What achievement he/she has made",
+      "And explain why you admire him/her"
+    ],
+    "part3": [
+      "Should students have physical education and do sports at school?",
+      "What qualities should an athlete have?",
+      "Is talent important in sports?",
+      "Is it easy to identify children’s talents?",
+      "What is the most popular sport in your country?",
+      "Why are there so few top athletes?"
+    ],
+    "vocabularyKey": "parts-2-3/card-20-admired-athlete"
+  },
+  {
+    "id": "card-21",
+    "page": 30,
+    "title": "Describe a person who met difficulties but succeeded",
+    "prompts": [
+      "Who this person is",
+      "What difficulties he met",
+      "How he overcame the difficulties",
+      "And explain how you feel about him"
+    ],
+    "part3": [
+      "In your country, what industry is it easier to be successful in?",
+      "What’s the difference between ordinary people and successful people?",
+      "What are the factors leading to people’s success?"
+    ],
+    "vocabularyKey": "parts-2-3/card-21-overcoming-difficulties"
+  },
+  {
+    "id": "card-22",
+    "page": 30,
+    "title": "Describe a person who solved a problem in a smart way",
+    "prompts": [
+      "Who the person is",
+      "What the problem was",
+      "How they solved it",
+      "And explain why you thought the solution was smart"
+    ],
+    "part3": [
+      "Are people born intelligent, or do they become intelligent through experience?",
+      "How do children develop problem-solving skills at school?",
+      "Why are some people good at many things while others excel at just one?",
+      "Why does modern society need a range of different talents?"
+    ],
+    "vocabularyKey": "parts-2-3/card-22-creative-problem-solver"
+  },
+  {
+    "id": "card-23",
+    "page": 31,
+    "title": "Describe a person whose health and fitness you have helped to improve",
+    "prompts": [
+      "Who this person was",
+      "Why you helped him/her",
+      "How you helped him/her",
+      "And explain whether it was easy or difficult"
+    ],
+    "part3": [
+      "Which group pays more attention to health, young people or old people?",
+      "What effect does stress have on health?",
+      "What can people do to become fitter and healthier?",
+      "Do you think young people now are fitter and healthier than young people in the past?",
+      "Why do people often find it hard to improve their health and fitness?",
+      "How can stress affect physical and mental health?"
+    ],
+    "vocabularyKey": "parts-2-3/card-23-helping-someone-get-fit"
+  },
+  {
+    "id": "card-24",
+    "page": 31,
+    "title": "Describe a sportsperson you know about who did very well at an event",
+    "prompts": [
+      "Who the sportsperson was",
+      "What the sports event was",
+      "Why this sportsperson did so well",
+      "And explain how you felt when this sportsperson did very well"
+    ],
+    "part3": [
+      "What sports are popular with young people in your country?",
+      "Do you think most young people enjoy taking part in sports competitions?",
+      "How important is it for children to try different sports?",
+      "What skills and qualities do people need to be good at sport?",
+      "Why is it difficult to become a top professional sportsperson today?",
+      "How is technology becoming more important in sport?"
+    ],
+    "vocabularyKey": "parts-2-3/card-24-sports-performance"
+  },
+  {
+    "id": "card-25",
+    "page": 32,
+    "title": "Describe a person who often helps others",
+    "prompts": [
+      "who this person is",
+      "how often he or she helps others",
+      "how/why he or she helps others",
+      "and explain how you feel about this person"
+    ],
+    "part3": [
+      "What can children do to help their parents?",
+      "Should children help their parents with household chores?",
+      "What kind of help do people need when looking for a new job?",
+      "Who should people ask for help, colleagues or family members?"
+    ],
+    "vocabularyKey": "parts-2-3/card-25-helpful-person"
+  },
+  {
+    "id": "card-26",
+    "page": 32,
+    "title": "Describe a boring place",
+    "prompts": [
+      "Where it is",
+      "Who you went there with",
+      "What you did there",
+      "And explain why you think it is a boring place"
+    ],
+    "part3": [
+      "Why do most children think education is boring?",
+      "Why aren’t young people willing to listen to the experiences of older people?",
+      "What can people do when they feel bored?",
+      "Why are some teachers’ classes boring? Are there any solutions?",
+      "Why do some young people feel bored when talking with old people?",
+      "Do most people think news about celebrities is boring?"
+    ],
+    "vocabularyKey": "parts-2-3/card-26-boring-place"
+  },
+  {
+    "id": "card-27",
+    "page": 33,
+    "title": "Describe a noisy place you have been to",
+    "prompts": [
+      "Where it is",
+      "When you went there",
+      "What you did there",
+      "And explain why you feel it’s a noisy place"
+    ],
+    "part3": [
+      "Do you think it is good for children to make noise?",
+      "Should children not be allowed to make noise under any circumstances?",
+      "What kinds of noises are there in our life?",
+      "Which area is exposed to noise more, the city or the countryside?",
+      "How would people usually respond to noises in your country?",
+      "How can people consider others’ feelings when chatting in public?"
+    ],
+    "vocabularyKey": "parts-2-3/card-27-noisy-place"
+  },
+  {
+    "id": "card-28",
+    "page": 33,
+    "title": "Describe a place you would like to visit in your free time",
+    "prompts": [
+      "where it is",
+      "what you will do there",
+      "how long you will stay there",
+      "and explain why you would like to visit it"
+    ],
+    "part3": [
+      "Why do people enjoy visiting new places?",
+      "Do young people and old people like visiting the same kinds of places?",
+      "What are the benefits of traveling with family?",
+      "Do you think tourism will become more popular in the future?"
+    ],
+    "vocabularyKey": "parts-2-3/card-28-leisure-destination"
+  },
+  {
+    "id": "card-29",
+    "page": 34,
+    "title": "Describe a tall building you like or dislike",
+    "prompts": [
+      "What it is used for",
+      "Where it is",
+      "What it looks like",
+      "And explain why you like/dislike it"
+    ],
+    "part3": [
+      "Are there many tall buildings in your country?",
+      "What are the differences between those tall buildings in your country?",
+      "Why are different places laid out and designed differently?",
+      "What are the advantages of living in tall buildings?",
+      "Why do some people like to remodel and decorate their homes themselves?",
+      "What kind of interior design style do most people like?"
+    ],
+    "vocabularyKey": "parts-2-3/card-29-tall-building"
+  },
+  {
+    "id": "card-30",
+    "page": 34,
+    "title": "Describe a city you have been to and would like to visit again",
+    "prompts": [
+      "When you visited it",
+      "What you did there",
+      "What it was like",
+      "And explain why you would like to visit it again"
+    ],
+    "part3": [
+      "What’s the difference between the city and the countryside?",
+      "Some people say large cities are suitable for old people. What do you think?",
+      "Do you think it is possible that all of the population move to cities?",
+      "Do you think people in the countryside are friendlier than people in the city?",
+      "Are there any changes in your city?",
+      "What should the government do to improve citizens’ safety?"
+    ],
+    "vocabularyKey": "parts-2-3/card-30-city-to-revisit"
+  },
+  {
+    "id": "card-31",
+    "page": 35,
+    "title": "Describe a public building you enjoy visiting",
+    "prompts": [
+      "Where it is",
+      "How you knew it",
+      "What it looks like",
+      "And explain why you enjoy visiting it"
+    ],
+    "part3": [
+      "Why do people visit historic buildings?",
+      "Should modern buildings replace traditional buildings?",
+      "Is it better to live in an apartment than in a house?",
+      "Is it important to protect historic buildings? Why?",
+      "Why is it hard to protect historic buildings?",
+      "Why do some people prefer to live in the countryside?"
+    ],
+    "vocabularyKey": "parts-2-3/card-31-public-building"
+  },
+  {
+    "id": "card-32",
+    "page": 35,
+    "title": "Describe a place you have travelled to that you would like to recommend to others",
+    "prompts": [
+      "What it is",
+      "Where it is",
+      "What you saw and did there",
+      "And explain why you would like to recommend it to others"
+    ],
+    "part3": [
+      "Where do people in your country often go for holidays?",
+      "What is the ideal length for a holiday?",
+      "How do people usually plan holidays?",
+      "Is it important to plan a holiday ahead?",
+      "Why do many countries try to attract people to visit?",
+      "How do people decide when to travel?"
+    ],
+    "vocabularyKey": "parts-2-3/card-32-recommended-destination"
+  },
+  {
+    "id": "card-33",
+    "page": 36,
+    "title": "Describe a home that you like to visit but do not want to live in",
+    "prompts": [
+      "Where it is",
+      "What it is like",
+      "Why you like to visit it",
+      "And explain why you would not like to live there"
+    ],
+    "part3": [
+      "Do people in your country like to visit others’ homes?",
+      "What kind of place do people in your country like to live in?",
+      "What’s the difference between homes in cities and those in the countryside?",
+      "What kind of gifts do people usually bring when they visit others?",
+      "How often do you visit your relatives or friends?"
+    ],
+    "vocabularyKey": "parts-2-3/card-33-home-to-visit"
+  },
+  {
+    "id": "card-34",
+    "page": 36,
+    "title": "Describe a crowded place that you have visited",
+    "prompts": [
+      "Where it was",
+      "When you went there",
+      "Who you went there with",
+      "What you did there",
+      "And how you felt about the experience"
+    ],
+    "part3": [
+      "Which cities in your country are particularly overcrowded?",
+      "Do you think cities will have more or less green space in the future?",
+      "Do you think people will use bicycles more or less in cities in the future?",
+      "Why do people go to crowded places?",
+      "Do you think there are some people who enjoy crowded places?",
+      "Do you think it is a good trend to have more big cities?"
+    ],
+    "vocabularyKey": "parts-2-3/card-34-crowded-place"
+  },
+  {
+    "id": "card-35",
+    "page": 37,
+    "title": "Describe a natural place in your city that you enjoy visiting",
+    "prompts": [
+      "Where it is",
+      "What it is like",
+      "How often you go there",
+      "Who you often go there with",
+      "And explain why you enjoy visiting there"
+    ],
+    "part3": [
+      "Do you think there should be many natural places in cities?",
+      "Do you think staying in a natural place would help change people’s mood?",
+      "Which is more important, protecting the environment or developing the economy?",
+      "What kind of people do you think enjoy being in nature?",
+      "Do you think people should spend more time in nature?",
+      "What can governments do to encourage people to spend more time in nature?"
+    ],
+    "vocabularyKey": "parts-2-3/card-35-urban-nature"
+  },
+  {
+    "id": "card-36",
+    "page": 37,
+    "title": "Describe a short trip you often take but do not like",
+    "prompts": [
+      "Where you go",
+      "When you go there",
+      "Why you go there",
+      "And explain why you do not like the trip"
+    ],
+    "part3": [
+      "Which is better for knowing more about a country? Travelling or reading books about it?",
+      "How much time do you think people should spend on a trip abroad?",
+      "Who prefers travelling abroad? The young or the old?",
+      "Do people in your country like travelling abroad?",
+      "What are the benefits of travelling abroad?",
+      "What problems does it cause for transportation when everyone commutes at the same time?"
+    ],
+    "vocabularyKey": "parts-2-3/card-36-unpleasant-short-trip"
+  },
+  {
+    "id": "card-37",
+    "page": 38,
+    "title": "Describe a natural place (e.g. a park or mountains)",
+    "prompts": [
+      "Where this place is",
+      "How you knew this place",
+      "What it is like",
+      "And explain why you like to visit it"
+    ],
+    "part3": [
+      "What kind of people like to visit natural places?",
+      "What are the differences between a natural place and a city?",
+      "Do you think that going to the park is the only way to get close to nature?",
+      "What can people gain from going to natural places?",
+      "Are there any wild animals in the city?",
+      "Do you think it is a good idea to let animals stay in local parks for people to see?"
+    ],
+    "vocabularyKey": "parts-2-3/card-37-natural-landscape"
+  },
+  {
+    "id": "card-38",
+    "page": 38,
+    "title": "Describe an important river/lake in your country",
+    "prompts": [
+      "Where it is located",
+      "How big/long it is",
+      "What it looks like",
+      "And explain why it is important"
+    ],
+    "part3": [
+      "Are rivers and lakes important to a country?",
+      "What are the popular water sports in your country?",
+      "Are rivers and lakes good for transport? Why?",
+      "How do rivers and lakes affect local tourism?",
+      "Do you think rivers and lakes attract tourists?",
+      "How can rivers and lakes benefit local people?"
+    ],
+    "vocabularyKey": "parts-2-3/card-38-river-or-lake"
+  },
+  {
+    "id": "card-39",
+    "page": 38,
+    "title": "Describe a quiet place you like to go",
+    "prompts": [
+      "where it is",
+      "how you knew it",
+      "how often you go there",
+      "what you do there",
+      "and explain how you feel about the place"
+    ],
+    "part3": [
+      "Is it easy to find quiet places in your country? Why?",
+      "Why do old people prefer to live in quiet places?",
+      "Why is more noise made at home now than in the past?",
+      "What can cities do to protect quiet public spaces?"
+    ],
+    "vocabularyKey": "parts-2-3/card-39-quiet-place"
+  },
+  {
+    "id": "card-40",
+    "page": 39,
+    "title": "Describe somewhere near a natural place that you have been to",
+    "prompts": [
+      "Where this place is",
+      "Who you went there with",
+      "Why you went there",
+      "And explain how you feel about the place"
+    ],
+    "part3": [
+      "Are there any natural attractions that are great to visit?",
+      "Do you think it is necessary to include natural spaces in a city?",
+      "Do you think people who live in natural places are more likely to protect them?",
+      "Do you think people who live in natural places are more likely to protect it?"
+    ],
+    "vocabularyKey": "parts-2-3/card-40-stay-near-nature"
+  },
+  {
+    "id": "card-41",
+    "page": 39,
+    "title": "Describe your favourite city or a city you have visited that you like very much",
+    "prompts": [
+      "What is its name, and where is it?",
+      "When you visit it?",
+      "Why did you like it?",
+      "And the major attractions in this city are"
+    ],
+    "part3": [
+      "In your opinion, what makes a city a good one to live in?",
+      "What are the advantages of living in a city?",
+      "What are the negative aspects of crowded cities?",
+      "How can governments improve living standards in crowded cities?"
+    ],
+    "vocabularyKey": "parts-2-3/card-41-favourite-city"
+  },
+  {
+    "id": "card-42",
+    "page": 40,
+    "title": "Describe a gift you would like to buy for your friend",
+    "prompts": [
+      "How you knew your friend",
+      "How long you have known him/her",
+      "How you would choose a gift for him/her",
+      "And explain why you would choose that gift for him/her"
+    ],
+    "part3": [
+      "When do people normally send gifts to others?",
+      "Is it hard to choose a gift?",
+      "Will people feel happy when receiving an expensive gift?",
+      "Which do people give on traditional festivals, red envelopes or other kinds of gifts?",
+      "What do people usually consider when buying gifts?",
+      "Are there any unlucky things that people should not buy as gifts in your country?"
+    ],
+    "vocabularyKey": "parts-2-3/card-42-gift-for-a-friend"
+  },
+  {
+    "id": "card-43",
+    "page": 40,
+    "title": "Describe a way/change that helps you save a lot of time",
+    "prompts": [
+      "What it is",
+      "How you implement it",
+      "How difficult it is",
+      "And explain how you feel about the way/change"
+    ],
+    "part3": [
+      "Is it necessary for children to learn time management?",
+      "What can schools do to help students learn time management?",
+      "What can people do to save time?",
+      "Does technology help people save time? How and why?",
+      "Do you think parents should be responsible for teaching children to save time?",
+      "Do people who can manage time well become successful more easily?"
+    ],
+    "vocabularyKey": "parts-2-3/card-43-time-saving-change"
+  },
+  {
+    "id": "card-44",
+    "page": 41,
+    "title": "Describe something that was broken in your home and then repaired",
+    "prompts": [
+      "what it is",
+      "how it was broken",
+      "how you got it repaired",
+      "and explain how you felt about it"
+    ],
+    "part3": [
+      "Do IT-related jobs receive more value in society?",
+      "Is product quality worse than before?",
+      "What kinds of things do people like to repair by themselves?",
+      "Why do people prefer to have their mobile phones repaired at specialized stores?"
+    ],
+    "vocabularyKey": "parts-2-3/card-44-household-repair"
+  },
+  {
+    "id": "card-45",
+    "page": 41,
+    "title": "Describe a food that people eat on special occasions",
+    "prompts": [
+      "What it is",
+      "What the special event/occasion is",
+      "How it is cooked/made",
+      "And explain why people eat it on that special occasion/event"
+    ],
+    "part3": [
+      "Why are there special foods on special occasions or events?",
+      "What are the differences between everyday food and festival food?",
+      "Are there any differences between the food people eat today and the food people ate in the past?",
+      "Do people today prefer eating at home or in a restaurant?",
+      "What is special about the way this food is made?",
+      "What kinds of food are popular in your country?"
+    ],
+    "vocabularyKey": "parts-2-3/card-45-special-occasion-food"
+  },
+  {
+    "id": "card-46",
+    "page": 42,
+    "title": "Describe a time when you saved money to buy something special",
+    "prompts": [
+      "What the special thing was",
+      "Why you wanted to buy it",
+      "How you saved money for it",
+      "And explain how you felt after buying it"
+    ],
+    "part3": [
+      "Should schools teach children how to manage money from a young age?",
+      "Should parents teach their children to spend money freely or to save money?",
+      "Do you think it is easier to teach teenagers how to manage money when they are around 16 or 17 years old?",
+      "Is it easier to spend money or save money?",
+      "What kind of things do people usually save money for?",
+      "Should people spend time on charity, or just money?"
+    ],
+    "vocabularyKey": "parts-2-3/card-46-saving-for-a-purchase"
+  },
+  {
+    "id": "card-47",
+    "page": 42,
+    "title": "Describe a challenging technological problem you faced",
+    "prompts": [
+      "What the problem was",
+      "When and where you faced it",
+      "How challenging it was",
+      "And explain how you solved it"
+    ],
+    "part3": [
+      "What are the advantages and disadvantages of AI?",
+      "Do you think people today should learn about AI technology?",
+      "Should children learn to use AI?",
+      "How can AI help in our lives?",
+      "Do you think students are overly reliant on AI?",
+      "What can teachers do to stop students from relying too much on AI?"
+    ],
+    "vocabularyKey": "parts-2-3/card-47-technology-challenge"
+  },
+  {
+    "id": "card-48",
+    "page": 43,
+    "title": "Describe a law on environmental protection",
+    "prompts": [
+      "What it is",
+      "How you first learned about it",
+      "Who benefits from it",
+      "And explain how you feel about this law"
+    ],
+    "part3": [
+      "What kinds of rules do schools in your country have?",
+      "Do you think school rules are important?",
+      "Are children unhappy with the school rules?",
+      "How can parents and teachers help children understand and follow rules?",
+      "What are the rules people should obey at work?",
+      "What is the purpose of punishment?"
+    ],
+    "vocabularyKey": "parts-2-3/card-48-environmental-protection-law"
+  },
+  {
+    "id": "card-49",
+    "page": 43,
+    "title": "Describe a long-term goal you would like to achieve",
+    "prompts": [
+      "How long you have had this goal/ambition",
+      "What it is",
+      "How you will achieve it",
+      "And explain why you set it"
+    ],
+    "part3": [
+      "Why should children have ambitions?",
+      "What do you think of people going after high positions?",
+      "Why are some young people keen on being fans of superstars?",
+      "Is it good for a person to be ambitious?",
+      "Do you think it is necessary to be ambitious when working in a team in a company?",
+      "Should parents support their children in pursuing their ambitions?"
+    ],
+    "vocabularyKey": "parts-2-3/card-49-long-term-goal"
+  },
+  {
+    "id": "card-50",
+    "page": 44,
+    "title": "Describe a new law you would like to introduce in your country",
+    "prompts": [
+      "What law it is",
+      "What changes this law brings",
+      "Whether this new law will be popular",
+      "How you came up with the new law",
+      "And explain how you feel about this new law"
+    ],
+    "part3": [
+      "What rules should students follow at school?",
+      "Do people in your country usually obey the law?",
+      "What kinds of behavior are considered as good behavior?",
+      "Do you think children can learn about the law outside of school?",
+      "What are the benefits for people to obey rules?",
+      "How can parents teach children to obey rules?"
+    ],
+    "vocabularyKey": "parts-2-3/card-50-proposed-law"
+  },
+  {
+    "id": "card-51",
+    "page": 44,
+    "title": "Describe a special cake you received from others",
+    "prompts": [
+      "When it happened",
+      "Where it happened",
+      "Who you got the cake from",
+      "And explain why it’s a special cake"
+    ],
+    "part3": [
+      "Is there any food in your country that is eaten at special times or on special occasions?",
+      "Why are some people willing to spend a lot of money on meals on special days?",
+      "Do you think it’s good to communicate when eating with your family?",
+      "In your country, do people nowadays cook at home as frequently as people did in the past?",
+      "What do you think of people using their mobile phones during a meal?"
+    ],
+    "vocabularyKey": "parts-2-3/card-51-special-cake"
+  },
+  {
+    "id": "card-52",
+    "page": 45,
+    "title": "Describe a time when you had a problem with using an electronic device",
+    "prompts": [
+      "When it happened",
+      "Where it happened",
+      "What the problem was",
+      "And explain how you solved the problem at last"
+    ],
+    "part3": [
+      "Why are people keen on buying new electronic devices?",
+      "What impact do electronic devices have on people?",
+      "What kinds of technology products do people use at home?",
+      "What are the advantages and disadvantages of students using technology products?",
+      "Do you think young children today are over-reliant on technology products?",
+      "Should parents limit their children’s screen time?"
+    ],
+    "vocabularyKey": "parts-2-3/card-52-electronic-device-problem"
+  },
+  {
+    "id": "card-53",
+    "page": 45,
+    "title": "Describe an environmental law you would like your country to introduce",
+    "prompts": [
+      "What law it should be",
+      "Why people should follow the law",
+      "Whether the law will be popular",
+      "And explain how you feel about this law"
+    ],
+    "part3": [
+      "How does technology affect the law?",
+      "What kinds of rules do schools in your country have?",
+      "Will there be a law that is universally accepted?",
+      "What environmental laws does your country already have?"
+    ],
+    "vocabularyKey": "parts-2-3/card-53-proposed-environmental-law"
+  },
+  {
+    "id": "card-54",
+    "page": 45,
+    "title": "Describe a perfect job you would like to have in the future",
+    "prompts": [
+      "what it is",
+      "how you knew it",
+      "what you need to learn to get this job",
+      "and explain why you think it is a perfect job for you"
+    ],
+    "part3": [
+      "What kind of job can be called a ‘dream job’?",
+      "What jobs do children want to do when they grow up?",
+      "Do people’s ideal jobs change as they grow up?",
+      "What should people consider when choosing jobs?"
+    ],
+    "vocabularyKey": "parts-2-3/card-54-ideal-job"
+  },
+  {
+    "id": "card-55",
+    "page": 46,
+    "title": "Describe a piece of technology (not a phone) that you would like to own",
+    "prompts": [
+      "what it is",
+      "how much it costs",
+      "how you knew it",
+      "and explain why you would like to own it"
+    ],
+    "part3": [
+      "What are the differences between the technology of the past and that of today?",
+      "What technology do young people like to use?",
+      "What are the differences between online and face-to-face communication?",
+      "Do you think technology has changed the way people communicate?"
+    ],
+    "vocabularyKey": "parts-2-3/card-55-desired-technology"
+  },
+  {
+    "id": "card-56",
+    "page": 46,
+    "title": "Describe a program or app on your computer or phone",
+    "prompts": [
+      "what it is",
+      "how often you use it",
+      "when/how you use it",
+      "when/how you found it",
+      "and explain how you feel about it"
+    ],
+    "part3": [
+      "What are the differences between old and young people when using apps?",
+      "Why do some people not like using apps?",
+      "What apps are popular in your country? Why?",
+      "Should parents limit their children’s use of computer programs and computer games? Why and how?"
+    ],
+    "vocabularyKey": "parts-2-3/card-56-useful-app"
+  },
+  {
+    "id": "card-57",
+    "page": 47,
+    "title": "Describe something that you can’t live without (not a computer/phone)",
+    "prompts": [
+      "what it is",
+      "what you do with it",
+      "how it helps you in your life",
+      "and explain why you can’t live without it"
+    ],
+    "part3": [
+      "Why do people become attached to everyday objects?",
+      "Are expensive possessions always more useful than inexpensive ones?",
+      "Why do some people prefer repairing things to replacing them?",
+      "Should children learn to look after their own belongings?"
+    ],
+    "vocabularyKey": "parts-2-3/card-57-essential-possession"
+  },
+  {
+    "id": "card-58",
+    "page": 47,
+    "title": "Describe a time you watched a famous person being interviewed",
+    "prompts": [
+      "Who the famous person was",
+      "What the interview was about",
+      "When and where you watched the interview",
+      "And explain how you felt about the interview"
+    ],
+    "part3": [
+      "What kinds of people are frequently interviewed?",
+      "What kinds of things do famous people often say in an interview?",
+      "What can we do to get a job interview?",
+      "What should people do to prepare for a job interview?",
+      "Why do we need to attend interviews when applying for jobs?",
+      "What should people wear to a job interview?"
+    ],
+    "vocabularyKey": "parts-2-3/card-58-watching-a-celebrity-interview"
+  },
+  {
+    "id": "card-59",
+    "page": 48,
+    "title": "Describe an interesting video",
+    "prompts": [
+      "When and where you watched it",
+      "What it is about",
+      "Why you watched it",
+      "And explain how you feel about it"
+    ],
+    "part3": [
+      "What kind of videos do people in your country like to watch?",
+      "Which is more helpful, watching videos or reading books?",
+      "What skills can people learn from watching videos?",
+      "Are there any differences between the videos that young people and old people like to watch?",
+      "What makes a video go viral online?"
+    ],
+    "vocabularyKey": "parts-2-3/card-59-interesting-video"
+  },
+  {
+    "id": "card-60",
+    "page": 48,
+    "title": "Describe a piece of local news that people are interested in",
+    "prompts": [
+      "what the news is",
+      "where you heard or read the news",
+      "who was involved",
+      "and explain why it is interesting to you"
+    ],
+    "part3": [
+      "Why do people like to read the local news?",
+      "What are the different news sources today?",
+      "How do we identify if the news from the Internet is reliable?",
+      "Do people read the newspaper where you live?",
+      "Do people prefer local or international news?",
+      "Do you think it’s important to have a national identity?"
+    ],
+    "vocabularyKey": "parts-2-3/card-60-local-news"
+  },
+  {
+    "id": "card-61",
+    "page": 49,
+    "title": "Describe a story/book with animals in it",
+    "prompts": [
+      "What animals are in it",
+      "What the story/book is about",
+      "Why you read the story/book",
+      "And explain what you think of this story/book"
+    ],
+    "part3": [
+      "Should schools teach children about animals?",
+      "Some people think pets should not be kept in cities. What do you think?",
+      "Many people regard pets as members of their family. What do you think?",
+      "Do many people keep pets in your country?",
+      "What are the advantages of keeping a pet?",
+      "Why do people always tell children stories with animals?"
+    ],
+    "vocabularyKey": "parts-2-3/card-61-animal-story"
+  },
+  {
+    "id": "card-62",
+    "page": 49,
+    "title": "Describe an advertisement with a famous person in it",
+    "prompts": [
+      "Who the person is",
+      "Where you can see it",
+      "What the advertisement is about",
+      "And explain how you feel about the advertisement"
+    ],
+    "part3": [
+      "What are the advantages and disadvantages of advertisements?",
+      "Why are many advertisements endorsed by celebrities? How useful are they?",
+      "What is the most important factor in an advertisement?",
+      "Why are some advertisements boring?",
+      "Is advertising important for a company? Why?",
+      "Which is more effective, online advertising or offline advertising?"
+    ],
+    "vocabularyKey": "parts-2-3/card-62-celebrity-ad"
+  },
+  {
+    "id": "card-63",
+    "page": 50,
+    "title": "Describe a new skill you learned when you were a child",
+    "prompts": [
+      "What the skill was",
+      "Who taught you this skill",
+      "How you learned it",
+      "And explain how you felt about learning the skill"
+    ],
+    "part3": [
+      "What skills should children learn before they go to school?",
+      "What are the differences between learning in a group and learning by yourself?",
+      "What are the differences between the way adults learn and the way children learn?",
+      "Do you think it is easier for children to learn new skills than for adults?",
+      "Can a child learn skills from another child?",
+      "Is it important for everyone to have a specialized skill?"
+    ],
+    "vocabularyKey": "parts-2-3/card-63-childhood-skill"
+  },
+  {
+    "id": "card-64",
+    "page": 50,
+    "title": "Describe a skill that you learned when you were a teenager",
+    "prompts": [
+      "What the skill is",
+      "Who you learned it from",
+      "Why you learned it",
+      "Please explain how you felt about learning it"
+    ],
+    "part3": [
+      "Where do children learn skills in your country?",
+      "What are the differences between learning skills on your own and from others?",
+      "What important skills should a child learn?",
+      "What skills do you think teenagers should have?"
+    ],
+    "vocabularyKey": "parts-2-3/card-64-teenage-skill"
+  },
+  {
+    "id": "card-65",
+    "page": 51,
+    "title": "Describe your least favourite movie",
+    "prompts": [
+      "When you watched it",
+      "Where you watched it",
+      "What it was about",
+      "And explain why it’s your least favourite movie"
+    ],
+    "part3": [
+      "What kinds of movies are the most popular in your country?",
+      "What are the differences between watching movies at home and in a cinema?",
+      "Are movies more likely to help people become more creative than books?",
+      "Can movies help people better understand the cultural background of a country?",
+      "Should documentary films be completely truthful?",
+      "Do people’s movie preferences change as they get older?"
+    ],
+    "vocabularyKey": "parts-2-3/card-65-least-favourite-film"
+  },
+  {
+    "id": "card-66",
+    "page": 51,
+    "title": "Describe a book you read that made you happy",
+    "prompts": [
+      "What kind of book it was",
+      "What it was about",
+      "Why you read it",
+      "And explain why it made you happy"
+    ],
+    "part3": [
+      "What kinds of books are popular in your country?",
+      "Do you think people should read the original book before watching the movie?",
+      "Are success books useful to everyone?",
+      "What kinds of books are most popular in your country?",
+      "What books do both young people and older people enjoy?"
+    ],
+    "vocabularyKey": "parts-2-3/card-66-uplifting-book"
+  },
+  {
+    "id": "card-67",
+    "page": 52,
+    "title": "Describe a course that impressed you a lot",
+    "prompts": [
+      "What the course was about",
+      "Where you took the course",
+      "What you did during the course",
+      "And explain why it impressed you a lot"
+    ],
+    "part3": [
+      "What do people need to remember in their daily lives?",
+      "What can we learn from history?",
+      "Why do some people have a better memory than others?",
+      "Do people like things of memorial significance?",
+      "Which can help people remember things better, words or photos?",
+      "Can technology help people remember things better? How?"
+    ],
+    "vocabularyKey": "parts-2-3/card-67-memorable-course"
+  },
+  {
+    "id": "card-68",
+    "page": 52,
+    "title": "Describe an exciting book that you enjoyed reading",
+    "prompts": [
+      "What kind of book it was",
+      "Why you decided to read it",
+      "What the book was about",
+      "Why you found it exciting"
+    ],
+    "part3": [
+      "What kinds of books do people in your country enjoy reading?",
+      "What kinds of books do young and older people enjoy?",
+      "Do boys and girls tend to enjoy different kinds of books?",
+      "Do you think it is important to read a book before watching its film adaptation?",
+      "Why are films based on books sometimes disappointing?",
+      "Can films based on novels encourage people to read more?"
+    ],
+    "vocabularyKey": "parts-2-3/card-68-exciting-book"
+  },
+  {
+    "id": "card-69",
+    "page": 53,
+    "title": "Describe a programme you like to watch",
+    "prompts": [
+      "what it is",
+      "what it is about",
+      "who you watch it with",
+      "and explain why you like to watch it"
+    ],
+    "part3": [
+      "What programs do people like to watch in your country?",
+      "Do people in your country like to watch foreign TV programs?",
+      "What is the benefit of letting kids watch animal videos rather than visit zoos?",
+      "Do teachers play videos in class in your country?"
+    ],
+    "vocabularyKey": "parts-2-3/card-69-favourite-programme"
+  },
+  {
+    "id": "card-70",
+    "page": 53,
+    "title": "Describe a time when you worked in a group",
+    "prompts": [
+      "What you did",
+      "Who you worked with",
+      "What problems you faced",
+      "And explain why you worked in the group"
+    ],
+    "part3": [
+      "Why do some people prefer to work by themselves?",
+      "What should a leader do to make team members want to follow him or her?",
+      "Should students learn to do group work?",
+      "What group tasks are there in schools?"
+    ],
+    "vocabularyKey": "parts-2-3/card-70-group-work"
+  },
+  {
+    "id": "card-71",
+    "page": 54,
+    "title": "Describe a live sports event you watched and liked",
+    "prompts": [
+      "What it was",
+      "When and where you watched it",
+      "Who you watched it with",
+      "And explain why you liked it"
+    ],
+    "part3": [
+      "Why do some people like to watch sports events?",
+      "What are the advantages of watching sports events online?",
+      "What sports matches are suitable for children to attend?",
+      "Why do some people spend a lot going to other countries to watch sports events?",
+      "What sports games are popular in your country?",
+      "What are the main differences between watching a sports event live in a stadium and watching it on TV?"
+    ],
+    "vocabularyKey": "parts-2-3/card-71-live-sports-event"
+  },
+  {
+    "id": "card-72",
+    "page": 54,
+    "title": "Describe a plan that you had to change recently",
+    "prompts": [
+      "when this happened",
+      "what made you change the plan",
+      "what the new plan was",
+      "and how you felt about the change"
+    ],
+    "part3": [
+      "Do people often change their plans in your country?",
+      "Is it important for people to make plans?",
+      "Why do some people dislike changes in plans?",
+      "Do people often change their plans?",
+      "Would you tell others if you change your plan?",
+      "Why do you think parents still make plans for their children nowadays?"
+    ],
+    "vocabularyKey": "parts-2-3/card-72-changed-plans"
+  },
+  {
+    "id": "card-73",
+    "page": 55,
+    "title": "Describe a time when someone talked about something you were not interested in but you kept listening",
+    "prompts": [
+      "Who the person was",
+      "What he/she talked about",
+      "Why you kept listening",
+      "And explain how you felt about the experience"
+    ],
+    "part3": [
+      "What kind of topics do young people like to talk about today?",
+      "What would happen if the listener didn’t listen carefully?",
+      "How can we tell if a listener is listening carefully?",
+      "Why is it important to listen politely even when you are not interested in what someone is saying?",
+      "Do you think young people are less patient listeners than older generations?"
+    ],
+    "vocabularyKey": "parts-2-3/card-73-polite-listening"
+  },
+  {
+    "id": "card-74",
+    "page": 55,
+    "title": "Describe a time when you received good service in a shop/store",
+    "prompts": [
+      "Where the shop is",
+      "When you went to the shop",
+      "What service you received from the staff",
+      "And explain how you felt about the service"
+    ],
+    "part3": [
+      "Why are shopping malls so popular in your country?",
+      "What are the advantages and disadvantages of shopping in small shops?",
+      "Why do some people not like shopping in small shops?",
+      "What are the differences between online shopping and in-store shopping?",
+      "What are the advantages and disadvantages of shopping online?",
+      "Can consumption drive economic growth?"
+    ],
+    "vocabularyKey": "parts-2-3/card-74-good-customer-service"
+  },
+  {
+    "id": "card-75",
+    "page": 56,
+    "title": "Describe an activity you do regularly that you think is a waste of time",
+    "prompts": [
+      "What it is",
+      "When you usually do it",
+      "Why you do it",
+      "And explain why you think it is a waste of time"
+    ],
+    "part3": [
+      "What kinds of decisions do people have to make every day?",
+      "Why do some people like to have a daily routine?",
+      "What kinds of things make people feel pressured?",
+      "Do you think being under stress can help people make decisions more quickly?"
+    ],
+    "vocabularyKey": "parts-2-3/card-75-time-wasting-habit"
+  },
+  {
+    "id": "card-76",
+    "page": 56,
+    "title": "Describe a time when you got up early",
+    "prompts": [
+      "When it was",
+      "What you did",
+      "Why you got up early",
+      "And how you felt about it"
+    ],
+    "part3": [
+      "Do you know anyone who likes to get up early?",
+      "Why do people get up early?",
+      "What kinds of occasions need people to arrive early?",
+      "Why do some people like to stay up late?",
+      "Is it good to arrive early in any situation?",
+      "What kind of people like getting up early?"
+    ],
+    "vocabularyKey": "parts-2-3/card-76-early-start"
+  },
+  {
+    "id": "card-77",
+    "page": 57,
+    "title": "Describe a time you made an important decision and were happy with the result",
+    "prompts": [
+      "What the decision was",
+      "Why you made the decision",
+      "How easy it was for you to make the decision",
+      "And explain why you were happy with the result"
+    ],
+    "part3": [
+      "Which is better, to make a decision quickly or slowly?",
+      "Do you think most people’s decisions are made in their 20s?",
+      "What if people in a group have different opinions on a decision?",
+      "What little decisions do people make every day?",
+      "Do you think it is a good idea to make a small decision every day?",
+      "How can we tell the difference between an important and an easy decision?"
+    ],
+    "vocabularyKey": "parts-2-3/card-77-rewarding-decision"
+  },
+  {
+    "id": "card-78",
+    "page": 57,
+    "title": "Describe an experience when you interviewed a famous person",
+    "prompts": [
+      "Who this person was",
+      "When and where you interviewed a famous person",
+      "What you asked or talked about during the interview",
+      "And explain how you felt about this experience"
+    ],
+    "part3": [
+      "What qualities make a good interviewer?",
+      "How do interviewers usually prepare before speaking to a celebrity?",
+      "What kinds of people are usually interviewed in the news?",
+      "Do you think famous people have a right to privacy?"
+    ],
+    "vocabularyKey": "parts-2-3/card-78-interviewing-a-celebrity"
+  },
+  {
+    "id": "card-79",
+    "page": 58,
+    "title": "Describe a change you made recently",
+    "prompts": [
+      "what the change was",
+      "when you made it",
+      "why you made it",
+      "how easy or difficult it was",
+      "and explain how you feel about the change"
+    ],
+    "part3": [
+      "Do you think it is good to change one’s daily routine?",
+      "Do you think it is good to change jobs?",
+      "Is it good for people to get a job promotion?",
+      "Do people often make plans around their regular routines?"
+    ],
+    "vocabularyKey": "parts-2-3/card-79-recent-change"
+  },
+  {
+    "id": "card-80",
+    "page": 58,
+    "title": "Describe a time when you changed an important decision of yours",
+    "prompts": [
+      "When you changed the decision",
+      "What the original decision was",
+      "Why you changed it",
+      "And explain how you felt about the experience"
+    ],
+    "part3": [
+      "Do children like to change their opinions?",
+      "Why do people change opinions?",
+      "Who do young people turn to for advice?",
+      "Do people like giving political opinions?"
+    ],
+    "vocabularyKey": "parts-2-3/card-80-reversed-decision"
+  },
+  {
+    "id": "card-81",
+    "page": 59,
+    "title": "Describe a time when you sent a message or an email to someone but received no reply for a long time",
+    "prompts": [
+      "Who you sent it to",
+      "What the message/email was about",
+      "Whether you finally received the reply",
+      "And explain how you felt about the experience"
+    ],
+    "part3": [
+      "In what situations do people spend a long time responding to others’ messages?",
+      "In what situations do people not respond to messages at all?",
+      "What would you do if you did not receive a reply after sending out a message?",
+      "Why do some people prefer sending a message instead of making a call?",
+      "How do you show your respect in your messages?",
+      "Why do some people feel angry when others don’t reply to their message?"
+    ],
+    "vocabularyKey": "parts-2-3/card-81-unanswered-message"
+  },
+  {
+    "id": "card-82",
+    "page": 59,
+    "title": "Describe a traditional celebration in your country",
+    "prompts": [
+      "what it is",
+      "when it is held",
+      "how it is celebrated",
+      "and explain how you feel about this celebration"
+    ],
+    "part3": [
+      "Are there any festivals that have already disappeared in your country?",
+      "Why do you think people still celebrate some traditional festivals?",
+      "Why should children learn about traditions?",
+      "Are there any particular music or snacks involved in celebrating traditional festivals?"
+    ],
+    "vocabularyKey": "parts-2-3/card-82-traditional-celebration"
+  },
+  {
+    "id": "card-83",
+    "page": 60,
+    "title": "Describe an important decision that you made",
+    "prompts": [
+      "what the decision was",
+      "how you made your decision",
+      "what the results of the decision were",
+      "and explain why it was important"
+    ],
+    "part3": [
+      "Do you think children sometimes have to make important decisions?",
+      "What important decisions do teenagers need to make after graduation?",
+      "Who can children turn to for help when making a decision?",
+      "Do you think advertisements can influence our decisions when shopping?"
+    ],
+    "vocabularyKey": "parts-2-3/card-83-important-decision"
+  },
+  {
+    "id": "card-84",
+    "page": 60,
+    "title": "Describe an occasion that you lost something in public",
+    "prompts": [
+      "What you lost",
+      "When and where you lost it",
+      "What you did to find it",
+      "And explain how you felt about it"
+    ],
+    "part3": [
+      "What kinds of things do people usually lose?",
+      "What will people do when losing things?",
+      "Is it effective to offer rewards to find lost things?",
+      "What kinds of people may lose things often?",
+      "What can we do to reduce the possibility of losing things?",
+      "What do people often feel after losing things?"
+    ],
+    "vocabularyKey": "parts-2-3/card-84-losing-an-item"
+  },
+  {
+    "id": "card-85",
+    "page": 61,
+    "title": "Describe a time when you changed an important opinion of yours",
+    "prompts": [
+      "When you changed your opinion",
+      "What the original opinion was",
+      "Why you changed it",
+      "And explain how you felt about the experience"
+    ],
+    "part3": [
+      "When do most children begin to have their own opinions?",
+      "Whose opinions are more important to children, their parents’ or teachers’?",
+      "Do children communicate more with teachers or with parents?",
+      "Who do young people like to share opinions with?"
+    ],
+    "vocabularyKey": "parts-2-3/card-85-changed-opinion"
+  },
+  {
+    "id": "card-86",
+    "page": 61,
+    "title": "Describe a time when you helped someone",
+    "prompts": [
+      "who you helped",
+      "when and where it happened",
+      "what the problem was",
+      "how you helped them",
+      "and explain how you felt about helping them"
+    ],
+    "part3": [
+      "Should people solve their own problems before helping others?",
+      "What kinds of skills are needed when people want to help others?",
+      "Is it enough for children to learn about helping others only from their parents?",
+      "Is it important for parents to teach their children to help others?",
+      "When do people usually ask others for help?"
+    ],
+    "vocabularyKey": "parts-2-3/card-86-helping-someone"
+  },
+  {
+    "id": "card-87",
+    "page": 62,
+    "title": "Describe a party for a special event that impressed you a lot",
+    "prompts": [
+      "When and where it was held",
+      "What the party was held for",
+      "How many people attended it",
+      "And explain why it impressed you a lot"
+    ],
+    "part3": [
+      "When do people like to hold a party?",
+      "Do you think people nowadays prefer attending big parties or small gatherings with close friends? Why?",
+      "Are there any differences between how young people and older people celebrate events with parties?",
+      "What special events are celebrated in your country?",
+      "Do you think it’s a waste of money for governments to celebrate national events?",
+      "What festivals are the most important for people in your country?"
+    ],
+    "vocabularyKey": "parts-2-3/card-87-memorable-party"
+  },
+  {
+    "id": "card-88",
+    "page": 62,
+    "title": "Describe a special day out that cost you little",
+    "prompts": [
+      "When the day was",
+      "Where you went",
+      "How much you spent",
+      "And explain how you feel about the day"
+    ],
+    "part3": [
+      "Do people like to spend their leisure time out in your country?",
+      "How do people spend their leisure time in your country?",
+      "How does technology affect the way people spend their leisure time?",
+      "Do you think only old people have time for leisure?",
+      "Why do people like to have days off?",
+      "Going out to have holidays is tiring. Why do people still want to do it?"
+    ],
+    "vocabularyKey": "parts-2-3/card-88-low-cost-day-out"
+  },
+  {
+    "id": "card-89",
+    "page": 63,
+    "title": "Describe an enjoyable evening you had with your friends",
+    "prompts": [
+      "When and where it was",
+      "What you did",
+      "Who you spent the evening with",
+      "And explain why it was enjoyable"
+    ],
+    "part3": [
+      "How do people get along in a big family?",
+      "What can we do to bring family members closer together?",
+      "What are the differences between young people’s leisure time activities and those of old people?",
+      "Do young people prefer spending time with family or with friends?",
+      "Do older people prefer spending time with family or with friends?",
+      "Why do people need friends?"
+    ],
+    "vocabularyKey": "parts-2-3/card-89-evening-with-friends"
+  },
+  {
+    "id": "card-90",
+    "page": 63,
+    "title": "Describe a thing you did to learn another language",
+    "prompts": [
+      "What language you learned",
+      "What you did",
+      "How it helped you learn the language",
+      "And how you felt about it"
+    ],
+    "part3": [
+      "What difficulties do people face when learning a language?",
+      "Do you think language learning is important? Why?",
+      "Which is better, to study a language alone or to study it in a group? Why?",
+      "What’s the best way to learn a language?",
+      "What are the advantages and disadvantages of learning a language?",
+      "Some people think that technology has made it unnecessary to learn languages. What do you think?"
+    ],
+    "vocabularyKey": "parts-2-3/card-90-language-learning-method"
+  },
+  {
+    "id": "card-91",
+    "page": 64,
+    "title": "Describe a time when you organized a happy event successfully",
+    "prompts": [
+      "What the event was",
+      "How you prepared for it",
+      "Who helped you to organize it",
+      "And explain why you think it was a successful event"
+    ],
+    "part3": [
+      "How can parents help children to be organized?",
+      "On what occasions do people need to be organized?",
+      "Does everything need to be well prepared?",
+      "Do people need others’ help when organizing things?",
+      "How would you feel when you were not well prepared for something?",
+      "Do you prefer to prepare and organize an activity or just take part in an activity?"
+    ],
+    "vocabularyKey": "parts-2-3/card-91-organising-an-event"
+  },
+  {
+    "id": "card-92",
+    "page": 64,
+    "title": "Describe a time when you were stuck in a traffic jam for a very long time",
+    "prompts": [
+      "When it happened",
+      "Where you were stuck",
+      "What you did while waiting",
+      "And explain how you felt in the traffic jam"
+    ],
+    "part3": [
+      "How can we solve the traffic jam problem?",
+      "Do you think developing public transport can solve traffic jam problems?",
+      "Do you think the highways will help reduce traffic jams?",
+      "What are good ways to manage traffic?",
+      "Do you like to use public transport?",
+      "Would you rather be in a car or a bus in a traffic jam?"
+    ],
+    "vocabularyKey": "parts-2-3/card-92-traffic-jam"
+  },
+  {
+    "id": "card-93",
+    "page": 65,
+    "title": "Describe a bicycle/motorcycle/car trip you would like to go on",
+    "prompts": [
+      "who you would like to go with",
+      "where you would like to go",
+      "when you would like to go",
+      "and explain why you would like to go by bicycle/motorcycle/car"
+    ],
+    "part3": [
+      "Which type of vehicle is more popular in your country, bikes, cars or motorcycles?",
+      "Do you think air pollution comes mostly from mobile vehicles?",
+      "Do you think people need to change their mode of transportation drastically to protect the environment?",
+      "How are the transportation systems in urban areas and rural areas different?"
+    ],
+    "vocabularyKey": "parts-2-3/card-93-dream-road-trip"
+  },
+  {
+    "id": "card-94",
+    "page": 65,
+    "title": "Describe a time when you waited for something special to happen",
+    "prompts": [
+      "What you waited for",
+      "Where you waited",
+      "Why it was special",
+      "And explain how you felt while you were waiting"
+    ],
+    "part3": [
+      "On what occasions do people usually need to wait?",
+      "Who behaves better when waiting, children or adults?",
+      "Compared to the past, are people less patient now? Why?",
+      "What are the positive and negative effects of waiting on society?",
+      "Why are some people unwilling to wait?",
+      "Where do children learn to be patient, at home or at school?"
+    ],
+    "vocabularyKey": "parts-2-3/card-94-waiting-for-something-special"
+  },
+  {
+    "id": "card-95",
+    "page": 66,
+    "title": "Describe an important message you received",
+    "prompts": [
+      "who sent the message?",
+      "what was in the message?",
+      "why did the person send the message?",
+      "and explain why the message was important to you?"
+    ],
+    "part3": [
+      "Why do some people dislike using text messages?",
+      "Have the ways that people communicate with each other changed much in the last few decades?",
+      "Why do people prefer texting compared to phone calls?",
+      "Do you think modern technology has any negative influence on communication?",
+      "What do you think are some of the main differences between written communication and spoken communication?"
+    ],
+    "vocabularyKey": "parts-2-3/card-95-important-message"
+  }
+]

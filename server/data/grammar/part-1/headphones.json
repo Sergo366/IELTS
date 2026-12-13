@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve used wired headphones before, but only once or twice.",
+      "translation": "Мені вже доводилося користуватися дротовими навушниками, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to test a pair of noise-cancelling headphones.",
+      "translation": "Нарешті мені випала нагода випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "I’ve always wanted to listen to podcasts on the train.",
+      "translation": "Я завжди хотів слухати подкасти в потязі."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually listen to music on the bus.",
+      "translation": "Зазвичай я слухаю музику в автобусі."
+    },
+    {
+      "example": "I often use noise cancellation these days.",
+      "translation": "Останнім часом я часто вмикаю шумозаглушення."
+    },
+    {
+      "example": "I hardly ever listen to music on the bus these days.",
+      "translation": "Останнім часом я майже ніколи не слухаю музику в автобусі."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to wear headphones at work, but I don’t anymore.",
+      "translation": "Раніше я мав звичку носити навушники на роботі, але тепер уже ні."
+    },
+    {
+      "example": "I used to listen to podcasts on the train quite regularly.",
+      "translation": "Раніше я мав звичку регулярно слухати подкасти в потязі."
+    },
+    {
+      "example": "I never used to turn the volume down until recently.",
+      "translation": "Ще донедавна я не мав звички зменшувати гучність."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to test a pair of noise-cancelling headphones when I get the chance.",
+      "translation": "За першої нагоди я планую випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "I’m going to keep headphones in my bag next time.",
+      "translation": "Наступного разу я збираюся тримати навушники в сумці."
+    },
+    {
+      "example": "My sister’s going to listen to podcasts on the train this summer.",
+      "translation": "Цього літа моя сестра збирається слухати подкасти в потязі."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I turn the volume down, I can hear the announcements.",
+      "translation": "Якщо я зменшую гучність, я чую оголошення."
+    },
+    {
+      "example": "If I have a bit of free time, I usually use noise cancellation.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай вмикаю шумозаглушення."
+    },
+    {
+      "example": "If I listen to music on the bus too often, I get tired of it.",
+      "translation": "Якщо я надто часто слухаю музику в автобусі, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m listening to music on the bus more often these days.",
+      "translation": "Останнім часом я частіше слухаю музику в автобусі."
+    },
+    {
+      "example": "I’m using noise cancellation less often this month.",
+      "translation": "Цього місяця я рідше вмикаю шумозаглушення."
+    },
+    {
+      "example": "I’m trying to listen to podcasts on the train more often this year.",
+      "translation": "Цього року я намагаюся частіше слухати подкасти в потязі."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind taking calls on the move now and then.",
+      "translation": "Я не проти час від часу відповідати на дзвінки в дорозі."
+    },
+    {
+      "example": "I don’t mind wearing headphones at work as long as I’m not rushed.",
+      "translation": "Я не проти носити навушники на роботі, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind listening to podcasts on the train, but he prefers other things.",
+      "translation": "Мій брат не проти слухати подкасти в потязі, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to use wired headphones, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода користуватися дротовими навушниками, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll test a pair of noise-cancelling headphones.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "If you show me how to make my battery last all day, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як розтягувати заряд на весь день, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to test a pair of noise-cancelling headphones at some point.",
+      "translation": "Колись я планую випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "I plan to listen to podcasts on the train again next month.",
+      "translation": "Наступного місяця я планую знову слухати подкасти в потязі."
+    },
+    {
+      "example": "I plan to use wired headphones before the end of the month.",
+      "translation": "До кінця місяця я планую користуватися дротовими навушниками."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might charge my earbuds next time.",
+      "translation": "Можливо, наступного разу я вирішу заряджати бездротові навушники."
+    },
+    {
+      "example": "I might test a pair of noise-cancelling headphones this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "I might try to listen to podcasts on the train again soon.",
+      "translation": "Можливо, невдовзі я знову спробую слухати подкасти в потязі."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been listening to music on the bus a lot lately.",
+      "translation": "Останнім часом я часто слухаю музику в автобусі."
+    },
+    {
+      "example": "I’ve been using noise cancellation more often since last month.",
+      "translation": "З минулого місяця я частіше вмикаю шумозаглушення."
+    },
+    {
+      "example": "We’ve been talking about testing a pair of noise-cancelling headphones for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб випробувати навушники з шумозаглушенням."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to make my battery last all day.",
+      "translation": "Я досі намагаюся зрозуміти, як розтягувати заряд на весь день."
+    },
+    {
+      "example": "My friend showed me how to keep headphones in my bag.",
+      "translation": "Друг показав мені, як тримати навушники в сумці."
+    },
+    {
+      "example": "I’ve been looking up how to block out traffic noise.",
+      "translation": "Останнім часом я шукаю інформацію про те, як заглушати шум транспорту."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d test a pair of noise-cancelling headphones.",
+      "translation": "Якби в мене була нагода, я б спробував випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "If I had more free time, I’d listen to podcasts on the train more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би слухати подкасти в потязі."
+    },
+    {
+      "example": "I’d find it easier to make my battery last all day if someone showed me how.",
+      "translation": "Мені було б легше розтягувати заряд на весь день, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Listening to music on the bus has become second nature to me.",
+      "translation": "Я вже звик слухати музику в автобусі і роблю це автоматично."
+    },
+    {
+      "example": "Using noise cancellation has become a habit of mine.",
+      "translation": "Я взяв за звичку вмикати шумозаглушення."
+    },
+    {
+      "example": "Listening to podcasts on the train is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати слухати подкасти в потязі."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to block out traffic noise.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся заглушати шум транспорту."
+    },
+    {
+      "example": "Whenever I use noise cancellation, I notice something new.",
+      "translation": "Щоразу, коли я вмикаю шумозаглушення, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I listen to music on the bus, I think of my dad.",
+      "translation": "Щоразу, коли я слухаю музику в автобусі, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Spare ear tips are usually included in the box.",
+      "translation": "Запасні насадки зазвичай кладуть у коробку."
+    },
+    {
+      "example": "Headphones are provided on long flights.",
+      "translation": "Навушники видають на довгих рейсах."
+    },
+    {
+      "example": "Earbuds are generally charged in their case.",
+      "translation": "Навушники-вкладиші зазвичай заряджають у футлярі."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to test a pair of noise-cancelling headphones.",
+      "translation": "До того я навіть не пробував випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "Before that, I’d never had a reason to keep headphones in my bag.",
+      "translation": "До того в мене не було причин тримати навушники в сумці."
+    },
+    {
+      "example": "Before that, I’d never thought of listening to podcasts on the train.",
+      "translation": "До того мені навіть не спадало на думку слухати подкасти в потязі."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to wearing headphones at work, so it feels quite natural.",
+      "translation": "Я звик носити навушники на роботі, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to listening to music on the bus.",
+      "translation": "Я досі не звик слухати музику в автобусі."
+    },
+    {
+      "example": "My friends are used to listening to podcasts on the train, but I’m not.",
+      "translation": "Мої друзі звикли слухати подкасти в потязі, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I listen to music on the bus, which is a habit I picked up years ago.",
+      "translation": "Я слухаю музику в автобусі — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often use noise cancellation, which my friends find surprising.",
+      "translation": "Я часто вмикаю шумозаглушення, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to test a pair of noise-cancelling headphones, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду випробувати навушники з шумозаглушенням, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to charge my earbuds.",
+      "translation": "Іноді я просто надто втомлений, щоб заряджати бездротові навушники."
+    },
+    {
+      "example": "I was too busy to use wired headphones last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу користуватися дротовими навушниками."
+    },
+    {
+      "example": "My evenings are usually too short to listen to podcasts on the train as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб слухати подкасти в потязі так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to block out traffic noise sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би заглушати шум транспорту."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to test a pair of noise-cancelling headphones.",
+      "translation": "Якби я мав більше часу, то зміг би випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to make my battery last all day.",
+      "translation": "Я б менше хвилювався, якби знав, як розтягувати заряд на весь день."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could make my battery last all day more easily.",
+      "translation": "Хотілося б, щоб мені було легше розтягувати заряд на весь день."
+    },
+    {
+      "example": "I wish I could test a pair of noise-cancelling headphones this year.",
+      "translation": "Хотілося б мати змогу випробувати навушники з шумозаглушенням цього року."
+    },
+    {
+      "example": "Sometimes I wish I could listen to podcasts on the train as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу слухати подкасти в потязі так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to block out traffic noise.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся заглушати шум транспорту."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually use noise cancellation.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай вмикаю шумозаглушення."
+    },
+    {
+      "example": "I still try to turn the volume down even though I sometimes forget.",
+      "translation": "Я все одно намагаюся зменшувати гучність, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on using wired headphones.",
+      "translation": "Спочатку мені не дуже хотілося користуватися дротовими навушниками."
+    },
+    {
+      "example": "My friends are really keen on listening to podcasts on the train.",
+      "translation": "Мої друзі дуже люблять слухати подкасти в потязі."
+    },
+    {
+      "example": "I’m not particularly keen on wearing headphones at work anymore.",
+      "translation": "Мені вже не дуже подобається носити навушники на роботі."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I bought wireless earbuds, I’ve been more inclined to turn the volume down.",
+      "translation": "Відтоді як я купив бездротові навушники, я частіше намагаюся зменшувати гучність."
+    },
+    {
+      "example": "Ever since I bought wireless earbuds, I’ve wanted to test a pair of noise-cancelling headphones.",
+      "translation": "Відтоді як я купив бездротові навушники, я хочу випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "I’ve found it easier to make my battery last all day ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше розтягувати заряд на весь день."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The louder the music is, the less I notice the traffic.",
+      "translation": "Що гучніша музика, то менше я помічаю шум транспорту."
+    },
+    {
+      "example": "The more often I use noise cancellation, the less I notice the traffic.",
+      "translation": "Що частіше я вмикаю шумозаглушення, то менше помічаю шум транспорту."
+    },
+    {
+      "example": "The better the fit, the less outside noise I hear.",
+      "translation": "Що щільніше прилягають навушники, то менше стороннього шуму я чую."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have used wired headphones, but the idea never crossed my mind.",
+      "translation": "Я міг би користуватися дротовими навушниками, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me make my battery last all day.",
+      "translation": "Я міг би попросити когось допомогти мені розтягувати заряд на весь день."
+    },
+    {
+      "example": "I could have chosen to listen to podcasts on the train, but I decided against it.",
+      "translation": "Я міг би слухати подкасти в потязі, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely listen to music on the bus unless I have a good reason to.",
+      "translation": "Я рідко слухаю музику в автобусі, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to test a pair of noise-cancelling headphones unless I make time for it.",
+      "translation": "Мені не вдасться випробувати навушники з шумозаглушенням, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually turn the volume down.",
+      "translation": "Якщо я не поспішаю, то зазвичай зменшую гучність."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to test a pair of noise-cancelling headphones rather than wait another year.",
+      "translation": "Я волів би випробувати навушники з шумозаглушенням, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to listen to podcasts on the train rather than spend all day watching videos about it.",
+      "translation": "Я волів би слухати подкасти в потязі, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to make my battery last all day rather than rely on someone else.",
+      "translation": "Я волів би навчитися розтягувати заряд на весь день, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of turning the volume down.",
+      "translation": "Мені знадобився час, щоб виробити звичку зменшувати гучність."
+    },
+    {
+      "example": "It took me a few tries to learn how to make my battery last all day.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися розтягувати заряд на весь день."
+    },
+    {
+      "example": "It took me a while to decide whether to listen to podcasts on the train.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто слухати подкасти в потязі."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to make my battery last all day, I’d still need help with it today.",
+      "translation": "Якби я не навчився розтягувати заряд на весь день, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to make my battery last all day earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився розтягувати заряд на весь день, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to listen to podcasts on the train now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб слухати подкасти в потязі, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having used wired headphones more than once.",
+      "translation": "Не пригадую, щоб мені доводилося користуватися дротовими навушниками більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to test a pair of noise-cancelling headphones before that.",
+      "translation": "Не пригадую, щоб до того я пробував випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "I don’t recall having ever been asked to keep headphones in my bag.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили тримати навушники в сумці."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, spare ear tips are supposed to be included in the box.",
+      "translation": "Наскільки я знаю, за правилами запасні насадки кладуть у коробку."
+    },
+    {
+      "example": "Headphones are supposed to be provided on long flights, at least in theory.",
+      "translation": "Принаймні за задумом, навушники видають на довгих рейсах."
+    },
+    {
+      "example": "I’m told earbuds are supposed to be charged in their case.",
+      "translation": "Мені кажуть, що за правилами навушники-вкладиші заряджають у футлярі."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to make my battery last all day over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало розтягувати заряд на весь день."
+    },
+    {
+      "example": "What struck me was how little time it took to keep headphones in my bag.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб тримати навушники в сумці."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to make my battery last all day.",
+      "translation": "Мене вразило, як швидко мій друг навчився розтягувати заряд на весь день."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of keeping headphones in my bag.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся тримати навушники в сумці."
+    },
+    {
+      "example": "However tired I am, I still try to turn the volume down.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся зменшувати гучність."
+    },
+    {
+      "example": "However tempting it is to use wired headphones, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться користуватися дротовими навушниками, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to make my battery last all day.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти розтягувати заряд на весь день."
+    },
+    {
+      "example": "Only recently have I had the chance to test a pair of noise-cancelling headphones.",
+      "translation": "Лише нещодавно мені випала нагода випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "Only recently have I got into the habit of using noise cancellation.",
+      "translation": "Лише нещодавно я взяв за звичку вмикати шумозаглушення."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to keep headphones in my bag.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб тримати навушники в сумці."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to test a pair of noise-cancelling headphones last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "Had someone shown me how to make my battery last all day, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як розтягувати заряд на весь день, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest turning the volume down.",
+      "translation": "Якби в мене попросили поради, я б запропонував зменшувати гучність."
+    },
+    {
+      "example": "If given the opportunity, I’d love to test a pair of noise-cancelling headphones.",
+      "translation": "Якби випала нагода, я б залюбки спробував випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to make my battery last all day.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися розтягувати заряд на весь день."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to test a pair of noise-cancelling headphones, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б випробувати навушники з шумозаглушенням, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to listen to podcasts on the train more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше слухати подкасти в потязі, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to make my battery last all day, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти розтягувати заряд на весь день, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to turn the volume down when you’re in a rush.",
+      "translation": "Дивно, як легко забути зменшувати гучність, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I use noise cancellation these days.",
+      "translation": "Цікаво, як часто я тепер вмикаю шумозаглушення."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to make my battery last all day with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше розтягувати заряд на весь день, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I bought wireless earbuds that I began to appreciate how important it is to turn the volume down.",
+      "translation": "Лише після того, як я купив бездротові навушники, я почав розуміти, наскільки важливо зменшувати гучність."
+    },
+    {
+      "example": "It was back when I bought wireless earbuds that I first thought about testing a pair of noise-cancelling headphones.",
+      "translation": "Саме тоді, коли я купив бездротові навушники, я вперше замислився над тим, щоб випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "It was only last year that I finally got to listen to podcasts on the train.",
+      "translation": "Лише торік мені нарешті випала нагода слухати подкасти в потязі."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "My earbuds seem to have lost some of their bass.",
+      "translation": "Здається, баси в моїх навушниках стали слабшими."
+    },
+    {
+      "example": "I seem to have got into the habit of using noise cancellation without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку вмикати шумозаглушення."
+    },
+    {
+      "example": "My friend appears to have found a way to make my battery last all day without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб розтягувати заряд на весь день без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was turn the volume down.",
+      "translation": "Зрештою мені треба було лише зменшувати гучність."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to make my battery last all day.",
+      "translation": "Мені треба було лише попросити когось показати, як розтягувати заряд на весь день."
+    },
+    {
+      "example": "All I had to do was find out whether I could listen to podcasts on the train.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я слухати подкасти в потязі."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to make my battery last all day myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував розтягувати заряд на весь день, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I bought wireless earbuds did I seriously consider testing a pair of noise-cancelling headphones.",
+      "translation": "Лише коли я купив бездротові навушники, я всерйоз замислився над тим, щоб випробувати навушники з шумозаглушенням."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I listen to music on the bus.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто слухаю музику в автобусі."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether spare ear tips are still included in the box.",
+      "translation": "Не можу сказати напевно, чи запасні насадки досі кладуть у коробку."
+    },
+    {
+      "example": "I can’t say whether headphones are always provided on long flights.",
+      "translation": "Не можу сказати, чи завжди навушники видають на довгих рейсах."
+    },
+    {
+      "example": "I can’t say for sure whether earbuds are charged in their case here as well.",
+      "translation": "Не можу сказати напевно, чи тут також навушники-вкладиші заряджають у футлярі."
+    }
+  ]
+}

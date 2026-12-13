@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve arrived half an hour early before, but only once or twice.",
+      "translation": "Мені вже доводилося приходити на пів години раніше, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to switch to a more reliable bus route.",
+      "translation": "Нарешті мені випала нагода перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "I’ve always wanted to take an earlier train.",
+      "translation": "Я завжди хотів їздити ранішим потягом."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually check the time.",
+      "translation": "Зазвичай я перевіряю час."
+    },
+    {
+      "example": "I often check the timetable these days.",
+      "translation": "Останнім часом я часто перевіряю розклад."
+    },
+    {
+      "example": "I hardly ever check the time these days.",
+      "translation": "Останнім часом я майже ніколи не перевіряю час."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to set a reminder, but I don’t anymore.",
+      "translation": "Раніше я мав звичку ставити нагадування, але тепер уже ні."
+    },
+    {
+      "example": "I used to take an earlier train quite regularly.",
+      "translation": "Раніше я мав звичку регулярно їздити ранішим потягом."
+    },
+    {
+      "example": "I never used to leave before rush hour until recently.",
+      "translation": "Ще донедавна я не мав звички виїжджати до години пік."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to switch to a more reliable bus route when I get the chance.",
+      "translation": "За першої нагоди я планую перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "I’m going to allow extra time for delays next time.",
+      "translation": "Наступного разу я збираюся залишати запас часу на затримки."
+    },
+    {
+      "example": "My sister’s going to take an earlier train this summer.",
+      "translation": "Цього літа моя сестра збирається їздити ранішим потягом."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I leave before rush hour, I get to work on time.",
+      "translation": "Якщо я виїжджаю до години пік, я вчасно дістаюся на роботу."
+    },
+    {
+      "example": "If I have a bit of free time, I usually check the timetable.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай перевіряю розклад."
+    },
+    {
+      "example": "If I check the time too often, I get tired of it.",
+      "translation": "Якщо я надто часто перевіряю час, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m checking the time more often these days.",
+      "translation": "Останнім часом я частіше перевіряю час."
+    },
+    {
+      "example": "I’m checking the timetable less often this month.",
+      "translation": "Цього місяця я рідше перевіряю розклад."
+    },
+    {
+      "example": "I’m trying to take an earlier train more often this year.",
+      "translation": "Цього року я намагаюся частіше їздити ранішим потягом."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind building in a time buffer now and then.",
+      "translation": "Я не проти час від часу закладати резерв часу."
+    },
+    {
+      "example": "I don’t mind setting a reminder as long as I’m not rushed.",
+      "translation": "Я не проти ставити нагадування, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind taking an earlier train, but he prefers other things.",
+      "translation": "Мій брат не проти їздити ранішим потягом, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to arrive half an hour early, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода приходити на пів години раніше, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll switch to a more reliable bus route.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "If you show me how to judge how long a journey will take, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як оцінювати тривалість поїздки, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to switch to a more reliable bus route at some point.",
+      "translation": "Колись я планую перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "I plan to take an earlier train again next month.",
+      "translation": "Наступного місяця я планую знову їздити ранішим потягом."
+    },
+    {
+      "example": "I plan to arrive half an hour early before the end of the month.",
+      "translation": "До кінця місяця я планую приходити на пів години раніше."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might arrive early next time.",
+      "translation": "Можливо, наступного разу я вирішу приходити завчасно."
+    },
+    {
+      "example": "I might switch to a more reliable bus route this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "I might try to take an earlier train again soon.",
+      "translation": "Можливо, невдовзі я знову спробую їздити ранішим потягом."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been checking the time a lot lately.",
+      "translation": "Останнім часом я часто перевіряю час."
+    },
+    {
+      "example": "I’ve been checking the timetable more often since last month.",
+      "translation": "З минулого місяця я частіше перевіряю розклад."
+    },
+    {
+      "example": "We’ve been talking about switching to a more reliable bus route for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб перейти на надійніший автобусний маршрут."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to judge how long a journey will take.",
+      "translation": "Я досі намагаюся зрозуміти, як оцінювати тривалість поїздки."
+    },
+    {
+      "example": "My friend showed me how to allow extra time for delays.",
+      "translation": "Друг показав мені, як залишати запас часу на затримки."
+    },
+    {
+      "example": "I’ve been looking up how to avoid keeping people waiting.",
+      "translation": "Останнім часом я шукаю інформацію про те, як не змушувати людей чекати."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d switch to a more reliable bus route.",
+      "translation": "Якби в мене була нагода, я б спробував перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "If I had more free time, I’d take an earlier train more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би їздити ранішим потягом."
+    },
+    {
+      "example": "I’d find it easier to judge how long a journey will take if someone showed me how.",
+      "translation": "Мені було б легше оцінювати тривалість поїздки, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Checking the time has become second nature to me.",
+      "translation": "Я вже звик перевіряти час і роблю це автоматично."
+    },
+    {
+      "example": "Checking the timetable has become a habit of mine.",
+      "translation": "Я взяв за звичку перевіряти розклад."
+    },
+    {
+      "example": "Taking an earlier train is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати їздити ранішим потягом."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to avoid keeping people waiting.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся не змушувати людей чекати."
+    },
+    {
+      "example": "Whenever I check the timetable, I notice something new.",
+      "translation": "Щоразу, коли я перевіряю розклад, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I check the time, I think of my dad.",
+      "translation": "Щоразу, коли я перевіряю час, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Appointment reminders are usually sent by text.",
+      "translation": "Нагадування про зустрічі зазвичай надсилають у повідомленнях."
+    },
+    {
+      "example": "Arrival times are displayed on a screen.",
+      "translation": "Час прибуття показують на екрані."
+    },
+    {
+      "example": "Late arrivals are generally recorded by the teacher.",
+      "translation": "Запізнення зазвичай фіксує вчитель."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to switch to a more reliable bus route.",
+      "translation": "До того я навіть не пробував перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "Before that, I’d never had a reason to allow extra time for delays.",
+      "translation": "До того в мене не було причин залишати запас часу на затримки."
+    },
+    {
+      "example": "Before that, I’d never thought of taking an earlier train.",
+      "translation": "До того мені навіть не спадало на думку їздити ранішим потягом."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to setting a reminder, so it feels quite natural.",
+      "translation": "Я звик ставити нагадування, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to checking the time.",
+      "translation": "Я досі не звик перевіряти час."
+    },
+    {
+      "example": "My friends are used to taking an earlier train, but I’m not.",
+      "translation": "Мої друзі звикли їздити ранішим потягом, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I check the time, which is a habit I picked up years ago.",
+      "translation": "Я перевіряю час — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often check the timetable, which my friends find surprising.",
+      "translation": "Я часто перевіряю розклад, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to switch to a more reliable bus route, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду перейти на надійніший автобусний маршрут, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to arrive early.",
+      "translation": "Іноді я просто надто втомлений, щоб приходити завчасно."
+    },
+    {
+      "example": "I was too busy to arrive half an hour early last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу приходити на пів години раніше."
+    },
+    {
+      "example": "My evenings are usually too short to take an earlier train as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб їздити ранішим потягом так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to avoid keeping people waiting sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би не змушувати людей чекати."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to switch to a more reliable bus route.",
+      "translation": "Якби я мав більше часу, то зміг би перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to judge how long a journey will take.",
+      "translation": "Я б менше хвилювався, якби знав, як оцінювати тривалість поїздки."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could judge how long a journey will take more easily.",
+      "translation": "Хотілося б, щоб мені було легше оцінювати тривалість поїздки."
+    },
+    {
+      "example": "I wish I could switch to a more reliable bus route this year.",
+      "translation": "Хотілося б мати змогу перейти на надійніший автобусний маршрут цього року."
+    },
+    {
+      "example": "Sometimes I wish I could take an earlier train as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу їздити ранішим потягом так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to avoid keeping people waiting.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся не змушувати людей чекати."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually check the timetable.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай перевіряю розклад."
+    },
+    {
+      "example": "I still try to leave before rush hour even though I sometimes forget.",
+      "translation": "Я все одно намагаюся виїжджати до години пік, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on arriving half an hour early.",
+      "translation": "Спочатку мені не дуже хотілося приходити на пів години раніше."
+    },
+    {
+      "example": "My friends are really keen on taking an earlier train.",
+      "translation": "Мої друзі дуже люблять їздити ранішим потягом."
+    },
+    {
+      "example": "I’m not particularly keen on setting a reminder anymore.",
+      "translation": "Мені вже не дуже подобається ставити нагадування."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I missed an important train, I’ve been more inclined to leave before rush hour.",
+      "translation": "Відтоді як я не встиг на важливий потяг, я частіше намагаюся виїжджати до години пік."
+    },
+    {
+      "example": "Ever since I missed an important train, I’ve wanted to switch to a more reliable bus route.",
+      "translation": "Відтоді як я не встиг на важливий потяг, я хочу перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "I’ve found it easier to judge how long a journey will take ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше оцінювати тривалість поїздки."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The earlier I leave, the less I worry about traffic.",
+      "translation": "Що раніше я виходжу, то менше хвилююся через затори."
+    },
+    {
+      "example": "The more often I check the timetable, the less likely I am to miss the bus.",
+      "translation": "Що частіше я перевіряю розклад, то менше ризикую пропустити автобус."
+    },
+    {
+      "example": "The worse the weather, the earlier I set off.",
+      "translation": "Що гірша погода, то раніше я вирушаю."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have arrived half an hour early, but the idea never crossed my mind.",
+      "translation": "Я міг би приходити на пів години раніше, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me judge how long a journey will take.",
+      "translation": "Я міг би попросити когось допомогти мені оцінювати тривалість поїздки."
+    },
+    {
+      "example": "I could have chosen to take an earlier train, but I decided against it.",
+      "translation": "Я міг би їздити ранішим потягом, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely check the time unless I have a good reason to.",
+      "translation": "Я рідко перевіряю час, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to switch to a more reliable bus route unless I make time for it.",
+      "translation": "Мені не вдасться перейти на надійніший автобусний маршрут, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually leave before rush hour.",
+      "translation": "Якщо я не поспішаю, то зазвичай виїжджаю до години пік."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to switch to a more reliable bus route rather than wait another year.",
+      "translation": "Я волів би перейти на надійніший автобусний маршрут, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to take an earlier train rather than spend all day watching videos about it.",
+      "translation": "Я волів би їздити ранішим потягом, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to judge how long a journey will take rather than rely on someone else.",
+      "translation": "Я волів би навчитися оцінювати тривалість поїздки, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of leaving before rush hour.",
+      "translation": "Мені знадобився час, щоб виробити звичку виїжджати до години пік."
+    },
+    {
+      "example": "It took me a few tries to learn how to judge how long a journey will take.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися оцінювати тривалість поїздки."
+    },
+    {
+      "example": "It took me a while to decide whether to take an earlier train.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто їздити ранішим потягом."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to judge how long a journey will take, I’d still need help with it today.",
+      "translation": "Якби я не навчився оцінювати тривалість поїздки, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to judge how long a journey will take earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився оцінювати тривалість поїздки, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to take an earlier train now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб їздити ранішим потягом, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having arrived half an hour early more than once.",
+      "translation": "Не пригадую, щоб мені доводилося приходити на пів години раніше більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to switch to a more reliable bus route before that.",
+      "translation": "Не пригадую, щоб до того я пробував перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "I don’t recall having ever been asked to allow extra time for delays.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили залишати запас часу на затримки."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, appointment reminders are supposed to be sent by text.",
+      "translation": "Наскільки я знаю, за правилами нагадування про зустрічі надсилають у повідомленнях."
+    },
+    {
+      "example": "Arrival times are supposed to be displayed on a screen, at least in theory.",
+      "translation": "Принаймні за задумом, час прибуття показують на екрані."
+    },
+    {
+      "example": "I’m told late arrivals are supposed to be recorded by the teacher.",
+      "translation": "Мені кажуть, що за правилами запізнення фіксує вчитель."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to judge how long a journey will take over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало оцінювати тривалість поїздки."
+    },
+    {
+      "example": "What struck me was how little time it took to allow extra time for delays.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб залишати запас часу на затримки."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to judge how long a journey will take.",
+      "translation": "Мене вразило, як швидко мій друг навчився оцінювати тривалість поїздки."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of allowing extra time for delays.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся залишати запас часу на затримки."
+    },
+    {
+      "example": "However tired I am, I still try to leave before rush hour.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся виїжджати до години пік."
+    },
+    {
+      "example": "However tempting it is to arrive half an hour early, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться приходити на пів години раніше, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to judge how long a journey will take.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти оцінювати тривалість поїздки."
+    },
+    {
+      "example": "Only recently have I had the chance to switch to a more reliable bus route.",
+      "translation": "Лише нещодавно мені випала нагода перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "Only recently have I got into the habit of checking the timetable.",
+      "translation": "Лише нещодавно я взяв за звичку перевіряти розклад."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to allow extra time for delays.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб залишати запас часу на затримки."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to switch to a more reliable bus route last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "Had someone shown me how to judge how long a journey will take, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як оцінювати тривалість поїздки, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest leaving before rush hour.",
+      "translation": "Якби в мене попросили поради, я б запропонував виїжджати до години пік."
+    },
+    {
+      "example": "If given the opportunity, I’d love to switch to a more reliable bus route.",
+      "translation": "Якби випала нагода, я б залюбки спробував перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to judge how long a journey will take.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися оцінювати тривалість поїздки."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to switch to a more reliable bus route, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б перейти на надійніший автобусний маршрут, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to take an earlier train more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше їздити ранішим потягом, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to judge how long a journey will take, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти оцінювати тривалість поїздки, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to leave before rush hour when you’re in a rush.",
+      "translation": "Дивно, як легко забути виїжджати до години пік, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I check the timetable these days.",
+      "translation": "Цікаво, як часто я тепер перевіряю розклад."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to judge how long a journey will take with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше оцінювати тривалість поїздки, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I missed an important train that I began to appreciate how important it is to leave before rush hour.",
+      "translation": "Лише після того, як я не встиг на важливий потяг, я почав розуміти, наскільки важливо виїжджати до години пік."
+    },
+    {
+      "example": "It was back when I missed an important train that I first thought about switching to a more reliable bus route.",
+      "translation": "Саме тоді, коли я не встиг на важливий потяг, я вперше замислився над тим, щоб перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "It was only last year that I finally got to take an earlier train.",
+      "translation": "Лише торік мені нарешті випала нагода їздити ранішим потягом."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "Setting two alarms seems to have solved the problem.",
+      "translation": "Здається, два будильники допомогли розв’язати проблему."
+    },
+    {
+      "example": "I seem to have got into the habit of checking the timetable without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку перевіряти розклад."
+    },
+    {
+      "example": "My friend appears to have found a way to judge how long a journey will take without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб оцінювати тривалість поїздки без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was leave before rush hour.",
+      "translation": "Зрештою мені треба було лише виїжджати до години пік."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to judge how long a journey will take.",
+      "translation": "Мені треба було лише попросити когось показати, як оцінювати тривалість поїздки."
+    },
+    {
+      "example": "All I had to do was find out whether I could take an earlier train.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я їздити ранішим потягом."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to judge how long a journey will take myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував оцінювати тривалість поїздки, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I missed an important train did I seriously consider switching to a more reliable bus route.",
+      "translation": "Лише коли я не встиг на важливий потяг, я всерйоз замислився над тим, щоб перейти на надійніший автобусний маршрут."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I check the time.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто перевіряю час."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether appointment reminders are still sent by text.",
+      "translation": "Не можу сказати напевно, чи нагадування про зустрічі досі надсилають у повідомленнях."
+    },
+    {
+      "example": "I can’t say whether arrival times are always displayed on a screen.",
+      "translation": "Не можу сказати, чи завжди час прибуття показують на екрані."
+    },
+    {
+      "example": "I can’t say for sure whether late arrivals are recorded by the teacher here as well.",
+      "translation": "Не можу сказати напевно, чи тут також запізнення фіксує вчитель."
+    }
+  ]
+}

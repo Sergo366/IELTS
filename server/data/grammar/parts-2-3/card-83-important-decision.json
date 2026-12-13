@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to choose a university course independently once.",
+      "translation": "Мені якось випала нагода самостійно вибрати університетську програму."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to ask for a second opinion.",
+      "translation": "Я часто замислювався, як це — поцікавитися іншою думкою."
+    },
+    {
+      "example": "I’ve always wanted to know how to choose a career path.",
+      "translation": "Я завжди хотів знати, як обирати професійний шлях."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "I chose engineering over law.",
+      "translation": "Я вибрав інженерію замість права."
+    },
+    {
+      "example": "My parents supported my choice.",
+      "translation": "Батьки підтримали мій вибір."
+    },
+    {
+      "example": "That day I learnt how to compare degree programmes.",
+      "translation": "Того дня я дізнався, як порівняти освітні програми."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think teenagers need time to explore career options.",
+      "translation": "Я думаю, що підліткам потрібен час, щоб вивчити варіанти професій."
+    },
+    {
+      "example": "I believe advertising can influence major choices.",
+      "translation": "Я вважаю, що реклама може впливати на важливі рішення."
+    },
+    {
+      "example": "I think it helps to compare degree programmes.",
+      "translation": "Думаю, корисно порівняти освітні програми."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to choose a career path.",
+      "translation": "Трохи попрактикувавшись, можна навчитися обирати професійний шлях."
+    },
+    {
+      "example": "You can always ask someone to help you choose a university course independently.",
+      "translation": "Завжди можна попросити когось допомогти самостійно вибрати університетську програму."
+    },
+    {
+      "example": "A good example can show people how to weigh up the alternatives.",
+      "translation": "Вдалий приклад може показати людям, як зважити альтернативи."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because I chose engineering over law.",
+      "translation": "Я пам’ятаю той день, бо я вибрав інженерію замість права."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day my parents supported my choice.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли батьки підтримали мій вибір."
+    },
+    {
+      "example": "I say that because teenagers need time to explore career options.",
+      "translation": "Я кажу так, тому що підліткам потрібен час, щоб вивчити варіанти професій."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time I chose engineering over law when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як я вибрав інженерію замість права, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to compare degree programmes.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як порівняти освітні програми."
+    },
+    {
+      "example": "I was trying to choose a career path when my friend called.",
+      "translation": "Я саме намагався обирати професійний шлях, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to choose a university course independently, I’ll take it.",
+      "translation": "Якщо мені випаде нагода самостійно вибрати університетську програму, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to choose a career path, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як обирати професійний шлях, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to make an informed decision.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо ухвалити обґрунтоване рішення."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind exploring different subjects now and then.",
+      "translation": "Я не проти час від часу вивчати різні предмети."
+    },
+    {
+      "example": "I don’t mind helping a friend compare degree programmes.",
+      "translation": "Я не проти допомогти другові порівняти освітні програми."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to choose a career path.",
+      "translation": "Я не проти, коли мене запитують, як я навчився обирати професійний шлях."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to choose a career path.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як обирати професійний шлях."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to choose a university course independently.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби самостійно вибрати університетську програму."
+    },
+    {
+      "example": "We asked around to find out how to compare degree programmes.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як порівняти освітні програми."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to weigh up the alternatives first.",
+      "translation": "Думаю, початківцям слід спершу навчитися зважити альтернативи."
+    },
+    {
+      "example": "People should have a chance to explore different subjects.",
+      "translation": "Люди повинні мати можливість вивчати різні предмети."
+    },
+    {
+      "example": "I think people should be encouraged to compare degree programmes.",
+      "translation": "Я вважаю, що варто заохочувати людей порівняти освітні програми."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about choosing a university course independently for a while.",
+      "translation": "Я вже певний час подумую про те, щоб самостійно вибрати університетську програму."
+    },
+    {
+      "example": "We’ve been learning how to choose a career path together.",
+      "translation": "Останнім часом ми разом учимося обирати професійний шлях."
+    },
+    {
+      "example": "People have been asking how to compare degree programmes.",
+      "translation": "Останнім часом люди запитують, як порівняти освітні програми."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to choose a career path.",
+      "translation": "Вона показала мені, як обирати професійний шлях."
+    },
+    {
+      "example": "I’m still figuring out how to weigh up the alternatives.",
+      "translation": "Я досі з’ясовую, як зважити альтернативи."
+    },
+    {
+      "example": "I asked a friend how to compare degree programmes.",
+      "translation": "Я запитав друга, як порівняти освітні програми."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d choose a university course independently.",
+      "translation": "Якби мені випала нагода, я б спробував самостійно вибрати університетську програму."
+    },
+    {
+      "example": "I’d find it easier to choose a career path if I had some guidance.",
+      "translation": "Мені було б легше обирати професійний шлях, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to compare degree programmes.",
+      "translation": "На їхньому місці я б спробував порівняти освітні програми."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Exploring different subjects takes time.",
+      "translation": "Щоб вивчати різні предмети, потрібен час."
+    },
+    {
+      "example": "Comparing degree programmes is a good starting point.",
+      "translation": "Для початку добре було б порівняти освітні програми."
+    },
+    {
+      "example": "Learning to choose a career path can make a real difference.",
+      "translation": "Уміння обирати професійний шлях може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When I chose engineering over law, I was genuinely surprised.",
+      "translation": "Коли я вибрав інженерію замість права, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when my parents supported my choice.",
+      "translation": "Я пам’ятаю свої відчуття, коли батьки підтримали мій вибір."
+    },
+    {
+      "example": "When I got the chance to choose a university course independently, I took it.",
+      "translation": "Коли мені випала нагода самостійно вибрати університетську програму, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Course choices are usually discussed with a tutor.",
+      "translation": "Вибір курсів зазвичай обговорюють із наставником."
+    },
+    {
+      "example": "In some places, people are encouraged to compare degree programmes.",
+      "translation": "Подекуди людей заохочують порівняти освітні програми."
+    },
+    {
+      "example": "In our group, time is set aside to compare degree programmes.",
+      "translation": "У нашій групі виділяють час на те, щоб порівняти освітні програми."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to choose a university course independently before that day.",
+      "translation": "До того дня я ніколи не пробував самостійно вибрати університетську програму."
+    },
+    {
+      "example": "By then, we’d already decided to make an informed decision.",
+      "translation": "На той час ми вже вирішили ухвалити обґрунтоване рішення."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to weigh up the alternatives.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко зважити альтернативи."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to choose a university course independently.",
+      "translation": "Я знаю людину, якій вдалося самостійно вибрати університетську програму."
+    },
+    {
+      "example": "The person who taught me to choose a career path was incredibly patient.",
+      "translation": "Людина, яка навчила мене обирати професійний шлях, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to compare degree programmes.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння порівняти освітні програми."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "I chose engineering over law, which took me by surprise.",
+      "translation": "Я вибрав інженерію замість права, що мене здивувало."
+    },
+    {
+      "example": "My parents supported my choice, which I still remember clearly.",
+      "translation": "Батьки підтримали мій вибір, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to ask for a second opinion, which was new to me.",
+      "translation": "Мені випала нагода поцікавитися іншою думкою, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to choose a career path.",
+      "translation": "Я надто хвилювався, щоб запитати, як обирати професійний шлях."
+    },
+    {
+      "example": "We were lucky enough to choose a university course independently.",
+      "translation": "Нам пощастило самостійно вибрати університетську програму."
+    },
+    {
+      "example": "Some people are too busy to explore different subjects regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно вивчати різні предмети."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to choose a university course independently.",
+      "translation": "Якби я мав більше часу, то спробував би самостійно вибрати університетську програму."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to weigh up the alternatives.",
+      "translation": "Я почувався б упевненіше, якби знав, як зважити альтернативи."
+    },
+    {
+      "example": "If someone had offered to show me how to compare degree programmes, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як порівняти освітні програми, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to choose a career path earlier.",
+      "translation": "Шкода, що я раніше не навчився обирати професійний шлях."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to ask for a second opinion.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою поцікавитися іншою думкою."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to explore different subjects.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб вивчати різні предмети."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment I chose engineering over law.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли я вибрав інженерію замість права."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to choose a university course independently.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося самостійно вибрати університетську програму."
+    },
+    {
+      "example": "Even though it takes effort to weigh up the alternatives, I think it’s worth it.",
+      "translation": "Хоча для того, щоб зважити альтернативи, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to make an informed decision.",
+      "translation": "Друг заохотив мене ухвалити обґрунтоване рішення."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to compare degree programmes.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися порівняти освітні програми."
+    },
+    {
+      "example": "I’d encourage others to learn how to choose a career path.",
+      "translation": "Я б заохотив інших навчитися обирати професійний шлях."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that teenagers need time to explore career options.",
+      "translation": "Мені здається, що підліткам потрібен час, щоб вивчити варіанти професій."
+    },
+    {
+      "example": "From what I’ve seen, it appears that advertising can influence major choices.",
+      "translation": "З того, що я бачив, здається, що реклама може впливати на важливі рішення."
+    },
+    {
+      "example": "It seems that more people are starting to explore different subjects.",
+      "translation": "Схоже, дедалі більше людей починають вивчати різні предмети."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you explore different subjects, the easier it gets to choose a career path.",
+      "translation": "Що частіше вдається вивчати різні предмети, то легше обирати професійний шлях."
+    },
+    {
+      "example": "The more time I spend learning to weigh up the alternatives, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися зважити альтернативи, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to weigh up the alternatives, the more independent they become.",
+      "translation": "Що раніше люди навчаються зважити альтернативи, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me choose a university course independently.",
+      "translation": "Я міг би попросити когось допомогти мені самостійно вибрати університетську програму."
+    },
+    {
+      "example": "With more practice, I might have learnt to choose a career path sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б обирати професійний шлях."
+    },
+    {
+      "example": "We could have given people more time to compare degree programmes.",
+      "translation": "Ми могли б дати людям більше часу, щоб порівняти освітні програми."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to choose a university course independently unless I felt ready.",
+      "translation": "Я б не пробував самостійно вибрати університетську програму, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to choose a career path unless you know the basics.",
+      "translation": "Важко обирати професійний шлях, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to explore different subjects regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно вивчати різні предмети."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to choose a career path, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб обирати професійний шлях, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to choose a university course independently straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу самостійно вибрати університетську програму, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to weigh up the alternatives by watching, whereas others need practice.",
+      "translation": "Дехто вчиться зважити альтернативи зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to compare degree programmes, but my plans changed.",
+      "translation": "Я збирався порівняти освітні програми, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to make an informed decision, but we ran out of time.",
+      "translation": "Ми збиралися ухвалити обґрунтоване рішення, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to compare degree programmes, but someone beat me to it.",
+      "translation": "Я збирався запитати, як порівняти освітні програми, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to choose a career path, I’d still need help today.",
+      "translation": "Якби я не навчився обирати професійний шлях, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to compare degree programmes.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як порівняти освітні програми."
+    },
+    {
+      "example": "If we’d spent more time learning to weigh up the alternatives, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися зважити альтернативи, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to choose a university course independently.",
+      "translation": "Пам’ятаю, що мені дали можливість самостійно вибрати університетську програму."
+    },
+    {
+      "example": "I don’t recall having been taught how to weigh up the alternatives.",
+      "translation": "Не пригадую, щоб мене вчили зважити альтернативи."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to make an informed decision.",
+      "translation": "Я вдячний за те, що мав можливість ухвалити обґрунтоване рішення."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to choose a university course independently.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість самостійно вибрати університетську програму."
+    },
+    {
+      "example": "People shouldn’t be expected to choose a career path without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть обирати професійний шлях без допомоги."
+    },
+    {
+      "example": "People could be shown how to compare degree programmes instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як порівняти освітні програми, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that I chose engineering over law.",
+      "translation": "Мене здивувало саме те, що я вибрав інженерію замість права."
+    },
+    {
+      "example": "What I remember most clearly is that my parents supported my choice.",
+      "translation": "Найчіткіше я пам’ятаю те, що батьки підтримали мій вибір."
+    },
+    {
+      "example": "What worries me is how difficult it can be to weigh up the alternatives.",
+      "translation": "Мене турбує те, наскільки важко буває зважити альтернативи."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to choose a career path, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було обирати професійний шлях, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to explore different subjects.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб вивчати різні предмети."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to compare degree programmes.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб порівняти освітні програми."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to choose a university course independently.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість самостійно вибрати університетську програму."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to weigh up the alternatives.",
+      "translation": "Лише згодом я зрозумів, чому було так складно зважити альтернативи."
+    },
+    {
+      "example": "Only later did it occur to me that teenagers need time to explore career options.",
+      "translation": "Лише згодом мені спало на думку, що підліткам потрібен час, щоб вивчити варіанти професій."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to make an informed decision.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб ухвалити обґрунтоване рішення."
+    },
+    {
+      "example": "Had someone shown me how to choose a career path, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як обирати професійний шлях, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to choose a university course independently, we’d have taken it.",
+      "translation": "Якби нам дали нагоду самостійно вибрати університетську програму, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say teenagers need time to explore career options.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що підліткам потрібен час, щоб вивчити варіанти професій."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to choose a career path at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися обирати професійний шлях у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say advertising can influence major choices.",
+      "translation": "Якби довелося відповісти, я б сказав, що реклама може впливати на важливі рішення."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to choose a university course independently, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу самостійно вибрати університетську програму, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy exploring different subjects, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається вивчати різні предмети, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to make an informed decision, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу ухвалити обґрунтоване рішення, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to choose a career path.",
+      "translation": "Вражає, як швидко люди можуть навчитися обирати професійний шлях."
+    },
+    {
+      "example": "It became clear to me that advertising can influence major choices.",
+      "translation": "Мені стало зрозуміло, що реклама може впливати на важливі рішення."
+    },
+    {
+      "example": "It’s clear from my experience that teenagers need time to explore career options.",
+      "translation": "З мого досвіду очевидно, що підліткам потрібен час, щоб вивчити варіанти професій."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when I chose engineering over law that I understood what was happening.",
+      "translation": "Лише коли я вибрав інженерію замість права, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to choose a university course independently.",
+      "translation": "Саме того дня я вперше отримав нагоду самостійно вибрати університетську програму."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to compare degree programmes.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було порівняти освітні програми."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to choose a career path.",
+      "translation": "Схоже, я недооцінив, наскільки важко обирати професійний шлях."
+    },
+    {
+      "example": "More people appear to have started exploring different subjects lately.",
+      "translation": "Здається, останнім часом більше людей почали вивчати різні предмети."
+    },
+    {
+      "example": "We seem to have missed an opportunity to make an informed decision.",
+      "translation": "Схоже, ми пропустили нагоду ухвалити обґрунтоване рішення."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to weigh up the alternatives.",
+      "translation": "Мені треба було лише запитати когось, як зважити альтернативи."
+    },
+    {
+      "example": "All we had to do was find out whether we could choose a university course independently.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми самостійно вибрати університетську програму."
+    },
+    {
+      "example": "All they had to do was give us a chance to compare degree programmes.",
+      "translation": "Їм треба було лише дати нам можливість порівняти освітні програми."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to choose a career path myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував обирати професійний шлях, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that my parents supported my choice.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що батьки підтримали мій вибір."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to compare degree programmes.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо порівняти освітні програми."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether course choices are still discussed with a tutor.",
+      "translation": "Не можу сказати напевно, чи вибір курсів досі обговорюють із наставником."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to ask for a second opinion sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати поцікавитися іншою думкою."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to explore different subjects regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно вивчати різні предмети."
+    }
+  ]
+}

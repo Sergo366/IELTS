@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to organise a charity run once.",
+      "translation": "Мені якось випала нагода організувати благодійний забіг."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to meet local residents.",
+      "translation": "Я часто замислювався, як це — познайомитися з місцевими мешканцями."
+    },
+    {
+      "example": "I’ve always wanted to know how to get people involved.",
+      "translation": "Я завжди хотів знати, як залучати людей."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "The local paper put him on its front page.",
+      "translation": "Місцева газета розмістила його фото на першій шпальті."
+    },
+    {
+      "example": "Hundreds of neighbours joined the run.",
+      "translation": "Сотні сусідів долучилися до забігу."
+    },
+    {
+      "example": "That day I learnt how to support a local cause.",
+      "translation": "Того дня я дізнався, як підтримати місцеву ініціативу."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think local fame can come from helping others.",
+      "translation": "Я думаю, що місцеву популярність можна здобути завдяки допомозі іншим."
+    },
+    {
+      "example": "I believe popular teachers can be strict.",
+      "translation": "Я вважаю, що популярні вчителі можуть бути суворими."
+    },
+    {
+      "example": "I think it helps to support a local cause.",
+      "translation": "Думаю, корисно підтримати місцеву ініціативу."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to get people involved.",
+      "translation": "Трохи попрактикувавшись, можна навчитися залучати людей."
+    },
+    {
+      "example": "You can always ask someone to help you organise a charity run.",
+      "translation": "Завжди можна попросити когось допомогти організувати благодійний забіг."
+    },
+    {
+      "example": "A good example can show people how to understand community needs.",
+      "translation": "Вдалий приклад може показати людям, як зрозуміти потреби громади."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because the local paper put him on its front page.",
+      "translation": "Я пам’ятаю той день, бо місцева газета розмістила його фото на першій шпальті."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day hundreds of neighbours joined the run.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли сотні сусідів долучилися до забігу."
+    },
+    {
+      "example": "I say that because local fame can come from helping others.",
+      "translation": "Я кажу так, тому що місцеву популярність можна здобути завдяки допомозі іншим."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time the local paper put him on its front page when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як місцева газета розмістила його фото на першій шпальті, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to support a local cause.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як підтримати місцеву ініціативу."
+    },
+    {
+      "example": "I was trying to get people involved when my friend called.",
+      "translation": "Я саме намагався залучати людей, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to organise a charity run, I’ll take it.",
+      "translation": "Якщо мені випаде нагода організувати благодійний забіг, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to get people involved, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як залучати людей, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to support a local initiative.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо підтримати місцеву ініціативу."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind volunteering in the community now and then.",
+      "translation": "Я не проти час від часу займатися волонтерством у громаді."
+    },
+    {
+      "example": "I don’t mind helping a friend support a local cause.",
+      "translation": "Я не проти допомогти другові підтримати місцеву ініціативу."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to get people involved.",
+      "translation": "Я не проти, коли мене запитують, як я навчився залучати людей."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to get people involved.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як залучати людей."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to organise a charity run.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби організувати благодійний забіг."
+    },
+    {
+      "example": "We asked around to find out how to support a local cause.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як підтримати місцеву ініціативу."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to understand community needs first.",
+      "translation": "Думаю, початківцям слід спершу навчитися зрозуміти потреби громади."
+    },
+    {
+      "example": "People should have a chance to volunteer in the community.",
+      "translation": "Люди повинні мати можливість займатися волонтерством у громаді."
+    },
+    {
+      "example": "I think people should be encouraged to support a local cause.",
+      "translation": "Я вважаю, що варто заохочувати людей підтримати місцеву ініціативу."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about organising a charity run for a while.",
+      "translation": "Я вже певний час подумую про те, щоб організувати благодійний забіг."
+    },
+    {
+      "example": "We’ve been learning how to get people involved together.",
+      "translation": "Останнім часом ми разом учимося залучати людей."
+    },
+    {
+      "example": "People have been asking how to support a local cause.",
+      "translation": "Останнім часом люди запитують, як підтримати місцеву ініціативу."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to get people involved.",
+      "translation": "Вона показала мені, як залучати людей."
+    },
+    {
+      "example": "I’m still figuring out how to understand community needs.",
+      "translation": "Я досі з’ясовую, як зрозуміти потреби громади."
+    },
+    {
+      "example": "I asked a friend how to support a local cause.",
+      "translation": "Я запитав друга, як підтримати місцеву ініціативу."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d organise a charity run.",
+      "translation": "Якби мені випала нагода, я б спробував організувати благодійний забіг."
+    },
+    {
+      "example": "I’d find it easier to get people involved if I had some guidance.",
+      "translation": "Мені було б легше залучати людей, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to support a local cause.",
+      "translation": "На їхньому місці я б спробував підтримати місцеву ініціативу."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Volunteering in the community takes time.",
+      "translation": "Щоб займатися волонтерством у громаді, потрібен час."
+    },
+    {
+      "example": "Supporting a local cause is a good starting point.",
+      "translation": "Для початку добре було б підтримати місцеву ініціативу."
+    },
+    {
+      "example": "Learning to get people involved can make a real difference.",
+      "translation": "Уміння залучати людей може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When the local paper put him on its front page, I was genuinely surprised.",
+      "translation": "Коли місцева газета розмістила його фото на першій шпальті, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when hundreds of neighbours joined the run.",
+      "translation": "Я пам’ятаю свої відчуття, коли сотні сусідів долучилися до забігу."
+    },
+    {
+      "example": "When I got the chance to organise a charity run, I took it.",
+      "translation": "Коли мені випала нагода організувати благодійний забіг, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Local awards are usually presented at the town hall.",
+      "translation": "Місцеві нагороди зазвичай вручають у ратуші."
+    },
+    {
+      "example": "In some places, people are encouraged to support a local cause.",
+      "translation": "Подекуди людей заохочують підтримати місцеву ініціативу."
+    },
+    {
+      "example": "In our group, time is set aside to support a local cause.",
+      "translation": "У нашій групі виділяють час на те, щоб підтримати місцеву ініціативу."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to organise a charity run before that day.",
+      "translation": "До того дня я ніколи не пробував організувати благодійний забіг."
+    },
+    {
+      "example": "By then, we’d already decided to support a local initiative.",
+      "translation": "На той час ми вже вирішили підтримати місцеву ініціативу."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to understand community needs.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко зрозуміти потреби громади."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to organise a charity run.",
+      "translation": "Я знаю людину, якій вдалося організувати благодійний забіг."
+    },
+    {
+      "example": "The person who taught me to get people involved was incredibly patient.",
+      "translation": "Людина, яка навчила мене залучати людей, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to support a local cause.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння підтримати місцеву ініціативу."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "The local paper put him on its front page, which took me by surprise.",
+      "translation": "Місцева газета розмістила його фото на першій шпальті, що мене здивувало."
+    },
+    {
+      "example": "Hundreds of neighbours joined the run, which I still remember clearly.",
+      "translation": "Сотні сусідів долучилися до забігу, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to meet local residents, which was new to me.",
+      "translation": "Мені випала нагода познайомитися з місцевими мешканцями, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to get people involved.",
+      "translation": "Я надто хвилювався, щоб запитати, як залучати людей."
+    },
+    {
+      "example": "We were lucky enough to organise a charity run.",
+      "translation": "Нам пощастило організувати благодійний забіг."
+    },
+    {
+      "example": "Some people are too busy to volunteer in the community regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно займатися волонтерством у громаді."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to organise a charity run.",
+      "translation": "Якби я мав більше часу, то спробував би організувати благодійний забіг."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to understand community needs.",
+      "translation": "Я почувався б упевненіше, якби знав, як зрозуміти потреби громади."
+    },
+    {
+      "example": "If someone had offered to show me how to support a local cause, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як підтримати місцеву ініціативу, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to get people involved earlier.",
+      "translation": "Шкода, що я раніше не навчився залучати людей."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to meet local residents.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою познайомитися з місцевими мешканцями."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to volunteer in the community.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб займатися волонтерством у громаді."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment the local paper put him on its front page.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли місцева газета розмістила його фото на першій шпальті."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to organise a charity run.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося організувати благодійний забіг."
+    },
+    {
+      "example": "Even though it takes effort to understand community needs, I think it’s worth it.",
+      "translation": "Хоча для того, щоб зрозуміти потреби громади, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to support a local initiative.",
+      "translation": "Друг заохотив мене підтримати місцеву ініціативу."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to support a local cause.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися підтримати місцеву ініціативу."
+    },
+    {
+      "example": "I’d encourage others to learn how to get people involved.",
+      "translation": "Я б заохотив інших навчитися залучати людей."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that local fame can come from helping others.",
+      "translation": "Мені здається, що місцеву популярність можна здобути завдяки допомозі іншим."
+    },
+    {
+      "example": "From what I’ve seen, it appears that popular teachers can be strict.",
+      "translation": "З того, що я бачив, здається, що популярні вчителі можуть бути суворими."
+    },
+    {
+      "example": "It seems that more people are starting to volunteer in the community.",
+      "translation": "Схоже, дедалі більше людей починають займатися волонтерством у громаді."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you volunteer in the community, the easier it gets to get people involved.",
+      "translation": "Що частіше вдається займатися волонтерством у громаді, то легше залучати людей."
+    },
+    {
+      "example": "The more time I spend learning to understand community needs, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися зрозуміти потреби громади, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to understand community needs, the more independent they become.",
+      "translation": "Що раніше люди навчаються зрозуміти потреби громади, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me organise a charity run.",
+      "translation": "Я міг би попросити когось допомогти мені організувати благодійний забіг."
+    },
+    {
+      "example": "With more practice, I might have learnt to get people involved sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б залучати людей."
+    },
+    {
+      "example": "We could have given people more time to support a local cause.",
+      "translation": "Ми могли б дати людям більше часу, щоб підтримати місцеву ініціативу."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to organise a charity run unless I felt ready.",
+      "translation": "Я б не пробував організувати благодійний забіг, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to get people involved unless you know the basics.",
+      "translation": "Важко залучати людей, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to volunteer in the community regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно займатися волонтерством у громаді."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to get people involved, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб залучати людей, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to organise a charity run straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу організувати благодійний забіг, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to understand community needs by watching, whereas others need practice.",
+      "translation": "Дехто вчиться зрозуміти потреби громади зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to support a local cause, but my plans changed.",
+      "translation": "Я збирався підтримати місцеву ініціативу, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to support a local initiative, but we ran out of time.",
+      "translation": "Ми збиралися підтримати місцеву ініціативу, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to support a local cause, but someone beat me to it.",
+      "translation": "Я збирався запитати, як підтримати місцеву ініціативу, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to get people involved, I’d still need help today.",
+      "translation": "Якби я не навчився залучати людей, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to support a local cause.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як підтримати місцеву ініціативу."
+    },
+    {
+      "example": "If we’d spent more time learning to understand community needs, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися зрозуміти потреби громади, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to organise a charity run.",
+      "translation": "Пам’ятаю, що мені дали можливість організувати благодійний забіг."
+    },
+    {
+      "example": "I don’t recall having been taught how to understand community needs.",
+      "translation": "Не пригадую, щоб мене вчили зрозуміти потреби громади."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to support a local initiative.",
+      "translation": "Я вдячний за те, що мав можливість підтримати місцеву ініціативу."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to organise a charity run.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість організувати благодійний забіг."
+    },
+    {
+      "example": "People shouldn’t be expected to get people involved without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть залучати людей без допомоги."
+    },
+    {
+      "example": "People could be shown how to support a local cause instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як підтримати місцеву ініціативу, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that the local paper put him on its front page.",
+      "translation": "Мене здивувало саме те, що місцева газета розмістила його фото на першій шпальті."
+    },
+    {
+      "example": "What I remember most clearly is that hundreds of neighbours joined the run.",
+      "translation": "Найчіткіше я пам’ятаю те, що сотні сусідів долучилися до забігу."
+    },
+    {
+      "example": "What worries me is how difficult it can be to understand community needs.",
+      "translation": "Мене турбує те, наскільки важко буває зрозуміти потреби громади."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to get people involved, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було залучати людей, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to volunteer in the community.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб займатися волонтерством у громаді."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to support a local cause.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб підтримати місцеву ініціативу."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to organise a charity run.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість організувати благодійний забіг."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to understand community needs.",
+      "translation": "Лише згодом я зрозумів, чому було так складно зрозуміти потреби громади."
+    },
+    {
+      "example": "Only later did it occur to me that local fame can come from helping others.",
+      "translation": "Лише згодом мені спало на думку, що місцеву популярність можна здобути завдяки допомозі іншим."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to support a local initiative.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб підтримати місцеву ініціативу."
+    },
+    {
+      "example": "Had someone shown me how to get people involved, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як залучати людей, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to organise a charity run, we’d have taken it.",
+      "translation": "Якби нам дали нагоду організувати благодійний забіг, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say local fame can come from helping others.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що місцеву популярність можна здобути завдяки допомозі іншим."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to get people involved at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися залучати людей у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say popular teachers can be strict.",
+      "translation": "Якби довелося відповісти, я б сказав, що популярні вчителі можуть бути суворими."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to organise a charity run, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу організувати благодійний забіг, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy volunteering in the community, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається займатися волонтерством у громаді, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to support a local initiative, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу підтримати місцеву ініціативу, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to get people involved.",
+      "translation": "Вражає, як швидко люди можуть навчитися залучати людей."
+    },
+    {
+      "example": "It became clear to me that popular teachers can be strict.",
+      "translation": "Мені стало зрозуміло, що популярні вчителі можуть бути суворими."
+    },
+    {
+      "example": "It’s clear from my experience that local fame can come from helping others.",
+      "translation": "З мого досвіду очевидно, що місцеву популярність можна здобути завдяки допомозі іншим."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when the local paper put him on its front page that I understood what was happening.",
+      "translation": "Лише коли місцева газета розмістила його фото на першій шпальті, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to organise a charity run.",
+      "translation": "Саме того дня я вперше отримав нагоду організувати благодійний забіг."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to support a local cause.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було підтримати місцеву ініціативу."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to get people involved.",
+      "translation": "Схоже, я недооцінив, наскільки важко залучати людей."
+    },
+    {
+      "example": "More people appear to have started volunteering in the community lately.",
+      "translation": "Здається, останнім часом більше людей почали займатися волонтерством у громаді."
+    },
+    {
+      "example": "We seem to have missed an opportunity to support a local initiative.",
+      "translation": "Схоже, ми пропустили нагоду підтримати місцеву ініціативу."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to understand community needs.",
+      "translation": "Мені треба було лише запитати когось, як зрозуміти потреби громади."
+    },
+    {
+      "example": "All we had to do was find out whether we could organise a charity run.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми організувати благодійний забіг."
+    },
+    {
+      "example": "All they had to do was give us a chance to support a local cause.",
+      "translation": "Їм треба було лише дати нам можливість підтримати місцеву ініціативу."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to get people involved myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував залучати людей, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that hundreds of neighbours joined the run.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що сотні сусідів долучилися до забігу."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to support a local cause.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо підтримати місцеву ініціативу."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether local awards are still presented at the town hall.",
+      "translation": "Не можу сказати напевно, чи місцеві нагороди досі вручають у ратуші."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to meet local residents sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати познайомитися з місцевими мешканцями."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to volunteer in the community regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно займатися волонтерством у громаді."
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to share family news in a group chat once.",
+      "translation": "Мені якось випала нагода поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to send a voice message.",
+      "translation": "Я часто замислювався, як це — надіслати голосове повідомлення."
+    },
+    {
+      "example": "I’ve always wanted to know how to convey the right tone.",
+      "translation": "Я завжди хотів знати, як передати потрібну інтонацію."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "My sister texted me about the baby.",
+      "translation": "Сестра написала мені про народження дитини."
+    },
+    {
+      "example": "I read the message out loud.",
+      "translation": "Я прочитав повідомлення вголос."
+    },
+    {
+      "example": "That day I learnt how to call back to confirm the details.",
+      "translation": "Того дня я дізнався, як передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think written messages can be easier to remember.",
+      "translation": "Я думаю, що письмові повідомлення буває легше запам’ятати."
+    },
+    {
+      "example": "I believe tone can be hard to judge in a text.",
+      "translation": "Я вважаю, що із тексту буває складно зрозуміти тон."
+    },
+    {
+      "example": "I think it helps to call back to confirm the details.",
+      "translation": "Думаю, корисно передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to convey the right tone.",
+      "translation": "Трохи попрактикувавшись, можна навчитися передати потрібну інтонацію."
+    },
+    {
+      "example": "You can always ask someone to help you share family news in a group chat.",
+      "translation": "Завжди можна попросити когось допомогти поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "A good example can show people how to explain something in writing.",
+      "translation": "Вдалий приклад може показати людям, як пояснити щось письмово."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because my sister texted me about the baby.",
+      "translation": "Я пам’ятаю той день, бо сестра написала мені про народження дитини."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day I read the message out loud.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли я прочитав повідомлення вголос."
+    },
+    {
+      "example": "I say that because written messages can be easier to remember.",
+      "translation": "Я кажу так, тому що письмові повідомлення буває легше запам’ятати."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time my sister texted me about the baby when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як сестра написала мені про народження дитини, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to call back to confirm the details.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як передзвонити, щоб уточнити деталі."
+    },
+    {
+      "example": "I was trying to convey the right tone when my friend called.",
+      "translation": "Я саме намагався передати потрібну інтонацію, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to share family news in a group chat, I’ll take it.",
+      "translation": "Якщо мені випаде нагода поділитися сімейними новинами в груповому чаті, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to convey the right tone, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як передати потрібну інтонацію, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to clear up a misunderstanding.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо з’ясувати непорозуміння."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind sending voice notes now and then.",
+      "translation": "Я не проти час від часу надсилати голосові повідомлення."
+    },
+    {
+      "example": "I don’t mind helping a friend call back to confirm the details.",
+      "translation": "Я не проти допомогти другові передзвонити, щоб уточнити деталі."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to convey the right tone.",
+      "translation": "Я не проти, коли мене запитують, як я навчився передати потрібну інтонацію."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to convey the right tone.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як передати потрібну інтонацію."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to share family news in a group chat.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "We asked around to find out how to call back to confirm the details.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to explain something in writing first.",
+      "translation": "Думаю, початківцям слід спершу навчитися пояснити щось письмово."
+    },
+    {
+      "example": "People should have a chance to send voice notes.",
+      "translation": "Люди повинні мати можливість надсилати голосові повідомлення."
+    },
+    {
+      "example": "I think people should be encouraged to call back to confirm the details.",
+      "translation": "Я вважаю, що варто заохочувати людей передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about sharing family news in a group chat for a while.",
+      "translation": "Я вже певний час подумую про те, щоб поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "We’ve been learning how to convey the right tone together.",
+      "translation": "Останнім часом ми разом учимося передати потрібну інтонацію."
+    },
+    {
+      "example": "People have been asking how to call back to confirm the details.",
+      "translation": "Останнім часом люди запитують, як передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to convey the right tone.",
+      "translation": "Вона показала мені, як передати потрібну інтонацію."
+    },
+    {
+      "example": "I’m still figuring out how to explain something in writing.",
+      "translation": "Я досі з’ясовую, як пояснити щось письмово."
+    },
+    {
+      "example": "I asked a friend how to call back to confirm the details.",
+      "translation": "Я запитав друга, як передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d share family news in a group chat.",
+      "translation": "Якби мені випала нагода, я б спробував поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "I’d find it easier to convey the right tone if I had some guidance.",
+      "translation": "Мені було б легше передати потрібну інтонацію, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to call back to confirm the details.",
+      "translation": "На їхньому місці я б спробував передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Sending voice notes takes time.",
+      "translation": "Щоб надсилати голосові повідомлення, потрібен час."
+    },
+    {
+      "example": "Calling back to confirm the details is a good starting point.",
+      "translation": "Для початку добре було б передзвонити, щоб уточнити деталі."
+    },
+    {
+      "example": "Learning to convey the right tone can make a real difference.",
+      "translation": "Уміння передати потрібну інтонацію може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When my sister texted me about the baby, I was genuinely surprised.",
+      "translation": "Коли сестра написала мені про народження дитини, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when I read the message out loud.",
+      "translation": "Я пам’ятаю свої відчуття, коли я прочитав повідомлення вголос."
+    },
+    {
+      "example": "When I got the chance to share family news in a group chat, I took it.",
+      "translation": "Коли мені випала нагода поділитися сімейними новинами в груповому чаті, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Family updates are usually shared in a private chat.",
+      "translation": "Сімейними новинами зазвичай діляться у приватному чаті."
+    },
+    {
+      "example": "In some places, people are encouraged to call back to confirm the details.",
+      "translation": "Подекуди людей заохочують передзвонити, щоб уточнити деталі."
+    },
+    {
+      "example": "In our group, time is set aside to call back to confirm the details.",
+      "translation": "У нашій групі виділяють час на те, щоб передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to share family news in a group chat before that day.",
+      "translation": "До того дня я ніколи не пробував поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "By then, we’d already decided to clear up a misunderstanding.",
+      "translation": "На той час ми вже вирішили з’ясувати непорозуміння."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to explain something in writing.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко пояснити щось письмово."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to share family news in a group chat.",
+      "translation": "Я знаю людину, якій вдалося поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "The person who taught me to convey the right tone was incredibly patient.",
+      "translation": "Людина, яка навчила мене передати потрібну інтонацію, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to call back to confirm the details.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "My sister texted me about the baby, which took me by surprise.",
+      "translation": "Сестра написала мені про народження дитини, що мене здивувало."
+    },
+    {
+      "example": "I read the message out loud, which I still remember clearly.",
+      "translation": "Я прочитав повідомлення вголос, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to send a voice message, which was new to me.",
+      "translation": "Мені випала нагода надіслати голосове повідомлення, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to convey the right tone.",
+      "translation": "Я надто хвилювався, щоб запитати, як передати потрібну інтонацію."
+    },
+    {
+      "example": "We were lucky enough to share family news in a group chat.",
+      "translation": "Нам пощастило поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "Some people are too busy to send voice notes regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно надсилати голосові повідомлення."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to share family news in a group chat.",
+      "translation": "Якби я мав більше часу, то спробував би поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to explain something in writing.",
+      "translation": "Я почувався б упевненіше, якби знав, як пояснити щось письмово."
+    },
+    {
+      "example": "If someone had offered to show me how to call back to confirm the details, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як передзвонити, щоб уточнити деталі, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to convey the right tone earlier.",
+      "translation": "Шкода, що я раніше не навчився передати потрібну інтонацію."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to send a voice message.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою надіслати голосове повідомлення."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to send voice notes.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб надсилати голосові повідомлення."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment my sister texted me about the baby.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли сестра написала мені про народження дитини."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to share family news in a group chat.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "Even though it takes effort to explain something in writing, I think it’s worth it.",
+      "translation": "Хоча для того, щоб пояснити щось письмово, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to clear up a misunderstanding.",
+      "translation": "Друг заохотив мене з’ясувати непорозуміння."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to call back to confirm the details.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися передзвонити, щоб уточнити деталі."
+    },
+    {
+      "example": "I’d encourage others to learn how to convey the right tone.",
+      "translation": "Я б заохотив інших навчитися передати потрібну інтонацію."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that written messages can be easier to remember.",
+      "translation": "Мені здається, що письмові повідомлення буває легше запам’ятати."
+    },
+    {
+      "example": "From what I’ve seen, it appears that tone can be hard to judge in a text.",
+      "translation": "З того, що я бачив, здається, що із тексту буває складно зрозуміти тон."
+    },
+    {
+      "example": "It seems that more people are starting to send voice notes.",
+      "translation": "Схоже, дедалі більше людей починають надсилати голосові повідомлення."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you send voice notes, the easier it gets to convey the right tone.",
+      "translation": "Що частіше вдається надсилати голосові повідомлення, то легше передати потрібну інтонацію."
+    },
+    {
+      "example": "The more time I spend learning to explain something in writing, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися пояснити щось письмово, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to explain something in writing, the more independent they become.",
+      "translation": "Що раніше люди навчаються пояснити щось письмово, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me share family news in a group chat.",
+      "translation": "Я міг би попросити когось допомогти мені поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "With more practice, I might have learnt to convey the right tone sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б передати потрібну інтонацію."
+    },
+    {
+      "example": "We could have given people more time to call back to confirm the details.",
+      "translation": "Ми могли б дати людям більше часу, щоб передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to share family news in a group chat unless I felt ready.",
+      "translation": "Я б не пробував поділитися сімейними новинами в груповому чаті, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to convey the right tone unless you know the basics.",
+      "translation": "Важко передати потрібну інтонацію, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to send voice notes regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно надсилати голосові повідомлення."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to convey the right tone, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб передати потрібну інтонацію, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to share family news in a group chat straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу поділитися сімейними новинами в груповому чаті, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to explain something in writing by watching, whereas others need practice.",
+      "translation": "Дехто вчиться пояснити щось письмово зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to call back to confirm the details, but my plans changed.",
+      "translation": "Я збирався передзвонити, щоб уточнити деталі, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to clear up a misunderstanding, but we ran out of time.",
+      "translation": "Ми збиралися з’ясувати непорозуміння, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to call back to confirm the details, but someone beat me to it.",
+      "translation": "Я збирався запитати, як передзвонити, щоб уточнити деталі, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to convey the right tone, I’d still need help today.",
+      "translation": "Якби я не навчився передати потрібну інтонацію, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to call back to confirm the details.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як передзвонити, щоб уточнити деталі."
+    },
+    {
+      "example": "If we’d spent more time learning to explain something in writing, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися пояснити щось письмово, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to share family news in a group chat.",
+      "translation": "Пам’ятаю, що мені дали можливість поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "I don’t recall having been taught how to explain something in writing.",
+      "translation": "Не пригадую, щоб мене вчили пояснити щось письмово."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to clear up a misunderstanding.",
+      "translation": "Я вдячний за те, що мав можливість з’ясувати непорозуміння."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to share family news in a group chat.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "People shouldn’t be expected to convey the right tone without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть передати потрібну інтонацію без допомоги."
+    },
+    {
+      "example": "People could be shown how to call back to confirm the details instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як передзвонити, щоб уточнити деталі, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that my sister texted me about the baby.",
+      "translation": "Мене здивувало саме те, що сестра написала мені про народження дитини."
+    },
+    {
+      "example": "What I remember most clearly is that I read the message out loud.",
+      "translation": "Найчіткіше я пам’ятаю те, що я прочитав повідомлення вголос."
+    },
+    {
+      "example": "What worries me is how difficult it can be to explain something in writing.",
+      "translation": "Мене турбує те, наскільки важко буває пояснити щось письмово."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to convey the right tone, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було передати потрібну інтонацію, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to send voice notes.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб надсилати голосові повідомлення."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to call back to confirm the details.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to share family news in a group chat.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to explain something in writing.",
+      "translation": "Лише згодом я зрозумів, чому було так складно пояснити щось письмово."
+    },
+    {
+      "example": "Only later did it occur to me that written messages can be easier to remember.",
+      "translation": "Лише згодом мені спало на думку, що письмові повідомлення буває легше запам’ятати."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to clear up a misunderstanding.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб з’ясувати непорозуміння."
+    },
+    {
+      "example": "Had someone shown me how to convey the right tone, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як передати потрібну інтонацію, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to share family news in a group chat, we’d have taken it.",
+      "translation": "Якби нам дали нагоду поділитися сімейними новинами в груповому чаті, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say written messages can be easier to remember.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що письмові повідомлення буває легше запам’ятати."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to convey the right tone at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися передати потрібну інтонацію у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say tone can be hard to judge in a text.",
+      "translation": "Якби довелося відповісти, я б сказав, що із тексту буває складно зрозуміти тон."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to share family news in a group chat, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу поділитися сімейними новинами в груповому чаті, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy sending voice notes, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається надсилати голосові повідомлення, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to clear up a misunderstanding, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу з’ясувати непорозуміння, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to convey the right tone.",
+      "translation": "Вражає, як швидко люди можуть навчитися передати потрібну інтонацію."
+    },
+    {
+      "example": "It became clear to me that tone can be hard to judge in a text.",
+      "translation": "Мені стало зрозуміло, що із тексту буває складно зрозуміти тон."
+    },
+    {
+      "example": "It’s clear from my experience that written messages can be easier to remember.",
+      "translation": "З мого досвіду очевидно, що письмові повідомлення буває легше запам’ятати."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when my sister texted me about the baby that I understood what was happening.",
+      "translation": "Лише коли сестра написала мені про народження дитини, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to share family news in a group chat.",
+      "translation": "Саме того дня я вперше отримав нагоду поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to call back to confirm the details.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to convey the right tone.",
+      "translation": "Схоже, я недооцінив, наскільки важко передати потрібну інтонацію."
+    },
+    {
+      "example": "More people appear to have started sending voice notes lately.",
+      "translation": "Здається, останнім часом більше людей почали надсилати голосові повідомлення."
+    },
+    {
+      "example": "We seem to have missed an opportunity to clear up a misunderstanding.",
+      "translation": "Схоже, ми пропустили нагоду з’ясувати непорозуміння."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to explain something in writing.",
+      "translation": "Мені треба було лише запитати когось, як пояснити щось письмово."
+    },
+    {
+      "example": "All we had to do was find out whether we could share family news in a group chat.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми поділитися сімейними новинами в груповому чаті."
+    },
+    {
+      "example": "All they had to do was give us a chance to call back to confirm the details.",
+      "translation": "Їм треба було лише дати нам можливість передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to convey the right tone myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував передати потрібну інтонацію, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that I read the message out loud.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що я прочитав повідомлення вголос."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to call back to confirm the details.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо передзвонити, щоб уточнити деталі."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether family updates are still shared in a private chat.",
+      "translation": "Не можу сказати напевно, чи сімейними новинами досі діляться у приватному чаті."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to send a voice message sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати надіслати голосове повідомлення."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to send voice notes regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно надсилати голосові повідомлення."
+    }
+  ]
+}

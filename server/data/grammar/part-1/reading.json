@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve borrowed a book from the library before, but only once or twice.",
+      "translation": "Мені вже доводилося брати книжку в бібліотеці, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to join a local book club.",
+      "translation": "Нарешті мені випала нагода вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "I’ve always wanted to listen to audiobooks.",
+      "translation": "Я завжди хотів слухати аудіокнижки."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually read a few pages at night.",
+      "translation": "Зазвичай я читаю кілька сторінок увечері."
+    },
+    {
+      "example": "I often read before bed these days.",
+      "translation": "Останнім часом я часто читаю перед сном."
+    },
+    {
+      "example": "I hardly ever read a few pages at night these days.",
+      "translation": "Останнім часом я майже ніколи не читаю кілька сторінок увечері."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to read on my phone, but I don’t anymore.",
+      "translation": "Раніше я мав звичку читати на телефоні, але тепер уже ні."
+    },
+    {
+      "example": "I used to listen to audiobooks quite regularly.",
+      "translation": "Раніше я мав звичку регулярно слухати аудіокнижки."
+    },
+    {
+      "example": "I never used to take a book on a journey until recently.",
+      "translation": "Ще донедавна я не мав звички брати книжку в дорогу."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to join a local book club when I get the chance.",
+      "translation": "За першої нагоди я планую вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "I’m going to make notes in the margins next time.",
+      "translation": "Наступного разу я збираюся робити нотатки на полях."
+    },
+    {
+      "example": "My sister’s going to listen to audiobooks this summer.",
+      "translation": "Цього літа моя сестра збирається слухати аудіокнижки."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I take a book on a journey, the journey feels shorter.",
+      "translation": "Якщо я беру книжку в дорогу, дорога здається коротшою."
+    },
+    {
+      "example": "If I have a bit of free time, I usually read before bed.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай читаю перед сном."
+    },
+    {
+      "example": "If I read a few pages at night too often, I get tired of it.",
+      "translation": "Якщо я надто часто читаю кілька сторінок увечері, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m reading a few pages at night more often these days.",
+      "translation": "Останнім часом я частіше читаю кілька сторінок увечері."
+    },
+    {
+      "example": "I’m reading before bed less often this month.",
+      "translation": "Цього місяця я рідше читаю перед сном."
+    },
+    {
+      "example": "I’m trying to listen to audiobooks more often this year.",
+      "translation": "Цього року я намагаюся частіше слухати аудіокнижки."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind looking up a new word now and then.",
+      "translation": "Я не проти час від часу шукати значення нового слова."
+    },
+    {
+      "example": "I don’t mind reading on my phone as long as I’m not rushed.",
+      "translation": "Я не проти читати на телефоні, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind listening to audiobooks, but he prefers other things.",
+      "translation": "Мій брат не проти слухати аудіокнижки, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to borrow a book from the library, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода брати книжку в бібліотеці, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll join a local book club.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "If you show me how to stick with a book that takes time to get into, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як не кидати книжку, яка захоплює не одразу, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to join a local book club at some point.",
+      "translation": "Колись я планую вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "I plan to listen to audiobooks again next month.",
+      "translation": "Наступного місяця я планую знову слухати аудіокнижки."
+    },
+    {
+      "example": "I plan to borrow a book from the library before the end of the month.",
+      "translation": "До кінця місяця я планую брати книжку в бібліотеці."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might read the news online next time.",
+      "translation": "Можливо, наступного разу я вирішу читати новини онлайн."
+    },
+    {
+      "example": "I might join a local book club this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "I might try to listen to audiobooks again soon.",
+      "translation": "Можливо, невдовзі я знову спробую слухати аудіокнижки."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been reading a few pages at night a lot lately.",
+      "translation": "Останнім часом я часто читаю кілька сторінок увечері."
+    },
+    {
+      "example": "I’ve been reading before bed more often since last month.",
+      "translation": "З минулого місяця я частіше читаю перед сном."
+    },
+    {
+      "example": "We’ve been talking about joining a local book club for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб вступити до місцевого книжкового клубу."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to stick with a book that takes time to get into.",
+      "translation": "Я досі намагаюся зрозуміти, як не кидати книжку, яка захоплює не одразу."
+    },
+    {
+      "example": "My friend showed me how to make notes in the margins.",
+      "translation": "Друг показав мені, як робити нотатки на полях."
+    },
+    {
+      "example": "I’ve been looking up how to read the opening pages before deciding.",
+      "translation": "Останнім часом я шукаю інформацію про те, як читати перші сторінки перед вибором."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d join a local book club.",
+      "translation": "Якби в мене була нагода, я б спробував вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "If I had more free time, I’d listen to audiobooks more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би слухати аудіокнижки."
+    },
+    {
+      "example": "I’d find it easier to stick with a book that takes time to get into if someone showed me how.",
+      "translation": "Мені було б легше не кидати книжку, яка захоплює не одразу, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Reading a few pages at night has become second nature to me.",
+      "translation": "Я вже звик читати кілька сторінок увечері і роблю це автоматично."
+    },
+    {
+      "example": "Reading before bed has become a habit of mine.",
+      "translation": "Я взяв за звичку читати перед сном."
+    },
+    {
+      "example": "Listening to audiobooks is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати слухати аудіокнижки."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to read the opening pages before deciding.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся читати перші сторінки перед вибором."
+    },
+    {
+      "example": "Whenever I read before bed, I notice something new.",
+      "translation": "Щоразу, коли я читаю перед сном, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I read a few pages at night, I think of my dad.",
+      "translation": "Щоразу, коли я читаю кілька сторінок увечері, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Library books are usually returned at the front desk.",
+      "translation": "Бібліотечні книжки зазвичай повертають на стійці біля входу."
+    },
+    {
+      "example": "New releases are displayed by the entrance.",
+      "translation": "Книжкові новинки виставляють біля входу."
+    },
+    {
+      "example": "Book club meetings are generally held online.",
+      "translation": "Зустрічі книжкового клубу зазвичай проводять онлайн."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to join a local book club.",
+      "translation": "До того я навіть не пробував вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "Before that, I’d never had a reason to make notes in the margins.",
+      "translation": "До того в мене не було причин робити нотатки на полях."
+    },
+    {
+      "example": "Before that, I’d never thought of listening to audiobooks.",
+      "translation": "До того мені навіть не спадало на думку слухати аудіокнижки."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to reading on my phone, so it feels quite natural.",
+      "translation": "Я звик читати на телефоні, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to reading a few pages at night.",
+      "translation": "Я досі не звик читати кілька сторінок увечері."
+    },
+    {
+      "example": "My friends are used to listening to audiobooks, but I’m not.",
+      "translation": "Мої друзі звикли слухати аудіокнижки, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I read a few pages at night, which is a habit I picked up years ago.",
+      "translation": "Я читаю кілька сторінок увечері — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often read before bed, which my friends find surprising.",
+      "translation": "Я часто читаю перед сном, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to join a local book club, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду вступити до місцевого книжкового клубу, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to read the news online.",
+      "translation": "Іноді я просто надто втомлений, щоб читати новини онлайн."
+    },
+    {
+      "example": "I was too busy to borrow a book from the library last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу брати книжку в бібліотеці."
+    },
+    {
+      "example": "My evenings are usually too short to listen to audiobooks as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб слухати аудіокнижки так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to read the opening pages before deciding sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би читати перші сторінки перед вибором."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to join a local book club.",
+      "translation": "Якби я мав більше часу, то зміг би вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to stick with a book that takes time to get into.",
+      "translation": "Я б менше хвилювався, якби знав, як не кидати книжку, яка захоплює не одразу."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could stick with a book that takes time to get into more easily.",
+      "translation": "Хотілося б, щоб мені було легше не кидати книжку, яка захоплює не одразу."
+    },
+    {
+      "example": "I wish I could join a local book club this year.",
+      "translation": "Хотілося б мати змогу вступити до місцевого книжкового клубу цього року."
+    },
+    {
+      "example": "Sometimes I wish I could listen to audiobooks as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу слухати аудіокнижки так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to read the opening pages before deciding.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся читати перші сторінки перед вибором."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually read before bed.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай читаю перед сном."
+    },
+    {
+      "example": "I still try to take a book on a journey even though I sometimes forget.",
+      "translation": "Я все одно намагаюся брати книжку в дорогу, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on borrowing a book from the library.",
+      "translation": "Спочатку мені не дуже хотілося брати книжку в бібліотеці."
+    },
+    {
+      "example": "My friends are really keen on listening to audiobooks.",
+      "translation": "Мої друзі дуже люблять слухати аудіокнижки."
+    },
+    {
+      "example": "I’m not particularly keen on reading on my phone anymore.",
+      "translation": "Мені вже не дуже подобається читати на телефоні."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I joined a book club, I’ve been more inclined to take a book on a journey.",
+      "translation": "Відтоді як я вступив до книжкового клубу, я частіше намагаюся брати книжку в дорогу."
+    },
+    {
+      "example": "Ever since I joined a book club, I’ve wanted to join a local book club.",
+      "translation": "Відтоді як я вступив до книжкового клубу, я хочу вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "I’ve found it easier to stick with a book that takes time to get into ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше не кидати книжку, яка захоплює не одразу."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more I read, the faster I get through novels.",
+      "translation": "Що більше я читаю, то швидше дочитую романи."
+    },
+    {
+      "example": "The more often I read before bed, the less time I spend on my phone.",
+      "translation": "Що частіше я читаю перед сном, то менше часу проводжу в телефоні."
+    },
+    {
+      "example": "The more gripping the plot, the later I stay up.",
+      "translation": "Що захопливіший сюжет, то пізніше я лягаю спати."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have borrowed a book from the library, but the idea never crossed my mind.",
+      "translation": "Я міг би брати книжку в бібліотеці, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me stick with a book that takes time to get into.",
+      "translation": "Я міг би попросити когось допомогти мені не кидати книжку, яка захоплює не одразу."
+    },
+    {
+      "example": "I could have chosen to listen to audiobooks, but I decided against it.",
+      "translation": "Я міг би слухати аудіокнижки, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely read a few pages at night unless I have a good reason to.",
+      "translation": "Я рідко читаю кілька сторінок увечері, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to join a local book club unless I make time for it.",
+      "translation": "Мені не вдасться вступити до місцевого книжкового клубу, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually take a book on a journey.",
+      "translation": "Якщо я не поспішаю, то зазвичай беру книжку в дорогу."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to join a local book club rather than wait another year.",
+      "translation": "Я волів би вступити до місцевого книжкового клубу, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to listen to audiobooks rather than spend all day watching videos about it.",
+      "translation": "Я волів би слухати аудіокнижки, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to stick with a book that takes time to get into rather than rely on someone else.",
+      "translation": "Я волів би навчитися не кидати книжку, яка захоплює не одразу, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of taking a book on a journey.",
+      "translation": "Мені знадобився час, щоб виробити звичку брати книжку в дорогу."
+    },
+    {
+      "example": "It took me a few tries to learn how to stick with a book that takes time to get into.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися не кидати книжку, яка захоплює не одразу."
+    },
+    {
+      "example": "It took me a while to decide whether to listen to audiobooks.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто слухати аудіокнижки."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to stick with a book that takes time to get into, I’d still need help with it today.",
+      "translation": "Якби я не навчився не кидати книжку, яка захоплює не одразу, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to stick with a book that takes time to get into earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився не кидати книжку, яка захоплює не одразу, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to listen to audiobooks now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб слухати аудіокнижки, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having borrowed a book from the library more than once.",
+      "translation": "Не пригадую, щоб мені доводилося брати книжку в бібліотеці більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to join a local book club before that.",
+      "translation": "Не пригадую, щоб до того я пробував вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "I don’t recall having ever been asked to make notes in the margins.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили робити нотатки на полях."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, library books are supposed to be returned at the front desk.",
+      "translation": "Наскільки я знаю, за правилами бібліотечні книжки повертають на стійці біля входу."
+    },
+    {
+      "example": "New releases are supposed to be displayed by the entrance, at least in theory.",
+      "translation": "Принаймні за задумом, книжкові новинки виставляють біля входу."
+    },
+    {
+      "example": "I’m told book club meetings are supposed to be held online.",
+      "translation": "Мені кажуть, що за правилами зустрічі книжкового клубу проводять онлайн."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to stick with a book that takes time to get into over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало не кидати книжку, яка захоплює не одразу."
+    },
+    {
+      "example": "What struck me was how little time it took to make notes in the margins.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб робити нотатки на полях."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to stick with a book that takes time to get into.",
+      "translation": "Мене вразило, як швидко мій друг навчився не кидати книжку, яка захоплює не одразу."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of making notes in the margins.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся робити нотатки на полях."
+    },
+    {
+      "example": "However tired I am, I still try to take a book on a journey.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся брати книжку в дорогу."
+    },
+    {
+      "example": "However tempting it is to borrow a book from the library, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться брати книжку в бібліотеці, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to stick with a book that takes time to get into.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти не кидати книжку, яка захоплює не одразу."
+    },
+    {
+      "example": "Only recently have I had the chance to join a local book club.",
+      "translation": "Лише нещодавно мені випала нагода вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "Only recently have I got into the habit of reading before bed.",
+      "translation": "Лише нещодавно я взяв за звичку читати перед сном."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to make notes in the margins.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб робити нотатки на полях."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to join a local book club last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "Had someone shown me how to stick with a book that takes time to get into, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як не кидати книжку, яка захоплює не одразу, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest taking a book on a journey.",
+      "translation": "Якби в мене попросили поради, я б запропонував брати книжку в дорогу."
+    },
+    {
+      "example": "If given the opportunity, I’d love to join a local book club.",
+      "translation": "Якби випала нагода, я б залюбки спробував вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to stick with a book that takes time to get into.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися не кидати книжку, яка захоплює не одразу."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to join a local book club, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б вступити до місцевого книжкового клубу, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to listen to audiobooks more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше слухати аудіокнижки, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to stick with a book that takes time to get into, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти не кидати книжку, яка захоплює не одразу, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to take a book on a journey when you’re in a rush.",
+      "translation": "Дивно, як легко забути брати книжку в дорогу, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I read before bed these days.",
+      "translation": "Цікаво, як часто я тепер читаю перед сном."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to stick with a book that takes time to get into with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше не кидати книжку, яка захоплює не одразу, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I joined a book club that I began to appreciate how important it is to take a book on a journey.",
+      "translation": "Лише після того, як я вступив до книжкового клубу, я почав розуміти, наскільки важливо брати книжку в дорогу."
+    },
+    {
+      "example": "It was back when I joined a book club that I first thought about joining a local book club.",
+      "translation": "Саме тоді, коли я вступив до книжкового клубу, я вперше замислився над тим, щоб вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "It was only last year that I finally got to listen to audiobooks.",
+      "translation": "Лише торік мені нарешті випала нагода слухати аудіокнижки."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "Audiobooks seem to have rekindled my interest in fiction.",
+      "translation": "Схоже, аудіокнижки відродили мій інтерес до художньої літератури."
+    },
+    {
+      "example": "I seem to have got into the habit of reading before bed without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку читати перед сном."
+    },
+    {
+      "example": "My friend appears to have found a way to stick with a book that takes time to get into without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб не кидати книжку, яка захоплює не одразу без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was take a book on a journey.",
+      "translation": "Зрештою мені треба було лише брати книжку в дорогу."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to stick with a book that takes time to get into.",
+      "translation": "Мені треба було лише попросити когось показати, як не кидати книжку, яка захоплює не одразу."
+    },
+    {
+      "example": "All I had to do was find out whether I could listen to audiobooks.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я слухати аудіокнижки."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to stick with a book that takes time to get into myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував не кидати книжку, яка захоплює не одразу, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I joined a book club did I seriously consider joining a local book club.",
+      "translation": "Лише коли я вступив до книжкового клубу, я всерйоз замислився над тим, щоб вступити до місцевого книжкового клубу."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I read a few pages at night.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто читаю кілька сторінок увечері."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether library books are still returned at the front desk.",
+      "translation": "Не можу сказати напевно, чи бібліотечні книжки досі повертають на стійці біля входу."
+    },
+    {
+      "example": "I can’t say whether new releases are always displayed by the entrance.",
+      "translation": "Не можу сказати, чи завжди книжкові новинки виставляють біля входу."
+    },
+    {
+      "example": "I can’t say for sure whether book club meetings are held online here as well.",
+      "translation": "Не можу сказати напевно, чи тут також зустрічі книжкового клубу проводять онлайн."
+    }
+  ]
+}

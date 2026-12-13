@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve visited a history museum before, but only once or twice.",
+      "translation": "Мені вже доводилося відвідувати історичний музей, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to look through the local archives.",
+      "translation": "Нарешті мені випала нагода переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "I’ve always wanted to research my family history.",
+      "translation": "Я завжди хотів досліджувати історію своєї родини."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually watch a historical film.",
+      "translation": "Зазвичай я дивлюся історичний фільм."
+    },
+    {
+      "example": "I often visit museums these days.",
+      "translation": "Останнім часом я часто відвідую музеї."
+    },
+    {
+      "example": "I hardly ever watch a historical film these days.",
+      "translation": "Останнім часом я майже ніколи не дивлюся історичний фільм."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to read about the past, but I don’t anymore.",
+      "translation": "Раніше я мав звичку читати про минуле, але тепер уже ні."
+    },
+    {
+      "example": "I used to research my family history quite regularly.",
+      "translation": "Раніше я мав звичку регулярно досліджувати історію своєї родини."
+    },
+    {
+      "example": "I never used to compare different accounts of an event until recently.",
+      "translation": "Ще донедавна я не мав звички порівнювати різні описи події."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to look through the local archives when I get the chance.",
+      "translation": "За першої нагоди я планую переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "I’m going to walk around a historic site next time.",
+      "translation": "Наступного разу я збираюся гуляти історичним місцем."
+    },
+    {
+      "example": "My sister’s going to research my family history this summer.",
+      "translation": "Цього літа моя сестра збирається досліджувати історію своєї родини."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I compare different accounts of an event, I get a fuller picture.",
+      "translation": "Якщо я порівнюю різні описи події, я отримую повнішу картину."
+    },
+    {
+      "example": "If I have a bit of free time, I usually visit museums.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай відвідую музеї."
+    },
+    {
+      "example": "If I watch a historical film too often, I get tired of it.",
+      "translation": "Якщо я надто часто дивлюся історичний фільм, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m watching a historical film more often these days.",
+      "translation": "Останнім часом я частіше дивлюся історичний фільм."
+    },
+    {
+      "example": "I’m visiting museums less often this month.",
+      "translation": "Цього місяця я рідше відвідую музеї."
+    },
+    {
+      "example": "I’m trying to research my family history more often this year.",
+      "translation": "Цього року я намагаюся частіше досліджувати історію своєї родини."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind learning about local history now and then.",
+      "translation": "Я не проти час від часу дізнаватися про місцеву історію."
+    },
+    {
+      "example": "I don’t mind reading about the past as long as I’m not rushed.",
+      "translation": "Я не проти читати про минуле, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind researching my family history, but he prefers other things.",
+      "translation": "Мій брат не проти досліджувати історію своєї родини, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to visit a history museum, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода відвідувати історичний музей, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll look through the local archives.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "If you show me how to trace how a place changed over time, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як простежувати, як місце змінювалося з часом, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to look through the local archives at some point.",
+      "translation": "Колись я планую переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "I plan to research my family history again next month.",
+      "translation": "Наступного місяця я планую знову досліджувати історію своєї родини."
+    },
+    {
+      "example": "I plan to visit a history museum before the end of the month.",
+      "translation": "До кінця місяця я планую відвідувати історичний музей."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might listen to a history podcast next time.",
+      "translation": "Можливо, наступного разу я вирішу слухати подкаст про історію."
+    },
+    {
+      "example": "I might look through the local archives this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "I might try to research my family history again soon.",
+      "translation": "Можливо, невдовзі я знову спробую досліджувати історію своєї родини."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been watching a historical film a lot lately.",
+      "translation": "Останнім часом я часто дивлюся історичний фільм."
+    },
+    {
+      "example": "I’ve been visiting museums more often since last month.",
+      "translation": "З минулого місяця я частіше відвідую музеї."
+    },
+    {
+      "example": "We’ve been talking about looking through the local archives for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб переглянути матеріали місцевого архіву."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to trace how a place changed over time.",
+      "translation": "Я досі намагаюся зрозуміти, як простежувати, як місце змінювалося з часом."
+    },
+    {
+      "example": "My friend showed me how to walk around a historic site.",
+      "translation": "Друг показав мені, як гуляти історичним місцем."
+    },
+    {
+      "example": "I’ve been looking up how to look for a source from the time.",
+      "translation": "Останнім часом я шукаю інформацію про те, як шукати джерело з тієї доби."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d look through the local archives.",
+      "translation": "Якби в мене була нагода, я б спробував переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "If I had more free time, I’d research my family history more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би досліджувати історію своєї родини."
+    },
+    {
+      "example": "I’d find it easier to trace how a place changed over time if someone showed me how.",
+      "translation": "Мені було б легше простежувати, як місце змінювалося з часом, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Watching a historical film has become second nature to me.",
+      "translation": "Я вже звик дивитися історичний фільм і роблю це автоматично."
+    },
+    {
+      "example": "Visiting museums has become a habit of mine.",
+      "translation": "Я взяв за звичку відвідувати музеї."
+    },
+    {
+      "example": "Researching my family history is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати досліджувати історію своєї родини."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to look for a source from the time.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся шукати джерело з тієї доби."
+    },
+    {
+      "example": "Whenever I visit museums, I notice something new.",
+      "translation": "Щоразу, коли я відвідую музеї, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I watch a historical film, I think of my dad.",
+      "translation": "Щоразу, коли я дивлюся історичний фільм, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Old photographs are usually displayed at the museum.",
+      "translation": "Старі фотографії зазвичай виставляють у музеї."
+    },
+    {
+      "example": "Historical records are stored in the city archives.",
+      "translation": "Історичні документи зберігають у міському архіві."
+    },
+    {
+      "example": "Old letters are generally translated for visitors.",
+      "translation": "Старі листи зазвичай перекладають для відвідувачів."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to look through the local archives.",
+      "translation": "До того я навіть не пробував переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "Before that, I’d never had a reason to walk around a historic site.",
+      "translation": "До того в мене не було причин гуляти історичним місцем."
+    },
+    {
+      "example": "Before that, I’d never thought of researching my family history.",
+      "translation": "До того мені навіть не спадало на думку досліджувати історію своєї родини."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to reading about the past, so it feels quite natural.",
+      "translation": "Я звик читати про минуле, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to watching a historical film.",
+      "translation": "Я досі не звик дивитися історичний фільм."
+    },
+    {
+      "example": "My friends are used to researching my family history, but I’m not.",
+      "translation": "Мої друзі звикли досліджувати історію своєї родини, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I watch a historical film, which is a habit I picked up years ago.",
+      "translation": "Я дивлюся історичний фільм — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often visit museums, which my friends find surprising.",
+      "translation": "Я часто відвідую музеї, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to look through the local archives, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду переглянути матеріали місцевого архіву, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to listen to a history podcast.",
+      "translation": "Іноді я просто надто втомлений, щоб слухати подкаст про історію."
+    },
+    {
+      "example": "I was too busy to visit a history museum last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу відвідувати історичний музей."
+    },
+    {
+      "example": "My evenings are usually too short to research my family history as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб досліджувати історію своєї родини так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to look for a source from the time sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би шукати джерело з тієї доби."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to look through the local archives.",
+      "translation": "Якби я мав більше часу, то зміг би переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to trace how a place changed over time.",
+      "translation": "Я б менше хвилювався, якби знав, як простежувати, як місце змінювалося з часом."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could trace how a place changed over time more easily.",
+      "translation": "Хотілося б, щоб мені було легше простежувати, як місце змінювалося з часом."
+    },
+    {
+      "example": "I wish I could look through the local archives this year.",
+      "translation": "Хотілося б мати змогу переглянути матеріали місцевого архіву цього року."
+    },
+    {
+      "example": "Sometimes I wish I could research my family history as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу досліджувати історію своєї родини так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to look for a source from the time.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся шукати джерело з тієї доби."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually visit museums.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай відвідую музеї."
+    },
+    {
+      "example": "I still try to compare different accounts of an event even though I sometimes forget.",
+      "translation": "Я все одно намагаюся порівнювати різні описи події, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on visiting a history museum.",
+      "translation": "Спочатку мені не дуже хотілося відвідувати історичний музей."
+    },
+    {
+      "example": "My friends are really keen on researching my family history.",
+      "translation": "Мої друзі дуже люблять досліджувати історію своєї родини."
+    },
+    {
+      "example": "I’m not particularly keen on reading about the past anymore.",
+      "translation": "Мені вже не дуже подобається читати про минуле."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I found my grandfather’s diary, I’ve been more inclined to compare different accounts of an event.",
+      "translation": "Відтоді як я знайшов щоденник дідуся, я частіше намагаюся порівнювати різні описи події."
+    },
+    {
+      "example": "Ever since I found my grandfather’s diary, I’ve wanted to look through the local archives.",
+      "translation": "Відтоді як я знайшов щоденник дідуся, я хочу переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "I’ve found it easier to trace how a place changed over time ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше простежувати, як місце змінювалося з часом."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more I read about the past, the better I understand the present.",
+      "translation": "Що більше я читаю про минуле, то краще розумію сьогодення."
+    },
+    {
+      "example": "The more often I visit museums, the more I learn about local history.",
+      "translation": "Що частіше я відвідую музеї, то більше дізнаюся про місцеву історію."
+    },
+    {
+      "example": "The more sources I compare, the clearer the picture becomes.",
+      "translation": "Що більше джерел я порівнюю, то яснішою стає картина."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have visited a history museum, but the idea never crossed my mind.",
+      "translation": "Я міг би відвідувати історичний музей, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me trace how a place changed over time.",
+      "translation": "Я міг би попросити когось допомогти мені простежувати, як місце змінювалося з часом."
+    },
+    {
+      "example": "I could have chosen to research my family history, but I decided against it.",
+      "translation": "Я міг би досліджувати історію своєї родини, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely watch a historical film unless I have a good reason to.",
+      "translation": "Я рідко дивлюся історичний фільм, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to look through the local archives unless I make time for it.",
+      "translation": "Мені не вдасться переглянути матеріали місцевого архіву, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually compare different accounts of an event.",
+      "translation": "Якщо я не поспішаю, то зазвичай порівнюю різні описи події."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to look through the local archives rather than wait another year.",
+      "translation": "Я волів би переглянути матеріали місцевого архіву, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to research my family history rather than spend all day watching videos about it.",
+      "translation": "Я волів би досліджувати історію своєї родини, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to trace how a place changed over time rather than rely on someone else.",
+      "translation": "Я волів би навчитися простежувати, як місце змінювалося з часом, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of comparing different accounts of an event.",
+      "translation": "Мені знадобився час, щоб виробити звичку порівнювати різні описи події."
+    },
+    {
+      "example": "It took me a few tries to learn how to trace how a place changed over time.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися простежувати, як місце змінювалося з часом."
+    },
+    {
+      "example": "It took me a while to decide whether to research my family history.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто досліджувати історію своєї родини."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to trace how a place changed over time, I’d still need help with it today.",
+      "translation": "Якби я не навчився простежувати, як місце змінювалося з часом, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to trace how a place changed over time earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився простежувати, як місце змінювалося з часом, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to research my family history now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб досліджувати історію своєї родини, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having visited a history museum more than once.",
+      "translation": "Не пригадую, щоб мені доводилося відвідувати історичний музей більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to look through the local archives before that.",
+      "translation": "Не пригадую, щоб до того я пробував переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "I don’t recall having ever been asked to walk around a historic site.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили гуляти історичним місцем."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, old photographs are supposed to be displayed at the museum.",
+      "translation": "Наскільки я знаю, за правилами старі фотографії виставляють у музеї."
+    },
+    {
+      "example": "Historical records are supposed to be stored in the city archives, at least in theory.",
+      "translation": "Принаймні за задумом, історичні документи зберігають у міському архіві."
+    },
+    {
+      "example": "I’m told old letters are supposed to be translated for visitors.",
+      "translation": "Мені кажуть, що за правилами старі листи перекладають для відвідувачів."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to trace how a place changed over time over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало простежувати, як місце змінювалося з часом."
+    },
+    {
+      "example": "What struck me was how little time it took to walk around a historic site.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб гуляти історичним місцем."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to trace how a place changed over time.",
+      "translation": "Мене вразило, як швидко мій друг навчився простежувати, як місце змінювалося з часом."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of walking around a historic site.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся гуляти історичним місцем."
+    },
+    {
+      "example": "However tired I am, I still try to compare different accounts of an event.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся порівнювати різні описи події."
+    },
+    {
+      "example": "However tempting it is to visit a history museum, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться відвідувати історичний музей, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to trace how a place changed over time.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти простежувати, як місце змінювалося з часом."
+    },
+    {
+      "example": "Only recently have I had the chance to look through the local archives.",
+      "translation": "Лише нещодавно мені випала нагода переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "Only recently have I got into the habit of visiting museums.",
+      "translation": "Лише нещодавно я взяв за звичку відвідувати музеї."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to walk around a historic site.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб гуляти історичним місцем."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to look through the local archives last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "Had someone shown me how to trace how a place changed over time, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як простежувати, як місце змінювалося з часом, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest comparing different accounts of an event.",
+      "translation": "Якби в мене попросили поради, я б запропонував порівнювати різні описи події."
+    },
+    {
+      "example": "If given the opportunity, I’d love to look through the local archives.",
+      "translation": "Якби випала нагода, я б залюбки спробував переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to trace how a place changed over time.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися простежувати, як місце змінювалося з часом."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to look through the local archives, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б переглянути матеріали місцевого архіву, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to research my family history more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше досліджувати історію своєї родини, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to trace how a place changed over time, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти простежувати, як місце змінювалося з часом, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to compare different accounts of an event when you’re in a rush.",
+      "translation": "Дивно, як легко забути порівнювати різні описи події, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I visit museums these days.",
+      "translation": "Цікаво, як часто я тепер відвідую музеї."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to trace how a place changed over time with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше простежувати, як місце змінювалося з часом, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I found my grandfather’s diary that I began to appreciate how important it is to compare different accounts of an event.",
+      "translation": "Лише після того, як я знайшов щоденник дідуся, я почав розуміти, наскільки важливо порівнювати різні описи події."
+    },
+    {
+      "example": "It was back when I found my grandfather’s diary that I first thought about looking through the local archives.",
+      "translation": "Саме тоді, коли я знайшов щоденник дідуся, я вперше замислився над тим, щоб переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "It was only last year that I finally got to research my family history.",
+      "translation": "Лише торік мені нарешті випала нагода досліджувати історію своєї родини."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "The director appears to have combined two historical figures into one character.",
+      "translation": "Схоже, режисер об’єднав дві історичні постаті в одному персонажі."
+    },
+    {
+      "example": "I seem to have got into the habit of visiting museums without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку відвідувати музеї."
+    },
+    {
+      "example": "My friend appears to have found a way to trace how a place changed over time without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб простежувати, як місце змінювалося з часом без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was compare different accounts of an event.",
+      "translation": "Зрештою мені треба було лише порівнювати різні описи події."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to trace how a place changed over time.",
+      "translation": "Мені треба було лише попросити когось показати, як простежувати, як місце змінювалося з часом."
+    },
+    {
+      "example": "All I had to do was find out whether I could research my family history.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я досліджувати історію своєї родини."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to trace how a place changed over time myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував простежувати, як місце змінювалося з часом, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I found my grandfather’s diary did I seriously consider looking through the local archives.",
+      "translation": "Лише коли я знайшов щоденник дідуся, я всерйоз замислився над тим, щоб переглянути матеріали місцевого архіву."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I watch a historical film.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто дивлюся історичний фільм."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether old photographs are still displayed at the museum.",
+      "translation": "Не можу сказати напевно, чи старі фотографії досі виставляють у музеї."
+    },
+    {
+      "example": "I can’t say whether historical records are always stored in the city archives.",
+      "translation": "Не можу сказати, чи завжди історичні документи зберігають у міському архіві."
+    },
+    {
+      "example": "I can’t say for sure whether old letters are translated for visitors here as well.",
+      "translation": "Не можу сказати напевно, чи тут також старі листи перекладають для відвідувачів."
+    }
+  ]
+}

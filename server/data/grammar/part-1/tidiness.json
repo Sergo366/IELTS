@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve sorted out a drawer before, but only once or twice.",
+      "translation": "Мені вже доводилося розбирати шухляду, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to give my wardrobe a proper clear-out.",
+      "translation": "Нарешті мені випала нагода ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "I’ve always wanted to sort my clothes by colour.",
+      "translation": "Я завжди хотів сортувати одяг за кольором."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually make my bed.",
+      "translation": "Зазвичай я застеляю ліжко."
+    },
+    {
+      "example": "I often clear my desk these days.",
+      "translation": "Останнім часом я часто прибираю на столі."
+    },
+    {
+      "example": "I hardly ever make my bed these days.",
+      "translation": "Останнім часом я майже ніколи не застеляю ліжко."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to clear my desk, but I don’t anymore.",
+      "translation": "Раніше я мав звичку прибирати робочий стіл, але тепер уже ні."
+    },
+    {
+      "example": "I used to sort my clothes by colour quite regularly.",
+      "translation": "Раніше я мав звичку регулярно сортувати одяг за кольором."
+    },
+    {
+      "example": "I never used to put things away until recently.",
+      "translation": "Ще донедавна я не мав звички класти речі на місце."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to give my wardrobe a proper clear-out when I get the chance.",
+      "translation": "За першої нагоди я планую ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "I’m going to keep surfaces clear next time.",
+      "translation": "Наступного разу я збираюся не захаращувати поверхні."
+    },
+    {
+      "example": "My sister’s going to sort my clothes by colour this summer.",
+      "translation": "Цього літа моя сестра збирається сортувати одяг за кольором."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I put things away, I can find everything I need.",
+      "translation": "Якщо я кладу речі на місце, я можу знайти все необхідне."
+    },
+    {
+      "example": "If I have a bit of free time, I usually clear my desk.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай прибираю на столі."
+    },
+    {
+      "example": "If I make my bed too often, I get tired of it.",
+      "translation": "Якщо я надто часто застеляю ліжко, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m making my bed more often these days.",
+      "translation": "Останнім часом я частіше застеляю ліжко."
+    },
+    {
+      "example": "I’m clearing my desk less often this month.",
+      "translation": "Цього місяця я рідше прибираю на столі."
+    },
+    {
+      "example": "I’m trying to sort my clothes by colour more often this year.",
+      "translation": "Цього року я намагаюся частіше сортувати одяг за кольором."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind folding my clothes now and then.",
+      "translation": "Я не проти час від часу складати одяг."
+    },
+    {
+      "example": "I don’t mind clearing my desk as long as I’m not rushed.",
+      "translation": "Я не проти прибирати робочий стіл, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind sorting my clothes by colour, but he prefers other things.",
+      "translation": "Мій брат не проти сортувати одяг за кольором, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to sort out a drawer, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода розбирати шухляду, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll give my wardrobe a proper clear-out.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "If you show me how to stay on top of the mess, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як не давати безладу накопичуватися, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to give my wardrobe a proper clear-out at some point.",
+      "translation": "Колись я планую ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "I plan to sort my clothes by colour again next month.",
+      "translation": "Наступного місяця я планую знову сортувати одяг за кольором."
+    },
+    {
+      "example": "I plan to sort out a drawer before the end of the month.",
+      "translation": "До кінця місяця я планую розбирати шухляду."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might wash the dishes next time.",
+      "translation": "Можливо, наступного разу я вирішу мити посуд."
+    },
+    {
+      "example": "I might give my wardrobe a proper clear-out this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "I might try to sort my clothes by colour again soon.",
+      "translation": "Можливо, невдовзі я знову спробую сортувати одяг за кольором."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been making my bed a lot lately.",
+      "translation": "Останнім часом я часто застеляю ліжко."
+    },
+    {
+      "example": "I’ve been clearing my desk more often since last month.",
+      "translation": "З минулого місяця я частіше прибираю на столі."
+    },
+    {
+      "example": "We’ve been talking about giving my wardrobe a proper clear-out for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб ґрунтовно розібрати свій гардероб."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to stay on top of the mess.",
+      "translation": "Я досі намагаюся зрозуміти, як не давати безладу накопичуватися."
+    },
+    {
+      "example": "My friend showed me how to keep surfaces clear.",
+      "translation": "Друг показав мені, як не захаращувати поверхні."
+    },
+    {
+      "example": "I’ve been looking up how to find a place for everything.",
+      "translation": "Останнім часом я шукаю інформацію про те, як знаходити місце для кожної речі."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d give my wardrobe a proper clear-out.",
+      "translation": "Якби в мене була нагода, я б спробував ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "If I had more free time, I’d sort my clothes by colour more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би сортувати одяг за кольором."
+    },
+    {
+      "example": "I’d find it easier to stay on top of the mess if someone showed me how.",
+      "translation": "Мені було б легше не давати безладу накопичуватися, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Making my bed has become second nature to me.",
+      "translation": "Я вже звик застеляти ліжко і роблю це автоматично."
+    },
+    {
+      "example": "Clearing my desk has become a habit of mine.",
+      "translation": "Я взяв за звичку прибирати на столі."
+    },
+    {
+      "example": "Sorting my clothes by colour is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати сортувати одяг за кольором."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to find a place for everything.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся знаходити місце для кожної речі."
+    },
+    {
+      "example": "Whenever I clear my desk, I notice something new.",
+      "translation": "Щоразу, коли я прибираю на столі, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I make my bed, I think of my dad.",
+      "translation": "Щоразу, коли я застеляю ліжко, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Spare cables are usually kept in one drawer.",
+      "translation": "Запасні кабелі зазвичай зберігають в одній шухляді."
+    },
+    {
+      "example": "Shoes are left by the door.",
+      "translation": "Взуття залишають біля дверей."
+    },
+    {
+      "example": "Winter clothes are generally stored in boxes.",
+      "translation": "Зимовий одяг зазвичай зберігають у коробках."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to give my wardrobe a proper clear-out.",
+      "translation": "До того я навіть не пробував ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "Before that, I’d never had a reason to keep surfaces clear.",
+      "translation": "До того в мене не було причин не захаращувати поверхні."
+    },
+    {
+      "example": "Before that, I’d never thought of sorting my clothes by colour.",
+      "translation": "До того мені навіть не спадало на думку сортувати одяг за кольором."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to clearing my desk, so it feels quite natural.",
+      "translation": "Я звик прибирати робочий стіл, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to making my bed.",
+      "translation": "Я досі не звик застеляти ліжко."
+    },
+    {
+      "example": "My friends are used to sorting my clothes by colour, but I’m not.",
+      "translation": "Мої друзі звикли сортувати одяг за кольором, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I make my bed, which is a habit I picked up years ago.",
+      "translation": "Я застеляю ліжко — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often clear my desk, which my friends find surprising.",
+      "translation": "Я часто прибираю на столі, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to give my wardrobe a proper clear-out, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду ґрунтовно розібрати свій гардероб, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to wash the dishes.",
+      "translation": "Іноді я просто надто втомлений, щоб мити посуд."
+    },
+    {
+      "example": "I was too busy to sort out a drawer last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу розбирати шухляду."
+    },
+    {
+      "example": "My evenings are usually too short to sort my clothes by colour as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб сортувати одяг за кольором так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to find a place for everything sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би знаходити місце для кожної речі."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to give my wardrobe a proper clear-out.",
+      "translation": "Якби я мав більше часу, то зміг би ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to stay on top of the mess.",
+      "translation": "Я б менше хвилювався, якби знав, як не давати безладу накопичуватися."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could stay on top of the mess more easily.",
+      "translation": "Хотілося б, щоб мені було легше не давати безладу накопичуватися."
+    },
+    {
+      "example": "I wish I could give my wardrobe a proper clear-out this year.",
+      "translation": "Хотілося б мати змогу ґрунтовно розібрати свій гардероб цього року."
+    },
+    {
+      "example": "Sometimes I wish I could sort my clothes by colour as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу сортувати одяг за кольором так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to find a place for everything.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся знаходити місце для кожної речі."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually clear my desk.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай прибираю на столі."
+    },
+    {
+      "example": "I still try to put things away even though I sometimes forget.",
+      "translation": "Я все одно намагаюся класти речі на місце, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on sorting out a drawer.",
+      "translation": "Спочатку мені не дуже хотілося розбирати шухляду."
+    },
+    {
+      "example": "My friends are really keen on sorting my clothes by colour.",
+      "translation": "Мої друзі дуже люблять сортувати одяг за кольором."
+    },
+    {
+      "example": "I’m not particularly keen on clearing my desk anymore.",
+      "translation": "Мені вже не дуже подобається прибирати робочий стіл."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I moved into a smaller room, I’ve been more inclined to put things away.",
+      "translation": "Відтоді як я переїхав у меншу кімнату, я частіше намагаюся класти речі на місце."
+    },
+    {
+      "example": "Ever since I moved into a smaller room, I’ve wanted to give my wardrobe a proper clear-out.",
+      "translation": "Відтоді як я переїхав у меншу кімнату, я хочу ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "I’ve found it easier to stay on top of the mess ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше не давати безладу накопичуватися."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The fewer things I own, the easier it is to tidy up.",
+      "translation": "Що менше в мене речей, то легше прибирати."
+    },
+    {
+      "example": "The more often I clear my desk, the less time I spend looking for things.",
+      "translation": "Що частіше я прибираю на столі, то менше часу витрачаю на пошуки речей."
+    },
+    {
+      "example": "The tidier my desk is, the better I focus.",
+      "translation": "Що охайніший мій стіл, то краще я зосереджуюся."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have sorted out a drawer, but the idea never crossed my mind.",
+      "translation": "Я міг би розбирати шухляду, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me stay on top of the mess.",
+      "translation": "Я міг би попросити когось допомогти мені не давати безладу накопичуватися."
+    },
+    {
+      "example": "I could have chosen to sort my clothes by colour, but I decided against it.",
+      "translation": "Я міг би сортувати одяг за кольором, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely make my bed unless I have a good reason to.",
+      "translation": "Я рідко застеляю ліжко, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to give my wardrobe a proper clear-out unless I make time for it.",
+      "translation": "Мені не вдасться ґрунтовно розібрати свій гардероб, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually put things away.",
+      "translation": "Якщо я не поспішаю, то зазвичай кладу речі на місце."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to give my wardrobe a proper clear-out rather than wait another year.",
+      "translation": "Я волів би ґрунтовно розібрати свій гардероб, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to sort my clothes by colour rather than spend all day watching videos about it.",
+      "translation": "Я волів би сортувати одяг за кольором, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to stay on top of the mess rather than rely on someone else.",
+      "translation": "Я волів би навчитися не давати безладу накопичуватися, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of putting things away.",
+      "translation": "Мені знадобився час, щоб виробити звичку класти речі на місце."
+    },
+    {
+      "example": "It took me a few tries to learn how to stay on top of the mess.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися не давати безладу накопичуватися."
+    },
+    {
+      "example": "It took me a while to decide whether to sort my clothes by colour.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто сортувати одяг за кольором."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to stay on top of the mess, I’d still need help with it today.",
+      "translation": "Якби я не навчився не давати безладу накопичуватися, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to stay on top of the mess earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився не давати безладу накопичуватися, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to sort my clothes by colour now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб сортувати одяг за кольором, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having sorted out a drawer more than once.",
+      "translation": "Не пригадую, щоб мені доводилося розбирати шухляду більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to give my wardrobe a proper clear-out before that.",
+      "translation": "Не пригадую, щоб до того я пробував ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "I don’t recall having ever been asked to keep surfaces clear.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили не захаращувати поверхні."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, spare cables are supposed to be kept in one drawer.",
+      "translation": "Наскільки я знаю, за правилами запасні кабелі зберігають в одній шухляді."
+    },
+    {
+      "example": "Shoes are supposed to be left by the door, at least in theory.",
+      "translation": "Принаймні за задумом, взуття залишають біля дверей."
+    },
+    {
+      "example": "I’m told winter clothes are supposed to be stored in boxes.",
+      "translation": "Мені кажуть, що за правилами зимовий одяг зберігають у коробках."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to stay on top of the mess over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало не давати безладу накопичуватися."
+    },
+    {
+      "example": "What struck me was how little time it took to keep surfaces clear.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб не захаращувати поверхні."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to stay on top of the mess.",
+      "translation": "Мене вразило, як швидко мій друг навчився не давати безладу накопичуватися."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of keeping surfaces clear.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся не захаращувати поверхні."
+    },
+    {
+      "example": "However tired I am, I still try to put things away.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся класти речі на місце."
+    },
+    {
+      "example": "However tempting it is to sort out a drawer, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться розбирати шухляду, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to stay on top of the mess.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти не давати безладу накопичуватися."
+    },
+    {
+      "example": "Only recently have I had the chance to give my wardrobe a proper clear-out.",
+      "translation": "Лише нещодавно мені випала нагода ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "Only recently have I got into the habit of clearing my desk.",
+      "translation": "Лише нещодавно я взяв за звичку прибирати на столі."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to keep surfaces clear.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб не захаращувати поверхні."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to give my wardrobe a proper clear-out last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "Had someone shown me how to stay on top of the mess, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як не давати безладу накопичуватися, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest putting things away.",
+      "translation": "Якби в мене попросили поради, я б запропонував класти речі на місце."
+    },
+    {
+      "example": "If given the opportunity, I’d love to give my wardrobe a proper clear-out.",
+      "translation": "Якби випала нагода, я б залюбки спробував ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to stay on top of the mess.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися не давати безладу накопичуватися."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to give my wardrobe a proper clear-out, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б ґрунтовно розібрати свій гардероб, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to sort my clothes by colour more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше сортувати одяг за кольором, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to stay on top of the mess, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти не давати безладу накопичуватися, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to put things away when you’re in a rush.",
+      "translation": "Дивно, як легко забути класти речі на місце, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I clear my desk these days.",
+      "translation": "Цікаво, як часто я тепер прибираю на столі."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to stay on top of the mess with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше не давати безладу накопичуватися, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I moved into a smaller room that I began to appreciate how important it is to put things away.",
+      "translation": "Лише після того, як я переїхав у меншу кімнату, я почав розуміти, наскільки важливо класти речі на місце."
+    },
+    {
+      "example": "It was back when I moved into a smaller room that I first thought about giving my wardrobe a proper clear-out.",
+      "translation": "Саме тоді, коли я переїхав у меншу кімнату, я вперше замислився над тим, щоб ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "It was only last year that I finally got to sort my clothes by colour.",
+      "translation": "Лише торік мені нарешті випала нагода сортувати одяг за кольором."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "My desk seems to have become a dumping ground for receipts.",
+      "translation": "Схоже, мій стіл перетворився на звалище чеків."
+    },
+    {
+      "example": "I seem to have got into the habit of clearing my desk without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку прибирати на столі."
+    },
+    {
+      "example": "My friend appears to have found a way to stay on top of the mess without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб не давати безладу накопичуватися без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was put things away.",
+      "translation": "Зрештою мені треба було лише класти речі на місце."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to stay on top of the mess.",
+      "translation": "Мені треба було лише попросити когось показати, як не давати безладу накопичуватися."
+    },
+    {
+      "example": "All I had to do was find out whether I could sort my clothes by colour.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я сортувати одяг за кольором."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to stay on top of the mess myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував не давати безладу накопичуватися, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I moved into a smaller room did I seriously consider giving my wardrobe a proper clear-out.",
+      "translation": "Лише коли я переїхав у меншу кімнату, я всерйоз замислився над тим, щоб ґрунтовно розібрати свій гардероб."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I make my bed.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто застеляю ліжко."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether spare cables are still kept in one drawer.",
+      "translation": "Не можу сказати напевно, чи запасні кабелі досі зберігають в одній шухляді."
+    },
+    {
+      "example": "I can’t say whether shoes are always left by the door.",
+      "translation": "Не можу сказати, чи завжди взуття залишають біля дверей."
+    },
+    {
+      "example": "I can’t say for sure whether winter clothes are stored in boxes here as well.",
+      "translation": "Не можу сказати напевно, чи тут також зимовий одяг зберігають у коробках."
+    }
+  ]
+}

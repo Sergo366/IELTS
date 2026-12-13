@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve taken a train abroad before, but only once or twice.",
+      "translation": "Мені вже доводилося їхати за кордон потягом, але лише раз чи два."
+    },
+    {
+      "example": "I’ve finally had a chance to take an overnight train across Europe.",
+      "translation": "Нарешті мені випала нагода проїхати Європою нічним потягом."
+    },
+    {
+      "example": "I’ve always wanted to stay in a hostel.",
+      "translation": "Я завжди хотів зупинятися в хостелі."
+    }
+  ],
+  "adverbs-of-frequency": [
+    {
+      "example": "I usually book a hotel.",
+      "translation": "Зазвичай я бронюю готель."
+    },
+    {
+      "example": "I often travel alone these days.",
+      "translation": "Останнім часом я часто подорожую сам."
+    },
+    {
+      "example": "I hardly ever book a hotel these days.",
+      "translation": "Останнім часом я майже ніколи не бронюю готель."
+    }
+  ],
+  "used-to-past-habits": [
+    {
+      "example": "I used to travel with friends, but I don’t anymore.",
+      "translation": "Раніше я мав звичку подорожувати з друзями, але тепер уже ні."
+    },
+    {
+      "example": "I used to stay in a hostel quite regularly.",
+      "translation": "Раніше я мав звичку регулярно зупинятися в хостелі."
+    },
+    {
+      "example": "I never used to work out a rough itinerary until recently.",
+      "translation": "Ще донедавна я не мав звички складати приблизний маршрут."
+    }
+  ],
+  "going-to-intentions": [
+    {
+      "example": "I’m going to take an overnight train across Europe when I get the chance.",
+      "translation": "За першої нагоди я планую проїхати Європою нічним потягом."
+    },
+    {
+      "example": "I’m going to travel light next time.",
+      "translation": "Наступного разу я збираюся подорожувати з мінімумом речей."
+    },
+    {
+      "example": "My sister’s going to stay in a hostel this summer.",
+      "translation": "Цього літа моя сестра збирається зупинятися в хостелі."
+    }
+  ],
+  "zero-conditional": [
+    {
+      "example": "If I work out a rough itinerary, I can fit more into a trip.",
+      "translation": "Якщо я складаю приблизний маршрут, я більше встигаю за поїздку."
+    },
+    {
+      "example": "If I have a bit of free time, I usually travel alone.",
+      "translation": "Якщо маю трохи вільного часу, я зазвичай подорожую сам."
+    },
+    {
+      "example": "If I book a hotel too often, I get tired of it.",
+      "translation": "Якщо я надто часто бронюю готель, мені це набридає."
+    }
+  ],
+  "present-continuous-temporary-habits": [
+    {
+      "example": "I’m booking a hotel more often these days.",
+      "translation": "Останнім часом я частіше бронюю готель."
+    },
+    {
+      "example": "I’m travelling alone less often this month.",
+      "translation": "Цього місяця я рідше подорожую сам."
+    },
+    {
+      "example": "I’m trying to stay in a hostel more often this year.",
+      "translation": "Цього року я намагаюся частіше зупинятися в хостелі."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind taking photos on a trip now and then.",
+      "translation": "Я не проти час від часу фотографувати під час поїздки."
+    },
+    {
+      "example": "I don’t mind travelling with friends as long as I’m not rushed.",
+      "translation": "Я не проти подорожувати з друзями, якщо мене не кваплять."
+    },
+    {
+      "example": "My brother doesn’t mind staying in a hostel, but he prefers other things.",
+      "translation": "Мій брат не проти зупинятися в хостелі, але йому більше до вподоби інші заняття."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get another chance to take a train abroad, I’ll take it.",
+      "translation": "Якщо мені знову випаде нагода їхати за кордон потягом, я нею скористаюся."
+    },
+    {
+      "example": "If the timing works out, I’ll take an overnight train across Europe.",
+      "translation": "Якщо вдасться знайти зручний час, я спробую проїхати Європою нічним потягом."
+    },
+    {
+      "example": "If you show me how to find a way around without relying on taxis, I’ll give it a go.",
+      "translation": "Якщо покажеш мені, як орієнтуватися без таксі, я спробую."
+    }
+  ],
+  "verb-infinitive-intention": [
+    {
+      "example": "I plan to take an overnight train across Europe at some point.",
+      "translation": "Колись я планую проїхати Європою нічним потягом."
+    },
+    {
+      "example": "I plan to stay in a hostel again next month.",
+      "translation": "Наступного місяця я планую знову зупинятися в хостелі."
+    },
+    {
+      "example": "I plan to take a train abroad before the end of the month.",
+      "translation": "До кінця місяця я планую їхати за кордон потягом."
+    }
+  ],
+  "might-possibility": [
+    {
+      "example": "I might try local food next time.",
+      "translation": "Можливо, наступного разу я вирішу куштувати місцеву їжу."
+    },
+    {
+      "example": "I might take an overnight train across Europe this year if I can afford it.",
+      "translation": "Можливо, цього року я зможу дозволити собі проїхати Європою нічним потягом."
+    },
+    {
+      "example": "I might try to stay in a hostel again soon.",
+      "translation": "Можливо, невдовзі я знову спробую зупинятися в хостелі."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been booking a hotel a lot lately.",
+      "translation": "Останнім часом я часто бронюю готель."
+    },
+    {
+      "example": "I’ve been travelling alone more often since last month.",
+      "translation": "З минулого місяця я частіше подорожую сам."
+    },
+    {
+      "example": "We’ve been talking about taking an overnight train across Europe for ages.",
+      "translation": "Ми вже давно говоримо про те, щоб проїхати Європою нічним потягом."
+    }
+  ],
+  "embedded-how-clause": [
+    {
+      "example": "I’m still figuring out how to find a way around without relying on taxis.",
+      "translation": "Я досі намагаюся зрозуміти, як орієнтуватися без таксі."
+    },
+    {
+      "example": "My friend showed me how to travel light.",
+      "translation": "Друг показав мені, як подорожувати з мінімумом речей."
+    },
+    {
+      "example": "I’ve been looking up how to book somewhere close to public transport.",
+      "translation": "Останнім часом я шукаю інформацію про те, як бронювати житло поруч із громадським транспортом."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the chance, I’d take an overnight train across Europe.",
+      "translation": "Якби в мене була нагода, я б спробував проїхати Європою нічним потягом."
+    },
+    {
+      "example": "If I had more free time, I’d stay in a hostel more often.",
+      "translation": "Якби я мав більше вільного часу, то частіше міг би зупинятися в хостелі."
+    },
+    {
+      "example": "I’d find it easier to find a way around without relying on taxis if someone showed me how.",
+      "translation": "Мені було б легше орієнтуватися без таксі, якби хтось показав, як це робити."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Booking a hotel has become second nature to me.",
+      "translation": "Я вже звик бронювати готель і роблю це автоматично."
+    },
+    {
+      "example": "Travelling alone has become a habit of mine.",
+      "translation": "Я взяв за звичку подорожувати самому."
+    },
+    {
+      "example": "Staying in a hostel is something I’d like to try again.",
+      "translation": "Мені хотілося б ще раз спробувати зупинятися в хостелі."
+    }
+  ],
+  "time-clause-with-whenever": [
+    {
+      "example": "Whenever I have a bit of spare time, I try to book somewhere close to public transport.",
+      "translation": "Щоразу, коли маю трохи вільного часу, я намагаюся бронювати житло поруч із громадським транспортом."
+    },
+    {
+      "example": "Whenever I travel alone, I notice something new.",
+      "translation": "Щоразу, коли я подорожую сам, я помічаю щось нове."
+    },
+    {
+      "example": "Whenever I book a hotel, I think of my dad.",
+      "translation": "Щоразу, коли я бронюю готель, я згадую тата."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Train tickets are usually checked on board.",
+      "translation": "Квитки на потяг зазвичай перевіряють у вагоні."
+    },
+    {
+      "example": "Flights are booked months ahead.",
+      "translation": "Авіаквитки бронюють за кілька місяців."
+    },
+    {
+      "example": "Passports are generally checked at the border.",
+      "translation": "Паспорти зазвичай перевіряють на кордоні."
+    }
+  ],
+  "past-perfect-earlier-experience": [
+    {
+      "example": "Before that, I’d never even tried to take an overnight train across Europe.",
+      "translation": "До того я навіть не пробував проїхати Європою нічним потягом."
+    },
+    {
+      "example": "Before that, I’d never had a reason to travel light.",
+      "translation": "До того в мене не було причин подорожувати з мінімумом речей."
+    },
+    {
+      "example": "Before that, I’d never thought of staying in a hostel.",
+      "translation": "До того мені навіть не спадало на думку зупинятися в хостелі."
+    }
+  ],
+  "be-used-to-familiarity": [
+    {
+      "example": "I’m used to travelling with friends, so it feels quite natural.",
+      "translation": "Я звик подорожувати з друзями, тож для мене це цілком природно."
+    },
+    {
+      "example": "I’m still not used to booking a hotel.",
+      "translation": "Я досі не звик бронювати готель."
+    },
+    {
+      "example": "My friends are used to staying in a hostel, but I’m not.",
+      "translation": "Мої друзі звикли зупинятися в хостелі, а я ні."
+    }
+  ],
+  "non-defining-relative-clause": [
+    {
+      "example": "I book a hotel, which is a habit I picked up years ago.",
+      "translation": "Я бронюю готель — це звичка, яка з’явилася в мене багато років тому."
+    },
+    {
+      "example": "I often travel alone, which my friends find surprising.",
+      "translation": "Я часто подорожую сам, і це дивує моїх друзів."
+    },
+    {
+      "example": "I finally got to take an overnight train across Europe, which was a nice surprise.",
+      "translation": "Я нарешті отримав нагоду проїхати Європою нічним потягом, і це було приємною несподіванкою."
+    }
+  ],
+  "too-to": [
+    {
+      "example": "Sometimes I’m just too tired to try local food.",
+      "translation": "Іноді я просто надто втомлений, щоб куштувати місцеву їжу."
+    },
+    {
+      "example": "I was too busy to take a train abroad last week.",
+      "translation": "Минулого тижня через зайнятість у мене не було часу їхати за кордон потягом."
+    },
+    {
+      "example": "My evenings are usually too short to stay in a hostel as often as I’d like.",
+      "translation": "Зазвичай мої вечори закороткі, щоб зупинятися в хостелі так часто, як мені хотілося б."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d known then what I know now, I’d have tried to book somewhere close to public transport sooner.",
+      "translation": "Якби я тоді знав те, що знаю зараз, то раніше спробував би бронювати житло поруч із громадським транспортом."
+    },
+    {
+      "example": "If I’d had more time, I’d have managed to take an overnight train across Europe.",
+      "translation": "Якби я мав більше часу, то зміг би проїхати Європою нічним потягом."
+    },
+    {
+      "example": "I’d have been less nervous if I’d known how to find a way around without relying on taxis.",
+      "translation": "Я б менше хвилювався, якби знав, як орієнтуватися без таксі."
+    }
+  ],
+  "wish-present-ability": [
+    {
+      "example": "I wish I could find a way around without relying on taxis more easily.",
+      "translation": "Хотілося б, щоб мені було легше орієнтуватися без таксі."
+    },
+    {
+      "example": "I wish I could take an overnight train across Europe this year.",
+      "translation": "Хотілося б мати змогу проїхати Європою нічним потягом цього року."
+    },
+    {
+      "example": "Sometimes I wish I could stay in a hostel as often as my sister does.",
+      "translation": "Іноді мені хочеться мати змогу зупинятися в хостелі так само часто, як моя сестра."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it takes a bit of effort, I still try to book somewhere close to public transport.",
+      "translation": "Хоч це й потребує певних зусиль, я все одно намагаюся бронювати житло поруч із громадським транспортом."
+    },
+    {
+      "example": "Even though it’s not always convenient, I usually travel alone.",
+      "translation": "Хоч це й не завжди зручно, я зазвичай подорожую сам."
+    },
+    {
+      "example": "I still try to work out a rough itinerary even though I sometimes forget.",
+      "translation": "Я все одно намагаюся складати приблизний маршрут, хоча часом забуваю про це."
+    }
+  ],
+  "preposition-gerund": [
+    {
+      "example": "At first, I wasn’t particularly keen on taking a train abroad.",
+      "translation": "Спочатку мені не дуже хотілося їхати за кордон потягом."
+    },
+    {
+      "example": "My friends are really keen on staying in a hostel.",
+      "translation": "Мої друзі дуже люблять зупинятися в хостелі."
+    },
+    {
+      "example": "I’m not particularly keen on travelling with friends anymore.",
+      "translation": "Мені вже не дуже подобається подорожувати з друзями."
+    }
+  ],
+  "present-perfect-with-ever-since": [
+    {
+      "example": "Ever since I took my first solo trip, I’ve been more inclined to work out a rough itinerary.",
+      "translation": "Відтоді як я вперше вирушив у подорож сам, я частіше намагаюся складати приблизний маршрут."
+    },
+    {
+      "example": "Ever since I took my first solo trip, I’ve wanted to take an overnight train across Europe.",
+      "translation": "Відтоді як я вперше вирушив у подорож сам, я хочу проїхати Європою нічним потягом."
+    },
+    {
+      "example": "I’ve found it easier to find a way around without relying on taxis ever since I started paying more attention.",
+      "translation": "Відколи я став уважнішим, мені легше орієнтуватися без таксі."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The lighter I pack, the easier it is to get around.",
+      "translation": "Що менше речей я беру, то легше пересуватися."
+    },
+    {
+      "example": "The more often I travel alone, the more confident I become.",
+      "translation": "Що частіше я подорожую сам, то впевненішим стаю."
+    },
+    {
+      "example": "The earlier I book, the less I pay.",
+      "translation": "Що раніше я бронюю, то менше плачу."
+    }
+  ],
+  "modal-perfect-missed-opportunity": [
+    {
+      "example": "I could have taken a train abroad, but the idea never crossed my mind.",
+      "translation": "Я міг би їхати за кордон потягом, але мені це навіть не спало на думку."
+    },
+    {
+      "example": "I could have asked someone to help me find a way around without relying on taxis.",
+      "translation": "Я міг би попросити когось допомогти мені орієнтуватися без таксі."
+    },
+    {
+      "example": "I could have chosen to stay in a hostel, but I decided against it.",
+      "translation": "Я міг би зупинятися в хостелі, але вирішив цього не робити."
+    }
+  ],
+  "unless-negative-condition": [
+    {
+      "example": "I rarely book a hotel unless I have a good reason to.",
+      "translation": "Я рідко бронюю готель, якщо не маю для цього вагомої причини."
+    },
+    {
+      "example": "I won’t get to take an overnight train across Europe unless I make time for it.",
+      "translation": "Мені не вдасться проїхати Європою нічним потягом, якщо я не виділю на це час."
+    },
+    {
+      "example": "Unless I’m in a rush, I usually work out a rough itinerary.",
+      "translation": "Якщо я не поспішаю, то зазвичай складаю приблизний маршрут."
+    }
+  ],
+  "prefer-contrasting-alternatives": [
+    {
+      "example": "I’d prefer to take an overnight train across Europe rather than wait another year.",
+      "translation": "Я волів би проїхати Європою нічним потягом, а не чекати ще рік."
+    },
+    {
+      "example": "I’d prefer to stay in a hostel rather than spend all day watching videos about it.",
+      "translation": "Я волів би зупинятися в хостелі, а не витрачати цілий день на перегляд відео про це."
+    },
+    {
+      "example": "I’d prefer to learn how to find a way around without relying on taxis rather than rely on someone else.",
+      "translation": "Я волів би навчитися орієнтуватися без таксі, а не покладатися на когось іншого."
+    }
+  ],
+  "it-takes-duration": [
+    {
+      "example": "It took me a while to get into the habit of working out a rough itinerary.",
+      "translation": "Мені знадобився час, щоб виробити звичку складати приблизний маршрут."
+    },
+    {
+      "example": "It took me a few tries to learn how to find a way around without relying on taxis.",
+      "translation": "Мені знадобилося кілька спроб, щоб навчитися орієнтуватися без таксі."
+    },
+    {
+      "example": "It took me a while to decide whether to stay in a hostel.",
+      "translation": "Мені знадобився час, щоб вирішити, чи варто зупинятися в хостелі."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to find a way around without relying on taxis, I’d still need help with it today.",
+      "translation": "Якби я не навчився орієнтуватися без таксі, мені й досі була б потрібна допомога з цим."
+    },
+    {
+      "example": "If I’d learnt to find a way around without relying on taxis earlier, I’d feel more confident now.",
+      "translation": "Якби я раніше навчився орієнтуватися без таксі, то зараз почувався б упевненіше."
+    },
+    {
+      "example": "I’d have more time to stay in a hostel now if I’d planned my week better.",
+      "translation": "Зараз у мене було б більше часу, щоб зупинятися в хостелі, якби я краще спланував тиждень."
+    }
+  ],
+  "perfect-gerund": [
+    {
+      "example": "I don’t recall having taken a train abroad more than once.",
+      "translation": "Не пригадую, щоб мені доводилося їхати за кордон потягом більше одного разу."
+    },
+    {
+      "example": "I don’t recall having tried to take an overnight train across Europe before that.",
+      "translation": "Не пригадую, щоб до того я пробував проїхати Європою нічним потягом."
+    },
+    {
+      "example": "I don’t recall having ever been asked to travel light.",
+      "translation": "Не пригадую, щоб мене коли-небудь просили подорожувати з мінімумом речей."
+    }
+  ],
+  "passive-with-be-supposed-to": [
+    {
+      "example": "As far as I know, train tickets are supposed to be checked on board.",
+      "translation": "Наскільки я знаю, за правилами квитки на потяг перевіряють у вагоні."
+    },
+    {
+      "example": "Flights are supposed to be booked months ahead, at least in theory.",
+      "translation": "Принаймні за задумом, авіаквитки бронюють за кілька місяців."
+    },
+    {
+      "example": "I’m told passports are supposed to be checked at the border.",
+      "translation": "Мені кажуть, що за правилами паспорти перевіряють на кордоні."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was how much easier it became to find a way around without relying on taxis over time.",
+      "translation": "Мене здивувало, наскільки легше з часом стало орієнтуватися без таксі."
+    },
+    {
+      "example": "What struck me was how little time it took to travel light.",
+      "translation": "Мене вразило, як мало часу знадобилося, щоб подорожувати з мінімумом речей."
+    },
+    {
+      "example": "What impressed me was how quickly my friend learnt to find a way around without relying on taxis.",
+      "translation": "Мене вразило, як швидко мій друг навчився орієнтуватися без таксі."
+    }
+  ],
+  "concessive-clause-with-however": [
+    {
+      "example": "However busy I get, I make a point of travelling light.",
+      "translation": "Хоч би скільки в мене було справ, я завжди намагаюся подорожувати з мінімумом речей."
+    },
+    {
+      "example": "However tired I am, I still try to work out a rough itinerary.",
+      "translation": "Хоч би яким утомленим я був, я все одно намагаюся складати приблизний маршрут."
+    },
+    {
+      "example": "However tempting it is to take a train abroad, I don’t always have the time.",
+      "translation": "Хоч як мені хочеться їхати за кордон потягом, я не завжди маю на це час."
+    }
+  ],
+  "inversion-after-only-recently": [
+    {
+      "example": "Only recently have I realised how useful it is to find a way around without relying on taxis.",
+      "translation": "Лише нещодавно я зрозумів, як корисно вміти орієнтуватися без таксі."
+    },
+    {
+      "example": "Only recently have I had the chance to take an overnight train across Europe.",
+      "translation": "Лише нещодавно мені випала нагода проїхати Європою нічним потягом."
+    },
+    {
+      "example": "Only recently have I got into the habit of travelling alone.",
+      "translation": "Лише нещодавно я взяв за звичку подорожувати самому."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made sure to travel light.",
+      "translation": "Якби я знав, чого чекати, я б обов’язково подбав про те, щоб подорожувати з мінімумом речей."
+    },
+    {
+      "example": "Had I known about it earlier, I’d have tried to take an overnight train across Europe last year.",
+      "translation": "Якби я знав про це раніше, то ще торік спробував би проїхати Європою нічним потягом."
+    },
+    {
+      "example": "Had someone shown me how to find a way around without relying on taxis, I’d have picked it up much faster.",
+      "translation": "Якби мені хтось показав, як орієнтуватися без таксі, я б значно швидше це опанував."
+    }
+  ],
+  "reduced-conditional-clause": [
+    {
+      "example": "If asked for advice, I’d suggest working out a rough itinerary.",
+      "translation": "Якби в мене попросили поради, я б запропонував складати приблизний маршрут."
+    },
+    {
+      "example": "If given the opportunity, I’d love to take an overnight train across Europe.",
+      "translation": "Якби випала нагода, я б залюбки спробував проїхати Європою нічним потягом."
+    },
+    {
+      "example": "If pressed for an answer, I’d say it’s worth learning how to find a way around without relying on taxis.",
+      "translation": "Якби від мене вимагали відповіді, я б сказав, що варто навчитися орієнтуватися без таксі."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to take an overnight train across Europe, I can’t fit it in right now.",
+      "translation": "Хоч мені й дуже хотілося б проїхати Європою нічним потягом, зараз я не можу знайти на це час."
+    },
+    {
+      "example": "Much as I’d like to stay in a hostel more often, my schedule rarely allows it.",
+      "translation": "Хоч мені й хотілося б частіше зупинятися в хостелі, мій розклад рідко це дозволяє."
+    },
+    {
+      "example": "Much as I’d like to be able to find a way around without relying on taxis, I still need a hand.",
+      "translation": "Хоч я й хотів би вміти орієнтуватися без таксі, мені досі потрібна допомога."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s surprising how easy it is to forget to work out a rough itinerary when you’re in a rush.",
+      "translation": "Дивно, як легко забути складати приблизний маршрут, коли поспішаєш."
+    },
+    {
+      "example": "It’s funny how often I travel alone these days.",
+      "translation": "Цікаво, як часто я тепер подорожую сам."
+    },
+    {
+      "example": "It’s remarkable how much easier it is to find a way around without relying on taxis with a bit of guidance.",
+      "translation": "Дивовижно, наскільки легше орієнтуватися без таксі, коли хтось трохи допомагає."
+    }
+  ],
+  "it-cleft-emphasis-on-time": [
+    {
+      "example": "It was only after I took my first solo trip that I began to appreciate how important it is to work out a rough itinerary.",
+      "translation": "Лише після того, як я вперше вирушив у подорож сам, я почав розуміти, наскільки важливо складати приблизний маршрут."
+    },
+    {
+      "example": "It was back when I took my first solo trip that I first thought about taking an overnight train across Europe.",
+      "translation": "Саме тоді, коли я вперше вирушив у подорож сам, я вперше замислився над тим, щоб проїхати Європою нічним потягом."
+    },
+    {
+      "example": "It was only last year that I finally got to stay in a hostel.",
+      "translation": "Лише торік мені нарешті випала нагода зупинятися в хостелі."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "Train fares seem to have gone up since my last trip.",
+      "translation": "Схоже, від часу моєї останньої подорожі квитки на потяг подорожчали."
+    },
+    {
+      "example": "I seem to have got into the habit of travelling alone without realising it.",
+      "translation": "Схоже, я непомітно для себе взяв за звичку подорожувати самому."
+    },
+    {
+      "example": "My friend appears to have found a way to find a way around without relying on taxis without much effort.",
+      "translation": "Схоже, мій друг знайшов спосіб орієнтуватися без таксі без особливих зусиль."
+    }
+  ],
+  "all-cleft-narrowing-the-focus": [
+    {
+      "example": "In the end, all I had to do was work out a rough itinerary.",
+      "translation": "Зрештою мені треба було лише складати приблизний маршрут."
+    },
+    {
+      "example": "All I had to do was ask someone to show me how to find a way around without relying on taxis.",
+      "translation": "Мені треба було лише попросити когось показати, як орієнтуватися без таксі."
+    },
+    {
+      "example": "All I had to do was find out whether I could stay in a hostel.",
+      "translation": "Мені потрібно було лише з’ясувати, чи можу я зупинятися в хостелі."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to find a way around without relying on taxis myself did I realise how tricky it could be.",
+      "translation": "Лише коли я сам спробував орієнтуватися без таксі, я зрозумів, як це буває непросто."
+    },
+    {
+      "example": "Not until I took my first solo trip did I seriously consider taking an overnight train across Europe.",
+      "translation": "Лише коли я вперше вирушив у подорож сам, я всерйоз замислився над тим, щоб проїхати Європою нічним потягом."
+    },
+    {
+      "example": "Not until I stopped to think about it did I realise how often I book a hotel.",
+      "translation": "Лише коли я над цим замислився, я зрозумів, як часто бронюю готель."
+    }
+  ],
+  "embedded-whether-clause-passive": [
+    {
+      "example": "I can’t say for certain whether train tickets are still checked on board.",
+      "translation": "Не можу сказати напевно, чи квитки на потяг досі перевіряють у вагоні."
+    },
+    {
+      "example": "I can’t say whether flights are always booked months ahead.",
+      "translation": "Не можу сказати, чи завжди авіаквитки бронюють за кілька місяців."
+    },
+    {
+      "example": "I can’t say for sure whether passports are checked at the border here as well.",
+      "translation": "Не можу сказати напевно, чи тут також паспорти перевіряють на кордоні."
+    }
+  ]
+}

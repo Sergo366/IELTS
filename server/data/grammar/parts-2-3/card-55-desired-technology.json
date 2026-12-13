@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to record music on a digital piano once.",
+      "translation": "Мені якось випала нагода записати музику на цифровому піаніно."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to test a new device.",
+      "translation": "Я часто замислювався, як це — випробувати новий пристрій."
+    },
+    {
+      "example": "I’ve always wanted to know how to play by ear.",
+      "translation": "Я завжди хотів знати, як грати на слух."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "My friend let me try her digital piano.",
+      "translation": "Подруга дала мені пограти на її цифровому піаніно."
+    },
+    {
+      "example": "We recorded a short duet.",
+      "translation": "Ми записали короткий дует."
+    },
+    {
+      "example": "That day I learnt how to compare keyboard models.",
+      "translation": "Того дня я дізнався, як порівняти моделі клавішних інструментів."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think new technology can make hobbies more accessible.",
+      "translation": "Я думаю, що нові технології можуть зробити хобі доступнішими."
+    },
+    {
+      "example": "I believe new gadgets quickly become outdated.",
+      "translation": "Я вважаю, що нові пристрої швидко застарівають."
+    },
+    {
+      "example": "I think it helps to compare keyboard models.",
+      "translation": "Думаю, корисно порівняти моделі клавішних інструментів."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to play by ear.",
+      "translation": "Трохи попрактикувавшись, можна навчитися грати на слух."
+    },
+    {
+      "example": "You can always ask someone to help you record music on a digital piano.",
+      "translation": "Завжди можна попросити когось допомогти записати музику на цифровому піаніно."
+    },
+    {
+      "example": "A good example can show people how to change the default settings.",
+      "translation": "Вдалий приклад може показати людям, як змінити стандартні налаштування."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because my friend let me try her digital piano.",
+      "translation": "Я пам’ятаю той день, бо подруга дала мені пограти на її цифровому піаніно."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day we recorded a short duet.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли ми записали короткий дует."
+    },
+    {
+      "example": "I say that because new technology can make hobbies more accessible.",
+      "translation": "Я кажу так, тому що нові технології можуть зробити хобі доступнішими."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time my friend let me try her digital piano when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як подруга дала мені пограти на її цифровому піаніно, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to compare keyboard models.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як порівняти моделі клавішних інструментів."
+    },
+    {
+      "example": "I was trying to play by ear when my friend called.",
+      "translation": "Я саме намагався грати на слух, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to record music on a digital piano, I’ll take it.",
+      "translation": "Якщо мені випаде нагода записати музику на цифровому піаніно, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to play by ear, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як грати на слух, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to use the latest software.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо користуватися новітнім програмним забезпеченням."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind practising the piano now and then.",
+      "translation": "Я не проти час від часу вправлятися на піаніно."
+    },
+    {
+      "example": "I don’t mind helping a friend compare keyboard models.",
+      "translation": "Я не проти допомогти другові порівняти моделі клавішних інструментів."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to play by ear.",
+      "translation": "Я не проти, коли мене запитують, як я навчився грати на слух."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to play by ear.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як грати на слух."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to record music on a digital piano.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби записати музику на цифровому піаніно."
+    },
+    {
+      "example": "We asked around to find out how to compare keyboard models.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як порівняти моделі клавішних інструментів."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to change the default settings first.",
+      "translation": "Думаю, початківцям слід спершу навчитися змінити стандартні налаштування."
+    },
+    {
+      "example": "People should have a chance to practise the piano.",
+      "translation": "Люди повинні мати можливість вправлятися на піаніно."
+    },
+    {
+      "example": "I think people should be encouraged to compare keyboard models.",
+      "translation": "Я вважаю, що варто заохочувати людей порівняти моделі клавішних інструментів."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about recording music on a digital piano for a while.",
+      "translation": "Я вже певний час подумую про те, щоб записати музику на цифровому піаніно."
+    },
+    {
+      "example": "We’ve been learning how to play by ear together.",
+      "translation": "Останнім часом ми разом учимося грати на слух."
+    },
+    {
+      "example": "People have been asking how to compare keyboard models.",
+      "translation": "Останнім часом люди запитують, як порівняти моделі клавішних інструментів."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to play by ear.",
+      "translation": "Вона показала мені, як грати на слух."
+    },
+    {
+      "example": "I’m still figuring out how to change the default settings.",
+      "translation": "Я досі з’ясовую, як змінити стандартні налаштування."
+    },
+    {
+      "example": "I asked a friend how to compare keyboard models.",
+      "translation": "Я запитав друга, як порівняти моделі клавішних інструментів."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d record music on a digital piano.",
+      "translation": "Якби мені випала нагода, я б спробував записати музику на цифровому піаніно."
+    },
+    {
+      "example": "I’d find it easier to play by ear if I had some guidance.",
+      "translation": "Мені було б легше грати на слух, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to compare keyboard models.",
+      "translation": "На їхньому місці я б спробував порівняти моделі клавішних інструментів."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Practising the piano takes time.",
+      "translation": "Щоб вправлятися на піаніно, потрібен час."
+    },
+    {
+      "example": "Comparing keyboard models is a good starting point.",
+      "translation": "Для початку добре було б порівняти моделі клавішних інструментів."
+    },
+    {
+      "example": "Learning to play by ear can make a real difference.",
+      "translation": "Уміння грати на слух може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When my friend let me try her digital piano, I was genuinely surprised.",
+      "translation": "Коли подруга дала мені пограти на її цифровому піаніно, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when we recorded a short duet.",
+      "translation": "Я пам’ятаю свої відчуття, коли ми записали короткий дует."
+    },
+    {
+      "example": "When I got the chance to record music on a digital piano, I took it.",
+      "translation": "Коли мені випала нагода записати музику на цифровому піаніно, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Digital pianos are usually sold with headphones.",
+      "translation": "Цифрові піаніно зазвичай продають із навушниками."
+    },
+    {
+      "example": "In some places, people are encouraged to compare keyboard models.",
+      "translation": "Подекуди людей заохочують порівняти моделі клавішних інструментів."
+    },
+    {
+      "example": "In our group, time is set aside to compare keyboard models.",
+      "translation": "У нашій групі виділяють час на те, щоб порівняти моделі клавішних інструментів."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to record music on a digital piano before that day.",
+      "translation": "До того дня я ніколи не пробував записати музику на цифровому піаніно."
+    },
+    {
+      "example": "By then, we’d already decided to use the latest software.",
+      "translation": "На той час ми вже вирішили користуватися новітнім програмним забезпеченням."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to change the default settings.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко змінити стандартні налаштування."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to record music on a digital piano.",
+      "translation": "Я знаю людину, якій вдалося записати музику на цифровому піаніно."
+    },
+    {
+      "example": "The person who taught me to play by ear was incredibly patient.",
+      "translation": "Людина, яка навчила мене грати на слух, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to compare keyboard models.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння порівняти моделі клавішних інструментів."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "My friend let me try her digital piano, which took me by surprise.",
+      "translation": "Подруга дала мені пограти на її цифровому піаніно, що мене здивувало."
+    },
+    {
+      "example": "We recorded a short duet, which I still remember clearly.",
+      "translation": "Ми записали короткий дует, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to test a new device, which was new to me.",
+      "translation": "Мені випала нагода випробувати новий пристрій, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to play by ear.",
+      "translation": "Я надто хвилювався, щоб запитати, як грати на слух."
+    },
+    {
+      "example": "We were lucky enough to record music on a digital piano.",
+      "translation": "Нам пощастило записати музику на цифровому піаніно."
+    },
+    {
+      "example": "Some people are too busy to practise the piano regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно вправлятися на піаніно."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to record music on a digital piano.",
+      "translation": "Якби я мав більше часу, то спробував би записати музику на цифровому піаніно."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to change the default settings.",
+      "translation": "Я почувався б упевненіше, якби знав, як змінити стандартні налаштування."
+    },
+    {
+      "example": "If someone had offered to show me how to compare keyboard models, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як порівняти моделі клавішних інструментів, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to play by ear earlier.",
+      "translation": "Шкода, що я раніше не навчився грати на слух."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to test a new device.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою випробувати новий пристрій."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to practise the piano.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб вправлятися на піаніно."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment my friend let me try her digital piano.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли подруга дала мені пограти на її цифровому піаніно."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to record music on a digital piano.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося записати музику на цифровому піаніно."
+    },
+    {
+      "example": "Even though it takes effort to change the default settings, I think it’s worth it.",
+      "translation": "Хоча для того, щоб змінити стандартні налаштування, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to use the latest software.",
+      "translation": "Друг заохотив мене користуватися новітнім програмним забезпеченням."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to compare keyboard models.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися порівняти моделі клавішних інструментів."
+    },
+    {
+      "example": "I’d encourage others to learn how to play by ear.",
+      "translation": "Я б заохотив інших навчитися грати на слух."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that new technology can make hobbies more accessible.",
+      "translation": "Мені здається, що нові технології можуть зробити хобі доступнішими."
+    },
+    {
+      "example": "From what I’ve seen, it appears that new gadgets quickly become outdated.",
+      "translation": "З того, що я бачив, здається, що нові пристрої швидко застарівають."
+    },
+    {
+      "example": "It seems that more people are starting to practise the piano.",
+      "translation": "Схоже, дедалі більше людей починають вправлятися на піаніно."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you practise the piano, the easier it gets to play by ear.",
+      "translation": "Що частіше вдається вправлятися на піаніно, то легше грати на слух."
+    },
+    {
+      "example": "The more time I spend learning to change the default settings, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися змінити стандартні налаштування, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to change the default settings, the more independent they become.",
+      "translation": "Що раніше люди навчаються змінити стандартні налаштування, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me record music on a digital piano.",
+      "translation": "Я міг би попросити когось допомогти мені записати музику на цифровому піаніно."
+    },
+    {
+      "example": "With more practice, I might have learnt to play by ear sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б грати на слух."
+    },
+    {
+      "example": "We could have given people more time to compare keyboard models.",
+      "translation": "Ми могли б дати людям більше часу, щоб порівняти моделі клавішних інструментів."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to record music on a digital piano unless I felt ready.",
+      "translation": "Я б не пробував записати музику на цифровому піаніно, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to play by ear unless you know the basics.",
+      "translation": "Важко грати на слух, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to practise the piano regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно вправлятися на піаніно."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to play by ear, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб грати на слух, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to record music on a digital piano straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу записати музику на цифровому піаніно, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to change the default settings by watching, whereas others need practice.",
+      "translation": "Дехто вчиться змінити стандартні налаштування зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to compare keyboard models, but my plans changed.",
+      "translation": "Я збирався порівняти моделі клавішних інструментів, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to use the latest software, but we ran out of time.",
+      "translation": "Ми збиралися користуватися новітнім програмним забезпеченням, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to compare keyboard models, but someone beat me to it.",
+      "translation": "Я збирався запитати, як порівняти моделі клавішних інструментів, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to play by ear, I’d still need help today.",
+      "translation": "Якби я не навчився грати на слух, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to compare keyboard models.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як порівняти моделі клавішних інструментів."
+    },
+    {
+      "example": "If we’d spent more time learning to change the default settings, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися змінити стандартні налаштування, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to record music on a digital piano.",
+      "translation": "Пам’ятаю, що мені дали можливість записати музику на цифровому піаніно."
+    },
+    {
+      "example": "I don’t recall having been taught how to change the default settings.",
+      "translation": "Не пригадую, щоб мене вчили змінити стандартні налаштування."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to use the latest software.",
+      "translation": "Я вдячний за те, що мав можливість користуватися новітнім програмним забезпеченням."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to record music on a digital piano.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість записати музику на цифровому піаніно."
+    },
+    {
+      "example": "People shouldn’t be expected to play by ear without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть грати на слух без допомоги."
+    },
+    {
+      "example": "People could be shown how to compare keyboard models instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як порівняти моделі клавішних інструментів, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that my friend let me try her digital piano.",
+      "translation": "Мене здивувало саме те, що подруга дала мені пограти на її цифровому піаніно."
+    },
+    {
+      "example": "What I remember most clearly is that we recorded a short duet.",
+      "translation": "Найчіткіше я пам’ятаю те, що ми записали короткий дует."
+    },
+    {
+      "example": "What worries me is how difficult it can be to change the default settings.",
+      "translation": "Мене турбує те, наскільки важко буває змінити стандартні налаштування."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to play by ear, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було грати на слух, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to practise the piano.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб вправлятися на піаніно."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to compare keyboard models.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб порівняти моделі клавішних інструментів."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to record music on a digital piano.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість записати музику на цифровому піаніно."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to change the default settings.",
+      "translation": "Лише згодом я зрозумів, чому було так складно змінити стандартні налаштування."
+    },
+    {
+      "example": "Only later did it occur to me that new technology can make hobbies more accessible.",
+      "translation": "Лише згодом мені спало на думку, що нові технології можуть зробити хобі доступнішими."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to use the latest software.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб користуватися новітнім програмним забезпеченням."
+    },
+    {
+      "example": "Had someone shown me how to play by ear, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як грати на слух, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to record music on a digital piano, we’d have taken it.",
+      "translation": "Якби нам дали нагоду записати музику на цифровому піаніно, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say new technology can make hobbies more accessible.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що нові технології можуть зробити хобі доступнішими."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to play by ear at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися грати на слух у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say new gadgets quickly become outdated.",
+      "translation": "Якби довелося відповісти, я б сказав, що нові пристрої швидко застарівають."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to record music on a digital piano, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу записати музику на цифровому піаніно, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy practising the piano, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається вправлятися на піаніно, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to use the latest software, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу користуватися новітнім програмним забезпеченням, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to play by ear.",
+      "translation": "Вражає, як швидко люди можуть навчитися грати на слух."
+    },
+    {
+      "example": "It became clear to me that new gadgets quickly become outdated.",
+      "translation": "Мені стало зрозуміло, що нові пристрої швидко застарівають."
+    },
+    {
+      "example": "It’s clear from my experience that new technology can make hobbies more accessible.",
+      "translation": "З мого досвіду очевидно, що нові технології можуть зробити хобі доступнішими."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when my friend let me try her digital piano that I understood what was happening.",
+      "translation": "Лише коли подруга дала мені пограти на її цифровому піаніно, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to record music on a digital piano.",
+      "translation": "Саме того дня я вперше отримав нагоду записати музику на цифровому піаніно."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to compare keyboard models.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було порівняти моделі клавішних інструментів."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to play by ear.",
+      "translation": "Схоже, я недооцінив, наскільки важко грати на слух."
+    },
+    {
+      "example": "More people appear to have started practising the piano lately.",
+      "translation": "Здається, останнім часом більше людей почали вправлятися на піаніно."
+    },
+    {
+      "example": "We seem to have missed an opportunity to use the latest software.",
+      "translation": "Схоже, ми пропустили нагоду користуватися новітнім програмним забезпеченням."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to change the default settings.",
+      "translation": "Мені треба було лише запитати когось, як змінити стандартні налаштування."
+    },
+    {
+      "example": "All we had to do was find out whether we could record music on a digital piano.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми записати музику на цифровому піаніно."
+    },
+    {
+      "example": "All they had to do was give us a chance to compare keyboard models.",
+      "translation": "Їм треба було лише дати нам можливість порівняти моделі клавішних інструментів."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to play by ear myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував грати на слух, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that we recorded a short duet.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що ми записали короткий дует."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to compare keyboard models.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо порівняти моделі клавішних інструментів."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether digital pianos are still sold with headphones.",
+      "translation": "Не можу сказати напевно, чи цифрові піаніно досі продають із навушниками."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to test a new device sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати випробувати новий пристрій."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to practise the piano regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно вправлятися на піаніно."
+    }
+  ]
+}

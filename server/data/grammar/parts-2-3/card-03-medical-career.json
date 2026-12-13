@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to train as a nurse once.",
+      "translation": "Мені якось випала нагода здобути фах медбрата."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to make time for rest.",
+      "translation": "Я часто замислювався, як це — знаходити час для відпочинку."
+    },
+    {
+      "example": "I’ve always wanted to know how to stay calm in an emergency.",
+      "translation": "Я завжди хотів знати, як зберігати спокій у надзвичайній ситуації."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "My aunt took a job on a children’s ward.",
+      "translation": "Моя тітка влаштувалася в дитяче відділення."
+    },
+    {
+      "example": "A little boy thanked her with a drawing.",
+      "translation": "Хлопчик подякував їй малюнком."
+    },
+    {
+      "example": "That day I learnt how to reassure a nervous patient.",
+      "translation": "Того дня я дізнався, як заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think nurses spend a lot of time with patients.",
+      "translation": "Я думаю, що медсестри проводять багато часу з пацієнтами."
+    },
+    {
+      "example": "I believe medical training takes years.",
+      "translation": "Я вважаю, що медична підготовка триває роками."
+    },
+    {
+      "example": "I think it helps to reassure a nervous patient.",
+      "translation": "Думаю, корисно заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to stay calm in an emergency.",
+      "translation": "Трохи попрактикувавшись, можна навчитися зберігати спокій у надзвичайній ситуації."
+    },
+    {
+      "example": "You can always ask someone to help you train as a nurse.",
+      "translation": "Завжди можна попросити когось допомогти здобути фах медбрата."
+    },
+    {
+      "example": "A good example can show people how to manage stress.",
+      "translation": "Вдалий приклад може показати людям, як давати раду стресу."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because my aunt took a job on a children’s ward.",
+      "translation": "Я пам’ятаю той день, бо моя тітка влаштувалася в дитяче відділення."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day a little boy thanked her with a drawing.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли хлопчик подякував їй малюнком."
+    },
+    {
+      "example": "I say that because nurses spend a lot of time with patients.",
+      "translation": "Я кажу так, тому що медсестри проводять багато часу з пацієнтами."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time my aunt took a job on a children’s ward when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як моя тітка влаштувалася в дитяче відділення, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to reassure a nervous patient.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як заспокоїти стривоженого пацієнта."
+    },
+    {
+      "example": "I was trying to stay calm in an emergency when my friend called.",
+      "translation": "Я саме намагався зберігати спокій у надзвичайній ситуації, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to train as a nurse, I’ll take it.",
+      "translation": "Якщо мені випаде нагода здобути фах медбрата, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to stay calm in an emergency, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як зберігати спокій у надзвичайній ситуації, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to build healthier habits.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо формувати здоровіші звички."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind working with patients now and then.",
+      "translation": "Я не проти час від часу працювати з пацієнтами."
+    },
+    {
+      "example": "I don’t mind helping a friend reassure a nervous patient.",
+      "translation": "Я не проти допомогти другові заспокоїти стривоженого пацієнта."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to stay calm in an emergency.",
+      "translation": "Я не проти, коли мене запитують, як я навчився зберігати спокій у надзвичайній ситуації."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to stay calm in an emergency.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як зберігати спокій у надзвичайній ситуації."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to train as a nurse.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби здобути фах медбрата."
+    },
+    {
+      "example": "We asked around to find out how to reassure a nervous patient.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to manage stress first.",
+      "translation": "Думаю, початківцям слід спершу навчитися давати раду стресу."
+    },
+    {
+      "example": "People should have a chance to work with patients.",
+      "translation": "Люди повинні мати можливість працювати з пацієнтами."
+    },
+    {
+      "example": "I think people should be encouraged to reassure a nervous patient.",
+      "translation": "Я вважаю, що варто заохочувати людей заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about training as a nurse for a while.",
+      "translation": "Я вже певний час подумую про те, щоб здобути фах медбрата."
+    },
+    {
+      "example": "We’ve been learning how to stay calm in an emergency together.",
+      "translation": "Останнім часом ми разом учимося зберігати спокій у надзвичайній ситуації."
+    },
+    {
+      "example": "People have been asking how to reassure a nervous patient.",
+      "translation": "Останнім часом люди запитують, як заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to stay calm in an emergency.",
+      "translation": "Вона показала мені, як зберігати спокій у надзвичайній ситуації."
+    },
+    {
+      "example": "I’m still figuring out how to manage stress.",
+      "translation": "Я досі з’ясовую, як давати раду стресу."
+    },
+    {
+      "example": "I asked a friend how to reassure a nervous patient.",
+      "translation": "Я запитав друга, як заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d train as a nurse.",
+      "translation": "Якби мені випала нагода, я б спробував здобути фах медбрата."
+    },
+    {
+      "example": "I’d find it easier to stay calm in an emergency if I had some guidance.",
+      "translation": "Мені було б легше зберігати спокій у надзвичайній ситуації, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to reassure a nervous patient.",
+      "translation": "На їхньому місці я б спробував заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Working with patients takes time.",
+      "translation": "Щоб працювати з пацієнтами, потрібен час."
+    },
+    {
+      "example": "Reassuring a nervous patient is a good starting point.",
+      "translation": "Для початку добре було б заспокоїти стривоженого пацієнта."
+    },
+    {
+      "example": "Learning to stay calm in an emergency can make a real difference.",
+      "translation": "Уміння зберігати спокій у надзвичайній ситуації може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When my aunt took a job on a children’s ward, I was genuinely surprised.",
+      "translation": "Коли моя тітка влаштувалася в дитяче відділення, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when a little boy thanked her with a drawing.",
+      "translation": "Я пам’ятаю свої відчуття, коли хлопчик подякував їй малюнком."
+    },
+    {
+      "example": "When I got the chance to train as a nurse, I took it.",
+      "translation": "Коли мені випала нагода здобути фах медбрата, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Night shifts are usually shared between nurses.",
+      "translation": "Нічні зміни зазвичай розподіляють між медсестрами."
+    },
+    {
+      "example": "In some places, people are encouraged to reassure a nervous patient.",
+      "translation": "Подекуди людей заохочують заспокоїти стривоженого пацієнта."
+    },
+    {
+      "example": "In our group, time is set aside to reassure a nervous patient.",
+      "translation": "У нашій групі виділяють час на те, щоб заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to train as a nurse before that day.",
+      "translation": "До того дня я ніколи не пробував здобути фах медбрата."
+    },
+    {
+      "example": "By then, we’d already decided to build healthier habits.",
+      "translation": "На той час ми вже вирішили формувати здоровіші звички."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to manage stress.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко давати раду стресу."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to train as a nurse.",
+      "translation": "Я знаю людину, якій вдалося здобути фах медбрата."
+    },
+    {
+      "example": "The person who taught me to stay calm in an emergency was incredibly patient.",
+      "translation": "Людина, яка навчила мене зберігати спокій у надзвичайній ситуації, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to reassure a nervous patient.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "My aunt took a job on a children’s ward, which took me by surprise.",
+      "translation": "Моя тітка влаштувалася в дитяче відділення, що мене здивувало."
+    },
+    {
+      "example": "A little boy thanked her with a drawing, which I still remember clearly.",
+      "translation": "Хлопчик подякував їй малюнком, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to make time for rest, which was new to me.",
+      "translation": "Мені випала нагода знаходити час для відпочинку, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to stay calm in an emergency.",
+      "translation": "Я надто хвилювався, щоб запитати, як зберігати спокій у надзвичайній ситуації."
+    },
+    {
+      "example": "We were lucky enough to train as a nurse.",
+      "translation": "Нам пощастило здобути фах медбрата."
+    },
+    {
+      "example": "Some people are too busy to work with patients regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно працювати з пацієнтами."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to train as a nurse.",
+      "translation": "Якби я мав більше часу, то спробував би здобути фах медбрата."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to manage stress.",
+      "translation": "Я почувався б упевненіше, якби знав, як давати раду стресу."
+    },
+    {
+      "example": "If someone had offered to show me how to reassure a nervous patient, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як заспокоїти стривоженого пацієнта, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to stay calm in an emergency earlier.",
+      "translation": "Шкода, що я раніше не навчився зберігати спокій у надзвичайній ситуації."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to make time for rest.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою знаходити час для відпочинку."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to work with patients.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб працювати з пацієнтами."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment my aunt took a job on a children’s ward.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли моя тітка влаштувалася в дитяче відділення."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to train as a nurse.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося здобути фах медбрата."
+    },
+    {
+      "example": "Even though it takes effort to manage stress, I think it’s worth it.",
+      "translation": "Хоча для того, щоб давати раду стресу, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to build healthier habits.",
+      "translation": "Друг заохотив мене формувати здоровіші звички."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to reassure a nervous patient.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися заспокоїти стривоженого пацієнта."
+    },
+    {
+      "example": "I’d encourage others to learn how to stay calm in an emergency.",
+      "translation": "Я б заохотив інших навчитися зберігати спокій у надзвичайній ситуації."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that nurses spend a lot of time with patients.",
+      "translation": "Мені здається, що медсестри проводять багато часу з пацієнтами."
+    },
+    {
+      "example": "From what I’ve seen, it appears that medical training takes years.",
+      "translation": "З того, що я бачив, здається, що медична підготовка триває роками."
+    },
+    {
+      "example": "It seems that more people are starting to work with patients.",
+      "translation": "Схоже, дедалі більше людей починають працювати з пацієнтами."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you work with patients, the easier it gets to stay calm in an emergency.",
+      "translation": "Що частіше вдається працювати з пацієнтами, то легше зберігати спокій у надзвичайній ситуації."
+    },
+    {
+      "example": "The more time I spend learning to manage stress, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися давати раду стресу, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to manage stress, the more independent they become.",
+      "translation": "Що раніше люди навчаються давати раду стресу, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me train as a nurse.",
+      "translation": "Я міг би попросити когось допомогти мені здобути фах медбрата."
+    },
+    {
+      "example": "With more practice, I might have learnt to stay calm in an emergency sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б зберігати спокій у надзвичайній ситуації."
+    },
+    {
+      "example": "We could have given people more time to reassure a nervous patient.",
+      "translation": "Ми могли б дати людям більше часу, щоб заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to train as a nurse unless I felt ready.",
+      "translation": "Я б не пробував здобути фах медбрата, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to stay calm in an emergency unless you know the basics.",
+      "translation": "Важко зберігати спокій у надзвичайній ситуації, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to work with patients regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно працювати з пацієнтами."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to stay calm in an emergency, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб зберігати спокій у надзвичайній ситуації, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to train as a nurse straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу здобути фах медбрата, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to manage stress by watching, whereas others need practice.",
+      "translation": "Дехто вчиться давати раду стресу зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to reassure a nervous patient, but my plans changed.",
+      "translation": "Я збирався заспокоїти стривоженого пацієнта, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to build healthier habits, but we ran out of time.",
+      "translation": "Ми збиралися формувати здоровіші звички, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to reassure a nervous patient, but someone beat me to it.",
+      "translation": "Я збирався запитати, як заспокоїти стривоженого пацієнта, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to stay calm in an emergency, I’d still need help today.",
+      "translation": "Якби я не навчився зберігати спокій у надзвичайній ситуації, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to reassure a nervous patient.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як заспокоїти стривоженого пацієнта."
+    },
+    {
+      "example": "If we’d spent more time learning to manage stress, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися давати раду стресу, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to train as a nurse.",
+      "translation": "Пам’ятаю, що мені дали можливість здобути фах медбрата."
+    },
+    {
+      "example": "I don’t recall having been taught how to manage stress.",
+      "translation": "Не пригадую, щоб мене вчили давати раду стресу."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to build healthier habits.",
+      "translation": "Я вдячний за те, що мав можливість формувати здоровіші звички."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to train as a nurse.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість здобути фах медбрата."
+    },
+    {
+      "example": "People shouldn’t be expected to stay calm in an emergency without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть зберігати спокій у надзвичайній ситуації без допомоги."
+    },
+    {
+      "example": "People could be shown how to reassure a nervous patient instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як заспокоїти стривоженого пацієнта, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that my aunt took a job on a children’s ward.",
+      "translation": "Мене здивувало саме те, що моя тітка влаштувалася в дитяче відділення."
+    },
+    {
+      "example": "What I remember most clearly is that a little boy thanked her with a drawing.",
+      "translation": "Найчіткіше я пам’ятаю те, що хлопчик подякував їй малюнком."
+    },
+    {
+      "example": "What worries me is how difficult it can be to manage stress.",
+      "translation": "Мене турбує те, наскільки важко буває давати раду стресу."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to stay calm in an emergency, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було зберігати спокій у надзвичайній ситуації, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to work with patients.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб працювати з пацієнтами."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to reassure a nervous patient.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to train as a nurse.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість здобути фах медбрата."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to manage stress.",
+      "translation": "Лише згодом я зрозумів, чому було так складно давати раду стресу."
+    },
+    {
+      "example": "Only later did it occur to me that nurses spend a lot of time with patients.",
+      "translation": "Лише згодом мені спало на думку, що медсестри проводять багато часу з пацієнтами."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to build healthier habits.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб формувати здоровіші звички."
+    },
+    {
+      "example": "Had someone shown me how to stay calm in an emergency, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як зберігати спокій у надзвичайній ситуації, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to train as a nurse, we’d have taken it.",
+      "translation": "Якби нам дали нагоду здобути фах медбрата, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say nurses spend a lot of time with patients.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що медсестри проводять багато часу з пацієнтами."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to stay calm in an emergency at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися зберігати спокій у надзвичайній ситуації у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say medical training takes years.",
+      "translation": "Якби довелося відповісти, я б сказав, що медична підготовка триває роками."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to train as a nurse, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу здобути фах медбрата, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy working with patients, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається працювати з пацієнтами, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to build healthier habits, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу формувати здоровіші звички, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to stay calm in an emergency.",
+      "translation": "Вражає, як швидко люди можуть навчитися зберігати спокій у надзвичайній ситуації."
+    },
+    {
+      "example": "It became clear to me that medical training takes years.",
+      "translation": "Мені стало зрозуміло, що медична підготовка триває роками."
+    },
+    {
+      "example": "It’s clear from my experience that nurses spend a lot of time with patients.",
+      "translation": "З мого досвіду очевидно, що медсестри проводять багато часу з пацієнтами."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when my aunt took a job on a children’s ward that I understood what was happening.",
+      "translation": "Лише коли моя тітка влаштувалася в дитяче відділення, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to train as a nurse.",
+      "translation": "Саме того дня я вперше отримав нагоду здобути фах медбрата."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to reassure a nervous patient.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to stay calm in an emergency.",
+      "translation": "Схоже, я недооцінив, наскільки важко зберігати спокій у надзвичайній ситуації."
+    },
+    {
+      "example": "More people appear to have started working with patients lately.",
+      "translation": "Здається, останнім часом більше людей почали працювати з пацієнтами."
+    },
+    {
+      "example": "We seem to have missed an opportunity to build healthier habits.",
+      "translation": "Схоже, ми пропустили нагоду формувати здоровіші звички."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to manage stress.",
+      "translation": "Мені треба було лише запитати когось, як давати раду стресу."
+    },
+    {
+      "example": "All we had to do was find out whether we could train as a nurse.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми здобути фах медбрата."
+    },
+    {
+      "example": "All they had to do was give us a chance to reassure a nervous patient.",
+      "translation": "Їм треба було лише дати нам можливість заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to stay calm in an emergency myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував зберігати спокій у надзвичайній ситуації, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that a little boy thanked her with a drawing.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що хлопчик подякував їй малюнком."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to reassure a nervous patient.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо заспокоїти стривоженого пацієнта."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether night shifts are still shared between nurses.",
+      "translation": "Не можу сказати напевно, чи нічні зміни досі розподіляють між медсестрами."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to make time for rest sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати знаходити час для відпочинку."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to work with patients regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно працювати з пацієнтами."
+    }
+  ]
+}

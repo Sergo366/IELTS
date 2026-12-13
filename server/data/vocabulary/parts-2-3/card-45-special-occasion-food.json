@@ -1,0 +1,636 @@
+{
+  "entries": [
+    {
+      "expression": "a local custom",
+      "translation": "місцевий звичай",
+      "meaning": "a practice common in one area",
+      "example": "Sharing bread is a local custom here."
+    },
+    {
+      "expression": "a family recipe",
+      "translation": "родинний рецепт",
+      "meaning": "instructions for a dish passed through a family",
+      "example": "We use a family recipe for the filling."
+    },
+    {
+      "expression": "home cooking",
+      "meaning": "meals made in your own kitchen",
+      "translation": "домашня кухня",
+      "example": "I started thinking about home cooking when I left home."
+    },
+    {
+      "expression": "a childhood memory",
+      "translation": "дитячий спогад",
+      "meaning": "something remembered from early life",
+      "example": "The smell brought back a childhood memory."
+    },
+    {
+      "expression": "a guest list",
+      "translation": "список гостей",
+      "meaning": "the names of people invited",
+      "example": "We drew up a guest list over lunch."
+    },
+    {
+      "expression": "to adjust the seasoning",
+      "meaning": "to change the amount of salt, herbs or spices to suit the dish",
+      "translation": "коригувати кількість спецій",
+      "example": "I adjust the seasoning at the end of cooking."
+    },
+    {
+      "expression": "a special occasion",
+      "translation": "особлива подія",
+      "meaning": "an important event worth celebrating",
+      "example": "We saved the cake for a special occasion."
+    },
+    {
+      "expression": "a folk song",
+      "translation": "народна пісня",
+      "meaning": "a traditional song from a community",
+      "example": "My aunt taught us a folk song."
+    },
+    {
+      "expression": "a slice of cake",
+      "translation": "шматок торта",
+      "meaning": "one portion cut from a cake",
+      "example": "Everyone got a slice of cake after dinner."
+    },
+    {
+      "expression": "to share dishes at the table",
+      "meaning": "to let everyone at a meal try the same dishes",
+      "translation": "ділитися стравами за столом",
+      "example": "We share dishes at the table so everyone can try a little."
+    },
+    {
+      "expression": "to remember clearly",
+      "translation": "чітко пам’ятати",
+      "meaning": "to recall something in detail",
+      "example": "I still seem to remember clearly what she said."
+    },
+    {
+      "expression": "to taste a new ingredient",
+      "meaning": "to try an ingredient you have not eaten before",
+      "translation": "куштувати новий інгредієнт",
+      "example": "I taste a new ingredient whenever a friend recommends one."
+    },
+    {
+      "expression": "to recreate a dish I tried abroad",
+      "meaning": "to prepare your own version of food tasted in another country",
+      "translation": "відтворювати страву, яку скуштував за кордоном",
+      "example": "I recreate a dish I tried abroad after a memorable trip."
+    },
+    {
+      "expression": "to maintain a family tradition",
+      "meaning": "to continue a custom practised by your family",
+      "translation": "зберігати родинну традицію",
+      "example": "We maintain a family tradition by making dumplings together."
+    },
+    {
+      "expression": "a main course",
+      "translation": "основна страва",
+      "meaning": "the central dish of a meal",
+      "example": "We served fish as a main course."
+    },
+    {
+      "expression": "to make a quick meal",
+      "meaning": "to prepare something to eat in a short time",
+      "translation": "швидко готувати їжу",
+      "example": "I make a quick meal when I get home late."
+    },
+    {
+      "expression": "to cook with what is in season",
+      "meaning": "to use ingredients that are at their best at that time of year",
+      "translation": "готувати із сезонних продуктів",
+      "example": "I cook with what is in season because the flavours are better."
+    },
+    {
+      "expression": "a familiar scene",
+      "translation": "знайома картина",
+      "meaning": "a sight you recognise",
+      "example": "The photo showed a familiar scene from my school days."
+    },
+    {
+      "expression": "to discover a local speciality",
+      "meaning": "to try a dish associated with a particular region",
+      "translation": "куштувати регіональну страву",
+      "example": "I often discover a local speciality by asking the waiter."
+    },
+    {
+      "expression": "to make time for relatives outside holidays",
+      "meaning": "to see relatives at times besides special celebrations",
+      "translation": "знаходити час для родичів поза святами",
+      "example": "I make time for relatives outside holidays so we can have a quieter conversation."
+    },
+    {
+      "expression": "a family gathering",
+      "translation": "родинна зустріч",
+      "meaning": "an occasion when relatives meet",
+      "example": "It started as a family gathering at home."
+    },
+    {
+      "expression": "to pack my own lunch",
+      "meaning": "to prepare food to take with you for lunch",
+      "translation": "брати власний обід із собою",
+      "example": "I pack my own lunch to save money at work."
+    },
+    {
+      "expression": "to try a local dish",
+      "meaning": "to taste food traditionally prepared in a particular area",
+      "translation": "куштувати місцеву страву",
+      "example": "I like to try a local dish on holiday."
+    },
+    {
+      "expression": "a national holiday",
+      "translation": "національне свято",
+      "meaning": "a day celebrated across a country",
+      "example": "The parade takes place on a national holiday."
+    },
+    {
+      "expression": "to bring out the flavour",
+      "meaning": "to make a dish's existing flavours more noticeable",
+      "translation": "підкреслювати смак",
+      "example": "A squeeze of lemon helps bring out the flavour of grilled fish."
+    },
+    {
+      "expression": "spicy food",
+      "meaning": "food with a hot or strong flavour",
+      "translation": "гостра їжа",
+      "example": "I learnt a lot about spicy food after trying my friend's curry."
+    },
+    {
+      "expression": "a sweet tooth",
+      "translation": "любов до солодкого",
+      "meaning": "a strong liking for sugary food",
+      "example": "My brother has a sweet tooth."
+    },
+    {
+      "expression": "to choose a meal that reminds me of home",
+      "meaning": "to select food that brings back memories of home",
+      "translation": "вибирати їжу, що нагадує про дім",
+      "example": "I choose a meal that reminds me of home when I feel homesick."
+    },
+    {
+      "expression": "to develop a taste for spicy food",
+      "meaning": "to learn to enjoy food with strong heat or spice",
+      "translation": "розвивати смак до гострої їжі",
+      "example": "I started to develop a taste for spicy food after living with a great cook."
+    },
+    {
+      "expression": "a lively atmosphere",
+      "translation": "жвава атмосфера",
+      "meaning": "an energetic and cheerful mood",
+      "example": "The band created a lively atmosphere."
+    },
+    {
+      "expression": "to make a dish my family grew up with",
+      "meaning": "to make food that has been familiar to your family for years",
+      "translation": "готувати страву, знайому родині з дитинства",
+      "example": "I make a dish my family grew up with on birthdays."
+    },
+    {
+      "expression": "to keep the family connected across generations",
+      "meaning": "to help older and younger relatives stay in contact",
+      "translation": "підтримувати родинний зв’язок між поколіннями",
+      "example": "Shared meals help us keep the family connected across generations."
+    },
+    {
+      "expression": "family recipes",
+      "meaning": "cooking instructions passed down through a family",
+      "translation": "родинні рецепти",
+      "example": "I brought up family recipes in my grandmother's kitchen."
+    },
+    {
+      "expression": "a vivid memory",
+      "translation": "яскравий спогад",
+      "meaning": "a very clear recollection",
+      "example": "I have a vivid memory of that afternoon."
+    },
+    {
+      "expression": "to book a venue",
+      "translation": "забронювати місце проведення",
+      "meaning": "to reserve a space for an event",
+      "example": "We had to book a venue months ahead."
+    },
+    {
+      "expression": "a traditional costume",
+      "translation": "традиційне вбрання",
+      "meaning": "clothing associated with a cultural tradition",
+      "example": "My cousin wore a traditional costume for the dance."
+    },
+    {
+      "expression": "to get food to take away",
+      "meaning": "to order prepared food to eat elsewhere",
+      "translation": "замовляти їжу на виніс",
+      "example": "We get food to take away when nobody wants to cook."
+    },
+    {
+      "expression": "to cook according to a recipe",
+      "meaning": "to use written instructions to prepare food",
+      "translation": "готувати за рецептом",
+      "example": "I cook according to a recipe the first time I make something."
+    },
+    {
+      "expression": "freshly baked",
+      "translation": "щойно спечений",
+      "meaning": "recently cooked in an oven",
+      "example": "The bread was freshly baked that morning."
+    },
+    {
+      "expression": "to cook from scratch",
+      "meaning": "to prepare a dish using basic ingredients",
+      "translation": "готувати з нуля",
+      "example": "On Sundays we cook soup from scratch and freeze some for the week."
+    },
+    {
+      "expression": "takeaways",
+      "meaning": "meals bought ready to eat elsewhere",
+      "translation": "їжа на виніс",
+      "example": "I finally gave some thought to takeaways during a week of late shifts."
+    },
+    {
+      "expression": "long-distance family ties",
+      "meaning": "relationships between relatives living far apart",
+      "translation": "родинні зв’язки на відстані",
+      "example": "I finally gave some thought to long-distance family ties after my brother emigrated."
+    },
+    {
+      "expression": "to have a light bite",
+      "meaning": "to have a small meal that is easy to digest",
+      "translation": "їсти щось легке",
+      "example": "I have a light bite before an evening class."
+    },
+    {
+      "expression": "from generation to generation",
+      "translation": "з покоління в покоління",
+      "meaning": "passed from older people to younger ones",
+      "example": "The recipe travels from generation to generation."
+    },
+    {
+      "expression": "to jog my memory",
+      "translation": "освіжити мою пам’ять",
+      "meaning": "to help me recall something",
+      "example": "I looked through photos to jog my memory."
+    },
+    {
+      "expression": "to put together a meal from leftovers",
+      "meaning": "to make a new meal out of food remaining from an earlier one",
+      "translation": "готувати їжу із залишків",
+      "example": "I put together a meal from leftovers with rice and a few spices."
+    },
+    {
+      "expression": "to run smoothly",
+      "translation": "проходити без проблем",
+      "meaning": "to happen without disruption",
+      "example": "I wanted everything to run smoothly."
+    },
+    {
+      "expression": "a generous portion",
+      "translation": "щедра порція",
+      "meaning": "more food than usually served",
+      "example": "My aunt gave me a generous portion of pie."
+    },
+    {
+      "expression": "a lasting impression",
+      "translation": "незабутнє враження",
+      "meaning": "an effect that remains in your mind",
+      "example": "That first meeting made a lasting impression on me."
+    },
+    {
+      "expression": "a rich flavour",
+      "translation": "насичений смак",
+      "meaning": "a strong and satisfying taste",
+      "example": "The nuts give it a rich flavour."
+    },
+    {
+      "expression": "a memorable occasion",
+      "translation": "незабутня подія",
+      "meaning": "an event worth remembering",
+      "example": "The speeches made it a memorable occasion."
+    },
+    {
+      "expression": "a festive staple",
+      "translation": "неодмінна святкова страва",
+      "meaning": "a dish regularly served at celebrations",
+      "example": "Stuffed cabbage is a festive staple in our family."
+    },
+    {
+      "expression": "to keep a tradition alive",
+      "translation": "підтримувати традицію",
+      "meaning": "to continue practising a custom",
+      "example": "Families meet each year to keep a tradition alive."
+    },
+    {
+      "expression": "comfort food",
+      "meaning": "food that makes you feel better emotionally",
+      "translation": "їжа, що дарує відчуття затишку",
+      "example": "My favourite comfort food is potato soup."
+    },
+    {
+      "expression": "bland",
+      "meaning": "lacking a strong taste",
+      "translation": "прісний",
+      "example": "The soup tasted bland until I added garlic."
+    },
+    {
+      "expression": "an acquired taste",
+      "meaning": "something you only enjoy after trying it several times",
+      "translation": "смак, до якого треба звикнути",
+      "example": "Blue cheese was an acquired taste for me."
+    },
+    {
+      "expression": "a family feast",
+      "translation": "родинне застілля",
+      "meaning": "a large special meal for relatives",
+      "example": "We prepared a family feast for the holiday."
+    },
+    {
+      "expression": "to take me back",
+      "translation": "навіяти мені спогади",
+      "meaning": "to remind me strongly of the past",
+      "example": "It only takes one song to take me back to that summer."
+    },
+    {
+      "expression": "to mark the occasion",
+      "translation": "відзначити подію",
+      "meaning": "to celebrate a significant event",
+      "example": "We took a group photo to mark the occasion."
+    },
+    {
+      "expression": "to whip up a meal",
+      "meaning": "to make something to eat quickly",
+      "translation": "нашвидкуруч приготувати їжу",
+      "example": "I can whip up a meal with eggs and rice."
+    },
+    {
+      "expression": "a family resemblance",
+      "meaning": "a similar appearance among relatives",
+      "translation": "родинна схожість",
+      "example": "There's a strong family resemblance between my cousins."
+    },
+    {
+      "expression": "to go off without a hitch",
+      "translation": "пройти без жодної заминки",
+      "meaning": "to happen without any problems",
+      "example": "The whole evening seemed to go off without a hitch."
+    },
+    {
+      "expression": "a blur",
+      "translation": "щось нечітке в пам’яті",
+      "meaning": "a period you can barely remember clearly",
+      "example": "The rest of the day is a blur."
+    },
+    {
+      "expression": "cultural identity",
+      "translation": "культурна ідентичність",
+      "meaning": "a sense of connection to a culture",
+      "example": "Music is part of our cultural identity."
+    },
+    {
+      "expression": "to take after a relative",
+      "meaning": "to resemble an older family member in appearance or character",
+      "translation": "бути схожим на старшого родича зовнішністю чи вдачею",
+      "example": "I take after my aunt in one respect: we both find it hard to sit still."
+    },
+    {
+      "expression": "to hit the spot",
+      "meaning": "to satisfy a craving perfectly",
+      "translation": "бути саме тим, чого хотілося",
+      "example": "That bowl of soup really hit the spot after a long walk."
+    },
+    {
+      "expression": "to melt in your mouth",
+      "translation": "танути в роті",
+      "meaning": "to feel very soft and delicate when eaten",
+      "example": "The pastry seems to melt in your mouth."
+    },
+    {
+      "expression": "to throw together a meal from leftovers",
+      "meaning": "to quickly cook something using food left from earlier meals",
+      "translation": "нашвидкуруч готувати страву із залишків їжі",
+      "example": "I threw together a meal from leftovers by frying yesterday's rice with an egg."
+    },
+    {
+      "expression": "deeply rooted",
+      "translation": "глибоко вкорінений",
+      "meaning": "firmly established over a long period",
+      "example": "The custom is deeply rooted in village life."
+    },
+    {
+      "expression": "etched in my memory",
+      "translation": "закарбований у моїй пам’яті",
+      "meaning": "remembered very clearly for a long time",
+      "example": "That scene is still etched in my memory."
+    },
+    {
+      "expression": "the highlight of the day",
+      "translation": "найяскравіша мить дня",
+      "meaning": "the best part of an event",
+      "example": "The surprise visit was the highlight of the day."
+    },
+    {
+      "expression": "a crowd-pleaser",
+      "translation": "те, що подобається майже всім",
+      "meaning": "something enjoyed by a wide range of people",
+      "example": "Chocolate cake is always a crowd-pleaser."
+    }
+  ],
+  "bands": {
+    "5.0": [
+      3,
+      18,
+      22,
+      19,
+      4,
+      16,
+      8,
+      17,
+      6,
+      9,
+      1,
+      21,
+      2,
+      12,
+      5,
+      14,
+      0,
+      7,
+      11,
+      13
+    ],
+    "5.5": [
+      17,
+      26,
+      38,
+      3,
+      5,
+      32,
+      33,
+      16,
+      15,
+      39,
+      31,
+      30,
+      28,
+      29,
+      25,
+      20,
+      23,
+      10,
+      2,
+      4
+    ],
+    "6.0": [
+      31,
+      29,
+      40,
+      42,
+      34,
+      30,
+      8,
+      15,
+      23,
+      28,
+      18,
+      24,
+      19,
+      27,
+      6,
+      35,
+      7,
+      41,
+      43,
+      9
+    ],
+    "6.5": [
+      37,
+      22,
+      33,
+      43,
+      21,
+      20,
+      11,
+      12,
+      38,
+      26,
+      40,
+      42,
+      32,
+      13,
+      36,
+      14,
+      24,
+      27,
+      41,
+      39
+    ],
+    "7.0": [
+      53,
+      49,
+      22,
+      16,
+      27,
+      17,
+      45,
+      50,
+      23,
+      18,
+      54,
+      25,
+      26,
+      55,
+      47,
+      19,
+      48,
+      21,
+      44,
+      52
+    ],
+    "7.5": [
+      51,
+      40,
+      36,
+      29,
+      44,
+      45,
+      58,
+      41,
+      48,
+      59,
+      32,
+      46,
+      28,
+      57,
+      30,
+      33,
+      49,
+      56,
+      37,
+      31
+    ],
+    "8.0": [
+      42,
+      35,
+      39,
+      60,
+      46,
+      28,
+      50,
+      34,
+      62,
+      38,
+      64,
+      29,
+      53,
+      61,
+      32,
+      33,
+      52,
+      43,
+      63,
+      44
+    ],
+    "8.5": [
+      51,
+      55,
+      39,
+      42,
+      41,
+      45,
+      30,
+      67,
+      47,
+      50,
+      65,
+      40,
+      31,
+      43,
+      38,
+      66,
+      54,
+      68,
+      60,
+      69
+    ],
+    "9.0": [
+      55,
+      69,
+      62,
+      61,
+      67,
+      64,
+      58,
+      54,
+      68,
+      66,
+      71,
+      57,
+      63,
+      53,
+      56,
+      70,
+      52,
+      49,
+      48,
+      59
+    ]
+  }
+}

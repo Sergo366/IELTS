@@ -1,0 +1,632 @@
+{
+  "present-perfect-experience": [
+    {
+      "example": "I’ve had the chance to spend a weekend on an island once.",
+      "translation": "Мені якось випала нагода провести вихідні на острові."
+    },
+    {
+      "example": "I’ve often wondered what it would be like to book accommodation in advance.",
+      "translation": "Я часто замислювався, як це — забронювати житло заздалегідь."
+    },
+    {
+      "example": "I’ve always wanted to know how to pack light.",
+      "translation": "Я завжди хотів знати, як подорожувати без зайвих речей."
+    }
+  ],
+  "past-simple-telling-a-story": [
+    {
+      "example": "A friend sent me a photo of the island.",
+      "translation": "Друг надіслав мені фото острова."
+    },
+    {
+      "example": "We checked the ferry timetable.",
+      "translation": "Ми перевірили розклад поромів."
+    },
+    {
+      "example": "That day I learnt how to travel outside peak season.",
+      "translation": "Того дня я дізнався, як подорожувати поза сезоном."
+    }
+  ],
+  "present-simple-opinions": [
+    {
+      "example": "I think short trips can be just as refreshing as long holidays.",
+      "translation": "Я думаю, що короткі поїздки можуть освіжати не гірше за тривалу відпустку."
+    },
+    {
+      "example": "I believe tourism can put pressure on small islands.",
+      "translation": "Я вважаю, що туризм може створювати навантаження на маленькі острови."
+    },
+    {
+      "example": "I think it helps to travel outside peak season.",
+      "translation": "Думаю, корисно подорожувати поза сезоном."
+    }
+  ],
+  "can-ability-and-possibility": [
+    {
+      "example": "With a little practice, you can learn to pack light.",
+      "translation": "Трохи попрактикувавшись, можна навчитися подорожувати без зайвих речей."
+    },
+    {
+      "example": "You can always ask someone to help you spend a weekend on an island.",
+      "translation": "Завжди можна попросити когось допомогти провести вихідні на острові."
+    },
+    {
+      "example": "A good example can show people how to plan a route.",
+      "translation": "Вдалий приклад може показати людям, як спланувати маршрут."
+    }
+  ],
+  "because-giving-reasons": [
+    {
+      "example": "I remember that day because a friend sent me a photo of the island.",
+      "translation": "Я пам’ятаю той день, бо друг надіслав мені фото острова."
+    },
+    {
+      "example": "I remember the details so well because I wrote them down the day we checked the ferry timetable.",
+      "translation": "Я так добре пам’ятаю подробиці, бо записав їх того дня, коли ми перевірили розклад поромів."
+    },
+    {
+      "example": "I say that because short trips can be just as refreshing as long holidays.",
+      "translation": "Я кажу так, тому що короткі поїздки можуть освіжати не гірше за тривалу відпустку."
+    }
+  ],
+  "past-continuous-background": [
+    {
+      "example": "I was telling a friend about the time a friend sent me a photo of the island when my phone rang.",
+      "translation": "Я саме розповідав другові про те, як друг надіслав мені фото острова, коли задзвонив телефон."
+    },
+    {
+      "example": "I was explaining what had happened when someone asked how to travel outside peak season.",
+      "translation": "Я саме пояснював, що сталося, коли хтось запитав, як подорожувати поза сезоном."
+    },
+    {
+      "example": "I was trying to pack light when my friend called.",
+      "translation": "Я саме намагався подорожувати без зайвих речей, коли зателефонував друг."
+    }
+  ],
+  "first-conditional": [
+    {
+      "example": "If I get the chance to spend a weekend on an island, I’ll take it.",
+      "translation": "Якщо мені випаде нагода провести вихідні на острові, я нею скористаюся."
+    },
+    {
+      "example": "If someone shows me how to pack light, I’ll give it a go.",
+      "translation": "Якщо хтось покаже мені, як подорожувати без зайвих речей, я спробую."
+    },
+    {
+      "example": "If we have enough time, we’ll try to travel on a budget.",
+      "translation": "Якщо матимемо вдосталь часу, спробуємо подорожувати з обмеженим бюджетом."
+    }
+  ],
+  "gerund-after-mind": [
+    {
+      "example": "I don’t mind taking short trips now and then.",
+      "translation": "Я не проти час від часу вирушати в короткі поїздки."
+    },
+    {
+      "example": "I don’t mind helping a friend travel outside peak season.",
+      "translation": "Я не проти допомогти другові подорожувати поза сезоном."
+    },
+    {
+      "example": "I don’t mind being asked how I learnt to pack light.",
+      "translation": "Я не проти, коли мене запитують, як я навчився подорожувати без зайвих речей."
+    }
+  ],
+  "infinitive-of-purpose": [
+    {
+      "example": "I watched a tutorial to learn how to pack light.",
+      "translation": "Я переглянув відеоурок, щоб дізнатися, як подорожувати без зайвих речей."
+    },
+    {
+      "example": "I spoke to someone with experience to find out what it takes to spend a weekend on an island.",
+      "translation": "Я поговорив із досвідченою людиною, щоб з’ясувати, що потрібно, аби провести вихідні на острові."
+    },
+    {
+      "example": "We asked around to find out how to travel outside peak season.",
+      "translation": "Ми розпитали людей, щоб дізнатися, як подорожувати поза сезоном."
+    }
+  ],
+  "should-recommendations": [
+    {
+      "example": "I think beginners should learn to plan a route first.",
+      "translation": "Думаю, початківцям слід спершу навчитися спланувати маршрут."
+    },
+    {
+      "example": "People should have a chance to take short trips.",
+      "translation": "Люди повинні мати можливість вирушати в короткі поїздки."
+    },
+    {
+      "example": "I think people should be encouraged to travel outside peak season.",
+      "translation": "Я вважаю, що варто заохочувати людей подорожувати поза сезоном."
+    }
+  ],
+  "present-perfect-continuous": [
+    {
+      "example": "I’ve been thinking about spending a weekend on an island for a while.",
+      "translation": "Я вже певний час подумую про те, щоб провести вихідні на острові."
+    },
+    {
+      "example": "We’ve been learning how to pack light together.",
+      "translation": "Останнім часом ми разом учимося подорожувати без зайвих речей."
+    },
+    {
+      "example": "People have been asking how to travel outside peak season.",
+      "translation": "Останнім часом люди запитують, як подорожувати поза сезоном."
+    }
+  ],
+  "indirect-questions-how": [
+    {
+      "example": "She showed me how to pack light.",
+      "translation": "Вона показала мені, як подорожувати без зайвих речей."
+    },
+    {
+      "example": "I’m still figuring out how to plan a route.",
+      "translation": "Я досі з’ясовую, як спланувати маршрут."
+    },
+    {
+      "example": "I asked a friend how to travel outside peak season.",
+      "translation": "Я запитав друга, як подорожувати поза сезоном."
+    }
+  ],
+  "second-conditional": [
+    {
+      "example": "If I had the opportunity, I’d spend a weekend on an island.",
+      "translation": "Якби мені випала нагода, я б спробував провести вихідні на острові."
+    },
+    {
+      "example": "I’d find it easier to pack light if I had some guidance.",
+      "translation": "Мені було б легше подорожувати без зайвих речей, якби хтось мене скерував."
+    },
+    {
+      "example": "If I were in their position, I’d try to travel outside peak season.",
+      "translation": "На їхньому місці я б спробував подорожувати поза сезоном."
+    }
+  ],
+  "gerund-as-subject": [
+    {
+      "example": "Taking short trips takes time.",
+      "translation": "Щоб вирушати в короткі поїздки, потрібен час."
+    },
+    {
+      "example": "Travelling outside peak season is a good starting point.",
+      "translation": "Для початку добре було б подорожувати поза сезоном."
+    },
+    {
+      "example": "Learning to pack light can make a real difference.",
+      "translation": "Уміння подорожувати без зайвих речей може істотно змінити ситуацію."
+    }
+  ],
+  "time-clauses-with-when": [
+    {
+      "example": "When a friend sent me a photo of the island, I was genuinely surprised.",
+      "translation": "Коли друг надіслав мені фото острова, я справді здивувався."
+    },
+    {
+      "example": "I remember how I felt when we checked the ferry timetable.",
+      "translation": "Я пам’ятаю свої відчуття, коли ми перевірили розклад поромів."
+    },
+    {
+      "example": "When I got the chance to spend a weekend on an island, I took it.",
+      "translation": "Коли мені випала нагода провести вихідні на острові, я нею скористався."
+    }
+  ],
+  "present-simple-passive": [
+    {
+      "example": "Ferry tickets are usually booked online.",
+      "translation": "Квитки на пором зазвичай бронюють онлайн."
+    },
+    {
+      "example": "In some places, people are encouraged to travel outside peak season.",
+      "translation": "Подекуди людей заохочують подорожувати поза сезоном."
+    },
+    {
+      "example": "In our group, time is set aside to travel outside peak season.",
+      "translation": "У нашій групі виділяють час на те, щоб подорожувати поза сезоном."
+    }
+  ],
+  "past-perfect-earlier-events": [
+    {
+      "example": "I’d never tried to spend a weekend on an island before that day.",
+      "translation": "До того дня я ніколи не пробував провести вихідні на острові."
+    },
+    {
+      "example": "By then, we’d already decided to travel on a budget.",
+      "translation": "На той час ми вже вирішили подорожувати з обмеженим бюджетом."
+    },
+    {
+      "example": "Until then, I’d never realised how hard it was to plan a route.",
+      "translation": "До тієї миті я не усвідомлював, наскільки важко спланувати маршрут."
+    }
+  ],
+  "defining-relative-clauses": [
+    {
+      "example": "I know someone who managed to spend a weekend on an island.",
+      "translation": "Я знаю людину, якій вдалося провести вихідні на острові."
+    },
+    {
+      "example": "The person who taught me to pack light was incredibly patient.",
+      "translation": "Людина, яка навчила мене подорожувати без зайвих речей, була надзвичайно терплячою."
+    },
+    {
+      "example": "One thing that makes a difference is the ability to travel outside peak season.",
+      "translation": "Одна з речей, які справді мають значення, — це вміння подорожувати поза сезоном."
+    }
+  ],
+  "non-defining-relative-clauses": [
+    {
+      "example": "A friend sent me a photo of the island, which took me by surprise.",
+      "translation": "Друг надіслав мені фото острова, що мене здивувало."
+    },
+    {
+      "example": "We checked the ferry timetable, which I still remember clearly.",
+      "translation": "Ми перевірили розклад поромів, і я досі добре це пам’ятаю."
+    },
+    {
+      "example": "I had a chance to book accommodation in advance, which was new to me.",
+      "translation": "Мені випала нагода забронювати житло заздалегідь, що було для мене новим досвідом."
+    }
+  ],
+  "too-and-enough": [
+    {
+      "example": "I was too nervous to ask how to pack light.",
+      "translation": "Я надто хвилювався, щоб запитати, як подорожувати без зайвих речей."
+    },
+    {
+      "example": "We were lucky enough to spend a weekend on an island.",
+      "translation": "Нам пощастило провести вихідні на острові."
+    },
+    {
+      "example": "Some people are too busy to take short trips regularly.",
+      "translation": "Деякі люди надто зайняті, щоб регулярно вирушати в короткі поїздки."
+    }
+  ],
+  "third-conditional": [
+    {
+      "example": "If I’d had more time, I’d have tried to spend a weekend on an island.",
+      "translation": "Якби я мав більше часу, то спробував би провести вихідні на острові."
+    },
+    {
+      "example": "I’d have felt more confident if I’d known how to plan a route.",
+      "translation": "Я почувався б упевненіше, якби знав, як спланувати маршрут."
+    },
+    {
+      "example": "If someone had offered to show me how to travel outside peak season, I’d have said yes.",
+      "translation": "Якби хтось запропонував показати мені, як подорожувати поза сезоном, я б погодився."
+    }
+  ],
+  "wish-unreal-past": [
+    {
+      "example": "I wish I’d learnt to pack light earlier.",
+      "translation": "Шкода, що я раніше не навчився подорожувати без зайвих речей."
+    },
+    {
+      "example": "Looking back, I wish I’d taken the opportunity to book accommodation in advance.",
+      "translation": "Озираючись назад, я шкодую, що не скористався нагодою забронювати житло заздалегідь."
+    },
+    {
+      "example": "I sometimes wish we’d made more time to take short trips.",
+      "translation": "Іноді я шкодую, що ми не виділили більше часу, щоб вирушати в короткі поїздки."
+    }
+  ],
+  "even-though-concession": [
+    {
+      "example": "Even though it happened a while ago, I still remember the moment a friend sent me a photo of the island.",
+      "translation": "Хоч це сталося давно, я досі пам’ятаю той момент, коли друг надіслав мені фото острова."
+    },
+    {
+      "example": "I was glad I’d gone, even though I didn’t get to spend a weekend on an island.",
+      "translation": "Я був радий, що пішов, хоча мені й не вдалося провести вихідні на острові."
+    },
+    {
+      "example": "Even though it takes effort to plan a route, I think it’s worth it.",
+      "translation": "Хоча для того, щоб спланувати маршрут, потрібні зусилля, я вважаю, що це того варте."
+    }
+  ],
+  "reported-speech-advice": [
+    {
+      "example": "A friend encouraged me to travel on a budget.",
+      "translation": "Друг заохотив мене подорожувати з обмеженим бюджетом."
+    },
+    {
+      "example": "My teacher advised me to focus on learning how to travel outside peak season.",
+      "translation": "Викладач порадив мені зосередитися на тому, щоб навчитися подорожувати поза сезоном."
+    },
+    {
+      "example": "I’d encourage others to learn how to pack light.",
+      "translation": "Я б заохотив інших навчитися подорожувати без зайвих речей."
+    }
+  ],
+  "it-seems-that-hedging": [
+    {
+      "example": "It seems to me that short trips can be just as refreshing as long holidays.",
+      "translation": "Мені здається, що короткі поїздки можуть освіжати не гірше за тривалу відпустку."
+    },
+    {
+      "example": "From what I’ve seen, it appears that tourism can put pressure on small islands.",
+      "translation": "З того, що я бачив, здається, що туризм може створювати навантаження на маленькі острови."
+    },
+    {
+      "example": "It seems that more people are starting to take short trips.",
+      "translation": "Схоже, дедалі більше людей починають вирушати в короткі поїздки."
+    }
+  ],
+  "double-comparative": [
+    {
+      "example": "The more often you take short trips, the easier it gets to pack light.",
+      "translation": "Що частіше вдається вирушати в короткі поїздки, то легше подорожувати без зайвих речей."
+    },
+    {
+      "example": "The more time I spend learning to plan a route, the more confident I feel.",
+      "translation": "Що більше часу я витрачаю на те, щоб навчитися спланувати маршрут, то впевненіше почуваюся."
+    },
+    {
+      "example": "The sooner people learn to plan a route, the more independent they become.",
+      "translation": "Що раніше люди навчаються спланувати маршрут, то самостійнішими стають."
+    }
+  ],
+  "modal-perfect-missed-possibilities": [
+    {
+      "example": "I could have asked someone to help me spend a weekend on an island.",
+      "translation": "Я міг би попросити когось допомогти мені провести вихідні на острові."
+    },
+    {
+      "example": "With more practice, I might have learnt to pack light sooner.",
+      "translation": "Якби я більше практикувався, то, можливо, раніше навчився б подорожувати без зайвих речей."
+    },
+    {
+      "example": "We could have given people more time to travel outside peak season.",
+      "translation": "Ми могли б дати людям більше часу, щоб подорожувати поза сезоном."
+    }
+  ],
+  "unless-necessary-conditions": [
+    {
+      "example": "I wouldn’t try to spend a weekend on an island unless I felt ready.",
+      "translation": "Я б не пробував провести вихідні на острові, якби не відчував готовності."
+    },
+    {
+      "example": "It’s difficult to pack light unless you know the basics.",
+      "translation": "Важко подорожувати без зайвих речей, якщо не знаєш основ."
+    },
+    {
+      "example": "Unless people have enough time, they’re unlikely to take short trips regularly.",
+      "translation": "Якщо людям бракує часу, вони навряд чи будуть регулярно вирушати в короткі поїздки."
+    }
+  ],
+  "contrast-with-whereas": [
+    {
+      "example": "I needed help to pack light, whereas my sister picked it up straight away.",
+      "translation": "Мені потрібна була допомога, щоб подорожувати без зайвих речей, а сестра опанувала це відразу."
+    },
+    {
+      "example": "I wanted to spend a weekend on an island straight away, whereas my friend preferred to wait.",
+      "translation": "Я хотів відразу провести вихідні на острові, а друг волів почекати."
+    },
+    {
+      "example": "Some people learn to plan a route by watching, whereas others need practice.",
+      "translation": "Дехто вчиться спланувати маршрут зі спостережень, а іншим потрібна практика."
+    }
+  ],
+  "past-intention-was-going-to": [
+    {
+      "example": "I was going to travel outside peak season, but my plans changed.",
+      "translation": "Я збирався подорожувати поза сезоном, але мої плани змінилися."
+    },
+    {
+      "example": "We were going to travel on a budget, but we ran out of time.",
+      "translation": "Ми збиралися подорожувати з обмеженим бюджетом, але нам забракло часу."
+    },
+    {
+      "example": "I was going to ask how to travel outside peak season, but someone beat me to it.",
+      "translation": "Я збирався запитати, як подорожувати поза сезоном, але хтось мене випередив."
+    }
+  ],
+  "mixed-conditional-past-cause-present-result": [
+    {
+      "example": "If I hadn’t learnt to pack light, I’d still need help today.",
+      "translation": "Якби я не навчився подорожувати без зайвих речей, мені й досі потрібна була б допомога."
+    },
+    {
+      "example": "I’d be better prepared now if I’d known then how to travel outside peak season.",
+      "translation": "Зараз я був би краще підготовлений, якби тоді знав, як подорожувати поза сезоном."
+    },
+    {
+      "example": "If we’d spent more time learning to plan a route, we’d be better prepared now.",
+      "translation": "Якби ми витратили більше часу на те, щоб навчитися спланувати маршрут, зараз були б краще підготовлені."
+    }
+  ],
+  "perfect-gerund-earlier-experience": [
+    {
+      "example": "I remember having been given the chance to spend a weekend on an island.",
+      "translation": "Пам’ятаю, що мені дали можливість провести вихідні на острові."
+    },
+    {
+      "example": "I don’t recall having been taught how to plan a route.",
+      "translation": "Не пригадую, щоб мене вчили спланувати маршрут."
+    },
+    {
+      "example": "I’m grateful for having had the opportunity to travel on a budget.",
+      "translation": "Я вдячний за те, що мав можливість подорожувати з обмеженим бюджетом."
+    }
+  ],
+  "modal-passive": [
+    {
+      "example": "I think more people should be given the chance to spend a weekend on an island.",
+      "translation": "Думаю, більшій кількості людей слід дати можливість провести вихідні на острові."
+    },
+    {
+      "example": "People shouldn’t be expected to pack light without guidance.",
+      "translation": "Не варто очікувати, що люди зможуть подорожувати без зайвих речей без допомоги."
+    },
+    {
+      "example": "People could be shown how to travel outside peak season instead of simply being told to do it.",
+      "translation": "Людям можна було б показати, як подорожувати поза сезоном, замість того щоб просто наказувати це робити."
+    }
+  ],
+  "wh-cleft-emphasis-on-a-reaction": [
+    {
+      "example": "What surprised me was that a friend sent me a photo of the island.",
+      "translation": "Мене здивувало саме те, що друг надіслав мені фото острова."
+    },
+    {
+      "example": "What I remember most clearly is that we checked the ferry timetable.",
+      "translation": "Найчіткіше я пам’ятаю те, що ми перевірили розклад поромів."
+    },
+    {
+      "example": "What worries me is how difficult it can be to plan a route.",
+      "translation": "Мене турбує те, наскільки важко буває спланувати маршрут."
+    }
+  ],
+  "concession-with-however": [
+    {
+      "example": "However hard it seemed to pack light, I wasn’t ready to give up.",
+      "translation": "Хоч як важко було подорожувати без зайвих речей, я не збирався здаватися."
+    },
+    {
+      "example": "However busy we got, we still made time to take short trips.",
+      "translation": "Хоч би скільки в нас було справ, ми все ж знаходили час, щоб вирушати в короткі поїздки."
+    },
+    {
+      "example": "However tempting it is to rush, it’s worth taking time to travel outside peak season.",
+      "translation": "Хоч як кортить поквапитися, варто виділити час, щоб подорожувати поза сезоном."
+    }
+  ],
+  "inversion-after-only-later": [
+    {
+      "example": "Only later did I realise how much it meant to spend a weekend on an island.",
+      "translation": "Лише згодом я усвідомив, як багато для мене означала можливість провести вихідні на острові."
+    },
+    {
+      "example": "Only later did I understand why it was so hard to plan a route.",
+      "translation": "Лише згодом я зрозумів, чому було так складно спланувати маршрут."
+    },
+    {
+      "example": "Only later did it occur to me that short trips can be just as refreshing as long holidays.",
+      "translation": "Лише згодом мені спало на думку, що короткі поїздки можуть освіжати не гірше за тривалу відпустку."
+    }
+  ],
+  "inverted-third-conditional": [
+    {
+      "example": "Had I known what to expect, I’d have made time to travel on a budget.",
+      "translation": "Якби я знав, чого чекати, то знайшов би час, щоб подорожувати з обмеженим бюджетом."
+    },
+    {
+      "example": "Had someone shown me how to pack light, I’d have picked it up sooner.",
+      "translation": "Якби хтось показав мені, як подорожувати без зайвих речей, я б опанував це раніше."
+    },
+    {
+      "example": "Had we been given a chance to spend a weekend on an island, we’d have taken it.",
+      "translation": "Якби нам дали нагоду провести вихідні на острові, ми б нею скористалися."
+    }
+  ],
+  "reduced-conditional-clauses": [
+    {
+      "example": "If asked to sum it up, I’d say short trips can be just as refreshing as long holidays.",
+      "translation": "Якби мене попросили підсумувати, я б сказав, що короткі поїздки можуть освіжати не гірше за тривалу відпустку."
+    },
+    {
+      "example": "If given the choice, I’d rather learn to pack light at my own pace.",
+      "translation": "Якби я мав вибір, то волів би навчитися подорожувати без зайвих речей у власному темпі."
+    },
+    {
+      "example": "If pressed for an answer, I’d say tourism can put pressure on small islands.",
+      "translation": "Якби довелося відповісти, я б сказав, що туризм може створювати навантаження на маленькі острови."
+    }
+  ],
+  "concession-with-much-as": [
+    {
+      "example": "Much as I’d like to spend a weekend on an island, I’m not sure I’ll get the chance.",
+      "translation": "Хоч я й дуже хочу провести вихідні на острові, я не впевнений, що матиму таку нагоду."
+    },
+    {
+      "example": "Much as I enjoy taking short trips, I still find it tiring at times.",
+      "translation": "Хоч як мені подобається вирушати в короткі поїздки, іноді це все ж виснажує."
+    },
+    {
+      "example": "Much as I’d love to travel on a budget, I’d rather wait until I’m ready.",
+      "translation": "Хоч я й дуже хочу подорожувати з обмеженим бюджетом, краще зачекаю, поки буду готовий."
+    }
+  ],
+  "extraposition-with-it": [
+    {
+      "example": "It’s remarkable how quickly people can learn to pack light.",
+      "translation": "Вражає, як швидко люди можуть навчитися подорожувати без зайвих речей."
+    },
+    {
+      "example": "It became clear to me that tourism can put pressure on small islands.",
+      "translation": "Мені стало зрозуміло, що туризм може створювати навантаження на маленькі острови."
+    },
+    {
+      "example": "It’s clear from my experience that short trips can be just as refreshing as long holidays.",
+      "translation": "З мого досвіду очевидно, що короткі поїздки можуть освіжати не гірше за тривалу відпустку."
+    }
+  ],
+  "it-cleft-focus-on-time": [
+    {
+      "example": "It was only when a friend sent me a photo of the island that I understood what was happening.",
+      "translation": "Лише коли друг надіслав мені фото острова, я зрозумів, що відбувається."
+    },
+    {
+      "example": "It was on that particular day that I first got the chance to spend a weekend on an island.",
+      "translation": "Саме того дня я вперше отримав нагоду провести вихідні на острові."
+    },
+    {
+      "example": "It was only afterwards that I realised how important it was to travel outside peak season.",
+      "translation": "Лише згодом я зрозумів, наскільки важливо було подорожувати поза сезоном."
+    }
+  ],
+  "subject-raising-perfect-infinitive": [
+    {
+      "example": "I seem to have underestimated how hard it is to pack light.",
+      "translation": "Схоже, я недооцінив, наскільки важко подорожувати без зайвих речей."
+    },
+    {
+      "example": "More people appear to have started taking short trips lately.",
+      "translation": "Здається, останнім часом більше людей почали вирушати в короткі поїздки."
+    },
+    {
+      "example": "We seem to have missed an opportunity to travel on a budget.",
+      "translation": "Схоже, ми пропустили нагоду подорожувати з обмеженим бюджетом."
+    }
+  ],
+  "all-cleft-focus-on-a-single-action": [
+    {
+      "example": "All I had to do was ask someone how to plan a route.",
+      "translation": "Мені треба було лише запитати когось, як спланувати маршрут."
+    },
+    {
+      "example": "All we had to do was find out whether we could spend a weekend on an island.",
+      "translation": "Нам треба було лише з’ясувати, чи можемо ми провести вихідні на острові."
+    },
+    {
+      "example": "All they had to do was give us a chance to travel outside peak season.",
+      "translation": "Їм треба було лише дати нам можливість подорожувати поза сезоном."
+    }
+  ],
+  "inversion-after-not-until": [
+    {
+      "example": "Not until I tried to pack light myself did I realise how much practice it took.",
+      "translation": "Лише коли я сам спробував подорожувати без зайвих речей, я зрозумів, скільки практики для цього потрібно."
+    },
+    {
+      "example": "Not until I told the story again did I remember that we checked the ferry timetable.",
+      "translation": "Лише коли я знову розповів цю історію, я згадав, що ми перевірили розклад поромів."
+    },
+    {
+      "example": "Not until we’d had time to reflect did we see why it mattered to travel outside peak season.",
+      "translation": "Лише коли ми мали час усе обміркувати, ми зрозуміли, чому важливо подорожувати поза сезоном."
+    }
+  ],
+  "embedded-questions-with-whether": [
+    {
+      "example": "I can’t say for certain whether ferry tickets are still booked online.",
+      "translation": "Не можу сказати напевно, чи квитки на пором досі бронюють онлайн."
+    },
+    {
+      "example": "I’m still wondering whether I should have tried to book accommodation in advance sooner.",
+      "translation": "Я досі думаю, чи не варто було раніше спробувати забронювати житло заздалегідь."
+    },
+    {
+      "example": "I’m not sure whether everyone has time to take short trips regularly.",
+      "translation": "Я не впевнений, чи всі мають час регулярно вирушати в короткі поїздки."
+    }
+  ]
+}
