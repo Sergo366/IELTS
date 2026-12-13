@@ -1,5 +1,5 @@
-import type { Catalog, Grammar, Vocabulary } from '../../../../shared/speaking';
-export type { Catalog, Entry, Part } from '../../../../shared/speaking';
+import type { Catalog, Grammar, Vocabulary } from '@sergo366/shared';
+export type { Catalog, Entry, Part } from '@sergo366/shared';
 
 export const speakingParts = {
   1: { title: 'Introduction and interview', duration: '4–5 minutes', bank: 'topics' },
@@ -7,7 +7,7 @@ export const speakingParts = {
   3: { duration: '4–5 minutes', bank: 'cards' },
 } as const;
 
-export const targetBands = ['5.0', '5.5', '6.0', '6.5', '7.0', '7.5', '8.0', '8.5', '9.0'];
+export { TARGET_BANDS as targetBands } from '@sergo366/shared';
 
 async function get<T>(path: string, signal?: AbortSignal): Promise<T> {
   const response = await fetch('/api/speaking' + path, { signal });

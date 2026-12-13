@@ -2,7 +2,7 @@ import { Injectable, NotFoundException } from '@nestjs/common';
 import { readFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import type { Catalog, Grammar, Vocabulary } from '../../shared/speaking';
+import type { Catalog, Grammar, Vocabulary } from '@sergo366/shared';
 
 const root = join(__dirname, '../data');
 

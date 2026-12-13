@@ -1,11 +1,11 @@
+import { TARGET_BANDS as levels } from '@sergo366/shared';
 import assert from 'node:assert/strict';
-import type { Entry, Vocabulary } from '../../shared/speaking.js';
+import type { Entry, Vocabulary } from '@sergo366/shared';
 import { read } from './read-data.mjs';
 
 const normalise = (text: string) => text.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const topics = [...read<Entry[]>('part-1-topics-and-questions'), ...read<Entry[]>('parts-2-3-cue-cards-and-questions')];
 assert.equal(new Set(topics.map(topic => topic.id)).size, topics.length, 'Duplicate vocabulary ID');
-const levels = Array.from({length: 9}, (_, i) => (5 + i / 2).toFixed(1));
 let pairs = 0, total = 0, adjacent = 0, differences = 0;
 const occurrences = new Map<string, number>();
 assert.equal(new Set(topics.map(topic => topic.vocabularyKey)).size, topics.length, 'Duplicate vocabulary key');

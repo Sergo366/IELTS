@@ -3,12 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "setup": "export PATH=\"$PWD/.node-runtime/bin:$PATH\"; npm --prefix client ci && npm --prefix server ci",
+    "setup": "export PATH=\"$PWD/.node-runtime/bin:$PATH\"; npm --prefix shared ci && archive=$(cd shared && npm pack --silent) && npm --prefix client install --no-save \"$PWD/shared/$archive\" && npm --prefix server install --no-save \"$PWD/shared/$archive\"",
     "dev": "export PATH=\"$PWD/.node-runtime/bin:$PATH\"; npm --prefix server run dev & backend=$!; trap 'kill $backend 2>/dev/null || true' EXIT; npm --prefix client run dev",
     "build": "export PATH=\"$PWD/.node-runtime/bin:$PATH\"; npm --prefix client run build && npm --prefix server run build",
     "start": "export PATH=\"$PWD/.node-runtime/bin:$PATH\"; npm --prefix server start",
     "test": "export PATH=\"$PWD/.node-runtime/bin:$PATH\"; npm --prefix server test",
-    "preview": "npm start"
+    "preview": "npm start",
+    "setup:registry": "export PATH=\"$PWD/.node-runtime/bin:$PATH\"; npm --prefix client ci && npm --prefix server ci"
   },
   "engines": {
     "node": "26.x"

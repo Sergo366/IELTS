@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createApp } from '../src/app';
-import type { Catalog } from '../../shared/speaking';
+import type { Catalog } from '@sergo366/shared';
 
 test('catalog, materials, access restrictions and headers', async t => {
   const app = await createApp(400);

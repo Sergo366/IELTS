@@ -6,7 +6,7 @@ interface PracticeProps<T> {
   intro: string;
   load: (key: string) => Promise<T>;
   topicKey: string;
-  targetBands: string[];
+  targetBands: readonly string[];
   children: (band: string, data: T) => React.ReactNode;
 }
 

@@ -19,3 +19,5 @@ export interface Grammar {
   patterns: Record<string, { title: string; structure: string }>;
   examples: Record<string, Example[]>;
 }
+
+export const TARGET_BANDS = ['5.0', '5.5', '6.0', '6.5', '7.0', '7.5', '8.0', '8.5', '9.0'] as const;

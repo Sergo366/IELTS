@@ -1,11 +1,10 @@
+import { TARGET_BANDS as levels } from '@sergo366/shared';
 import assert from 'node:assert/strict';
-import type { Entry, Grammar } from '../../shared/speaking.js';
+import type { Entry, Grammar } from '@sergo366/shared';
 import { read } from './read-data.mjs';
-
 
 function checkGroup(group: string, topics: Entry[]) {
   const { bands, patterns } = read<Omit<Grammar, 'examples'>>('grammar/' + group + '-grammar-patterns');
-  const levels = Array.from({ length: 9 }, (_, i) => (5 + i / 2).toFixed(1));
   assert.deepEqual(Object.keys(bands).sort(), levels);
   for (const [i, level] of levels.entries()) {
     const names = bands[level].map(id => patterns[id].title);

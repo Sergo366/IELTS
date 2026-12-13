@@ -1,0 +1,36 @@
+name: Publish shared
+on:
+  push:
+    branches: [main]
+    paths: ['shared/package.json']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    defaults:
+      run:
+        working-directory: shared
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          registry-url: https://npm.pkg.github.com
+          scope: '@sergo366'
+      - run: npm ci
+      - name: Build and verify package
+        run: |
+          npm pack
+          node -e "const { TARGET_BANDS } = require('.'); require('node:assert/strict').equal(TARGET_BANDS.length, 9)"
+      - name: Publish version to GitHub Packages
+        run: npm publish *.tgz --registry=https://npm.pkg.github.com
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
