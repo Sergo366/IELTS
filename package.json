@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "setup": "sh run.sh setup",
-    "dev": "sh run.sh dev",
-    "build": "sh run.sh build",
-    "start": "sh run.sh start",
-    "test": "sh run.sh test",
+    "setup": "export PATH=\"$PWD/.node-runtime/bin:$PATH\"; npm --prefix client ci && npm --prefix server ci",
+    "dev": "export PATH=\"$PWD/.node-runtime/bin:$PATH\"; npm --prefix server run dev & backend=$!; trap 'kill $backend 2>/dev/null || true' EXIT; npm --prefix client run dev",
+    "build": "export PATH=\"$PWD/.node-runtime/bin:$PATH\"; npm --prefix client run build && npm --prefix server run build",
+    "start": "export PATH=\"$PWD/.node-runtime/bin:$PATH\"; npm --prefix server start",
+    "test": "export PATH=\"$PWD/.node-runtime/bin:$PATH\"; npm --prefix server test",
     "preview": "npm start"
   },
   "engines": {

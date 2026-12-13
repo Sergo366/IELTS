@@ -10,7 +10,7 @@ On this Mac you can run `export PATH="$PWD/.node-runtime/bin:$PATH"` from the ro
 - `npm run setup` runs npm ci separately in client and server.
 - `npm run dev` starts Vite and NestJS. Open the Vite URL printed in the terminal.
 - `npm test` type-checks tests and validates the data and API.
-- `npm run build && npm start` builds both workspaces and serves the application on http://127.0.0.1:3000.
+- `npm run build && npm start` builds both packages and serves the application on http://127.0.0.1:3000.
 
 The React client uses hash routing and same-origin requests. Vite proxies /api to the local Nest server in development. Set PORT in the shell to change the server port. HOST defaults to 127.0.0.1. The development proxy expects the backend to be reachable via loopback.
 
