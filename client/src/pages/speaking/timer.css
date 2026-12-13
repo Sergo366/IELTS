@@ -1,0 +1,61 @@
+.speaking-timer {
+  --accent: var(--green);
+  margin-top: 24px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px 22px;
+  border-radius: 14px;
+  background: #f2f7ef;
+  container-type: inline-size;
+}
+.speaking-timer[data-urgent="true"] { --accent: #aa401c; background: #fff4ea; }
+.timer-dial {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 96px;
+  aspect-ratio: 1;
+  background: white;
+  border-radius: 50%;
+  color: var(--accent);
+  font-size: 24px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.04em;
+}
+.timer-dial svg { position: absolute; inset: 0; transform: rotate(-90deg); fill: none; stroke-width: 5; }
+.timer-dial circle:first-child { stroke: #e4ece3; }
+.timer-dial circle:last-child { stroke: currentColor; stroke-linecap: round; }
+.timer-options { display: grid; gap: 10px; min-width: 0; }
+.timer-options strong { color: var(--accent); font-size: 16px; }
+.timer-modes, .timer-actions, .timer-inputs { display: flex; flex-wrap: wrap; gap: 6px; }
+.timer-modes button, .timer-inputs input {
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 13px;
+  color: var(--green);
+  background: white;
+}
+.timer-modes button { cursor: pointer; font-weight: 600; }
+.timer-modes button:hover { border-color: #84ad88; }
+.timer-modes button[aria-pressed="true"] { background: #d6efad; border-color: #badb8a; color: #173a27; }
+.timer-inputs label { font-size: 13px; color: #4b6257; }
+.timer-inputs input { width: 45px; text-align: center; margin-right: 5px; font-size: 16px; }
+.timer-actions { margin-left: auto; }
+.timer-start { min-width: 110px; background: var(--green); color: white; border: 0; }
+.timer-start:hover { background: #103f31; }
+.timer-start:disabled { opacity: .5; cursor: default; }
+@container (max-width: 620px) {
+  .timer-actions { width: 100%; }
+  .timer-start { flex: 1; }
+  .timer-options { flex: 1; }
+}
+@container (max-width: 390px) {
+  .timer-dial { margin-inline: auto; }
+  .timer-options { flex: 1 0 100%; text-align: center; }
+  .timer-modes, .timer-inputs { justify-content: center; }
+}

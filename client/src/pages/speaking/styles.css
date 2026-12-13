@@ -118,3 +118,47 @@
 @media (prefers-reduced-motion: reduce) {
   .topic-panel { --motion: 0s; }
 }
+
+.topics .language-pin {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  background: #edf4eb;
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: normal;
+}
+
+.language-pin svg { flex: none; }
+
+.language-guide {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 325px), 1fr));
+  align-items: start;
+  gap: 20px;
+}
+
+.language-card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: clamp(16px, 2vw, 24px);
+  line-height: 1.5;
+}
+
+.language-card h2 {
+  margin: 0 0 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  font-size: 19px;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+.language-card h3 { margin: 20px 0 8px; color: var(--green); font-size: 16px; }
+.language-card ul { margin: 0; padding-left: 18px; }
+.language-card li + li { margin-top: 9px; }
+.language-card li::marker { color: var(--green); }

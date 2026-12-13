@@ -1,3 +1,4 @@
+import { SpeakingTimer } from './SpeakingTimer';
 import { useState } from 'react';
 import { type Entry, type Part, speakingParts } from '../../entities/speaking';
 
@@ -41,6 +42,7 @@ export function Practice({ part, entry }: { part: Part; entry: Entry }) {
           {items.map((item, index) => <li key={index}>{item}</li>)}
         </List>
       </div>
+      {isCueCard && <SpeakingTimer topicId={entry.id} />}
     </section>
   );
 }
