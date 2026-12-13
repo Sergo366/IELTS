@@ -124,6 +124,7 @@
   align-items: center;
   gap: 8px;
   margin-bottom: 12px;
+  border: 1px solid #96b89e;
   background: #edf4eb;
   color: var(--green);
   font-size: 14px;
