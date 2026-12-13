@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:pages": "tsc --noEmit && vite build --mode pages --base /IELTS/ --outDir dist-pages && node scripts/export-speaking.mts"
   },
   "dependencies": {
     "@sergo366/shared": "1.0.0",

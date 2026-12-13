@@ -10,7 +10,10 @@ export const speakingParts = {
 export { TARGET_BANDS as targetBands } from '@sergo366/shared';
 
 async function get<T>(path: string, signal?: AbortSignal): Promise<T> {
-  const response = await fetch('/api/speaking' + path, { signal });
+  const url = import.meta.env.MODE === 'pages'
+    ? import.meta.env.BASE_URL + 'data' + (path || '/catalog') + '.json'
+    : '/api/speaking' + path;
+  const response = await fetch(url, { signal });
   if (!response.ok) throw new Error(`Speaking API: ${response.status}`);
   return response.json();
 }
