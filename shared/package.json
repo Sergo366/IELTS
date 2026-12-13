@@ -8,10 +8,15 @@
     "url": "git+https://github.com/Sergo366/IELTS.git",
     "directory": "shared"
   },
-  "publishConfig": { "registry": "https://npm.pkg.github.com" },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "files": ["dist"],
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "scripts": { "build": "tsc", "prepack": "npm run build" },
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build"
+  },
   "devDependencies": { "typescript": "^5.9" }
 }
